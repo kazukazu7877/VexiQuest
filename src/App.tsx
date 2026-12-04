@@ -266,7 +266,7 @@ export function App() {
           onStartClassic={handleStartClassicGame}
           onStartFlagRushCountdown={handleStartFlagRushCountdown}
           onStartLearningExpedition={() => {
-            setExpeditionForceIntro(false);
+            setExpeditionForceIntro(true);
             setScreen('expedition');
           }}
           personalBests={personalBests}
