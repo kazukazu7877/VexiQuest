@@ -3,6 +3,8 @@ import type { Difficulty, PersonalBests } from '../types/game';
 import { DIFFICULTY_CONFIGS } from '../types/game';
 import { AudioControls } from './AudioControls';
 import { Trophy, RotateCcw, ArrowLeft, Compass } from './Icons';
+import { AccuracyRecommendationCard } from './AccuracyRecommendationCard';
+import { computeGameplayAccuracy } from '../utils/accuracyFeedback';
 import { soundEngine } from '../utils/soundEngine';
 
 interface GameOverScreenProps {
@@ -16,6 +18,7 @@ interface GameOverScreenProps {
   isNewBestStreak: boolean;
   onPlayAgain: () => void;
   onReturnHome: () => void;
+  onOpenLearningExpedition: () => void;
 }
 
 export const GameOverScreen: React.FC<GameOverScreenProps> = ({
@@ -28,12 +31,14 @@ export const GameOverScreen: React.FC<GameOverScreenProps> = ({
   isNewHighScore,
   isNewBestStreak,
   onPlayAgain,
-  onReturnHome
+  onReturnHome,
+  onOpenLearningExpedition,
 }) => {
   const config = DIFFICULTY_CONFIGS[difficulty];
   const pb = personalBests[difficulty] || { highScore: finalScore, bestStreak: highestStreak };
 
-  const accuracy = totalAttempted > 0 ? Math.round((totalCorrect / totalAttempted) * 100) : 0;
+  const totalIncorrect = Math.max(0, totalAttempted - totalCorrect);
+  const accuracyCalc = computeGameplayAccuracy(totalCorrect, totalIncorrect);
 
   useEffect(() => {
     soundEngine.playGameOver();
@@ -94,7 +99,9 @@ export const GameOverScreen: React.FC<GameOverScreenProps> = ({
 
             <div className="stat-card-item">
               <span className="stat-card-label">ACCURACY</span>
-              <span className="stat-card-digit">{accuracy}%</span>
+              <span className="stat-card-digit">
+                {accuracyCalc.displayAccuracy !== null ? `${accuracyCalc.displayAccuracy}%` : '—'}
+              </span>
             </div>
 
             <div className="stat-card-item">
@@ -113,6 +120,12 @@ export const GameOverScreen: React.FC<GameOverScreenProps> = ({
             </span>
           </div>
         </div>
+
+        <AccuracyRecommendationCard
+          correctCount={totalCorrect}
+          incorrectCount={totalIncorrect}
+          onExploreExpedition={onOpenLearningExpedition}
+        />
 
         {/* Actions: BUTTON 1: MAIN MENU, BUTTON 2: PLAY AGAIN */}
         <div className="game-over-action-row">

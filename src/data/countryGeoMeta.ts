@@ -1,0 +1,260 @@
+import type { CountryGeoMeta } from '../types/expedition';
+import flagRatios from './flagRatios.json';
+
+function formatFlagRatio(code: string): string {
+  const ratio = (flagRatios as Record<string, number>)[code.toLowerCase()];
+  if (!ratio) return '2:3';
+  if (Math.abs(ratio - 1) < 0.02) return '1:1';
+  if (Math.abs(ratio - 1.5) < 0.02) return '2:3';
+  if (Math.abs(ratio - 2) < 0.02) return '1:2';
+  if (Math.abs(ratio - 1.6667) < 0.02) return '3:5';
+  if (Math.abs(ratio - 1.3333) < 0.02) return '3:4';
+  if (Math.abs(ratio - 1.4286) < 0.02) return '7:10';
+  if (Math.abs(ratio - 1.6) < 0.02) return '5:8';
+  if (Math.abs(ratio - 1.4) < 0.02) return '5:7';
+  if (Math.abs(ratio - 1.75) < 0.02) return '4:7';
+  if (Math.abs(ratio - 1.9) < 0.02) return '10:19';
+  if (Math.abs(ratio - 1.25) < 0.02) return '4:5';
+  if (Math.abs(ratio - 1.1538) < 0.02) return '13:15';
+  if (Math.abs(ratio - 0.82) < 0.03) return '1.22:1 (non-rectangular)';
+  return `${Number(ratio.toFixed(2))}:1`;
+}
+
+type RawMetaEntry = Omit<CountryGeoMeta, 'code' | 'flagRatio'>;
+
+const RAW_META: Record<string, RawMetaEntry> = {
+  // ===== AFRICA (54) =====
+  dz: { capitalCoords: [3.0588, 36.7538], subregion: 'Northern Africa', officialLanguages: ['Arabic', 'Tamazight'], currency: 'Algerian Dinar (DZD)', areaKm2: 2381741, population: '45.6 million', populationYear: 2023 },
+  ao: { capitalCoords: [13.2343, -8.8383], subregion: 'Middle Africa', officialLanguages: ['Portuguese'], currency: 'Kwanza (AOA)', areaKm2: 1246700, population: '36.7 million', populationYear: 2023 },
+  bj: { capitalCoords: [2.6289, 6.4969], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'West African CFA Franc (XOF)', areaKm2: 114763, population: '13.7 million', populationYear: 2023 },
+  bw: { capitalCoords: [25.9231, -24.6282], subregion: 'Southern Africa', officialLanguages: ['English', 'Setswana'], currency: 'Pula (BWP)', areaKm2: 581730, population: '2.68 million', populationYear: 2023 },
+  bf: { capitalCoords: [-1.5197, 12.3714], subregion: 'Western Africa', officialLanguages: ['Mooré', 'Bissa', 'Dyula', 'Fulfulde'], currency: 'West African CFA Franc (XOF)', areaKm2: 274200, population: '23.3 million', populationYear: 2023 },
+  bi: { capitalCoords: [29.9306, -3.4271], subregion: 'Eastern Africa', officialLanguages: ['Kirundi', 'French', 'English'], currency: 'Burundian Franc (BIF)', areaKm2: 27834, population: '13.2 million', populationYear: 2023 },
+  cv: { capitalCoords: [-23.5133, 14.9330], subregion: 'Western Africa', officialLanguages: ['Portuguese'], currency: 'Cabo Verdean Escudo (CVE)', areaKm2: 4033, population: '598,000', populationYear: 2023 },
+  cm: { capitalCoords: [11.5021, 3.8480], subregion: 'Middle Africa', officialLanguages: ['French', 'English'], currency: 'Central African CFA Franc (XAF)', areaKm2: 475442, population: '28.6 million', populationYear: 2023 },
+  cf: { capitalCoords: [18.5582, 4.3947], subregion: 'Middle Africa', officialLanguages: ['French', 'Sango'], currency: 'Central African CFA Franc (XAF)', areaKm2: 622984, population: '5.74 million', populationYear: 2023 },
+  td: { capitalCoords: [15.0557, 12.1348], subregion: 'Middle Africa', officialLanguages: ['French', 'Arabic'], currency: 'Central African CFA Franc (XAF)', areaKm2: 1284000, population: '18.3 million', populationYear: 2023 },
+  km: { capitalCoords: [43.2551, -11.7172], subregion: 'Eastern Africa', officialLanguages: ['Comorian', 'Arabic', 'French'], currency: 'Comorian Franc (KMF)', areaKm2: 1861, population: '852,000', populationYear: 2023 },
+  cd: { capitalCoords: [15.2663, -4.4419], subregion: 'Middle Africa', officialLanguages: ['French'], currency: 'Congolese Franc (CDF)', areaKm2: 2344858, population: '102.3 million', populationYear: 2023 },
+  cg: { capitalCoords: [15.2429, -4.2634], subregion: 'Middle Africa', officialLanguages: ['French'], currency: 'Central African CFA Franc (XAF)', areaKm2: 342000, population: '6.11 million', populationYear: 2023 },
+  ci: { capitalCoords: [-5.2767, 6.8276], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'West African CFA Franc (XOF)', areaKm2: 322463, population: '28.9 million', populationYear: 2023 },
+  dj: { capitalCoords: [43.1456, 11.5721], subregion: 'Eastern Africa', officialLanguages: ['French', 'Arabic'], currency: 'Djiboutian Franc (DJF)', areaKm2: 23200, population: '1.14 million', populationYear: 2023 },
+  eg: { capitalCoords: [31.2357, 30.0444], subregion: 'Northern Africa', officialLanguages: ['Arabic'], currency: 'Egyptian Pound (EGP)', areaKm2: 1002450, population: '112.7 million', populationYear: 2023 },
+  gq: { capitalCoords: [8.7832, 3.7504], subregion: 'Middle Africa', officialLanguages: ['Spanish', 'French', 'Portuguese'], currency: 'Central African CFA Franc (XAF)', areaKm2: 28051, population: '1.71 million', populationYear: 2023 },
+  er: { capitalCoords: [38.9251, 15.3229], subregion: 'Eastern Africa', officialLanguages: ['Tigrinya', 'Arabic', 'English'], currency: 'Nakfa (ERN)', areaKm2: 117600, population: '3.75 million', populationYear: 2023 },
+  sz: { capitalCoords: [31.1367, -26.3054], subregion: 'Southern Africa', officialLanguages: ['Swazi', 'English'], currency: 'Lilangeni (SZL)', areaKm2: 17364, population: '1.21 million', populationYear: 2023 },
+  et: { capitalCoords: [38.7469, 9.0192], subregion: 'Eastern Africa', officialLanguages: ['Amharic', 'Afar', 'Oromo', 'Somali', 'Tigrinya'], currency: 'Ethiopian Birr (ETB)', areaKm2: 1104300, population: '126.5 million', populationYear: 2023 },
+  ga: { capitalCoords: [9.4673, 0.4162], subregion: 'Middle Africa', officialLanguages: ['French'], currency: 'Central African CFA Franc (XAF)', areaKm2: 267668, population: '2.43 million', populationYear: 2023 },
+  gm: { capitalCoords: [-16.5790, 13.4549], subregion: 'Western Africa', officialLanguages: ['English'], currency: 'Dalasi (GMD)', areaKm2: 11295, population: '2.77 million', populationYear: 2023 },
+  gh: { capitalCoords: [-0.1870, 5.6037], subregion: 'Western Africa', officialLanguages: ['English'], currency: 'Ghanaian Cedi (GHS)', areaKm2: 238533, population: '34.1 million', populationYear: 2023 },
+  gn: { capitalCoords: [-13.5784, 9.6412], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'Guinean Franc (GNF)', areaKm2: 245857, population: '14.2 million', populationYear: 2023 },
+  gw: { capitalCoords: [-15.5977, 11.8817], subregion: 'Western Africa', officialLanguages: ['Portuguese'], currency: 'West African CFA Franc (XOF)', areaKm2: 36125, population: '2.15 million', populationYear: 2023 },
+  ke: { capitalCoords: [36.8219, -1.2921], subregion: 'Eastern Africa', officialLanguages: ['Swahili', 'English'], currency: 'Kenyan Shilling (KES)', areaKm2: 580367, population: '55.1 million', populationYear: 2023 },
+  ls: { capitalCoords: [27.4833, -29.3167], subregion: 'Southern Africa', officialLanguages: ['Sesotho', 'English'], currency: 'Loti (LSL)', areaKm2: 30355, population: '2.33 million', populationYear: 2023 },
+  lr: { capitalCoords: [-10.7605, 6.3156], subregion: 'Western Africa', officialLanguages: ['English'], currency: 'Liberian Dollar (LRD)', areaKm2: 111369, population: '5.42 million', populationYear: 2023 },
+  ly: { capitalCoords: [13.1913, 32.8872], subregion: 'Northern Africa', officialLanguages: ['Arabic'], currency: 'Libyan Dinar (LYD)', areaKm2: 1759540, population: '6.89 million', populationYear: 2023 },
+  mg: { capitalCoords: [47.5079, -18.8792], subregion: 'Eastern Africa', officialLanguages: ['Malagasy', 'French'], currency: 'Malagasy Ariary (MGA)', areaKm2: 587041, population: '30.3 million', populationYear: 2023 },
+  mw: { capitalCoords: [33.7741, -13.9626], subregion: 'Eastern Africa', officialLanguages: ['English', 'Chichewa'], currency: 'Malawian Kwacha (MWK)', areaKm2: 118484, population: '20.9 million', populationYear: 2023 },
+  ml: { capitalCoords: [-8.0029, 12.6392], subregion: 'Western Africa', officialLanguages: ['Bambara', 'Fula', 'Songhai'], currency: 'West African CFA Franc (XOF)', areaKm2: 1240192, population: '23.3 million', populationYear: 2023 },
+  mr: { capitalCoords: [-15.9582, 18.0735], subregion: 'Western Africa', officialLanguages: ['Arabic'], currency: 'Ouguiya (MRU)', areaKm2: 1030700, population: '4.86 million', populationYear: 2023 },
+  mu: { capitalCoords: [57.5012, -20.1609], subregion: 'Eastern Africa', officialLanguages: ['English', 'French'], currency: 'Mauritian Rupee (MUR)', areaKm2: 2040, population: '1.26 million', populationYear: 2023 },
+  ma: { capitalCoords: [-6.8498, 34.0209], subregion: 'Northern Africa', officialLanguages: ['Arabic', 'Amazigh'], currency: 'Moroccan Dirham (MAD)', areaKm2: 446550, population: '37.8 million', populationYear: 2023 },
+  mz: { capitalCoords: [32.5732, -25.9692], subregion: 'Eastern Africa', officialLanguages: ['Portuguese'], currency: 'Mozambican Metical (MZN)', areaKm2: 801590, population: '33.9 million', populationYear: 2023 },
+  na: { capitalCoords: [17.0658, -22.5609], subregion: 'Southern Africa', officialLanguages: ['English'], currency: 'Namibian Dollar (NAD)', areaKm2: 825615, population: '2.60 million', populationYear: 2023 },
+  ne: { capitalCoords: [2.1254, 13.5116], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'West African CFA Franc (XOF)', areaKm2: 1267000, population: '27.2 million', populationYear: 2023 },
+  ng: { capitalCoords: [7.4951, 9.0579], subregion: 'Western Africa', officialLanguages: ['English'], currency: 'Naira (NGN)', areaKm2: 923768, population: '223.8 million', populationYear: 2023 },
+  rw: { capitalCoords: [30.0619, -1.9441], subregion: 'Eastern Africa', officialLanguages: ['Kinyarwanda', 'English', 'French', 'Swahili'], currency: 'Rwandan Franc (RWF)', areaKm2: 26338, population: '14.1 million', populationYear: 2023 },
+  st: { capitalCoords: [6.7273, 0.3365], subregion: 'Middle Africa', officialLanguages: ['Portuguese'], currency: 'Dobra (STN)', areaKm2: 964, population: '231,000', populationYear: 2023 },
+  sn: { capitalCoords: [-17.4441, 14.6928], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'West African CFA Franc (XOF)', areaKm2: 196722, population: '17.8 million', populationYear: 2023 },
+  sc: { capitalCoords: [55.4513, -4.6191], subregion: 'Eastern Africa', officialLanguages: ['Seychellois Creole', 'English', 'French'], currency: 'Seychellois Rupee (SCR)', areaKm2: 459, population: '120,000', populationYear: 2023 },
+  sl: { capitalCoords: [-13.2317, 8.4657], subregion: 'Western Africa', officialLanguages: ['English'], currency: 'Leone (SLE)', areaKm2: 71740, population: '8.79 million', populationYear: 2023 },
+  so: { capitalCoords: [45.3182, 2.0469], subregion: 'Eastern Africa', officialLanguages: ['Somali', 'Arabic'], currency: 'Somali Shilling (SOS)', areaKm2: 637657, population: '18.1 million', populationYear: 2023 },
+  za: { capitalCoords: [28.2293, -25.7479], subregion: 'Southern Africa', officialLanguages: ['12 Official Languages (incl. Zulu, Xhosa, Afrikaans, English)'], currency: 'South African Rand (ZAR)', areaKm2: 1221037, population: '60.4 million', populationYear: 2023 },
+  ss: { capitalCoords: [31.5825, 4.8594], subregion: 'Eastern Africa', officialLanguages: ['English'], currency: 'South Sudanese Pound (SSP)', areaKm2: 644329, population: '11.1 million', populationYear: 2023 },
+  sd: { capitalCoords: [32.5599, 15.5007], subregion: 'Northern Africa', officialLanguages: ['Arabic', 'English'], currency: 'Sudanese Pound (SDG)', areaKm2: 1861484, population: '48.1 million', populationYear: 2023 },
+  tz: { capitalCoords: [35.7516, -6.1630], subregion: 'Eastern Africa', officialLanguages: ['Swahili', 'English'], currency: 'Tanzanian Shilling (TZS)', areaKm2: 945087, population: '67.4 million', populationYear: 2023 },
+  tg: { capitalCoords: [1.2255, 6.1375], subregion: 'Western Africa', officialLanguages: ['French'], currency: 'West African CFA Franc (XOF)', areaKm2: 56785, population: '9.05 million', populationYear: 2023 },
+  tn: { capitalCoords: [10.1815, 36.8065], subregion: 'Northern Africa', officialLanguages: ['Arabic'], currency: 'Tunisian Dinar (TND)', areaKm2: 163610, population: '12.5 million', populationYear: 2023 },
+  ug: { capitalCoords: [32.5825, 0.3476], subregion: 'Eastern Africa', officialLanguages: ['English', 'Swahili'], currency: 'Ugandan Shilling (UGX)', areaKm2: 241038, population: '48.6 million', populationYear: 2023 },
+  zm: { capitalCoords: [28.3228, -15.3875], subregion: 'Eastern Africa', officialLanguages: ['English'], currency: 'Zambian Kwacha (ZMW)', areaKm2: 752618, population: '20.6 million', populationYear: 2023 },
+  zw: { capitalCoords: [31.0522, -17.8252], subregion: 'Eastern Africa', officialLanguages: ['16 Official Languages (incl. Shona, Ndebele, English)'], currency: 'Zimbabwe Gold (ZiG)', areaKm2: 390757, population: '16.7 million', populationYear: 2023 },
+
+  // ===== ASIA (47) =====
+  af: { capitalCoords: [69.2075, 34.5553], subregion: 'Southern Asia', officialLanguages: ['Pashto', 'Dari'], currency: 'Afghani (AFN)', areaKm2: 652864, population: '42.2 million', populationYear: 2023 },
+  am: { capitalCoords: [44.5152, 40.1872], subregion: 'Western Asia', officialLanguages: ['Armenian'], currency: 'Armenian Dram (AMD)', areaKm2: 29743, population: '2.99 million', populationYear: 2023 },
+  az: { capitalCoords: [49.8671, 40.4093], subregion: 'Western Asia', officialLanguages: ['Azerbaijani'], currency: 'Azerbaijani Manat (AZN)', areaKm2: 86600, population: '10.4 million', populationYear: 2023 },
+  bh: { capitalCoords: [50.5860, 26.2285], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Bahraini Dinar (BHD)', areaKm2: 786, population: '1.49 million', populationYear: 2023 },
+  bd: { capitalCoords: [90.4125, 23.8103], subregion: 'Southern Asia', officialLanguages: ['Bengali'], currency: 'Taka (BDT)', areaKm2: 147570, population: '173.0 million', populationYear: 2023 },
+  bt: { capitalCoords: [89.6393, 27.4728], subregion: 'Southern Asia', officialLanguages: ['Dzongkha'], currency: 'Ngultrum (BTN)', areaKm2: 38394, population: '787,000', populationYear: 2023 },
+  bn: { capitalCoords: [114.9481, 4.9031], subregion: 'South-Eastern Asia', officialLanguages: ['Malay'], currency: 'Brunei Dollar (BND)', areaKm2: 5765, population: '452,000', populationYear: 2023 },
+  kh: { capitalCoords: [104.9282, 11.5564], subregion: 'South-Eastern Asia', officialLanguages: ['Khmer'], currency: 'Riel (KHR)', areaKm2: 181035, population: '16.9 million', populationYear: 2023 },
+  cn: { capitalCoords: [116.4074, 39.9042], subregion: 'Eastern Asia', officialLanguages: ['Standard Chinese (Mandarin)'], currency: 'Renminbi / Yuan (CNY)', areaKm2: 9596961, population: '1.41 billion', populationYear: 2023 },
+  ge: { capitalCoords: [44.8271, 41.7151], subregion: 'Western Asia', officialLanguages: ['Georgian'], currency: 'Georgian Lari (GEL)', areaKm2: 69700, population: '3.71 million', populationYear: 2023 },
+  in: { capitalCoords: [77.2090, 28.6139], subregion: 'Southern Asia', officialLanguages: ['Hindi', 'English (Union); 22 Scheduled Languages'], currency: 'Indian Rupee (INR)', areaKm2: 3287263, population: '1.43 billion', populationYear: 2023 },
+  id: { capitalCoords: [106.8456, -6.2088], subregion: 'South-Eastern Asia', officialLanguages: ['Indonesian'], currency: 'Indonesian Rupiah (IDR)', areaKm2: 1904569, population: '277.5 million', populationYear: 2023 },
+  ir: { capitalCoords: [51.3890, 35.6892], subregion: 'Southern Asia', officialLanguages: ['Persian'], currency: 'Iranian Rial (IRR)', areaKm2: 1648195, population: '89.2 million', populationYear: 2023 },
+  iq: { capitalCoords: [44.3661, 33.3152], subregion: 'Western Asia', officialLanguages: ['Arabic', 'Kurdish'], currency: 'Iraqi Dinar (IQD)', areaKm2: 438317, population: '45.5 million', populationYear: 2023 },
+  il: { capitalCoords: [35.2137, 31.7683], subregion: 'Western Asia', officialLanguages: ['Hebrew'], currency: 'Israeli New Shekel (ILS)', areaKm2: 20770, population: '9.76 million', populationYear: 2023 },
+  jp: { capitalCoords: [139.6917, 35.6895], subregion: 'Eastern Asia', officialLanguages: ['Japanese (de facto national language)'], currency: 'Japanese Yen (JPY)', areaKm2: 377975, population: '124.5 million', populationYear: 2023 },
+  jo: { capitalCoords: [35.9106, 31.9539], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Jordanian Dinar (JOD)', areaKm2: 89342, population: '11.3 million', populationYear: 2023 },
+  kz: { capitalCoords: [71.4491, 51.1605], subregion: 'Central Asia', officialLanguages: ['Kazakh', 'Russian'], currency: 'Tenge (KZT)', areaKm2: 2724900, population: '19.9 million', populationYear: 2023 },
+  kw: { capitalCoords: [47.9774, 29.3759], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Kuwaiti Dinar (KWD)', areaKm2: 17818, population: '4.31 million', populationYear: 2023 },
+  kg: { capitalCoords: [74.5698, 42.8746], subregion: 'Central Asia', officialLanguages: ['Kyrgyz', 'Russian'], currency: 'Som (KGS)', areaKm2: 199951, population: '7.10 million', populationYear: 2023 },
+  la: { capitalCoords: [102.6331, 17.9757], subregion: 'South-Eastern Asia', officialLanguages: ['Lao'], currency: 'Kip (LAK)', areaKm2: 236800, population: '7.63 million', populationYear: 2023 },
+  lb: { capitalCoords: [35.5018, 33.8938], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Lebanese Pound (LBP)', areaKm2: 10452, population: '5.35 million', populationYear: 2023 },
+  my: { capitalCoords: [101.6869, 3.1390], subregion: 'South-Eastern Asia', officialLanguages: ['Malay'], currency: 'Ringgit (MYR)', areaKm2: 330803, population: '34.3 million', populationYear: 2023 },
+  mv: { capitalCoords: [73.5093, 4.1755], subregion: 'Southern Asia', officialLanguages: ['Dhivehi'], currency: 'Maldivian Rufiyaa (MVR)', areaKm2: 300, population: '521,000', populationYear: 2023 },
+  mn: { capitalCoords: [106.9057, 47.8864], subregion: 'Eastern Asia', officialLanguages: ['Mongolian'], currency: 'Tögrög (MNT)', areaKm2: 1564116, population: '3.45 million', populationYear: 2023 },
+  mm: { capitalCoords: [96.0785, 19.7633], subregion: 'South-Eastern Asia', officialLanguages: ['Burmese'], currency: 'Kyat (MMK)', areaKm2: 676578, population: '54.6 million', populationYear: 2023 },
+  np: { capitalCoords: [85.3240, 27.7172], subregion: 'Southern Asia', officialLanguages: ['Nepali'], currency: 'Nepalese Rupee (NPR)', areaKm2: 147516, population: '30.9 million', populationYear: 2023 },
+  kp: { capitalCoords: [125.7625, 39.0392], subregion: 'Eastern Asia', officialLanguages: ['Korean'], currency: 'North Korean Won (KPW)', areaKm2: 120540, population: '26.2 million', populationYear: 2023 },
+  om: { capitalCoords: [58.3829, 23.5880], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Omani Rial (OMR)', areaKm2: 309500, population: '4.64 million', populationYear: 2023 },
+  pk: { capitalCoords: [73.0479, 33.6844], subregion: 'Southern Asia', officialLanguages: ['Urdu', 'English'], currency: 'Pakistani Rupee (PKR)', areaKm2: 881913, population: '240.5 million', populationYear: 2023 },
+  ps: { capitalCoords: [35.2034, 31.9038], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Israeli New Shekel / Jordanian Dinar', areaKm2: 6020, population: '5.17 million', populationYear: 2023 },
+  ph: { capitalCoords: [120.9842, 14.5995], subregion: 'South-Eastern Asia', officialLanguages: ['Filipino', 'English'], currency: 'Philippine Peso (PHP)', areaKm2: 300000, population: '117.3 million', populationYear: 2023 },
+  qa: { capitalCoords: [51.5310, 25.2854], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Qatari Riyal (QAR)', areaKm2: 11586, population: '2.72 million', populationYear: 2023 },
+  sa: { capitalCoords: [46.6753, 24.7136], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Saudi Riyal (SAR)', areaKm2: 2149690, population: '36.9 million', populationYear: 2023 },
+  sg: { capitalCoords: [103.8198, 1.3521], subregion: 'South-Eastern Asia', officialLanguages: ['English', 'Malay', 'Mandarin', 'Tamil'], currency: 'Singapore Dollar (SGD)', areaKm2: 734, population: '5.92 million', populationYear: 2023 },
+  kr: { capitalCoords: [126.9780, 37.5665], subregion: 'Eastern Asia', officialLanguages: ['Korean'], currency: 'South Korean Won (KRW)', areaKm2: 100210, population: '51.7 million', populationYear: 2023 },
+  lk: { capitalCoords: [79.9187, 6.8941], subregion: 'Southern Asia', officialLanguages: ['Sinhala', 'Tamil'], currency: 'Sri Lankan Rupee (LKR)', areaKm2: 65610, population: '22.0 million', populationYear: 2023 },
+  sy: { capitalCoords: [36.2765, 33.5138], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Syrian Pound (SYP)', areaKm2: 185180, population: '23.2 million', populationYear: 2023 },
+  tj: { capitalCoords: [68.7870, 38.5598], subregion: 'Central Asia', officialLanguages: ['Tajik'], currency: 'Somoni (TJS)', areaKm2: 143100, population: '10.1 million', populationYear: 2023 },
+  th: { capitalCoords: [100.5018, 13.7563], subregion: 'South-Eastern Asia', officialLanguages: ['Thai'], currency: 'Baht (THB)', areaKm2: 513120, population: '71.8 million', populationYear: 2023 },
+  tl: { capitalCoords: [125.5603, -8.5569], subregion: 'South-Eastern Asia', officialLanguages: ['Tetum', 'Portuguese'], currency: 'United States Dollar (USD)', areaKm2: 14874, population: '1.36 million', populationYear: 2023 },
+  tr: { capitalCoords: [32.8597, 39.9334], subregion: 'Western Asia', officialLanguages: ['Turkish'], currency: 'Turkish Lira (TRY)', areaKm2: 783562, population: '85.3 million', populationYear: 2023 },
+  tm: { capitalCoords: [58.3261, 37.9601], subregion: 'Central Asia', officialLanguages: ['Turkmen'], currency: 'Turkmenistan Manat (TMT)', areaKm2: 488100, population: '6.52 million', populationYear: 2023 },
+  ae: { capitalCoords: [54.3773, 24.4539], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'UAE Dirham (AED)', areaKm2: 83600, population: '9.52 million', populationYear: 2023 },
+  uz: { capitalCoords: [69.2401, 41.2995], subregion: 'Central Asia', officialLanguages: ['Uzbek'], currency: 'Uzbekistani Som (UZS)', areaKm2: 447400, population: '36.4 million', populationYear: 2023 },
+  vn: { capitalCoords: [105.8342, 21.0278], subregion: 'South-Eastern Asia', officialLanguages: ['Vietnamese'], currency: 'Dong (VND)', areaKm2: 331212, population: '98.9 million', populationYear: 2023 },
+  ye: { capitalCoords: [44.1910, 15.3694], subregion: 'Western Asia', officialLanguages: ['Arabic'], currency: 'Yemeni Rial (YER)', areaKm2: 527968, population: '34.4 million', populationYear: 2023 },
+
+  // ===== EUROPE (45) =====
+  al: { capitalCoords: [19.8187, 41.3275], subregion: 'Southern Europe', officialLanguages: ['Albanian'], currency: 'Albanian Lek (ALL)', areaKm2: 28748, population: '2.75 million', populationYear: 2023 },
+  ad: { capitalCoords: [1.5218, 42.5063], subregion: 'Southern Europe', officialLanguages: ['Catalan'], currency: 'Euro (EUR)', areaKm2: 468, population: '80,000', populationYear: 2023 },
+  at: { capitalCoords: [16.3738, 48.2082], subregion: 'Western Europe', officialLanguages: ['German'], currency: 'Euro (EUR)', areaKm2: 83879, population: '9.13 million', populationYear: 2023 },
+  by: { capitalCoords: [27.5615, 53.9006], subregion: 'Eastern Europe', officialLanguages: ['Belarusian', 'Russian'], currency: 'Belarusian Ruble (BYN)', areaKm2: 207600, population: '9.18 million', populationYear: 2023 },
+  be: { capitalCoords: [4.3517, 50.8503], subregion: 'Western Europe', officialLanguages: ['Dutch', 'French', 'German'], currency: 'Euro (EUR)', areaKm2: 30689, population: '11.8 million', populationYear: 2023 },
+  ba: { capitalCoords: [18.4131, 43.8563], subregion: 'Southern Europe', officialLanguages: ['Bosnian', 'Croatian', 'Serbian'], currency: 'Convertible Mark (BAM)', areaKm2: 51197, population: '3.21 million', populationYear: 2023 },
+  bg: { capitalCoords: [23.3219, 42.6977], subregion: 'Eastern Europe', officialLanguages: ['Bulgarian'], currency: 'Bulgarian Lev (BGN)', areaKm2: 110994, population: '6.43 million', populationYear: 2023 },
+  hr: { capitalCoords: [15.9819, 45.8150], subregion: 'Southern Europe', officialLanguages: ['Croatian'], currency: 'Euro (EUR)', areaKm2: 56594, population: '3.85 million', populationYear: 2023 },
+  cy: { capitalCoords: [33.3823, 35.1856], subregion: 'Southern Europe / Eastern Mediterranean', officialLanguages: ['Greek', 'Turkish'], currency: 'Euro (EUR)', areaKm2: 9251, population: '1.26 million', populationYear: 2023 },
+  cz: { capitalCoords: [14.4378, 50.0755], subregion: 'Eastern Europe', officialLanguages: ['Czech'], currency: 'Czech Koruna (CZK)', areaKm2: 78866, population: '10.9 million', populationYear: 2023 },
+  dk: { capitalCoords: [12.5683, 55.6761], subregion: 'Northern Europe', officialLanguages: ['Danish'], currency: 'Danish Krone (DKK)', areaKm2: 43094, population: '5.95 million', populationYear: 2023 },
+  ee: { capitalCoords: [24.7536, 59.4370], subregion: 'Northern Europe', officialLanguages: ['Estonian'], currency: 'Euro (EUR)', areaKm2: 45227, population: '1.37 million', populationYear: 2023 },
+  fi: { capitalCoords: [24.9384, 60.1699], subregion: 'Northern Europe', officialLanguages: ['Finnish', 'Swedish'], currency: 'Euro (EUR)', areaKm2: 338455, population: '5.58 million', populationYear: 2023 },
+  fr: { capitalCoords: [2.3522, 48.8566], subregion: 'Western Europe', officialLanguages: ['French'], currency: 'Euro (EUR)', areaKm2: 551695, population: '68.2 million', populationYear: 2023 },
+  de: { capitalCoords: [13.4050, 52.5200], subregion: 'Western Europe', officialLanguages: ['German'], currency: 'Euro (EUR)', areaKm2: 357588, population: '84.5 million', populationYear: 2023 },
+  gr: { capitalCoords: [23.7275, 37.9838], subregion: 'Southern Europe', officialLanguages: ['Greek'], currency: 'Euro (EUR)', areaKm2: 131957, population: '10.4 million', populationYear: 2023 },
+  hu: { capitalCoords: [19.0402, 47.4979], subregion: 'Eastern Europe', officialLanguages: ['Hungarian'], currency: 'Hungarian Forint (HUF)', areaKm2: 93028, population: '9.59 million', populationYear: 2023 },
+  is: { capitalCoords: [-21.9426, 64.1466], subregion: 'Northern Europe', officialLanguages: ['Icelandic'], currency: 'Icelandic Króna (ISK)', areaKm2: 103000, population: '394,000', populationYear: 2023 },
+  ie: { capitalCoords: [-6.2603, 53.3498], subregion: 'Northern Europe', officialLanguages: ['Irish', 'English'], currency: 'Euro (EUR)', areaKm2: 70273, population: '5.26 million', populationYear: 2023 },
+  it: { capitalCoords: [12.4964, 41.9028], subregion: 'Southern Europe', officialLanguages: ['Italian'], currency: 'Euro (EUR)', areaKm2: 301340, population: '58.8 million', populationYear: 2023 },
+  lv: { capitalCoords: [24.1052, 56.9496], subregion: 'Northern Europe', officialLanguages: ['Latvian'], currency: 'Euro (EUR)', areaKm2: 64589, population: '1.88 million', populationYear: 2023 },
+  li: { capitalCoords: [9.5209, 47.1410], subregion: 'Western Europe', officialLanguages: ['German'], currency: 'Swiss Franc (CHF)', areaKm2: 160, population: '39,800', populationYear: 2023 },
+  lt: { capitalCoords: [25.2797, 54.6872], subregion: 'Northern Europe', officialLanguages: ['Lithuanian'], currency: 'Euro (EUR)', areaKm2: 65300, population: '2.87 million', populationYear: 2023 },
+  lu: { capitalCoords: [6.1319, 49.6116], subregion: 'Western Europe', officialLanguages: ['Luxembourgish', 'French', 'German'], currency: 'Euro (EUR)', areaKm2: 2586, population: '668,000', populationYear: 2023 },
+  mt: { capitalCoords: [14.5146, 35.8989], subregion: 'Southern Europe', officialLanguages: ['Maltese', 'English'], currency: 'Euro (EUR)', areaKm2: 316, population: '553,000', populationYear: 2023 },
+  md: { capitalCoords: [28.8638, 47.0105], subregion: 'Eastern Europe', officialLanguages: ['Romanian'], currency: 'Moldovan Leu (MDL)', areaKm2: 33846, population: '2.48 million', populationYear: 2023 },
+  mc: { capitalCoords: [7.4246, 43.7384], subregion: 'Western Europe', officialLanguages: ['French'], currency: 'Euro (EUR)', areaKm2: 2, population: '36,300', populationYear: 2023 },
+  me: { capitalCoords: [19.2594, 42.4304], subregion: 'Southern Europe', officialLanguages: ['Montenegrin'], currency: 'Euro (EUR)', areaKm2: 13812, population: '616,000', populationYear: 2023 },
+  nl: { capitalCoords: [4.9041, 52.3676], subregion: 'Western Europe', officialLanguages: ['Dutch'], currency: 'Euro (EUR)', areaKm2: 41850, population: '17.9 million', populationYear: 2023 },
+  mk: { capitalCoords: [21.4254, 41.9981], subregion: 'Southern Europe', officialLanguages: ['Macedonian', 'Albanian'], currency: 'Macedonian Denar (MKD)', areaKm2: 25713, population: '1.83 million', populationYear: 2023 },
+  no: { capitalCoords: [10.7522, 59.9139], subregion: 'Northern Europe', officialLanguages: ['Norwegian'], currency: 'Norwegian Krone (NOK)', areaKm2: 385207, population: '5.52 million', populationYear: 2023 },
+  pl: { capitalCoords: [21.0122, 52.2297], subregion: 'Eastern Europe', officialLanguages: ['Polish'], currency: 'Polish Złoty (PLN)', areaKm2: 312696, population: '36.7 million', populationYear: 2023 },
+  pt: { capitalCoords: [-9.1393, 38.7223], subregion: 'Southern Europe', officialLanguages: ['Portuguese'], currency: 'Euro (EUR)', areaKm2: 92212, population: '10.5 million', populationYear: 2023 },
+  ro: { capitalCoords: [26.1025, 44.4268], subregion: 'Eastern Europe', officialLanguages: ['Romanian'], currency: 'Romanian Leu (RON)', areaKm2: 238397, population: '19.1 million', populationYear: 2023 },
+  ru: { capitalCoords: [37.6173, 55.7558], subregion: 'Eastern Europe & Northern Asia', officialLanguages: ['Russian'], currency: 'Russian Ruble (RUB)', areaKm2: 17098246, population: '144.4 million', populationYear: 2023 },
+  sm: { capitalCoords: [12.4578, 43.9424], subregion: 'Southern Europe', officialLanguages: ['Italian'], currency: 'Euro (EUR)', areaKm2: 61, population: '33,700', populationYear: 2023 },
+  rs: { capitalCoords: [20.4489, 44.7866], subregion: 'Southern Europe', officialLanguages: ['Serbian'], currency: 'Serbian Dinar (RSD)', areaKm2: 88361, population: '6.62 million', populationYear: 2023 },
+  sk: { capitalCoords: [17.1077, 48.1486], subregion: 'Eastern Europe', officialLanguages: ['Slovak'], currency: 'Euro (EUR)', areaKm2: 49035, population: '5.43 million', populationYear: 2023 },
+  si: { capitalCoords: [14.5058, 46.0569], subregion: 'Southern Europe', officialLanguages: ['Slovene'], currency: 'Euro (EUR)', areaKm2: 20273, population: '2.12 million', populationYear: 2023 },
+  es: { capitalCoords: [-3.7038, 40.4168], subregion: 'Southern Europe', officialLanguages: ['Spanish'], currency: 'Euro (EUR)', areaKm2: 505992, population: '48.3 million', populationYear: 2023 },
+  se: { capitalCoords: [18.0686, 59.3293], subregion: 'Northern Europe', officialLanguages: ['Swedish'], currency: 'Swedish Krona (SEK)', areaKm2: 450295, population: '10.5 million', populationYear: 2023 },
+  ch: { capitalCoords: [7.4474, 46.9480], subregion: 'Western Europe', officialLanguages: ['German', 'French', 'Italian', 'Romansh'], currency: 'Swiss Franc (CHF)', areaKm2: 41285, population: '8.89 million', populationYear: 2023 },
+  ua: { capitalCoords: [30.5234, 50.4501], subregion: 'Eastern Europe', officialLanguages: ['Ukrainian'], currency: 'Hryvnia (UAH)', areaKm2: 603500, population: '37.0 million', populationYear: 2023 },
+  gb: { capitalCoords: [-0.1276, 51.5072], subregion: 'Northern Europe', officialLanguages: ['English (de facto); Welsh, Scots Gaelic recognised'], currency: 'Pound Sterling (GBP)', areaKm2: 243610, population: '68.3 million', populationYear: 2023 },
+  va: { capitalCoords: [12.4534, 41.9029], subregion: 'Southern Europe', officialLanguages: ['Italian', 'Latin'], currency: 'Euro (EUR)', areaKm2: 0.44, population: '764', populationYear: 2023 },
+
+  // ===== NORTH AMERICA (23) =====
+  ag: { capitalCoords: [-61.8456, 17.1274], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 442, population: '94,300', populationYear: 2023 },
+  bs: { capitalCoords: [-77.3554, 25.0443], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'Bahamian Dollar (BSD)', areaKm2: 13943, population: '412,600', populationYear: 2023 },
+  bb: { capitalCoords: [-59.6132, 13.0969], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'Barbadian Dollar (BBD)', areaKm2: 430, population: '282,000', populationYear: 2023 },
+  bz: { capitalCoords: [-88.7671, 17.2510], subregion: 'Central America', officialLanguages: ['English'], currency: 'Belize Dollar (BZD)', areaKm2: 22966, population: '411,000', populationYear: 2023 },
+  ca: { capitalCoords: [-75.6972, 45.4215], subregion: 'Northern America', officialLanguages: ['English', 'French'], currency: 'Canadian Dollar (CAD)', areaKm2: 9984670, population: '40.1 million', populationYear: 2023 },
+  cr: { capitalCoords: [-84.0907, 9.9281], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'Costa Rican Colón (CRC)', areaKm2: 51100, population: '5.21 million', populationYear: 2023 },
+  cu: { capitalCoords: [-82.3666, 23.1136], subregion: 'Caribbean', officialLanguages: ['Spanish'], currency: 'Cuban Peso (CUP)', areaKm2: 109884, population: '11.2 million', populationYear: 2023 },
+  dm: { capitalCoords: [-61.3870, 15.3017], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 751, population: '73,000', populationYear: 2023 },
+  do: { capitalCoords: [-69.9312, 18.4861], subregion: 'Caribbean', officialLanguages: ['Spanish'], currency: 'Dominican Peso (DOP)', areaKm2: 48671, population: '11.3 million', populationYear: 2023 },
+  sv: { capitalCoords: [-89.2182, 13.6929], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'United States Dollar (USD)', areaKm2: 21041, population: '6.36 million', populationYear: 2023 },
+  gd: { capitalCoords: [-61.7486, 12.0561], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 344, population: '126,000', populationYear: 2023 },
+  gt: { capitalCoords: [-90.5069, 14.6349], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'Guatemalan Quetzal (GTQ)', areaKm2: 108889, population: '18.1 million', populationYear: 2023 },
+  ht: { capitalCoords: [-72.3074, 18.5944], subregion: 'Caribbean', officialLanguages: ['French', 'Haitian Creole'], currency: 'Haitian Gourde (HTG)', areaKm2: 27750, population: '11.7 million', populationYear: 2023 },
+  hn: { capitalCoords: [-87.2068, 14.0723], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'Honduran Lempira (HNL)', areaKm2: 112492, population: '10.6 million', populationYear: 2023 },
+  jm: { capitalCoords: [-76.7936, 17.9712], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'Jamaican Dollar (JMD)', areaKm2: 10991, population: '2.83 million', populationYear: 2023 },
+  mx: { capitalCoords: [-99.1332, 19.4326], subregion: 'Northern / Central America', officialLanguages: ['Spanish (de facto national language) + 68 Indigenous Languages'], currency: 'Mexican Peso (MXN)', areaKm2: 1964375, population: '128.5 million', populationYear: 2023 },
+  ni: { capitalCoords: [-86.2362, 12.1150], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'Córdoba (NIO)', areaKm2: 130373, population: '7.05 million', populationYear: 2023 },
+  pa: { capitalCoords: [-79.5199, 8.9824], subregion: 'Central America', officialLanguages: ['Spanish'], currency: 'Balboa (PAB) / US Dollar (USD)', areaKm2: 75417, population: '4.47 million', populationYear: 2023 },
+  kn: { capitalCoords: [-62.7177, 17.3026], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 261, population: '47,800', populationYear: 2023 },
+  lc: { capitalCoords: [-60.9789, 14.0101], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 616, population: '180,000', populationYear: 2023 },
+  vc: { capitalCoords: [-61.2248, 13.1579], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'East Caribbean Dollar (XCD)', areaKm2: 389, population: '103,700', populationYear: 2023 },
+  tt: { capitalCoords: [-61.5086, 10.6549], subregion: 'Caribbean', officialLanguages: ['English'], currency: 'Trinidad and Tobago Dollar (TTD)', areaKm2: 5131, population: '1.53 million', populationYear: 2023 },
+  us: { capitalCoords: [-77.0369, 38.9072], subregion: 'Northern America', officialLanguages: ['English (de facto at federal level)'], currency: 'United States Dollar (USD)', areaKm2: 9833517, population: '334.9 million', populationYear: 2023 },
+
+  // ===== SOUTH AMERICA (12) =====
+  ar: { capitalCoords: [-58.3816, -34.6037], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'Argentine Peso (ARS)', areaKm2: 2780400, population: '46.7 million', populationYear: 2023 },
+  bo: { capitalCoords: [-65.2592, -19.0196], subregion: 'South America', officialLanguages: ['Spanish + 36 Indigenous Languages'], currency: 'Boliviano (BOB)', areaKm2: 1098581, population: '12.4 million', populationYear: 2023 },
+  br: { capitalCoords: [-47.8825, -15.7942], subregion: 'South America', officialLanguages: ['Portuguese'], currency: 'Brazilian Real (BRL)', areaKm2: 8515767, population: '216.4 million', populationYear: 2023 },
+  cl: { capitalCoords: [-70.6693, -33.4489], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'Chilean Peso (CLP)', areaKm2: 756102, population: '19.6 million', populationYear: 2023 },
+  co: { capitalCoords: [-74.0721, 4.7110], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'Colombian Peso (COP)', areaKm2: 1141748, population: '52.1 million', populationYear: 2023 },
+  ec: { capitalCoords: [-78.4678, -0.1807], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'United States Dollar (USD)', areaKm2: 283561, population: '18.2 million', populationYear: 2023 },
+  gy: { capitalCoords: [-58.1551, 6.8013], subregion: 'South America', officialLanguages: ['English'], currency: 'Guyanese Dollar (GYD)', areaKm2: 214969, population: '814,000', populationYear: 2023 },
+  py: { capitalCoords: [-57.5759, -25.2637], subregion: 'South America', officialLanguages: ['Spanish', 'Guaraní'], currency: 'Guaraní (PYG)', areaKm2: 406752, population: '6.86 million', populationYear: 2023 },
+  pe: { capitalCoords: [-77.0428, -12.0464], subregion: 'South America', officialLanguages: ['Spanish', 'Quechua', 'Aymara'], currency: 'Peruvian Sol (PEN)', areaKm2: 1285216, population: '34.4 million', populationYear: 2023 },
+  sr: { capitalCoords: [-55.2038, 5.8520], subregion: 'South America', officialLanguages: ['Dutch'], currency: 'Surinamese Dollar (SRD)', areaKm2: 163820, population: '623,000', populationYear: 2023 },
+  uy: { capitalCoords: [-56.1645, -34.9011], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'Uruguayan Peso (UYU)', areaKm2: 176215, population: '3.42 million', populationYear: 2023 },
+  ve: { capitalCoords: [-66.9036, 10.4806], subregion: 'South America', officialLanguages: ['Spanish'], currency: 'Venezuelan Bolívar (VES)', areaKm2: 916445, population: '28.8 million', populationYear: 2023 },
+
+  // ===== OCEANIA (14) =====
+  au: { capitalCoords: [149.1300, -35.2809], subregion: 'Australia and New Zealand', officialLanguages: ['English (de facto national language)'], currency: 'Australian Dollar (AUD)', areaKm2: 7692024, population: '26.6 million', populationYear: 2023 },
+  fj: { capitalCoords: [178.4419, -18.1416], subregion: 'Melanesia', officialLanguages: ['English', 'Fijian', 'Fiji Hindi'], currency: 'Fijian Dollar (FJD)', areaKm2: 18274, population: '936,000', populationYear: 2023 },
+  ki: { capitalCoords: [172.9766, 1.4518], subregion: 'Micronesia', officialLanguages: ['English', 'Gilbertese'], currency: 'Australian Dollar (AUD)', areaKm2: 811, population: '133,500', populationYear: 2023 },
+  mh: { capitalCoords: [171.1845, 7.1164], subregion: 'Micronesia', officialLanguages: ['Marshallese', 'English'], currency: 'United States Dollar (USD)', areaKm2: 181, population: '42,000', populationYear: 2023 },
+  fm: { capitalCoords: [158.1610, 6.9147], subregion: 'Micronesia', officialLanguages: ['English'], currency: 'United States Dollar (USD)', areaKm2: 702, population: '115,000', populationYear: 2023 },
+  nr: { capitalCoords: [166.9315, -0.5477], subregion: 'Micronesia', officialLanguages: ['Nauruan', 'English'], currency: 'Australian Dollar (AUD)', areaKm2: 21, population: '12,800', populationYear: 2023 },
+  nz: { capitalCoords: [174.7787, -41.2924], subregion: 'Australia and New Zealand', officialLanguages: ['English (de facto)', 'Te Reo Māori', 'NZ Sign Language'], currency: 'New Zealand Dollar (NZD)', areaKm2: 268021, population: '5.22 million', populationYear: 2023 },
+  pw: { capitalCoords: [134.6242, 7.5004], subregion: 'Micronesia', officialLanguages: ['Palauan', 'English'], currency: 'United States Dollar (USD)', areaKm2: 459, population: '18,100', populationYear: 2023 },
+  pg: { capitalCoords: [147.1803, -9.4438], subregion: 'Melanesia', officialLanguages: ['Tok Pisin', 'English', 'Hiri Motu'], currency: 'Kina (PGK)', areaKm2: 462840, population: '10.3 million', populationYear: 2023 },
+  ws: { capitalCoords: [-171.7514, -13.8507], subregion: 'Polynesia', officialLanguages: ['Samoan', 'English'], currency: 'Tālā (WST)', areaKm2: 2842, population: '225,700', populationYear: 2023 },
+  sb: { capitalCoords: [159.9729, -9.4456], subregion: 'Melanesia', officialLanguages: ['English'], currency: 'Solomon Islands Dollar (SBD)', areaKm2: 28896, population: '740,000', populationYear: 2023 },
+  to: { capitalCoords: [-175.1982, -21.1393], subregion: 'Polynesia', officialLanguages: ['Tongan', 'English'], currency: 'Paʻanga (TOP)', areaKm2: 747, population: '107,800', populationYear: 2023 },
+  tv: { capitalCoords: [179.1940, -8.5211], subregion: 'Polynesia', officialLanguages: ['Tuvaluan', 'English'], currency: 'Tuvaluan Dollar / Australian Dollar (AUD)', areaKm2: 26, population: '11,400', populationYear: 2023 },
+  vu: { capitalCoords: [168.3273, -17.7333], subregion: 'Melanesia', officialLanguages: ['Bislama', 'English', 'French'], currency: 'Vatu (VUV)', areaKm2: 12189, population: '334,500', populationYear: 2023 },
+};
+
+export const COUNTRY_GEO_META: Record<string, CountryGeoMeta> = Object.fromEntries(
+  Object.entries(RAW_META).map(([code, entry]) => [
+    code,
+    {
+      code,
+      flagRatio: formatFlagRatio(code),
+      ...entry,
+    },
+  ])
+);
+
+export function getCountryGeoMeta(code: string): CountryGeoMeta {
+  const lower = code.toLowerCase();
+  return (
+    COUNTRY_GEO_META[lower] || {
+      code: lower,
+      capitalCoords: [0, 0],
+      subregion: 'World',
+      officialLanguages: ['Unspecified'],
+      currency: 'Unspecified',
+      areaKm2: 0,
+      population: 'N/A',
+      populationYear: 2023,
+      flagRatio: formatFlagRatio(lower),
+    }
+  );
+}

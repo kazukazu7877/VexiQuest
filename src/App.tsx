@@ -10,6 +10,8 @@ import type {
 import { DIFFICULTY_CONFIGS } from './types/game';
 import { CountryPoolManager } from './utils/gamePool';
 import { loadPersonalBests, savePersonalBest, loadFlagRushBest, saveFlagRushBest } from './utils/storage';
+import { loadExpeditionState } from './utils/expeditionStorage';
+import type { ExpeditionStorageState } from './types/expedition';
 import { soundEngine } from './utils/soundEngine';
 import { HomeScreen } from './components/HomeScreen';
 import { GameScreen } from './components/GameScreen';
@@ -18,15 +20,18 @@ import { ClassicInfoModal } from './components/ClassicInfoModal';
 import { FlagRushCountdown } from './components/FlagRushCountdown';
 import { FlagRushScreen } from './components/FlagRushScreen';
 import { FlagRushResults } from './components/FlagRushResults';
+import { LearningExpeditionRoot } from './components/expedition/LearningExpeditionRoot';
 import type { Country } from './data/countries';
 import { countries } from './data/countries';
 import './App.css';
+import './styles/expedition.css';
 
 export function App() {
   const [screen, setScreen] = useState<ScreenState>('home');
   const [difficulty, setDifficulty] = useState<Difficulty>('easy');
   const [personalBests, setPersonalBests] = useState<PersonalBests>(loadPersonalBests);
   const [flagRushBest, setFlagRushBest] = useState<FlagRushPersonalBest>(loadFlagRushBest);
+  const [expeditionState, setExpeditionState] = useState<ExpeditionStorageState>(loadExpeditionState);
 
   // Pool manager instance for Classic Mode
   const poolRef = useRef<CountryPoolManager>(new CountryPoolManager());
@@ -55,6 +60,7 @@ export function App() {
   // Flag Rush Session State
   const [flagRushResult, setFlagRushResult] = useState<FlagRushResult | null>(null);
   const [isNewFlagRushRecord, setIsNewFlagRushRecord] = useState<boolean>(false);
+  const [expeditionForceIntro, setExpeditionForceIntro] = useState<boolean>(false);
 
   // Visual QA Preview URL Parameters (?preview=gameover | ?preview=timesup | ?preview=flagrush | ?testFlag=au)
   useEffect(() => {
@@ -246,6 +252,7 @@ export function App() {
   // ==========================================
 
   const handleReturnHome = () => {
+    setExpeditionForceIntro(false);
     setScreen('home');
     soundEngine.playTrack('intro');
   };
@@ -258,8 +265,13 @@ export function App() {
           onSelectDifficulty={setDifficulty}
           onStartClassic={handleStartClassicGame}
           onStartFlagRushCountdown={handleStartFlagRushCountdown}
+          onStartLearningExpedition={() => {
+            setExpeditionForceIntro(false);
+            setScreen('expedition');
+          }}
           personalBests={personalBests}
           flagRushBest={flagRushBest}
+          expeditionStampsCount={expeditionState.earnedStamps.length}
         />
       )}
 
@@ -293,6 +305,10 @@ export function App() {
           isNewBestStreak={isNewBestStreak}
           onPlayAgain={() => setIsChangeDifficultyOpen(true)}
           onReturnHome={handleReturnHome}
+          onOpenLearningExpedition={() => {
+            setExpeditionForceIntro(true);
+            setScreen('expedition');
+          }}
         />
       )}
 
@@ -312,6 +328,19 @@ export function App() {
           result={flagRushResult}
           personalBest={flagRushBest}
           isNewRecord={isNewFlagRushRecord}
+          onReturnHome={handleReturnHome}
+          onOpenLearningExpedition={() => {
+            setExpeditionForceIntro(true);
+            setScreen('expedition');
+          }}
+        />
+      )}
+
+      {screen === 'expedition' && (
+        <LearningExpeditionRoot
+          storageState={expeditionState}
+          forceIntro={expeditionForceIntro}
+          onUpdateStorage={setExpeditionState}
           onReturnHome={handleReturnHome}
         />
       )}

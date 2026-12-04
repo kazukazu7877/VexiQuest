@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import type { FlagRushResult, FlagRushPersonalBest } from '../types/game';
 import { Trophy, Home, Copy, ChevronDown, ChevronUp, Check, Zap } from './Icons';
+import { AccuracyRecommendationCard } from './AccuracyRecommendationCard';
+import { computeGameplayAccuracy } from '../utils/accuracyFeedback';
 import { soundEngine } from '../utils/soundEngine';
 
 interface FlagRushResultsProps {
@@ -8,6 +10,7 @@ interface FlagRushResultsProps {
   personalBest: FlagRushPersonalBest;
   isNewRecord: boolean;
   onReturnHome: () => void;
+  onOpenLearningExpedition: () => void;
 }
 
 export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
@@ -15,9 +18,13 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
   personalBest,
   isNewRecord,
   onReturnHome,
+  onOpenLearningExpedition,
 }) => {
   const [copySuccess, setCopySuccess] = useState<boolean>(false);
   const [isReviewOpen, setIsReviewOpen] = useState<boolean>(false);
+
+  const accuracyCalc = computeGameplayAccuracy(result.totalCorrect, result.totalIncorrect);
+  const accuracyDisplay = accuracyCalc.displayAccuracy !== null ? `${accuracyCalc.displayAccuracy}%` : '—';
 
   // Generate shareable formatted text
   const shareText = [
@@ -27,7 +34,7 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
     ``,
     `Correct answers: ${result.totalCorrect}`,
     `Incorrect answers: ${result.totalIncorrect}`,
-    `Accuracy: ${result.accuracy}%`,
+    `Accuracy: ${accuracyDisplay}`,
     `Longest streak: ${result.longestStreak}`,
     ``,
     `Think you can beat my score?`,
@@ -130,7 +137,7 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
           </div>
           <div className="metric-cell">
             <span className="metric-label">ACCURACY</span>
-            <span className="metric-value">{result.accuracy}%</span>
+            <span className="metric-value">{accuracyDisplay}</span>
           </div>
           <div className="metric-cell">
             <span className="metric-label">LONGEST STREAK</span>
@@ -143,6 +150,12 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
             </span>
           </div>
         </div>
+
+        <AccuracyRecommendationCard
+          correctCount={result.totalCorrect}
+          incorrectCount={result.totalIncorrect}
+          onExploreExpedition={onOpenLearningExpedition}
+        />
 
         {/* Collapsible Run Review Section (Not a primary button) */}
         <div className="rush-review-accordion">

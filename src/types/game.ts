@@ -8,7 +8,8 @@ export type ScreenState =
   | 'gameover'
   | 'flagrush-countdown'
   | 'flagrush-playing'
-  | 'flagrush-results';
+  | 'flagrush-results'
+  | 'expedition';
 
 export interface DifficultyConfig {
   name: string;

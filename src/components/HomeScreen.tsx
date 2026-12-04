@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import type { Difficulty, PersonalBests, FlagRushPersonalBest } from '../types/game';
 import { InteractiveGlobe } from './InteractiveGlobe';
 import { AudioControls } from './AudioControls';
-import { Compass, Trophy, Zap, ArrowRight } from './Icons';
+import { Compass, Trophy, Zap, ArrowRight, Globe } from './Icons';
 import { ClassicInfoModal } from './ClassicInfoModal';
 import { FlagRushInfoModal } from './FlagRushInfoModal';
 import { soundEngine } from '../utils/soundEngine';
@@ -12,8 +12,10 @@ interface HomeScreenProps {
   onSelectDifficulty: (diff: Difficulty) => void;
   onStartClassic: () => void;
   onStartFlagRushCountdown: () => void;
+  onStartLearningExpedition: () => void;
   personalBests: PersonalBests;
   flagRushBest: FlagRushPersonalBest;
+  expeditionStampsCount: number;
 }
 
 export const HomeScreen: React.FC<HomeScreenProps> = ({
@@ -21,8 +23,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   onSelectDifficulty,
   onStartClassic,
   onStartFlagRushCountdown,
+  onStartLearningExpedition,
   personalBests,
   flagRushBest,
+  expeditionStampsCount,
 }) => {
   const [isClassicModalOpen, setIsClassicModalOpen] = useState(() => {
     if (typeof window !== 'undefined') {
@@ -189,6 +193,54 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
                 <span className="mode-action-link link-rush">
                   <span>PLAY NOW</span>
+                  <ArrowRight size={14} />
+                </span>
+              </div>
+            </div>
+
+            {/* LEARNING EXPEDITION MODE CARD */}
+            <div
+              className="mode-card mode-card-expedition"
+              onClick={() => {
+                soundEngine.playClick();
+                onStartLearningExpedition();
+              }}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  soundEngine.playClick();
+                  onStartLearningExpedition();
+                }
+              }}
+              aria-label="New Mode: Learning Expedition. Explore countries with Mr. Kris. Discover flags, history, geography and fascinating facts from around the world."
+            >
+              <div className="mode-card-badge-row">
+                <span className="mode-new-pill">NEW MODE</span>
+                <span className="mode-card-badge badge-expedition">INTERACTIVE ATLAS</span>
+              </div>
+              <div className="mode-card-header">
+                <div className="mode-icon-box mode-icon-expedition">
+                  <Globe size={22} />
+                </div>
+                <div className="mode-title-wrap">
+                  <h3 className="mode-title">LEARNING EXPEDITION</h3>
+                  <span className="mode-tag tag-expedition">Explore countries with Mr. Kris.</span>
+                </div>
+              </div>
+
+              <p className="mode-desc">
+                Discover flags, history, geography and fascinating facts from around the world.
+              </p>
+
+              <div className="mode-card-footer">
+                <div className="mode-best-stat">
+                  <Globe size={12} />
+                  <span>ATLAS: {expeditionStampsCount} / 195</span>
+                </div>
+                <span className="mode-action-link link-expedition">
+                  <span>EXPLORE</span>
                   <ArrowRight size={14} />
                 </span>
               </div>

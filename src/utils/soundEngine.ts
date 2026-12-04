@@ -15,7 +15,16 @@ class SoundEngine {
   private masterGain: GainNode | null = null;
 
   private isMusicPlaying: boolean = false;
-  private currentTrack: 'intro' | 'gameplay' | 'flagrush' | 'flagrush-intense' | null = null;
+  private currentTrack:
+    | 'intro'
+    | 'gameplay'
+    | 'flagrush'
+    | 'flagrush-intense'
+    | 'expedition'
+    | 'expedition-world'
+    | 'expedition-learn'
+    | 'expedition-celebration'
+    | null = null;
   private loopTimer: number | null = null;
   private nextNoteTime: number = 0;
   private currentStep: number = 0;
@@ -58,10 +67,16 @@ class SoundEngine {
     }
 
     if (this.ctx.state === 'suspended') {
-      this.ctx.resume();
+      this.ctx.resume().catch(() => {});
     }
 
     return this.ctx;
+  }
+
+  public unlockAudio(): void {
+    if (this.ctx && this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
+    }
   }
 
   public setVolume(vol: number): void {
@@ -88,6 +103,8 @@ class SoundEngine {
 
     if (this.musicEnabled && !this.isMusicPlaying && this.currentTrack) {
       this.playTrack(this.currentTrack);
+    } else if (!this.musicEnabled) {
+      this.pauseMusic();
     }
 
     return this.musicEnabled;
@@ -203,12 +220,171 @@ class SoundEngine {
   // ===== TRACK COMPOSITION (Nostalgic 16-bit Adventure Melodies) =====
   // Peaceful, mysterious expedition melody in D Minor / Dorian
   private readonly NOTE_FREQS: Record<string, number> = {
-    'D2': 73.42, 'F2': 87.31, 'G2': 98.00, 'A2': 110.00, 'C3': 130.81,
-    'D3': 146.83, 'E3': 164.81, 'F3': 174.61, 'G3': 196.00, 'A3': 220.00,
-    'Bb3': 233.08, 'C4': 261.63, 'D4': 293.66, 'E4': 329.63, 'F4': 349.23,
-    'G4': 392.00, 'A4': 440.00, 'Bb4': 466.16, 'C5': 523.25, 'D5': 587.33,
-    'E5': 659.25, 'F5': 698.46, 'A5': 880.00
+    'D2': 73.42, 'E2': 82.41, 'F2': 87.31, 'G2': 98.00, 'A2': 110.00, 'B2': 123.47, 'C3': 130.81,
+    'D3': 146.83, 'E3': 164.81, 'F3': 174.61, 'F#3': 185.00, 'G3': 196.00, 'A3': 220.00,
+    'Bb3': 233.08, 'B3': 246.94, 'C4': 261.63, 'D4': 293.66, 'E4': 329.63, 'F4': 349.23,
+    'F#4': 369.99, 'G4': 392.00, 'A4': 440.00, 'Bb4': 466.16, 'B4': 493.88, 'C5': 523.25,
+    'D5': 587.33, 'E5': 659.25, 'F5': 698.46, 'F#5': 739.99, 'G5': 783.99, 'A5': 880.00
   };
+
+  // Refined 64-step (A-B) Learning Expedition World / Discovery Exploration Chiptune (G Major / E Dorian)
+  private readonly EXPEDITION_WORLD_PATTERN: PatternStep[] = [
+    // Section A - Phrase 1: G Major sunlit horizon
+    { note: 'G4', bass: 'G2', perc: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: true },
+    { note: 'F#5', bass: null, perc: false },
+    { note: 'G5', bass: 'D3', perc: true, accent: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'B4', bass: null, perc: true },
+    { note: 'A4', bass: null, perc: false },
+
+    // Section A - Phrase 2: C Major open sea & voyage
+    { note: 'C5', bass: 'C3', perc: true },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'G5', bass: null, perc: true },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'D5', bass: 'G2', perc: true, accent: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'G4', bass: null, perc: true },
+    { note: 'A4', bass: null, perc: false },
+
+    // Section A - Phrase 3: E Minor curiosity & story
+    { note: 'E4', bass: 'E2', perc: true },
+    { note: 'G4', bass: null, perc: false },
+    { note: 'B4', bass: null, perc: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'C5', bass: 'A2', perc: true },
+    { note: 'A4', bass: null, perc: false },
+    { note: 'E5', bass: null, perc: true },
+    { note: 'C5', bass: null, perc: false },
+
+    // Section A - Phrase 4: Warm half cadence lifting into Section B
+    { note: 'A4', bass: 'D2', perc: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'F#5', bass: null, perc: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'G5', bass: 'G2', perc: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'B4', bass: 'D3', perc: true },
+    { note: null, bass: null, perc: false },
+
+    // Section B - Phrase 5: Uplifting C Major -> B minor passage
+    { note: 'E5', bass: 'C3', perc: true, accent: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'C5', bass: null, perc: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: 'B2', perc: true },
+    { note: 'F#5', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: true },
+    { note: 'B4', bass: null, perc: false },
+
+    // Section B - Phrase 6: E minor -> A minor wanderer motif
+    { note: 'B4', bass: 'E2', perc: true },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'G5', bass: null, perc: true },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'C5', bass: 'A2', perc: true, accent: true },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: true },
+    { note: 'C5', bass: null, perc: false },
+
+    // Section B - Phrase 7: Dsus4 -> D7 gentle wonder
+    { note: 'A4', bass: 'D2', perc: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: true },
+    { note: 'F#5', bass: null, perc: false },
+    { note: 'E5', bass: 'D3', perc: true },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'A4', bass: null, perc: true },
+    { note: 'F#4', bass: null, perc: false },
+
+    // Section B - Phrase 8: Homeward G Major turn-around
+    { note: 'G4', bass: 'G2', perc: true, accent: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: true },
+    { note: 'G5', bass: null, perc: false },
+    { note: 'D5', bass: 'D2', perc: true },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'G4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+  ];
+
+  // Calm Learning-Screen Ambience (same A-B melodic identity, gentler spacious voicing)
+  private readonly EXPEDITION_LEARN_PATTERN: PatternStep[] = [
+    { note: 'B4', bass: 'G2', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'D5', bass: 'D3', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'G4', bass: null, perc: false },
+
+    { note: 'C5', bass: 'C3', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'B4', bass: 'G2', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: 'A4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+
+    { note: 'G4', bass: 'E2', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'C5', bass: 'A2', perc: true },
+    { note: 'A4', bass: null, perc: false },
+    { note: 'F#4', bass: null, perc: false },
+    { note: 'A4', bass: null, perc: false },
+
+    { note: 'B4', bass: 'D2', perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'A4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'G4', bass: 'G2', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: 'D4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+
+    // Gentle Section B reflection
+    { note: 'E5', bass: 'C3', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: 'B2', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: 'A4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+
+    { note: 'B4', bass: 'E2', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'C5', bass: null, perc: false },
+    { note: 'A4', bass: 'A2', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: 'G4', bass: null, perc: false },
+    { note: 'F#4', bass: null, perc: false },
+
+    { note: 'A4', bass: 'D2', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'E5', bass: null, perc: false },
+    { note: 'D5', bass: 'D3', perc: true },
+    { note: 'A4', bass: null, perc: false },
+    { note: 'G4', bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+
+    { note: 'G4', bass: 'G2', perc: false },
+    { note: null, bass: null, perc: false },
+    { note: 'B4', bass: null, perc: false },
+    { note: 'D5', bass: null, perc: false },
+    { note: 'G4', bass: 'D2', perc: true },
+    { note: null, bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+    { note: null, bass: null, perc: false },
+  ];
 
   // 32-step cyclical nostalgic melody pattern (D minor / G minor exploration)
   private readonly MELODY_PATTERN: PatternStep[] = [
@@ -296,7 +472,19 @@ class SoundEngine {
     { note: 'B4', bass: null, perc: false },
   ];
 
-  public playTrack(track: 'intro' | 'gameplay' | 'flagrush' | 'flagrush-intense'): void {
+  public playTrack(
+    track:
+      | 'intro'
+      | 'gameplay'
+      | 'flagrush'
+      | 'flagrush-intense'
+      | 'expedition'
+      | 'expedition-world'
+      | 'expedition-learn'
+      | 'expedition-celebration'
+  ): void {
+    const prevWasExp = Boolean(this.currentTrack?.startsWith('expedition'));
+    const nextIsExp = track.startsWith('expedition');
     const isTrackSwitch = this.currentTrack !== track;
     this.currentTrack = track;
     if (!this.musicEnabled) return;
@@ -305,7 +493,10 @@ class SoundEngine {
     if (this.isMusicPlaying && !isTrackSwitch) return;
 
     if (this.isMusicPlaying && isTrackSwitch) {
-      this.currentStep = 0;
+      // Smooth continuity across Learning Expedition themes without abrupt restart
+      if (!(prevWasExp && nextIsExp)) {
+        this.currentStep = 0;
+      }
       return;
     }
 
@@ -332,27 +523,57 @@ class SoundEngine {
   private scheduleMusicLoop(): void {
     if (!this.isMusicPlaying || !this.ctx) return;
 
+    // Wait cleanly without drifting if AudioContext is still suspended before user gesture
+    if (this.ctx.state === 'suspended') {
+      this.nextNoteTime = this.ctx.currentTime + 0.05;
+      this.loopTimer = window.setTimeout(() => this.scheduleMusicLoop(), 150);
+      return;
+    }
+
+    // Prevent burst catch-up if tab was backgrounded or context just resumed
+    if (this.nextNoteTime < this.ctx.currentTime - 0.25) {
+      this.nextNoteTime = this.ctx.currentTime + 0.05;
+    }
+
     const isFlagRush = this.currentTrack === 'flagrush' || this.currentTrack === 'flagrush-intense';
     const isIntense = this.currentTrack === 'flagrush-intense';
+    const isExpedition = Boolean(this.currentTrack?.startsWith('expedition'));
+    const isExpLearn = this.currentTrack === 'expedition-learn';
+    const isExpCeleb = this.currentTrack === 'expedition-celebration';
 
-    // Classic: ~136 BPM (0.22s) | Flag Rush: ~154 BPM (0.135s) | Intense: ~170 BPM (0.11s)
-    const stepDuration = isIntense ? 0.11 : isFlagRush ? 0.135 : 0.22;
+    // Classic: ~136 BPM (0.22s) | Flag Rush: ~154 BPM (0.135s) | Intense: ~170 BPM (0.11s) | Expedition: calm ~112 BPM (0.265s)
+    const stepDuration = isIntense
+      ? 0.11
+      : isFlagRush
+      ? 0.135
+      : isExpCeleb
+      ? 0.22
+      : isExpedition
+      ? 0.265
+      : 0.22;
+
     const scheduleWindow = 0.45;
-    const activePattern = isFlagRush ? this.FLAGRUSH_PATTERN : this.MELODY_PATTERN;
+    const activePattern = isFlagRush
+      ? this.FLAGRUSH_PATTERN
+      : isExpLearn
+      ? this.EXPEDITION_LEARN_PATTERN
+      : isExpedition
+      ? this.EXPEDITION_WORLD_PATTERN
+      : this.MELODY_PATTERN;
 
     while (this.nextNoteTime < this.ctx.currentTime + scheduleWindow) {
       const stepData = activePattern[this.currentStep % activePattern.length];
 
       // 1. Play melody note
       if (stepData.note && this.NOTE_FREQS[stepData.note]) {
-        const freq = this.NOTE_FREQS[stepData.note] * (isIntense && this.currentStep % 2 === 0 ? 1 : 1);
+        const freq = this.NOTE_FREQS[stepData.note];
         this.playChiptuneTone(
           freq,
           this.nextNoteTime,
-          stepDuration * (isFlagRush ? 0.82 : 0.92),
+          stepDuration * (isFlagRush ? 0.82 : isExpedition ? 1.05 : 0.92),
           isFlagRush ? 'square' : 'triangle',
-          isFlagRush ? 1800 : 1350,
-          isFlagRush ? 0.14 : 0.16
+          isFlagRush ? 1800 : isExpedition ? 1550 : 1350,
+          isFlagRush ? 0.14 : isExpLearn ? 0.12 : isExpedition ? 0.145 : 0.16
         );
       }
 
@@ -365,8 +586,8 @@ class SoundEngine {
         );
       }
 
-      // 3. Play light rhythm
-      if (stepData.perc) {
+      // 3. Play light rhythm (skipped during quiet reading steps)
+      if (stepData.perc && !isExpLearn) {
         this.playRetroPercussion(
           this.nextNoteTime,
           Boolean(stepData.accent || this.currentStep % 4 === 0)
@@ -740,6 +961,164 @@ class SoundEngine {
     osc.start(t);
     osc.stop(t + 0.2);
   }
+
+  // ===== LEARNING EXPEDITION SFX =====
+
+  // 13. Continent / Map Focus Chime
+  public playMapSelect(): void {
+    if (!this.sfxEnabled) return;
+    this.initCtx();
+    if (!this.ctx || !this.sfxGain) return;
+
+    const t = this.ctx.currentTime;
+    const notes = [440, 587.33];
+    notes.forEach((f, idx) => {
+      if (!this.ctx || !this.sfxGain) return;
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      const noteTime = t + idx * 0.055;
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(f, noteTime);
+      gain.gain.setValueAtTime(0.2, noteTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, noteTime + 0.14);
+      osc.connect(gain);
+      gain.connect(this.sfxGain);
+      osc.start(noteTime);
+      osc.stop(noteTime + 0.15);
+    });
+  }
+
+  // 14. Country Pin Select
+  public playCountrySelect(): void {
+    if (!this.sfxEnabled) return;
+    this.initCtx();
+    if (!this.ctx || !this.sfxGain) return;
+
+    const t = this.ctx.currentTime;
+    const osc = this.ctx.createOscillator();
+    const gain = this.ctx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(587.33, t);
+    osc.frequency.exponentialRampToValueAtTime(880, t + 0.08);
+    gain.gain.setValueAtTime(0.18, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+    osc.connect(gain);
+    gain.connect(this.sfxGain);
+    osc.start(t);
+    osc.stop(t + 0.13);
+  }
+
+  // 15. Mr. Kris Speaking Turn Voice Cue — Warm, friendly, subtle retro RPG companion chirp
+  public playKrisSpeak(mood: string = 'friendly'): void {
+    if (!this.sfxEnabled) return;
+    this.initCtx();
+    if (!this.ctx || !this.sfxGain) return;
+
+    // Slight 35ms onset cushion so voice cue sits cleanly after button-click SFX without overlap
+    const t = this.ctx.currentTime + 0.035;
+    // Gentle warm two-note melodic cadence tuned lightly to expression without shrillness
+    const phrase =
+      mood === 'curious' || mood === 'surprised'
+        ? [523.25, 659.25] // C5 -> E5 inquisitive rise
+        : mood === 'excited' || mood === 'proud'
+        ? [587.33, 783.99] // D5 -> G5 bright lift
+        : [493.88, 659.25]; // B4 -> E5 friendly conversational greeting
+
+    phrase.forEach((f, idx) => {
+      if (!this.ctx || !this.sfxGain) return;
+      const osc = this.ctx.createOscillator();
+      const filter = this.ctx.createBiquadFilter();
+      const gain = this.ctx.createGain();
+      const noteTime = t + idx * 0.052;
+
+      osc.type = 'triangle';
+      osc.frequency.value = f;
+      osc.frequency.setValueAtTime(f, noteTime);
+
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(1850, noteTime);
+
+      gain.gain.setValueAtTime(0.001, noteTime);
+      gain.gain.linearRampToValueAtTime(0.13, noteTime + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.001, noteTime + 0.088);
+
+      osc.connect(filter);
+      filter.connect(gain);
+      gain.connect(this.sfxGain);
+      osc.start(noteTime);
+      osc.stop(noteTime + 0.095);
+    });
+  }
+
+  // 15b. Subtle dialogue click blip (retained for compatibility)
+  public playDialogueBlip(): void {
+    this.playKrisSpeak('friendly');
+  }
+
+  // 16. Chapter Completed Fanfare
+  public playChapterComplete(): void {
+    if (!this.sfxEnabled) return;
+    this.initCtx();
+    if (!this.ctx || !this.sfxGain) return;
+
+    const t = this.ctx.currentTime;
+    const notes = [
+      { f: 523.25, offset: 0, dur: 0.12 },
+      { f: 659.25, offset: 0.09, dur: 0.12 },
+      { f: 783.99, offset: 0.18, dur: 0.22 },
+    ];
+    notes.forEach(({ f, offset, dur }) => {
+      if (!this.ctx || !this.sfxGain) return;
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      const nt = t + offset;
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(f, nt);
+      gain.gain.setValueAtTime(0.22, nt);
+      gain.gain.exponentialRampToValueAtTime(0.001, nt + dur);
+      osc.connect(gain);
+      gain.connect(this.sfxGain);
+      osc.start(nt);
+      osc.stop(nt + dur + 0.02);
+    });
+  }
+
+  // 17. Atlas Stamp Award Celebration
+  public playStampAward(): void {
+    if (!this.sfxEnabled) return;
+    this.initCtx();
+    if (!this.ctx || !this.sfxGain) return;
+
+    const t = this.ctx.currentTime;
+    const notes = [
+      { f: 523.25, offset: 0, dur: 0.11 },
+      { f: 659.25, offset: 0.09, dur: 0.11 },
+      { f: 783.99, offset: 0.18, dur: 0.11 },
+      { f: 1046.5, offset: 0.28, dur: 0.38 },
+    ];
+    notes.forEach(({ f, offset, dur }) => {
+      if (!this.ctx || !this.sfxGain) return;
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      const nt = t + offset;
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(f, nt);
+      gain.gain.setValueAtTime(0.16, nt);
+      gain.gain.exponentialRampToValueAtTime(0.001, nt + dur);
+      osc.connect(gain);
+      gain.connect(this.sfxGain);
+      osc.start(nt);
+      osc.stop(nt + dur + 0.02);
+    });
+  }
 }
 
 export const soundEngine = new SoundEngine();
+
+if (typeof window !== 'undefined') {
+  const unlock = () => {
+    soundEngine.unlockAudio();
+  };
+  window.addEventListener('pointerdown', unlock, { passive: true });
+  window.addEventListener('keydown', unlock, { passive: true });
+}
