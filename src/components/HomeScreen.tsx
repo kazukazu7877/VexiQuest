@@ -46,7 +46,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     if (typeof window === 'undefined') return 145;
     const vh = window.innerHeight;
     const vw = window.innerWidth;
-    if (vh < 600 || vw < 380) return 90;
+    if (vw <= 640) {
+      if (vh <= 600 || vw <= 340) return 64;
+      if (vh <= 750) return 76;
+      return 86;
+    }
+    if (vh < 600) return 90;
     if (vh < 700) return 110;
     if (vh < 820) return 130;
     return 145;
@@ -145,7 +150,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
 
               <p className="mode-desc">
-                Take your time. Explore 195 flags, use hints and test your geographical knowledge.
+                <span className="mode-desc-desktop">
+                  Take your time. Explore 195 flags, use hints and test your geographical knowledge.
+                </span>
+                <span className="mode-desc-mobile">Explore 195 flags at your pace.</span>
               </p>
 
               <div className="mode-card-footer">
@@ -154,7 +162,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   <span>BEST: {classicHighScore} PTS</span>
                 </div>
                 <span className="mode-action-link">
-                  <span>SELECT</span>
+                  <span className="mode-action-label">SELECT</span>
                   <ArrowRight size={14} />
                 </span>
               </div>
@@ -183,7 +191,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
 
               <p className="mode-desc">
-                How many country flags can you identify in just 60 seconds?
+                <span className="mode-desc-desktop">
+                  How many country flags can you identify in just 60 seconds?
+                </span>
+                <span className="mode-desc-mobile">
+                  How many flags can you identify in 60 seconds?
+                </span>
               </p>
 
               <div className="mode-card-footer">
@@ -192,7 +205,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   <span>BEST: {flagRushBest.highScore} FLAGS</span>
                 </div>
                 <span className="mode-action-link link-rush">
-                  <span>PLAY NOW</span>
+                  <span className="mode-action-label">PLAY NOW</span>
                   <ArrowRight size={14} />
                 </span>
               </div>
@@ -231,7 +244,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
 
               <p className="mode-desc">
-                Discover flags, history, geography and fascinating facts from around the world.
+                <span className="mode-desc-desktop">
+                  Discover flags, history, geography and fascinating facts from around the world.
+                </span>
+                <span className="mode-desc-mobile">Explore countries with Mr. Kris.</span>
               </p>
 
               <div className="mode-card-footer">
@@ -240,7 +256,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   <span>ATLAS: {expeditionStampsCount} / 195</span>
                 </div>
                 <span className="mode-action-link link-expedition">
-                  <span>EXPLORE</span>
+                  <span className="mode-action-label">EXPLORE</span>
                   <ArrowRight size={14} />
                 </span>
               </div>

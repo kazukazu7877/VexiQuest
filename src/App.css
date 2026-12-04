@@ -3145,81 +3145,168 @@
    Handheld Console Feel: Comfortable touch targets, readable type, proportional layout
    ========================================================================== */
 
+.mode-desc-mobile {
+  display: none;
+}
+
 /* --- Tablet / Compact Desktop (max-width: 820px) --- */
 @media (max-width: 820px) {
   .home-screen-container {
+    height: 100dvh;
+    height: 100svh;
     overflow-y: auto;
-    justify-content: flex-start;
-    gap: 14px;
-    padding-bottom: 18px;
+    justify-content: space-between;
+    gap: 8px;
+    padding: max(8px, env(safe-area-inset-top)) 12px max(8px, env(safe-area-inset-bottom));
   }
 
   .home-hero-layout {
-    justify-content: flex-start;
+    justify-content: center;
+    gap: 6px;
   }
 
   .modes-selection-grid {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 8px;
+  }
+
+  .mode-desc-desktop {
+    display: none;
+  }
+
+  .mode-desc-mobile {
+    display: inline;
+  }
+
+  .mode-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'badge badge badge'
+      'icon title action'
+      'icon desc action'
+      'icon meta action';
+    align-items: center;
+    column-gap: 11px;
+    row-gap: 2px;
+    padding: 9px 12px;
+  }
+
+  .mode-card-badge,
+  .mode-card-badge-row {
+    grid-area: badge;
+    margin-bottom: 2px;
+  }
+
+  .mode-card-classic .mode-card-badge,
+  .mode-card-flagrush .mode-card-badge,
+  .mode-card-expedition .mode-card-badge,
+  .mode-tag,
+  .mode-action-label {
+    display: none;
+  }
+
+  .mode-card-badge-row {
+    justify-content: flex-start;
+    margin-bottom: 3px;
+  }
+
+  .mode-card-header,
+  .mode-card-footer {
+    display: contents;
+  }
+
+  .mode-icon-box {
+    grid-area: icon;
+    width: 36px;
+    height: 36px;
+  }
+
+  .mode-title-wrap {
+    grid-area: title;
+    min-width: 0;
+  }
+
+  .mode-title {
+    font-size: 9.5px;
+    line-height: 1.25;
+  }
+
+  .mode-desc {
+    grid-area: desc;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.32;
+  }
+
+  .mode-best-stat {
+    grid-area: meta;
+    font-size: 10.5px;
+    margin-top: 2px;
+  }
+
+  .mode-action-link {
+    grid-area: action;
+    padding: 7px 8px;
+    min-width: 30px;
+    justify-content: center;
   }
 }
 
 /* --- Mobile (max-width: 640px) — Primary breakpoint --- */
 @media (max-width: 640px) {
-  /* Home Screen */
-  .modes-selection-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
+  /* Home Screen Compact Handheld Arcade Composition */
+  .home-header-nav {
+    padding: 4px 8px;
+  }
+
+  .badge-arcade-text {
+    display: none;
   }
 
   .home-pixel-wordmark {
-    max-width: 220px;
+    max-width: 175px;
   }
 
   .home-welcome-lead {
-    font-size: 7px;
+    font-size: 6.5px;
   }
 
   .home-tagline {
-    font-size: 7.5px;
+    font-size: 7px;
   }
 
   .home-vexillology-subtitle {
-    font-size: 8px;
+    font-size: 7.5px;
   }
 
   .home-brand-showcase {
-    gap: 8px;
+    gap: 3px;
   }
 
   .globe-interactive-showcase {
-    max-width: 200px;
-    max-height: 200px;
+    max-width: 120px;
+    max-height: 104px;
   }
 
   .globe-expedition-badge {
-    font-size: 6px;
-    letter-spacing: 1.5px;
-    padding: 2.5px 6px;
-    bottom: -1px;
+    font-size: 5.5px;
+    letter-spacing: 1.2px;
+    padding: 2px 5px;
+    bottom: -2px;
   }
 
-  /* Mode Selection Cards */
-  .mode-card {
-    padding: 12px;
-  }
-
-  .mode-card-header h3 {
-    font-size: 10px;
+  .mode-section-plaque {
+    padding: 3px 10px;
+    margin-bottom: 4px;
   }
 
   .plaque-text {
-    font-size: 9px;
+    font-size: 7.5px;
   }
 
-  .mode-action-link {
-    font-size: 8px;
-    padding: 8px 14px;
+  .home-bottom-bar {
+    display: none;
   }
 
   /* Classic Game HUD */
@@ -3521,6 +3608,30 @@
 
   .rush-flag-viewport {
     min-height: 60px;
+  }
+}
+
+@media (max-width: 640px) and (max-height: 690px) {
+  .home-welcome-lead,
+  .home-vexillology-subtitle {
+    display: none;
+  }
+
+  .home-pixel-wordmark {
+    max-width: 145px;
+  }
+
+  .globe-interactive-showcase {
+    max-width: 96px;
+    max-height: 80px;
+  }
+
+  .mode-card {
+    padding: 7px 10px;
+  }
+
+  .mode-desc {
+    font-size: 11px;
   }
 }
 

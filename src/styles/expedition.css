@@ -3444,30 +3444,31 @@
   }
 
   .kris-dialogue-shell {
-    grid-template-columns: 1fr;
-    gap: 6px;
+    grid-template-columns: 76px minmax(0, 1fr);
+    align-items: flex-end;
+    gap: 10px;
   }
 
   .kris-portrait-frame {
-    justify-self: start;
+    justify-self: center;
   }
 
   /* Strictly consistent 1:1 square small portraits on mobile too */
   .kris-portrait-portrait.kris-portrait-sm,
   .kris-portrait-portrait.kris-portrait-md {
-    width: 88px;
-    height: 88px;
+    width: 76px;
+    height: 76px;
   }
 
   .kris-portrait-full.kris-portrait-lg {
-    height: 148px;
-    width: 96px;
+    height: 112px;
+    width: 72px;
   }
 
   .kris-bubble-text,
   .kris-dialogue-compact .kris-bubble-text {
-    font-size: 15.5px;
-    line-height: 1.52;
+    font-size: 14.5px;
+    line-height: 1.48;
   }
 
   .kris-bubble-tail {
@@ -3475,21 +3476,103 @@
   }
 
   .expedition-intro-screen {
+    height: 100dvh;
+    height: 100svh;
+    max-height: 100dvh;
     overflow-y: auto;
-    padding: 10px 12px 16px;
+    padding: max(8px, env(safe-area-inset-top)) 10px max(10px, env(safe-area-inset-bottom));
+    gap: 8px;
+  }
+
+  .intro-topbar {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .intro-scene-indicator {
+    padding: 5px 8px;
+    font-size: 6.5px;
+    gap: 5px;
+    min-width: 0;
+  }
+
+  .intro-scene-indicator span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .intro-skip-btn {
+    padding: 5px 8px;
+    font-size: 6.5px;
+    flex-shrink: 0;
+  }
+
+  .intro-stage {
+    gap: 8px;
+  }
+
+  .intro-scene-visual {
+    padding: 10px 12px;
+    gap: 8px;
   }
 
   .intro-kris-hero {
     flex-direction: column;
     text-align: center;
-    gap: 10px;
+    gap: 6px;
   }
 
   .intro-full-body-img {
-    height: 185px;
+    height: clamp(128px, 24dvh, 175px);
   }
 
-  .intro-pillars-grid,
+  .name-main {
+    font-size: 16px;
+  }
+
+  .name-quote {
+    font-size: 21px;
+  }
+
+  .name-sub {
+    font-size: 13px;
+    line-height: 1.42;
+  }
+
+  /* Avoid duplicating Mr. Kris in Scene 1 when full-body sprite is already prominent */
+  .intro-stage:has(.intro-scene-1) .intro-dialogue-dock .kris-dialogue-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-stage:has(.intro-scene-1) .intro-dialogue-dock .kris-portrait-frame {
+    display: none;
+  }
+
+  .intro-world-svg {
+    max-height: 190px;
+  }
+
+  .intro-pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .intro-pillar-tile {
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .intro-atlas-journal-mockup {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .journal-stamp-preview-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
   .learning-style-grid,
   .chapters-hub-grid,
   .dyk-cards-pair,
