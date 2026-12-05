@@ -24,24 +24,11 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
   const [isReviewOpen, setIsReviewOpen] = useState<boolean>(false);
 
   const accuracyCalc = computeGameplayAccuracy(result.totalCorrect, result.totalIncorrect);
-  const accuracyDisplay = accuracyCalc.displayAccuracy !== null ? `${accuracyCalc.displayAccuracy}%` : '—';
+  const accuracyDisplay = accuracyCalc.rawAccuracy !== null ? `${Number(accuracyCalc.rawAccuracy.toFixed(2))}%` : '—';
+  const skippedCount = result.totalSkipped ?? 0;
 
   // Generate shareable formatted text
-  const shareText = [
-    `🏁 VexiQuest — Flag Rush`,
-    ``,
-    `I guessed ${result.score} country flags in 60 seconds!`,
-    ``,
-    `Correct answers: ${result.totalCorrect}`,
-    `Incorrect answers: ${result.totalIncorrect}`,
-    `Accuracy: ${accuracyDisplay}`,
-    `Longest streak: ${result.longestStreak}`,
-    ``,
-    `Think you can beat my score?`,
-    ``,
-    `Play VexiQuest:`,
-    `https://vexiquest.vercel.app`
-  ].join('\n');
+  const shareText = `I identified ${result.score} flags, got ${result.totalIncorrect} wrong and skipped ${skippedCount} in VexiQuest Flag Rush!\n\nCan you beat my score?\n\nhttps://vexiquest.vercel.app`;
 
   // Copy with fallback
   const handleCopyResult = async () => {
@@ -136,6 +123,14 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
             <span className="metric-value value-incorrect">{result.totalIncorrect}</span>
           </div>
           <div className="metric-cell">
+            <span className="metric-label">SKIPPED</span>
+            <span className="metric-value value-skipped">{skippedCount}</span>
+          </div>
+          <div className="metric-cell">
+            <span className="metric-label">UNANSWERED</span>
+            <span className="metric-value">{result.unansweredCountry ? 1 : 0}</span>
+          </div>
+          <div className="metric-cell">
             <span className="metric-label">ACCURACY</span>
             <span className="metric-value">{accuracyDisplay}</span>
           </div>
@@ -172,7 +167,12 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
           {isReviewOpen && (
             <div className="review-list-tray">
               {result.history.map((item, idx) => (
-                <div key={idx} className={`review-item-row ${item.isCorrect ? 'row-correct' : 'row-incorrect'}`}>
+                <div
+                  key={idx}
+                  className={`review-item-row ${
+                    item.skipped ? 'row-skipped' : item.isCorrect ? 'row-correct' : 'row-incorrect'
+                  }`}
+                >
                   <span className="review-index">#{idx + 1}</span>
                   <img
                     src={`/flags/${item.country.code.toLowerCase()}.svg`}
@@ -181,14 +181,18 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
                   />
                   <div className="review-details">
                     <span className="review-country-name">{item.country.name}</span>
-                    {!item.isCorrect && (
+                    {!item.isCorrect && !item.skipped && (
                       <span className="review-guess-text">Guessed: &ldquo;{item.userAnswer}&rdquo;</span>
                     )}
                   </div>
                   <div className="review-badge-wrap">
                     {item.hintUsed && <span className="review-hint-tag">HINT</span>}
-                    <span className={`review-status-tag ${item.isCorrect ? 'tag-correct' : 'tag-wrong'}`}>
-                      {item.isCorrect ? '✓ CORRECT' : '✕ WRONG'}
+                    <span
+                      className={`review-status-tag ${
+                        item.skipped ? 'tag-skipped' : item.isCorrect ? 'tag-correct' : 'tag-wrong'
+                      }`}
+                    >
+                      {item.skipped ? '⏭ SKIPPED' : item.isCorrect ? '✓ CORRECT' : '✕ WRONG'}
                     </span>
                   </div>
                 </div>

@@ -2572,6 +2572,14 @@
   letter-spacing: 0.1em;
 }
 
+.rush-action-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .rush-hint-btn {
   display: inline-flex;
   align-items: center;
@@ -2595,6 +2603,32 @@
 
 .rush-hint-btn.hint-used,
 .rush-hint-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.rush-skip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #211D18;
+  border: 1px solid #8A6534;
+  color: #FCD34D;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7.5px;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rush-skip-btn:hover:not(:disabled) {
+  background: #926323;
+  color: #FFFBEB;
+  border-color: #FDE68A;
+}
+
+.rush-skip-btn:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
@@ -2717,6 +2751,25 @@
   font-family: 'IBM Plex Mono', monospace;
   font-size: 13.5px;
   color: #FEE2E2;
+}
+
+.rush-feedback-overlay.feedback-skipped {
+  background: rgba(38, 30, 14, 0.94);
+  border: 2px solid #F59E0B;
+  text-align: center;
+  padding: 16px;
+}
+
+.rush-feedback-overlay.feedback-skipped .feedback-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 15px;
+  color: #FCD34D;
+}
+
+.rush-feedback-overlay.feedback-skipped .feedback-reveal {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  color: #FDE68A;
 }
 
 .rush-feedback-overlay.feedback-wrong .feedback-reveal strong {
@@ -2906,6 +2959,10 @@
   color: #EF4444;
 }
 
+.metric-value.value-skipped {
+  color: #F59E0B;
+}
+
 .metric-value.value-gold {
   color: #FCD34D;
   display: inline-flex;
@@ -2967,6 +3024,10 @@
 
 .review-item-row.row-incorrect {
   border-left: 3px solid #EF4444;
+}
+
+.review-item-row.row-skipped {
+  border-left: 3px solid #F59E0B;
 }
 
 .review-item-row.row-unanswered {
@@ -3037,6 +3098,11 @@
 .review-status-tag.tag-wrong {
   background: #7F1D1D;
   color: #FCA5A5;
+}
+
+.review-status-tag.tag-skipped {
+  background: #78350F;
+  color: #FDE68A;
 }
 
 .review-status-tag.tag-unanswered {
@@ -3268,7 +3334,7 @@
   }
 
   .home-pixel-wordmark {
-    max-width: 212px;
+    max-width: clamp(216px, 62vw, 250px);
   }
 
   .home-welcome-lead {
@@ -3286,12 +3352,12 @@
   }
 
   .home-brand-showcase {
-    gap: 5px;
+    gap: 4px;
   }
 
   .globe-interactive-showcase {
-    max-width: 132px;
-    max-height: 120px;
+    max-width: 150px;
+    max-height: 140px;
   }
 
   .globe-expedition-badge {
@@ -3618,12 +3684,12 @@
 
 @media (max-width: 640px) and (max-height: 750px) {
   .home-pixel-wordmark {
-    max-width: 175px;
+    max-width: 198px;
   }
 
   .globe-interactive-showcase {
-    max-width: 106px;
-    max-height: 98px;
+    max-width: 122px;
+    max-height: 114px;
   }
 
   .modes-selection-grid {
@@ -3643,12 +3709,12 @@
   }
 
   .home-pixel-wordmark {
-    max-width: 145px;
+    max-width: 164px;
   }
 
   .globe-interactive-showcase {
-    max-width: 92px;
-    max-height: 78px;
+    max-width: 98px;
+    max-height: 84px;
   }
 
   .mode-card {

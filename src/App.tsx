@@ -86,6 +86,7 @@ export function App() {
         totalAttempted: 27,
         totalCorrect: 24,
         totalIncorrect: 3,
+        totalSkipped: 0,
         accuracy: 88.9,
         longestStreak: 8,
         unansweredCountry: countries[5],

@@ -16,6 +16,7 @@ interface FlagRushScreenProps {
 }
 
 const TOTAL_DURATION_MS = 60000; // 60 seconds
+const SKIP_PENALTY_MS = 3000; // Exact 3-second skip penalty
 
 export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit }) => {
   const poolRef = useRef<FlagRushPoolManager>(new FlagRushPoolManager());
@@ -27,13 +28,14 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
   const [longestStreak, setLongestStreak] = useState<number>(0);
   const [totalAttempted, setTotalAttempted] = useState<number>(0);
   const [totalIncorrect, setTotalIncorrect] = useState<number>(0);
+  const totalSkippedRef = useRef<number>(0);
 
   // Hint state
   const [hint, setHint] = useState<string | null>(null);
   const [hintUsedOnCurrent, setHintUsedOnCurrent] = useState<boolean>(false);
 
   // Feedback state
-  const [feedback, setFeedback] = useState<'none' | 'correct' | 'wrong'>('none');
+  const [feedback, setFeedback] = useState<'none' | 'correct' | 'wrong' | 'skipped'>('none');
   const [lastUserGuess, setLastUserGuess] = useState<string>('');
 
   // Input state
@@ -43,6 +45,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
   // Run history
   const historyRef = useRef<FlagRushQuestionResult[]>([]);
   const finishedRef = useRef<boolean>(false);
+  const skipLockRef = useRef<boolean>(false);
 
   // Absolute monotonic timing
   const deadlineRef = useRef<number>(performance.now() + TOTAL_DURATION_MS);
@@ -100,7 +103,8 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
         totalAttempted: totalAttempted,
         totalCorrect: totalCorrect,
         totalIncorrect: totalIncorrect,
-        accuracy: Math.round(accuracy * 10) / 10,
+        totalSkipped: totalSkippedRef.current,
+        accuracy: Math.round(accuracy * 100) / 100,
         longestStreak: Math.max(longestStreak, streak),
         unansweredCountry: unanswered,
         history: historyRef.current,
@@ -171,12 +175,13 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
     setInputValue('');
     setHint(null);
     setHintUsedOnCurrent(false);
+    skipLockRef.current = false;
   }, [completeRun]);
 
   // Submit Answer
   const handleGuessSubmit = (e?: React.FormEvent) => {
     if (e) e.preventDefault();
-    if (!currentCountry || feedback !== 'none' || finishedRef.current) return;
+    if (!currentCountry || feedback !== 'none' || finishedRef.current || skipLockRef.current) return;
 
     const cleanInput = inputValue.trim();
     if (!cleanInput) return;
@@ -238,6 +243,41 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
     if (deadlineRef.current - performance.now() <= 0) {
       completeRun(currentCountry);
     }
+  };
+
+  // Skip Button (-3 seconds exact penalty)
+  const handleSkipFlag = () => {
+    if (!currentCountry || feedback !== 'none' || finishedRef.current || skipLockRef.current) {
+      return;
+    }
+
+    skipLockRef.current = true;
+    totalSkippedRef.current += 1;
+    setStreak(0);
+
+    historyRef.current.push({
+      country: currentCountry,
+      userAnswer: '',
+      isCorrect: false,
+      skipped: true,
+      hintUsed: hintUsedOnCurrent,
+      timestamp: Date.now(),
+    });
+
+    deadlineRef.current -= SKIP_PENALTY_MS;
+    const nextRemaining = Math.max(0, deadlineRef.current - performance.now());
+    setRemainingMs(nextRemaining);
+    soundEngine.playHintPenalty();
+
+    if (nextRemaining <= 0) {
+      completeRun(null);
+      return;
+    }
+
+    setFeedback('skipped');
+    feedbackTimeoutRef.current = window.setTimeout(() => {
+      loadNextFlag();
+    }, 380);
   };
 
   // Format remaining time MM:SS
@@ -325,19 +365,30 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
               )}
             </div>
 
-            {/* Sub-flag Controls: Hint & Prompt */}
+            {/* Sub-flag Controls: Prompt, Skip (-3s), and Hint (-5s) */}
             <div className="rush-controls-row">
               <span className="rush-prompt-text">NAME THIS COUNTRY</span>
-              <button
-                type="button"
-                className={`rush-hint-btn ${hintUsedOnCurrent ? 'hint-used' : ''} ${remainingMs < 5000 ? 'hint-locked' : ''}`}
-                onClick={handleUseHint}
-                disabled={hintUsedOnCurrent || remainingMs < 5000 || feedback !== 'none'}
-                title={remainingMs < 5000 ? 'Needs at least 5 seconds on clock' : 'Deducts 5 seconds for a clue'}
-              >
-                <HelpCircle size={13} />
-                <span>{hintUsedOnCurrent ? 'HINT USED' : remainingMs < 5000 ? 'NEED ≥5S' : 'HINT -5 SEC'}</span>
-              </button>
+              <div className="rush-action-controls">
+                <button
+                  type="button"
+                  className="rush-skip-btn"
+                  onClick={handleSkipFlag}
+                  disabled={feedback !== 'none' || finishedRef.current}
+                  title="Skip this flag (deducts 3 seconds)"
+                >
+                  <span>SKIP · −3 SEC</span>
+                </button>
+                <button
+                  type="button"
+                  className={`rush-hint-btn ${hintUsedOnCurrent ? 'hint-used' : ''} ${remainingMs < 5000 ? 'hint-locked' : ''}`}
+                  onClick={handleUseHint}
+                  disabled={hintUsedOnCurrent || remainingMs < 5000 || feedback !== 'none'}
+                  title={remainingMs < 5000 ? 'Needs at least 5 seconds on clock' : 'Deducts 5 seconds for a clue'}
+                >
+                  <HelpCircle size={13} />
+                  <span>{hintUsedOnCurrent ? 'HINT USED' : remainingMs < 5000 ? 'NEED ≥5S' : 'HINT -5 SEC'}</span>
+                </button>
+              </div>
             </div>
 
             {/* Guess Input & Button Form */}
@@ -382,6 +433,12 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
                   Correct answer: <strong>{currentCountry.name}</strong>
                 </span>
                 {lastUserGuess && <span className="feedback-guess">You typed: &ldquo;{lastUserGuess}&rdquo;</span>}
+              </div>
+            )}
+
+            {feedback === 'skipped' && (
+              <div className="rush-feedback-overlay feedback-skipped" role="status">
+                <span className="feedback-title">SKIPPED · −3 SEC</span>
               </div>
             )}
           </div>

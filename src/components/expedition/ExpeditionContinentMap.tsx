@@ -241,16 +241,18 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
         <section className="continent-map-panel" aria-label={`${continent} interactive country map`}>
           <div className="continent-map-toolbar">
             <span className="map-hover-readout">
-              {hoveredCountry ? (
-                <>
-                  <strong>{hoveredCountry.name.toUpperCase()}</strong> · Capital: {hoveredCountry.capital}
-                  {getCountryCoverageStatus(hoveredCountry.code) === 'complete'
-                    ? ' · 4 Learning Chapters Available'
-                    : ' · Quick Country Profile Ready'}
-                </>
-              ) : (
-                `TAP OR CLICK ANY COUNTRY IN ${continent.toUpperCase()} TO INSPECT`
-              )}
+              <span className="map-hover-readout-inner">
+                {hoveredCountry ? (
+                  <>
+                    <strong>{hoveredCountry.name.toUpperCase()}</strong> · Capital: {hoveredCountry.capital}
+                    {getCountryCoverageStatus(hoveredCountry.code) === 'complete'
+                      ? ' · 4 Learning Chapters Available'
+                      : ' · Quick Country Profile Ready'}
+                  </>
+                ) : (
+                  `TAP OR CLICK ANY COUNTRY IN ${continent.toUpperCase()} TO INSPECT`
+                )}
+              </span>
             </span>
             <div className="map-legend-inline">
               <span className="leg-item"><i className="leg-dot leg-done" />Stamped</span>

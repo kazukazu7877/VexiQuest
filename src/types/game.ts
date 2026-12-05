@@ -73,6 +73,7 @@ export interface FlagRushQuestionResult {
   country: Country;
   userAnswer: string;
   isCorrect: boolean;
+  skipped?: boolean;
   hintUsed: boolean;
   timestamp: number;
 }
@@ -82,6 +83,7 @@ export interface FlagRushResult {
   totalAttempted: number;
   totalCorrect: number;
   totalIncorrect: number;
+  totalSkipped: number;
   accuracy: number; // percentage
   longestStreak: number;
   unansweredCountry?: Country | null;

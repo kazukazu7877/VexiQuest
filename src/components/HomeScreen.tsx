@@ -47,9 +47,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     const vh = window.innerHeight;
     const vw = window.innerWidth;
     if (vw <= 640) {
-      if (vh <= 620 || vw <= 340) return 64;
-      if (vh <= 760) return 82;
-      return 98;
+      if (vh <= 620 || vw <= 340) return 72;
+      if (vh <= 760) return 96;
+      return 120;
     }
     if (vh < 600) return 90;
     if (vh < 700) return 110;
