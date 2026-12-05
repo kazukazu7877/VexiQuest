@@ -3155,19 +3155,21 @@
     height: 100dvh;
     height: 100svh;
     overflow-y: auto;
-    justify-content: space-between;
-    gap: 8px;
-    padding: max(8px, env(safe-area-inset-top)) 12px max(8px, env(safe-area-inset-bottom));
+    justify-content: flex-start;
+    gap: 6px;
+    padding: max(10px, env(safe-area-inset-top)) 14px max(12px, env(safe-area-inset-bottom));
   }
 
   .home-hero-layout {
-    justify-content: center;
-    gap: 6px;
+    flex: 1;
+    justify-content: space-evenly;
+    gap: 8px;
+    padding: 4px 0 6px;
   }
 
   .modes-selection-grid {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 10px;
   }
 
   .mode-desc-desktop {
@@ -3187,9 +3189,10 @@
       'icon desc action'
       'icon meta action';
     align-items: center;
-    column-gap: 11px;
-    row-gap: 2px;
-    padding: 9px 12px;
+    column-gap: 12px;
+    row-gap: 3px;
+    padding: 11px 14px;
+    min-height: 76px;
   }
 
   .mode-card-badge,
@@ -3208,7 +3211,7 @@
 
   .mode-card-badge-row {
     justify-content: flex-start;
-    margin-bottom: 3px;
+    margin-bottom: 4px;
   }
 
   .mode-card-header,
@@ -3218,8 +3221,8 @@
 
   .mode-icon-box {
     grid-area: icon;
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
   }
 
   .mode-title-wrap {
@@ -3236,7 +3239,7 @@
     grid-area: desc;
     margin: 0;
     font-size: 12px;
-    line-height: 1.32;
+    line-height: 1.36;
   }
 
   .mode-best-stat {
@@ -3255,9 +3258,9 @@
 
 /* --- Mobile (max-width: 640px) — Primary breakpoint --- */
 @media (max-width: 640px) {
-  /* Home Screen Compact Handheld Arcade Composition */
+  /* Home Screen Balanced Handheld Arcade Composition */
   .home-header-nav {
-    padding: 4px 8px;
+    padding: 2px 2px;
   }
 
   .badge-arcade-text {
@@ -3265,44 +3268,46 @@
   }
 
   .home-pixel-wordmark {
-    max-width: 175px;
+    max-width: 212px;
   }
 
   .home-welcome-lead {
-    font-size: 6.5px;
+    font-size: 7px;
+    letter-spacing: 0.14em;
   }
 
   .home-tagline {
-    font-size: 7px;
+    font-size: 8px;
+    line-height: 1.35;
   }
 
   .home-vexillology-subtitle {
-    font-size: 7.5px;
+    font-size: 8px;
   }
 
   .home-brand-showcase {
-    gap: 3px;
+    gap: 5px;
   }
 
   .globe-interactive-showcase {
-    max-width: 120px;
-    max-height: 104px;
+    max-width: 132px;
+    max-height: 120px;
   }
 
   .globe-expedition-badge {
-    font-size: 5.5px;
-    letter-spacing: 1.2px;
-    padding: 2px 5px;
+    font-size: 6px;
+    letter-spacing: 1.3px;
+    padding: 2.5px 7px;
     bottom: -2px;
   }
 
   .mode-section-plaque {
-    padding: 3px 10px;
-    margin-bottom: 4px;
+    padding: 4px 12px;
+    margin: 2px auto 9px;
   }
 
   .plaque-text {
-    font-size: 7.5px;
+    font-size: 8px;
   }
 
   .home-bottom-bar {
@@ -3611,7 +3616,27 @@
   }
 }
 
-@media (max-width: 640px) and (max-height: 690px) {
+@media (max-width: 640px) and (max-height: 750px) {
+  .home-pixel-wordmark {
+    max-width: 175px;
+  }
+
+  .globe-interactive-showcase {
+    max-width: 106px;
+    max-height: 98px;
+  }
+
+  .modes-selection-grid {
+    gap: 8px;
+  }
+
+  .mode-card {
+    padding: 8px 11px;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 640px) and (max-height: 640px) {
   .home-welcome-lead,
   .home-vexillology-subtitle {
     display: none;
@@ -3622,8 +3647,8 @@
   }
 
   .globe-interactive-showcase {
-    max-width: 96px;
-    max-height: 80px;
+    max-width: 92px;
+    max-height: 78px;
   }
 
   .mode-card {
