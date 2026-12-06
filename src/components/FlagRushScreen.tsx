@@ -376,7 +376,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
                   disabled={feedback !== 'none' || finishedRef.current}
                   title="Skip this flag (deducts 3 seconds)"
                 >
-                  <span>SKIP · −3 SEC</span>
+                  <span>SKIP -3 SEC</span>
                 </button>
                 <button
                   type="button"
@@ -438,7 +438,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
 
             {feedback === 'skipped' && (
               <div className="rush-feedback-overlay feedback-skipped" role="status">
-                <span className="feedback-title">SKIPPED · −3 SEC</span>
+                <span className="feedback-title">SKIPPED -3 SEC</span>
               </div>
             )}
           </div>
