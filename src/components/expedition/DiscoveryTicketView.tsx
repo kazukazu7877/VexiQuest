@@ -1,10 +1,81 @@
-import React from 'react';
+import React, { useId, useLayoutEffect, useRef, useState } from 'react';
 import flagRatios from '../../data/flagRatios.json';
 
 interface DiscoveryTicketViewProps {
   countryName: string;
   countryCode: string;
   stampsCount: number;
+}
+
+interface TicketGeometry {
+  w: number;
+  h: number;
+  seamPos: number;
+  isPortrait: boolean;
+}
+
+function buildTicketSilhouette(geom: TicketGeometry) {
+  const { w, h, seamPos, isPortrait } = geom;
+  const inset = 1;
+  const x0 = inset;
+  const y0 = inset;
+  const x1 = Math.max(inset + 20, w - inset);
+  const y1 = Math.max(inset + 20, h - inset);
+  const r = 4;
+  const notchR = isPortrait ? 11 : 13;
+  const perfGap = 5;
+
+  if (!isPortrait) {
+    const sx = Math.max(x0 + r + notchR + 8, Math.min(x1 - r - notchR - 8, seamPos));
+    const pathD = [
+      `M ${x0 + r} ${y0}`,
+      `L ${sx - notchR} ${y0}`,
+      `A ${notchR} ${notchR} 0 0 0 ${sx + notchR} ${y0}`,
+      `L ${x1 - r} ${y0}`,
+      `A ${r} ${r} 0 0 1 ${x1} ${y0 + r}`,
+      `L ${x1} ${y1 - r}`,
+      `A ${r} ${r} 0 0 1 ${x1 - r} ${y1}`,
+      `L ${sx + notchR} ${y1}`,
+      `A ${notchR} ${notchR} 0 0 0 ${sx - notchR} ${y1}`,
+      `L ${x0 + r} ${y1}`,
+      `A ${r} ${r} 0 0 1 ${x0} ${y1 - r}`,
+      `L ${x0} ${y0 + r}`,
+      `A ${r} ${r} 0 0 1 ${x0 + r} ${y0}`,
+      'Z',
+    ].join(' ');
+
+    return {
+      pathD,
+      mainRect: { x: 0, y: 0, width: sx, height: h },
+      stubRect: { x: sx, y: 0, width: Math.max(0, w - sx), height: h },
+      perfLine: { x1: sx, y1: y0 + notchR + perfGap, x2: sx, y2: y1 - notchR - perfGap },
+    };
+  }
+
+  const sy = Math.max(y0 + r + notchR + 8, Math.min(y1 - r - notchR - 8, seamPos));
+  const pathD = [
+    `M ${x0 + r} ${y0}`,
+    `L ${x1 - r} ${y0}`,
+    `A ${r} ${r} 0 0 1 ${x1} ${y0 + r}`,
+    `L ${x1} ${sy - notchR}`,
+    `A ${notchR} ${notchR} 0 0 0 ${x1} ${sy + notchR}`,
+    `L ${x1} ${y1 - r}`,
+    `A ${r} ${r} 0 0 1 ${x1 - r} ${y1}`,
+    `L ${x0 + r} ${y1}`,
+    `A ${r} ${r} 0 0 1 ${x0} ${y1 - r}`,
+    `L ${x0} ${sy + notchR}`,
+    `A ${notchR} ${notchR} 0 0 0 ${x0} ${sy - notchR}`,
+    `L ${x0} ${y0 + r}`,
+    `A ${r} ${r} 0 0 1 ${x0 + r} ${y0}`,
+    'Z',
+  ].join(' ');
+
+  return {
+    pathD,
+    mainRect: { x: 0, y: 0, width: w, height: sy },
+    stubRect: { x: 0, y: sy, width: w, height: Math.max(0, h - sy) },
+    perfLine: { x1: x0 + notchR + perfGap, y1: sy, x2: x1 - notchR - perfGap, y2: sy },
+  };
 }
 
 export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
@@ -16,11 +87,117 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
   const codeUpper = countryCode.toUpperCase();
   const ratio = (flagRatios as Record<string, number>)[codeLower] || 1.5;
 
+  const uid = useId().replace(/:/g, '');
+  const clipId = `ticket-clip-${uid}`;
+  const gradId = `ticket-grad-${uid}`;
+
+  const shellRef = useRef<HTMLElement>(null);
+  const seamRef = useRef<HTMLDivElement>(null);
+
+  const [geom, setGeom] = useState<TicketGeometry>({
+    w: 780,
+    h: 392,
+    seamPos: 572,
+    isPortrait: false,
+  });
+
+  useLayoutEffect(() => {
+    const shellEl = shellRef.current;
+    const seamEl = seamRef.current;
+    if (!shellEl || !seamEl) return;
+
+    const measure = () => {
+      const sRect = shellEl.getBoundingClientRect();
+      const dRect = seamEl.getBoundingClientRect();
+      if (sRect.width < 10 || sRect.height < 10) return;
+
+      const isPortrait = dRect.width > dRect.height * 1.25;
+      const seamPos = isPortrait
+        ? dRect.top - sRect.top + dRect.height / 2
+        : dRect.left - sRect.left + dRect.width / 2;
+
+      setGeom((prev) => {
+        const w = Math.round(sRect.width * 10) / 10;
+        const h = Math.round(sRect.height * 10) / 10;
+        const sp = Math.round(seamPos * 10) / 10;
+        if (prev.w === w && prev.h === h && prev.seamPos === sp && prev.isPortrait === isPortrait) {
+          return prev;
+        }
+        return { w, h, seamPos: sp, isPortrait };
+      });
+    };
+
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(shellEl);
+    ro.observe(seamEl);
+    return () => ro.disconnect();
+  }, [countryName, countryCode, stampsCount]);
+
+  const svg = buildTicketSilhouette(geom);
+
   return (
     <article
+      ref={shellRef}
       className="discovery-ticket-shell"
       aria-label={`${countryName} Country Discovery Ticket`}
     >
+      {/* Continuous single-path notched SVG ticket frame, surface & perforation */}
+      <svg
+        className="ticket-silhouette-svg"
+        viewBox={`0 0 ${geom.w} ${geom.h}`}
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <clipPath id={clipId}>
+            <path d={svg.pathD} />
+          </clipPath>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="85%" y2="100%">
+            <stop offset="0%" stopColor="#1B3233" />
+            <stop offset="65%" stopColor="#152527" />
+            <stop offset="100%" stopColor="#12191D" />
+          </linearGradient>
+        </defs>
+
+        <g clipPath={`url(#${clipId})`}>
+          <rect
+            x={svg.mainRect.x}
+            y={svg.mainRect.y}
+            width={svg.mainRect.width}
+            height={svg.mainRect.height}
+            fill={`url(#${gradId})`}
+          />
+          <rect
+            x={svg.stubRect.x}
+            y={svg.stubRect.y}
+            width={svg.stubRect.width}
+            height={svg.stubRect.height}
+            fill="#10181C"
+          />
+        </g>
+
+        <line
+          x1={svg.perfLine.x1}
+          y1={svg.perfLine.y1}
+          x2={svg.perfLine.x2}
+          y2={svg.perfLine.y2}
+          stroke="rgba(185, 130, 62, 0.8)"
+          strokeWidth="2"
+          strokeDasharray="5 5"
+          strokeLinecap="butt"
+        />
+
+        <path
+          d={svg.pathD}
+          fill="none"
+          stroke="#B9823E"
+          strokeWidth="2"
+          strokeLinejoin="round"
+        />
+      </svg>
+
       {/* Main Ticket Body */}
       <div className="ticket-main-section">
         <header className="ticket-top-header">
@@ -68,12 +245,8 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
         </footer>
       </div>
 
-      {/* Perforated Seam */}
-      <div className="ticket-perforation-seam" aria-hidden="true">
-        <span className="seam-notch seam-notch-start" />
-        <span className="seam-dashed-line" />
-        <span className="seam-notch seam-notch-end" />
-      </div>
+      {/* Perforated Seam Spacer (aligned with SVG notches & dashed divider) */}
+      <div ref={seamRef} className="ticket-perforation-seam" aria-hidden="true" />
 
       {/* Detachable Side / Bottom Stub */}
       <aside className="ticket-stub-section">

@@ -91,48 +91,30 @@ function traceTicketPath(
   h: number,
   stubX: number
 ) {
-  const c = 10; // restrained stepped retro corners
-  const sideR = 20;
-  const seamR = 16;
-  const midY = y + h / 2;
+  const r = 6;
+  const seamR = 19;
 
   ctx.beginPath();
-  // Top-left stepped corner
-  ctx.moveTo(x + c, y);
-  ctx.lineTo(x + c, y + 5);
-  ctx.lineTo(x + c + 5, y + 5);
-  ctx.lineTo(x + c + 5, y);
+  // Top-left corner
+  ctx.moveTo(x + r, y);
   // Top edge to perforation notch
   ctx.lineTo(stubX - seamR, y);
   ctx.arc(stubX, y, seamR, Math.PI, 0, true);
-  // Top edge to top-right stepped corner
-  ctx.lineTo(x + w - c - 5, y);
-  ctx.lineTo(x + w - c - 5, y + 5);
-  ctx.lineTo(x + w - c, y + 5);
-  ctx.lineTo(x + w - c, y);
-  ctx.lineTo(x + w, y + c);
-  // Right semicircular notch
-  ctx.lineTo(x + w, midY - sideR);
-  ctx.arc(x + w, midY, sideR, -Math.PI / 2, Math.PI / 2, true);
-  ctx.lineTo(x + w, y + h - c);
-  // Bottom-right stepped corner
-  ctx.lineTo(x + w - c, y + h);
-  ctx.lineTo(x + w - c, y + h - 5);
-  ctx.lineTo(x + w - c - 5, y + h - 5);
-  ctx.lineTo(x + w - c - 5, y + h);
+  // Top edge to top-right corner
+  ctx.lineTo(x + w - r, y);
+  ctx.arcTo(x + w, y, x + w, y + r, r);
+  // Right edge down to bottom-right corner
+  ctx.lineTo(x + w, y + h - r);
+  ctx.arcTo(x + w, y + h, x + w - r, y + h, r);
   // Bottom edge back to perforation notch
   ctx.lineTo(stubX + seamR, y + h);
   ctx.arc(stubX, y + h, seamR, 0, Math.PI, true);
-  // Bottom edge to bottom-left stepped corner
-  ctx.lineTo(x + c + 5, y + h);
-  ctx.lineTo(x + c + 5, y + h - 5);
-  ctx.lineTo(x + c, y + h - 5);
-  ctx.lineTo(x + c, y + h);
-  ctx.lineTo(x, y + h - c);
-  // Left semicircular notch
-  ctx.lineTo(x, midY + sideR);
-  ctx.arc(x, midY, sideR, Math.PI / 2, -Math.PI / 2, true);
-  ctx.lineTo(x, y + c);
+  // Bottom edge to bottom-left corner
+  ctx.lineTo(x + r, y + h);
+  ctx.arcTo(x, y + h, x, y + h - r, r);
+  // Left edge back up to top-left corner
+  ctx.lineTo(x, y + r);
+  ctx.arcTo(x, y, x + r, y, r);
   ctx.closePath();
 }
 
@@ -221,15 +203,15 @@ export async function generateDiscoveryCardPng(
   ctx.fillStyle = '#284B45';
   ctx.fillRect(tx + 36, ty + 84, stubX - tx - 72, 1);
 
-  // Clean perforated seam divider
+  // Clean perforated seam divider (leaving clear separation from top and bottom notch apexes)
   ctx.save();
   ctx.strokeStyle = '#B9823E';
   ctx.globalAlpha = 0.85;
   ctx.lineWidth = 2;
   ctx.setLineDash([7, 7]);
   ctx.beginPath();
-  ctx.moveTo(stubX, ty + 24);
-  ctx.lineTo(stubX, ty + th - 24);
+  ctx.moveTo(stubX, ty + 27);
+  ctx.lineTo(stubX, ty + th - 27);
   ctx.stroke();
   ctx.setLineDash([]);
   ctx.restore();
