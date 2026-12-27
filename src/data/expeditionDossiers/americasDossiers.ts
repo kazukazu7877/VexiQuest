@@ -1,4 +1,6 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
+import { AMERICAS_NORTH_EXPANSION } from './americasNorthExpansion';
+import { AMERICAS_SOUTH_EXPANSION } from './americasSouthExpansion';
 
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
@@ -1433,4 +1435,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
       { title: 'INEI Peru Population & Geography Profile', publisher: 'INEI / World Bank', url: 'https://www.inei.gob.pe', year: '2023' },
     ],
   },
+  ...AMERICAS_NORTH_EXPANSION,
+  ...AMERICAS_SOUTH_EXPANSION,
 };
