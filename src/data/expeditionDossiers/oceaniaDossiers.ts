@@ -4,6 +4,7 @@ import { KIRIBATI_DOSSIER } from './oceania/ki';
 import { MARSHALL_ISLANDS_DOSSIER } from './oceania/mh';
 import { MICRONESIA_DOSSIER } from './oceania/fm';
 import { NAURU_DOSSIER } from './oceania/nr';
+import { PALAU_DOSSIER } from './oceania/pw';
 
 export const OCEANIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   au: {
@@ -582,4 +583,5 @@ export const OCEANIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   mh: MARSHALL_ISLANDS_DOSSIER,
   fm: MICRONESIA_DOSSIER,
   nr: NAURU_DOSSIER,
+  pw: PALAU_DOSSIER,
 };
