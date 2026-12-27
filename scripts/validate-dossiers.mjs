@@ -70,6 +70,11 @@ const EXPECTED_OCEANIA_ALL_14 = [
   'au', 'fj', 'ki', 'mh', 'fm', 'nr', 'nz', 'pw', 'pg', 'ws', 'sb', 'to', 'tv', 'vu',
 ];
 
+const EXPECTED_EUROPE_20 = [
+  'fr', 'gr', 'is', 'it', 'ch', 'gb',
+  'pt', 'es', 'ie', 'nl', 'de', 'at', 'no', 'se', 'fi', 'pl', 'cz', 'hr', 'ro', 'ua',
+];
+
 function parseCliExpectations(argv) {
   const opts = {
     expectTotal: null,
@@ -322,6 +327,22 @@ try {
     errors.push(
       `Oceania must reach 100% coverage (${oceaniaCountries.length}/${oceaniaCountries.length}), got ${oceaniaRow?.completeCount}/${oceaniaRow?.totalCountries}.`
     );
+  }
+
+  // Verify Europe reaches exactly 20 complete dossiers with zero missing or duplicates
+  const completeEuropeCodes = europeRow?.completeCodes || [];
+  if (!europeRow || europeRow.completeCount !== 20 || completeEuropeCodes.length !== 20) {
+    errors.push(
+      `Europe must reach exactly 20 complete dossiers, got ${europeRow?.completeCount}.`
+    );
+  }
+  for (const euCode of EXPECTED_EUROPE_20) {
+    if (!completeEuropeCodes.includes(euCode) || getCountryCoverageStatus(euCode) !== 'complete') {
+      errors.push(`Expected complete European dossier missing or incomplete: "${euCode}".`);
+    }
+  }
+  if (report.completeCount !== 76) {
+    errors.push(`Expected overall completeCount === 76 (50 + 12 Oceania + 14 Europe), got ${report.completeCount}.`);
   }
 
   if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
