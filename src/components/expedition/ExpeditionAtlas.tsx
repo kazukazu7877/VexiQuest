@@ -8,6 +8,7 @@ import {
 import { getCompletedChaptersCount, getCountryProgress } from '../../utils/expeditionStorage';
 import type { ExpeditionStorageState } from '../../types/expedition';
 import { ExpeditionHeader } from './ExpeditionHeader';
+import { FlagAssetImage } from '../FlagAssetImage';
 import { Check, ArrowLeft, ArrowRight, BookOpen, Compass, Globe } from '../Icons';
 import { soundEngine } from '../../utils/soundEngine';
 
@@ -262,10 +263,10 @@ export const ExpeditionAtlas: React.FC<ExpeditionAtlasProps> = ({
 
                   <div className="atlas-card-body">
                     <div className={`atlas-flag-slot ${!isStamped && !isInProg ? 'unexplored-dim' : ''}`}>
-                      <img
-                        src={`/flags/${c.code}.svg`}
+                      <FlagAssetImage
+                        countryCode={c.code}
                         alt={`Flag of ${c.name}`}
-                        loading="lazy"
+                        loading="eager"
                       />
                     </div>
                     <div className="atlas-card-text">

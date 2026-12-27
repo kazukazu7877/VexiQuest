@@ -6,9 +6,8 @@ import { checkAnswer } from '../utils/answerChecker';
 import { soundEngine } from '../utils/soundEngine';
 import { AudioControls } from './AudioControls';
 import { Zap, ArrowRight, HelpCircle } from './Icons';
-import flagRatiosData from '../data/flagRatios.json';
-
-const flagRatios = flagRatiosData as Record<string, number>;
+import { FlagAssetImage } from './FlagAssetImage';
+import { getFlagRatio, normalizeFlagCode, preloadFlagAssets } from '../utils/flagAssets';
 
 interface FlagRushScreenProps {
   onFinish: (result: FlagRushResult) => void;
@@ -61,6 +60,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
     poolRef.current.reset();
     const first = poolRef.current.getNextCountry();
     setCurrentCountry(first);
+    preloadFlagAssets(poolRef.current.peekUpcomingCountries(4).map((c) => c.code));
     deadlineRef.current = performance.now() + TOTAL_DURATION_MS;
     soundEngine.playTrack('flagrush');
 
@@ -171,6 +171,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
     }
 
     setCurrentCountry(next);
+    preloadFlagAssets(poolRef.current.peekUpcomingCountries(3).map((c) => c.code));
     setFeedback('none');
     setInputValue('');
     setHint(null);
@@ -288,8 +289,8 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
   const isUrgent = totalSeconds <= 15;
   const isCritical = totalSeconds <= 5;
 
-  const countryCode = currentCountry?.code.toLowerCase() || 'un';
-  const flagRatio = flagRatios[countryCode] || 1.5;
+  const countryCode = normalizeFlagCode(currentCountry?.code || '');
+  const flagRatio = countryCode ? getFlagRatio(countryCode) : 1.5;
   const isNepal = countryCode === 'np';
 
   return (
@@ -348,11 +349,12 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
                 className={`rush-flag-mount ${isNepal ? 'flag-frame-nepal' : 'flag-frame-rectangular'}`}
                 style={{ aspectRatio: `${flagRatio}` }}
               >
-                <img
-                  src={`/flags/${countryCode}.svg`}
+                <FlagAssetImage
+                  countryCode={countryCode}
                   alt="Identify this flag"
                   className="rush-flag-img"
                   loading="eager"
+                  hideSpoilerOnError
                 />
               </div>
 

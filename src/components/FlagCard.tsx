@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import type { Country } from '../data/countries';
-import flagRatiosData from '../data/flagRatios.json';
-
-const flagRatios = flagRatiosData as Record<string, number>;
+import { getFlagRatio, normalizeFlagCode } from '../utils/flagAssets';
+import { FlagAssetImage } from './FlagAssetImage';
 
 interface FlagCardProps {
   country: Country;
@@ -11,19 +10,16 @@ interface FlagCardProps {
 
 export const FlagCard: React.FC<FlagCardProps> = ({ country, revealed = false }) => {
   const [prevCode, setPrevCode] = useState(country.code);
-  const [imgError, setImgError] = useState(false);
-  const [imgLoaded, setImgLoaded] = useState(false);
+  const [status, setStatus] = useState<'loading' | 'loaded' | 'error'>('loading');
 
   if (prevCode !== country.code) {
     setPrevCode(country.code);
-    setImgError(false);
-    setImgLoaded(false);
+    setStatus('loading');
   }
 
-  const code = country.code.toLowerCase();
-  const flagSrc = `/flags/${code}.svg`;
+  const code = normalizeFlagCode(country.code);
   const isNepal = code === 'np';
-  const ratio = flagRatios[code] || 1.5;
+  const ratio = getFlagRatio(code);
 
   return (
     <div className={`atlas-flag-mount ${revealed ? 'mount-revealed' : ''}`}>
@@ -39,34 +35,26 @@ export const FlagCard: React.FC<FlagCardProps> = ({ country, revealed = false })
         <div className="reg-mark reg-mark-br" aria-hidden="true" />
 
         <div className="flag-canvas-viewport">
-          {!imgLoaded && !imgError && (
+          {status === 'loading' && (
             <div className="flag-placeholder">
               <div className="flag-spinner" />
               <span>Unfurling flag...</span>
             </div>
           )}
 
-          {!imgError ? (
-            <div
-              className={`flag-frame-mount ${isNepal ? 'flag-frame-nepal' : 'flag-frame-rectangular'}`}
-              style={{ aspectRatio: `${ratio}` }}
-            >
-              <img
-                src={flagSrc}
-                alt={`National flag for question`}
-                className={`flag-img ${imgLoaded ? 'loaded' : 'loading'}`}
-                onLoad={() => setImgLoaded(true)}
-                onError={() => setImgError(true)}
-                loading="eager"
-              />
-            </div>
-          ) : (
-            <div className="flag-fallback">
-              <div className="flag-fallback-text">
-                {country.name} (Code: {country.code.toUpperCase()})
-              </div>
-            </div>
-          )}
+          <div
+            className={`flag-frame-mount ${isNepal ? 'flag-frame-nepal' : 'flag-frame-rectangular'}`}
+            style={{ aspectRatio: `${ratio}` }}
+          >
+            <FlagAssetImage
+              countryCode={code}
+              alt="National flag for question"
+              className="flag-img"
+              loading="eager"
+              hideSpoilerOnError
+              onStatusChange={setStatus}
+            />
+          </div>
         </div>
       </div>
     </div>

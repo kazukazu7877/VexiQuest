@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import type { Country } from '../data/countries';
 import type { AnswerResult } from '../types/game';
 import { MapPin, Globe, BookOpen, ArrowRight, Check, X } from './Icons';
+import { FlagAssetImage } from './FlagAssetImage';
 
 interface InfoCardProps {
   country: Country;
@@ -72,10 +73,10 @@ export const InfoCard: React.FC<InfoCardProps> = ({
             <span className="modal-country-pretext">NATION ARCHIVE</span>
             <div className="modal-country-title-row">
               <div className="modal-country-flag-thumb">
-                <img
-                  src={`/flags/${country.code.toLowerCase()}.svg`}
+                <FlagAssetImage
+                  countryCode={country.code}
                   alt=""
-                  aria-hidden="true"
+                  decorative
                   className="modal-thumb-flag-img"
                 />
               </div>

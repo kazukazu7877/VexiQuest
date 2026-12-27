@@ -3,6 +3,7 @@ import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { KrisDialogueBox } from './KrisDialogueBox';
 import type { KrisExpression } from '../../types/expedition';
 import { Compass, Flag, Globe, MapPin, BookOpen, HelpCircle, ArrowRight } from '../Icons';
+import { FlagAssetImage } from '../FlagAssetImage';
 import { loadExpeditionAtlas, getCachedAtlasSync, type ExpeditionFeatureCollection } from '../../utils/expeditionMapLoader';
 import { soundEngine } from '../../utils/soundEngine';
 
@@ -282,7 +283,7 @@ export const ExpeditionIntro: React.FC<ExpeditionIntroProps> = ({
                   { code: 'br', name: 'BRAZIL', active: false },
                 ].map((slot) => (
                   <div key={slot.code} className={`journal-stamp-slot ${slot.active ? 'stamped' : ''}`}>
-                    <img src={`/flags/${slot.code}.svg`} alt={slot.name} className="slot-flag-mini" />
+                    <FlagAssetImage countryCode={slot.code} alt={slot.name} className="slot-flag-mini" />
                     <span className="slot-country-name">{slot.name}</span>
                     {slot.active ? (
                       <span className="slot-seal">STAMPED ✓</span>

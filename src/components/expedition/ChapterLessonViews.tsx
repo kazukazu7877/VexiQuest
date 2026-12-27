@@ -6,7 +6,8 @@ import type {
   FlagHistoryVersion,
 } from '../../types/expedition';
 import type { Country } from '../../data/countries';
-import flagRatios from '../../data/flagRatios.json';
+import { getFlagRatio } from '../../utils/flagAssets';
+import { FlagAssetImage } from '../FlagAssetImage';
 import { CountryGeoMap, type MapMarkerPin } from './CountryGeoMap';
 import { Check, Flag, Compass, MapPin, BookOpen } from '../Icons';
 
@@ -158,8 +159,8 @@ const FlagSpotlightVisual: React.FC<{
 
   return (
     <div className="flag-spotlight-frame" style={{ aspectRatio: `${ratio}` }}>
-      <img
-        src={`/flags/${countryCode}.svg`}
+      <FlagAssetImage
+        countryCode={countryCode}
         alt={`Flag of ${countryName}`}
         className="lesson-flag-img"
       />
@@ -282,7 +283,7 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
   const [activeSwatchIdx, setActiveSwatchIdx] = useState(0);
   const [activeMilestoneIdx, setActiveMilestoneIdx] = useState(0);
 
-  const ratio = (flagRatios as Record<string, number>)[country.code] || 1.5;
+  const ratio = getFlagRatio(country.code);
 
   // ==========================
   // CHAPTER 01 — THE FLAG
@@ -303,8 +304,8 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <div className="lesson-flag-anatomy-grid">
             <div className="lesson-flag-hero compact-hero">
               <div className="lesson-flag-box" style={{ aspectRatio: `${ratio}` }}>
-                <img
-                  src={`/flags/${country.code}.svg`}
+                <FlagAssetImage
+                  countryCode={country.code}
                   alt={`Official flag of ${country.name}`}
                   className="lesson-flag-img"
                 />
@@ -339,8 +340,8 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <div className="lesson-flag-anatomy-grid">
             <div className="lesson-flag-hero compact-hero">
               <div className="lesson-flag-box anatomy-flag-box" style={{ aspectRatio: `${ratio}` }}>
-                <img
-                  src={`/flags/${country.code}.svg`}
+                <FlagAssetImage
+                  countryCode={country.code}
                   alt={`Flag arrangement of ${country.name}`}
                   className="lesson-flag-img"
                 />
@@ -449,8 +450,8 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                   <div className="evo-visual-col">
                     <span className="evo-era-pill">{ver.era}</span>
                     {isFinalModern ? (
-                      <img
-                        src={`/flags/${country.code}.svg`}
+                      <FlagAssetImage
+                        countryCode={country.code}
                         alt={ver.title}
                         className="hist-flag-real"
                       />
@@ -488,8 +489,8 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                   <div className="evo-visual-col">
                     <span className="evo-era-pill">{ver.era}</span>
                     {isFinalModern ? (
-                      <img
-                        src={`/flags/${country.code}.svg`}
+                      <FlagAssetImage
+                        countryCode={country.code}
                         alt={ver.title}
                         className="hist-flag-real"
                       />

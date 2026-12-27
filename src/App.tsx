@@ -9,6 +9,7 @@ import type {
 } from './types/game';
 import { DIFFICULTY_CONFIGS } from './types/game';
 import { CountryPoolManager } from './utils/gamePool';
+import { preloadFlagAssets } from './utils/flagAssets';
 import { loadPersonalBests, savePersonalBest, loadFlagRushBest, saveFlagRushBest } from './utils/storage';
 import { loadExpeditionState } from './utils/expeditionStorage';
 import type { ExpeditionStorageState } from './types/expedition';
@@ -144,6 +145,10 @@ export function App() {
 
     const { country } = poolRef.current.getNextCountry();
     setCurrentCountry(country);
+    preloadFlagAssets([
+      country.code,
+      ...poolRef.current.peekUpcomingCountries(3).map((c) => c.code),
+    ]);
     setQuestionNumber(1);
     setScore(0);
     setStreak(0);
@@ -202,6 +207,7 @@ export function App() {
 
     const { country } = poolRef.current.getNextCountry();
     setCurrentCountry(country);
+    preloadFlagAssets(poolRef.current.peekUpcomingCountries(3).map((c) => c.code));
     setQuestionNumber((prev) => prev + 1);
     setHint(null);
     setHintUsed(false);

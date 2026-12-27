@@ -84,6 +84,15 @@ export class CountryPoolManager {
   public getRemainingInCycle(): number {
     return this.availableIndices.length;
   }
+
+  public peekUpcomingCountries(count: number = 3): Country[] {
+    const out: Country[] = [];
+    for (let i = 0; i < Math.min(count, this.availableIndices.length); i++) {
+      const idx = this.availableIndices[i];
+      if (this.pool[idx]) out.push(this.pool[idx]);
+    }
+    return out;
+  }
 }
 
 export class FlagRushPoolManager {
@@ -127,5 +136,9 @@ export class FlagRushPoolManager {
 
   public getServedCount(): number {
     return this.history.length;
+  }
+
+  public peekUpcomingCountries(count: number = 3): Country[] {
+    return this.queue.slice(0, count);
   }
 }

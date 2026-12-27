@@ -1,5 +1,6 @@
 import React, { useId, useLayoutEffect, useRef, useState } from 'react';
-import flagRatios from '../../data/flagRatios.json';
+import { getFlagRatio, normalizeFlagCode } from '../../utils/flagAssets';
+import { FlagAssetImage } from '../FlagAssetImage';
 
 interface DiscoveryTicketViewProps {
   countryName: string;
@@ -83,9 +84,9 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
   countryCode,
   stampsCount,
 }) => {
-  const codeLower = countryCode.toLowerCase();
-  const codeUpper = countryCode.toUpperCase();
-  const ratio = (flagRatios as Record<string, number>)[codeLower] || 1.5;
+  const codeLower = normalizeFlagCode(countryCode);
+  const codeUpper = codeLower.toUpperCase();
+  const ratio = getFlagRatio(codeLower);
 
   const uid = useId().replace(/:/g, '');
   const clipId = `ticket-clip-${uid}`;
@@ -224,8 +225,8 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
 
           <div className="ticket-visual-col">
             <div className="ticket-flag-wrap" style={{ aspectRatio: `${ratio}` }}>
-              <img
-                src={`/flags/${codeLower}.svg`}
+              <FlagAssetImage
+                countryCode={codeLower}
                 alt={`Official flag of ${countryName}`}
                 className="ticket-flag-img"
               />
@@ -254,7 +255,7 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
 
         <div className="stub-mid-content">
           <div className="stub-flag-mini" style={{ aspectRatio: `${ratio}` }}>
-            <img src={`/flags/${codeLower}.svg`} alt="" />
+            <FlagAssetImage countryCode={codeLower} alt="" decorative />
           </div>
           <div className="stub-code-tag">{codeUpper}</div>
           <div className="stub-chapters-note">

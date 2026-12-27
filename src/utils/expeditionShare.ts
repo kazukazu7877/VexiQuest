@@ -1,3 +1,5 @@
+import { loadDecodedFlagImage } from './flagAssets';
+
 export const VEXIQUEST_SHARE_URL = 'https://vexiquest.vercel.app';
 
 export function buildDiscoveryShareMessage(countryName: string): string {
@@ -268,7 +270,7 @@ export async function generateDiscoveryCardPng(
   // Main Section — Right National Flag & Restrained Discovery Stamp
   let loadedFlag: HTMLImageElement | null = null;
   try {
-    loadedFlag = await loadImg(`/flags/${countryCode.toLowerCase()}.svg`);
+    loadedFlag = await loadDecodedFlagImage(countryCode);
     const maxFW = 264;
     const maxFH = 172;
     const ratio = loadedFlag.width && loadedFlag.height ? loadedFlag.width / loadedFlag.height : 1.5;

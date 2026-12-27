@@ -14,8 +14,9 @@ import {
   getCompletedChaptersCount,
   getCountryProgress,
 } from '../../utils/expeditionStorage';
-import flagRatios from '../../data/flagRatios.json';
 import { ExpeditionHeader } from './ExpeditionHeader';
+import { FlagAssetImage } from '../FlagAssetImage';
+import { getFlagRatio, preloadFlagAsset } from '../../utils/flagAssets';
 import { KrisDialogueBox, KrisPortrait } from './KrisDialogueBox';
 import { CountryGeoMap } from './CountryGeoMap';
 import { ChapterLessonContent } from './ChapterLessonViews';
@@ -198,6 +199,7 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
   // Record screen visits automatically for progress saving & premature completion prevention
   useEffect(() => {
     if (!resolved) return;
+    void preloadFlagAsset(resolved.country.code);
     if (stage.kind === 'partA') {
       onRecordPartA(resolved.country.code, stage.step);
     } else if (stage.kind === 'chapter' && resolved.dossier) {
@@ -226,7 +228,7 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
   }
 
   const { country, meta, dossier, coverageStatus } = resolved;
-  const ratio = (flagRatios as Record<string, number>)[country.code] || 1.5;
+  const ratio = getFlagRatio(country.code);
   const completedCount = getCompletedChaptersCount(progressRec);
 
   const handleBackFromHeader = () => {
@@ -308,8 +310,8 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
                 <div className="lesson-flag-anatomy-grid">
                   <div className="parta-flag-showcase compact-hero">
                     <div className="parta-flag-frame" style={{ aspectRatio: `${ratio}` }}>
-                      <img
-                        src={`/flags/${country.code}.svg`}
+                      <FlagAssetImage
+                        countryCode={country.code}
                         alt={`National flag of ${country.name}`}
                         className="parta-flag-img"
                       />
@@ -488,8 +490,8 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
         <main className="learning-stage-main hub-main-layout">
           <div className="hub-top-country-bar">
             <div className="hub-country-id">
-              <img
-                src={`/flags/${country.code}.svg`}
+              <FlagAssetImage
+                countryCode={country.code}
                 alt={country.name}
                 className="hub-flag-thumb"
               />
@@ -765,8 +767,8 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
             </div>
 
             <div className="celebration-flag-wrap" style={{ aspectRatio: `${ratio}` }}>
-              <img
-                src={`/flags/${country.code}.svg`}
+              <FlagAssetImage
+                countryCode={country.code}
                 alt={country.name}
                 className="celebration-flag-img"
               />

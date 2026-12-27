@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { FlagRushResult, FlagRushPersonalBest } from '../types/game';
 import { Trophy, Home, Copy, ChevronDown, ChevronUp, Check, Zap } from './Icons';
 import { AccuracyRecommendationCard } from './AccuracyRecommendationCard';
+import { FlagAssetImage } from './FlagAssetImage';
 import { computeGameplayAccuracy } from '../utils/accuracyFeedback';
 import { soundEngine } from '../utils/soundEngine';
 
@@ -174,9 +175,10 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
                   }`}
                 >
                   <span className="review-index">#{idx + 1}</span>
-                  <img
-                    src={`/flags/${item.country.code.toLowerCase()}.svg`}
+                  <FlagAssetImage
+                    countryCode={item.country.code}
                     alt=""
+                    decorative
                     className="review-flag-thumb"
                   />
                   <div className="review-details">
@@ -201,9 +203,10 @@ export const FlagRushResults: React.FC<FlagRushResultsProps> = ({
               {result.unansweredCountry && (
                 <div className="review-item-row row-unanswered">
                   <span className="review-index">#{result.history.length + 1}</span>
-                  <img
-                    src={`/flags/${result.unansweredCountry.code.toLowerCase()}.svg`}
+                  <FlagAssetImage
+                    countryCode={result.unansweredCountry.code}
                     alt=""
+                    decorative
                     className="review-flag-thumb"
                   />
                   <div className="review-details">

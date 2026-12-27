@@ -12,7 +12,8 @@ import { getCountryProgress, getCompletedChaptersCount } from '../../utils/exped
 import type { ExpeditionStorageState } from '../../types/expedition';
 import { ExpeditionHeader } from './ExpeditionHeader';
 import { CountryGeoMap } from './CountryGeoMap';
-import flagRatios from '../../data/flagRatios.json';
+import { FlagAssetImage } from '../FlagAssetImage';
+import { getFlagRatio } from '../../utils/flagAssets';
 import { ArrowRight, Check, MapPin, BookOpen } from '../Icons';
 import { soundEngine } from '../../utils/soundEngine';
 
@@ -409,7 +410,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
               const rec = getCountryProgress(storageState, selectedCountry.code);
               const doneCh = getCompletedChaptersCount(rec);
               const coverage = getCountryCoverageStatus(selectedCountry.code);
-              const ratio = (flagRatios as Record<string, number>)[selectedCountry.code] || 1.5;
+              const ratio = getFlagRatio(selectedCountry.code);
 
               return (
                 <div className="country-preview-panel">
@@ -431,8 +432,8 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
                       className="preview-flag-box"
                       style={{ aspectRatio: `${ratio}` }}
                     >
-                      <img
-                        src={`/flags/${selectedCountry.code}.svg`}
+                      <FlagAssetImage
+                        countryCode={selectedCountry.code}
                         alt={`Flag of ${selectedCountry.name}`}
                         className="preview-flag-img"
                       />
@@ -544,11 +545,12 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
                     onMouseLeave={() => setHoveredCode(null)}
                     onClick={() => handleSelectCountry(c.code)}
                   >
-                    <img
-                      src={`/flags/${c.code}.svg`}
+                    <FlagAssetImage
+                      countryCode={c.code}
                       alt=""
+                      decorative
                       className="dir-mini-flag"
-                      loading="lazy"
+                      loading="eager"
                     />
                     <span className="dir-country-name">{c.name}</span>
                     <span className="dir-country-badges">
