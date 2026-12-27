@@ -1,4 +1,6 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
+import { ASIA_EXPANSION_A } from './asiaExpansionA';
+import { ASIA_EXPANSION_B } from './asiaExpansionB';
 
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
@@ -1801,4 +1803,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
       { title: 'China Country Profile', publisher: 'World Bank / UN DESA', url: 'https://data.worldbank.org/country/china', year: '2023' },
     ],
   },
+  ...ASIA_EXPANSION_A,
+  ...ASIA_EXPANSION_B,
 };
