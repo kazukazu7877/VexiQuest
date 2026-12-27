@@ -104,6 +104,9 @@ export const ExpeditionWorldMap: React.FC<ExpeditionWorldMapProps> = ({
   const activeContinentInfo = selectedContinent
     ? CONTINENT_DEFINITIONS[selectedContinent]
     : null;
+  const activeContinentCoverage = selectedContinent
+    ? coverageReport.byContinent.find((row) => row.continent === selectedContinent) || null
+    : null;
   const hoveredInfo = hoveredContinent
     ? CONTINENT_DEFINITIONS[hoveredContinent]
     : null;
@@ -171,9 +174,17 @@ export const ExpeditionWorldMap: React.FC<ExpeditionWorldMapProps> = ({
           </div>
           <div className="world-status-right">
             <span className="status-tag">195 COUNTRIES MAPPED</span>
-            <span className="status-tag status-tag-ready">
+            <button
+              type="button"
+              className="status-tag status-tag-ready status-tag-btn"
+              onClick={() => {
+                soundEngine.playClick();
+                setIsCoverageOpen(true);
+              }}
+              title="Inspect regional 4-chapter dossier coverage breakdown"
+            >
               {coverageReport.completeCount} FULL DOSSIERS
-            </span>
+            </button>
           </div>
         </div>
 
@@ -294,7 +305,12 @@ export const ExpeditionWorldMap: React.FC<ExpeditionWorldMapProps> = ({
               <div className="world-selection-dialog-inner">
                 <div className="selected-continent-banner">
                   <span className="banner-continent-name">{activeContinentInfo.name.toUpperCase()}</span>
-                  <span className="banner-continent-meta">{activeContinentInfo.tagline}</span>
+                  <span className="banner-continent-meta">
+                    {activeContinentInfo.tagline}
+                    {activeContinentCoverage
+                      ? ` • ${activeContinentCoverage.completeCount}/${activeContinentCoverage.totalCountries} full dossiers`
+                      : ''}
+                  </span>
                 </div>
 
                 <KrisDialogueBox

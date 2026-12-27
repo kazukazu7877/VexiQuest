@@ -34,14 +34,28 @@ const TINY_PIN_CODES = new Set([
   'vc', 'tt', 'nr', 'tv', 'pw', 'fm', 'mh', 'ki', 'to', 'ws', 'fj', 'sb', 'vu',
 ]);
 
-function getContinentBoxFeature(continent: string) {
+const PACIFIC_LABEL_OFFSETS: Record<string, { dx: number; dy: number; anchor: 'start' | 'end' | 'middle' }> = {
+  pw: { dx: 0, dy: -11, anchor: 'middle' },
+  fm: { dx: 0, dy: -11, anchor: 'middle' },
+  mh: { dx: 11, dy: -4, anchor: 'start' },
+  nr: { dx: -11, dy: -4, anchor: 'end' },
+  ki: { dx: 11, dy: 4, anchor: 'start' },
+  sb: { dx: 0, dy: 16, anchor: 'middle' },
+  tv: { dx: 0, dy: -11, anchor: 'middle' },
+  vu: { dx: -11, dy: 4, anchor: 'end' },
+  fj: { dx: -11, dy: 8, anchor: 'end' },
+  ws: { dx: 11, dy: -4, anchor: 'start' },
+  to: { dx: 11, dy: 10, anchor: 'start' },
+};
+
+function getContinentBoxFeature(continent: string, oceaniaZoom: 'all' | 'pacific' = 'all') {
   const boxes: Record<string, [number, number, number, number]> = {
     Africa: [-20, -36, 53, 38],
     Asia: [25, -11, 146, 56],
     Europe: [-24, 34, 48, 71],
     'North America': [-168, 7, -52, 74],
     'South America': [-84, -56, -33, 13],
-    Oceania: [110, -48, 195, 16], // rotated across dateline
+    Oceania: oceaniaZoom === 'pacific' ? [131, -24, 192, 11] : [110, -48, 195, 16],
   };
   const [minLon, minLat, maxLon, maxLat] = boxes[continent] || [-180, -60, 180, 75];
   // Convert >180 lon nicely back to -180..180 ring points along boundary
@@ -90,6 +104,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
   });
   const [listFilter, setListFilter] = useState<'all' | 'ready'>('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const [oceaniaZoom, setOceaniaZoom] = useState<'all' | 'pacific'>('all');
   const uid = useId().replace(/:/g, '');
 
   useEffect(() => {
@@ -158,7 +173,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
       proj = geoNaturalEarth1().rotate([60, 0, 0]);
     }
 
-    const fitFeature = getContinentBoxFeature(continent);
+    const fitFeature = getContinentBoxFeature(continent, oceaniaZoom);
     proj.fitExtent(
       [
         [24, 24],
@@ -204,7 +219,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
     }
 
     return { width, height, graticuleD, indiaMaskD, ambientPaths, countryPaths };
-  }, [atlas, continent, continentCountries]);
+  }, [atlas, continent, continentCountries, oceaniaZoom]);
 
   const handleSelectCountry = (code: string) => {
     soundEngine.playCountrySelect();
@@ -256,6 +271,30 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
               </span>
             </span>
             <div className="map-legend-inline">
+              {continent === 'Oceania' && (
+                <div className="oceania-zoom-toggle" role="group" aria-label="Oceania map zoom region">
+                  <button
+                    type="button"
+                    className={`map-zoom-pill ${oceaniaZoom === 'all' ? 'active' : ''}`}
+                    onClick={() => {
+                      soundEngine.playClick();
+                      setOceaniaZoom('all');
+                    }}
+                  >
+                    ALL OCEANIA
+                  </button>
+                  <button
+                    type="button"
+                    className={`map-zoom-pill ${oceaniaZoom === 'pacific' ? 'active' : ''}`}
+                    onClick={() => {
+                      soundEngine.playClick();
+                      setOceaniaZoom('pacific');
+                    }}
+                  >
+                    PACIFIC ISLANDS
+                  </button>
+                </div>
+              )}
               <span className="leg-item"><i className="leg-dot leg-done" />Stamped</span>
               <span className="leg-item"><i className="leg-dot leg-ready" />Full Chapters</span>
               <span className="leg-item"><i className="leg-dot leg-parta" />Quick Profile</span>
@@ -359,7 +398,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
                   })}
                 </g>
 
-                {/* Tap-friendly interactive marker rings for microstates & island nations */}
+                {/* Tap-friendly accessible marker rings for microstates & island nations */}
                 <g>
                   {mapRender.countryPaths
                     .filter((cp) => TINY_PIN_CODES.has(cp.code) && cp.cx > 0 && cp.cy > 0)
@@ -368,31 +407,69 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
                       const isHovered = hoveredCode === cp.code;
                       const isStamped =
                         getCountryProgress(storageState, cp.code).status === 'completed';
+                      const labelMeta =
+                        continent === 'Oceania' ? PACIFIC_LABEL_OFFSETS[cp.code] : undefined;
+                      const ringR =
+                        continent === 'Oceania' && oceaniaZoom === 'pacific'
+                          ? isSelected
+                            ? 9.5
+                            : isHovered
+                            ? 8.5
+                            : 6.5
+                          : isSelected
+                          ? 7.5
+                          : isHovered
+                          ? 6.5
+                          : 5;
                       return (
                         <g
                           key={`pin-${cp.code}`}
                           transform={`translate(${cp.cx}, ${cp.cy})`}
                           className="microstate-map-pin"
+                          role="button"
+                          tabIndex={0}
+                          aria-label={`Select ${cp.name}`}
                           onMouseEnter={() => setHoveredCode(cp.code)}
                           onMouseLeave={() => setHoveredCode(null)}
+                          onFocus={() => setHoveredCode(cp.code)}
+                          onBlur={() => setHoveredCode(null)}
                           onClick={() => handleSelectCountry(cp.code)}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                              e.preventDefault();
+                              handleSelectCountry(cp.code);
+                            }
+                          }}
                         >
+                          <title>{cp.name}</title>
+                          {/* Expanded invisible touch/pointer hit target without altering borders */}
+                          <circle r={14} fill="transparent" />
                           <circle
-                            r={isSelected ? 7.5 : isHovered ? 6.5 : 5}
+                            r={ringR}
                             fill={
                               isSelected
-                                ? 'rgba(252, 211, 77, 0.32)'
+                                ? 'rgba(252, 211, 77, 0.34)'
                                 : isStamped
-                                ? 'rgba(197, 174, 128, 0.25)'
-                                : 'rgba(82, 116, 106, 0.28)'
+                                ? 'rgba(197, 174, 128, 0.28)'
+                                : 'rgba(82, 116, 106, 0.30)'
                             }
                             stroke={isSelected ? '#FCD34D' : isHovered ? '#DCA252' : '#7AA89B'}
-                            strokeWidth={1}
+                            strokeWidth={1.15}
                           />
                           <circle
-                            r={2.2}
+                            r={continent === 'Oceania' && oceaniaZoom === 'pacific' ? 2.8 : 2.2}
                             fill={isSelected ? '#FCD34D' : isStamped ? '#E8DDBD' : '#9CC4B8'}
                           />
+                          {labelMeta && (
+                            <text
+                              x={labelMeta.dx}
+                              y={labelMeta.dy}
+                              textAnchor={labelMeta.anchor}
+                              className={`pacific-pin-code ${isSelected ? 'selected' : ''}`}
+                            >
+                              {cp.code.toUpperCase()}
+                            </text>
+                          )}
                         </g>
                       );
                     })}

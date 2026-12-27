@@ -30,12 +30,24 @@ const ANTI_MERIDIAN_ROTATIONS: Record<string, [number, number]> = {
   us: [105, 0],
   fj: [-178, 0],
   ki: [165, 0],
+  mh: [-171, 0],
+  fm: [-152, 0],
+  sb: [-160, 0],
+  pg: [-147, 0],
+  vu: [-168, 0],
   ws: [172, 0],
   to: [175, 0],
   tv: [-178, 0],
   nz: [-172, 0],
   au: [-134, 0],
 };
+
+function normLon(lon: number): number {
+  let out = lon;
+  while (out > 180) out -= 360;
+  while (out < -180) out += 360;
+  return out;
+}
 
 function getProjectionRotation(code: string, capitalCoords?: [number, number]): [number, number] {
   const lower = code.toLowerCase();
@@ -90,22 +102,23 @@ export const CountryGeoMap: React.FC<CountryGeoMapProps> = ({
     const isTiny = ['va', 'mc', 'sm', 'li', 'mt', 'ad', 'sg', 'mv', 'nr', 'tv', 'kn', 'gd', 'bb', 'vc', 'lc', 'ag', 'bh', 'dm', 'pw'].includes(lower);
     const proj = (isTiny ? geoMercator() : geoNaturalEarth1()).rotate([rot[0], rot[1], 0]);
 
-    // Build a padded extent around the target country (expand bounds slightly for microstates so neighbors show)
+    // Build a padded MultiPoint extent around microstates/tiny atolls so fitExtent
+    // always zooms cleanly to regional scale without polygon winding inversion.
     if (isTiny && capitalCoords) {
       const [lon, lat] = capitalCoords;
       const boxSpan = lower === 'va' || lower === 'mc' || lower === 'sm' ? 2.4 : 4.2;
+      const latSpan = boxSpan * 0.65;
       const syntheticBounds = {
         type: 'Feature' as const,
         properties: {},
         geometry: {
-          type: 'Polygon' as const,
-          coordinates: [[
-            [lon - boxSpan, lat - boxSpan * 0.65],
-            [lon + boxSpan, lat - boxSpan * 0.65],
-            [lon + boxSpan, lat + boxSpan * 0.65],
-            [lon - boxSpan, lat + boxSpan * 0.65],
-            [lon - boxSpan, lat - boxSpan * 0.65],
-          ]],
+          type: 'MultiPoint' as const,
+          coordinates: [
+            [normLon(lon - boxSpan), lat - latSpan],
+            [normLon(lon + boxSpan), lat - latSpan],
+            [normLon(lon + boxSpan), lat + latSpan],
+            [normLon(lon - boxSpan), lat + latSpan],
+          ],
         },
       };
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -120,6 +133,14 @@ export const CountryGeoMap: React.FC<CountryGeoMapProps> = ({
     const graticuleD = pathGen(geoGraticule10() as any) || '';
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const targetD = pathGen(targetFeature as any) || '';
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const targetBounds = pathGen.bounds(targetFeature as any);
+    const targetSpanPx = Math.max(
+      Math.abs(targetBounds[1][0] - targetBounds[0][0]),
+      Math.abs(targetBounds[1][1] - targetBounds[0][1])
+    );
+    const microTargetHalo =
+      isTiny && targetSpanPx < 10 && capitalCoords ? proj(capitalCoords) : null;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const indiaMaskD = indiaFeature ? pathGen(indiaFeature as any) || '' : '';
 
@@ -156,6 +177,12 @@ export const CountryGeoMap: React.FC<CountryGeoMapProps> = ({
     return {
       graticuleD,
       targetD,
+      microTargetHalo:
+        microTargetHalo &&
+        Number.isFinite(microTargetHalo[0]) &&
+        Number.isFinite(microTargetHalo[1])
+          ? ([microTargetHalo[0], microTargetHalo[1]] as [number, number])
+          : null,
       indiaMaskD,
       contextPaths,
       pins,
@@ -227,6 +254,19 @@ export const CountryGeoMap: React.FC<CountryGeoMapProps> = ({
           strokeWidth={size === 'compact' ? 1.4 : 1.8}
           strokeLinejoin="round"
         />
+
+        {/* Locator halo for sub-pixel island nations / microstates without altering boundaries */}
+        {rendered.microTargetHalo && (
+          <circle
+            cx={rendered.microTargetHalo[0]}
+            cy={rendered.microTargetHalo[1]}
+            r={size === 'compact' ? 6.5 : 8.5}
+            fill="rgba(220, 162, 82, 0.16)"
+            stroke="#DCA252"
+            strokeWidth={1.1}
+            strokeDasharray="2 2"
+          />
+        )}
 
         {/* Subtle Inner Compass Mark in Corner */}
         {size !== 'compact' && (

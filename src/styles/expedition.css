@@ -872,6 +872,15 @@
   color: #FCD34D;
 }
 
+.status-tag-btn {
+  background: #1A3A35;
+  cursor: pointer;
+}
+
+.status-tag-btn:hover {
+  filter: brightness(1.1);
+}
+
 .world-map-stage {
   position: relative;
   flex: 1;
@@ -1143,6 +1152,61 @@
 .microstate-map-pin {
   cursor: pointer;
   transition: fill 0.14s ease, stroke 0.14s ease;
+}
+
+.microstate-map-pin:focus-visible {
+  outline: none;
+}
+
+.pacific-pin-code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 700;
+  fill: #BFE2D6;
+  paint-order: stroke;
+  stroke: #0D191E;
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+  pointer-events: none;
+  letter-spacing: 0.04em;
+}
+
+.pacific-pin-code.selected {
+  fill: #FCD34D;
+  font-size: 10px;
+}
+
+.oceania-zoom-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-right: 4px;
+  border-right: 1px solid #244042;
+}
+
+.map-zoom-pill {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #9CC4B8;
+  background: #102024;
+  border: 1px solid #2D4E4D;
+  border-radius: 4px;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.map-zoom-pill:hover {
+  border-color: #DCA252;
+  color: #F8F3D9;
+}
+
+.map-zoom-pill.active {
+  background: #1F4741;
+  border-color: #DCA252;
+  color: #FCD34D;
 }
 
 .continent-sidebar {
