@@ -64,11 +64,11 @@ A 60-second time-attack sprint across all 195 sovereign flags timed by a monoton
 An interactive geography and vexillology guide hosted by **Mr. Kris**:
 
 - **Five-scene intro & seven-continent world map:** Introduces Mr. Kris and lets players inspect continents across a D3-projected world map (covering 195 sovereign countries across Africa, Asia, Europe, North America, South America, and Oceania, plus informational context for Antarctica).
-- **Continent exploration:** Country maps with stable hover readouts, search/filter lists, Quick Country Profiles across all 195 nations, and complete multi-screen lessons.
+- **Continent exploration:** Country maps with stable hover readouts, search/filter lists, Pacific Islands zoom toggle and accessible island/microstate selector pins, Quick Country Profiles across all 195 nations, and complete multi-screen lessons.
 - **Guided vs. Self-guided styles:** In **Guided** mode, Mr. Kris provides companion commentary across hub and chapter screens; **Self-guided** mode lets players browse lessons independently and can be toggled at any time.
 - **Completion & MY ATLAS:** Completing all four chapters for a country awards an atlas stamp, unlocks a downloadable/shareable Country Discovery Pass (`SAVE PNG TICKET` / `COPY SHARE MESSAGE`), and records completion inside **MY ATLAS**.
 
-Currently, **50 countries** include full four-chapter dossiers (16 in Asia, 15 in the Americas—8 North and 7 South—11 in Africa, 6 in Europe, and 2 in Oceania), while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
+Currently, **76 countries** include full four-chapter dossiers (all **14/14** in Oceania, **20** in Europe, **16** in Asia, **15** in the Americas—8 North and 7 South—and **11** in Africa), while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
 
 #### Learning Expedition Chapters
 
@@ -104,7 +104,7 @@ Every complete country dossier follows four chapters:
 - Accuracy calculation excluding skipped and unanswered flags, plus tailored Learning Expedition recommendations
 - Interactive rotating D3 orthographic Earth on the homepage supporting pointer/touch drag
 - Seven-continent world and regional SVG maps built from Natural Earth TopoJSON geometry
-- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (50 complete dossiers, 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
+- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (76 complete dossiers including all 14 Oceanian nations and 20 European nations, plus 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
 - Procedural retro chiptune BGM and sound effects synthesized live with the Web Audio API
 - Local browser persistence via `localStorage` for high scores, settings, and atlas progress
 - Responsive layouts tailored for both desktop and mobile viewports
@@ -177,12 +177,12 @@ VexiQuest/
 │   ├── flags/                    # 195 normalized sovereign flag SVGs (fallback mirror)
 │   ├── social/                   # Versioned Open Graph social sharing image
 │   └── ...                       # Favicons, robots.txt, sitemap.xml, webmanifest
-├── scripts/                      # SVG normalizer, 195-flag validator, and 50-dossier validator
+├── scripts/                      # SVG normalizer, 195-flag validator, and 76-dossier validator
 ├── src/
 │   ├── assets/flags/             # 195 Vite-bundled sovereign flag SVGs
 │   ├── components/               # Core screens, HUD, FlagAssetImage, globe, modals, results
 │   │   └── expedition/           # Intro, world/continent maps, chapters, ticket, MY ATLAS
-│   ├── data/                     # Country database, difficulty pools, flag ratios, 50 dossiers
+│   ├── data/                     # Country database, difficulty pools, flag ratios, 76 dossiers
 │   ├── styles/                   # Learning Expedition stylesheets
 │   ├── types/                    # TypeScript interfaces and difficulty configuration
 │   ├── utils/                    # Flag asset loader, answer checker, accuracy math, audio, storage
