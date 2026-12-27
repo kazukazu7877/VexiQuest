@@ -1,4 +1,5 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
+import { AFRICA_EXPANSION } from './africaExpansion';
 
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
@@ -1442,4 +1443,5 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
       { title: 'South Africa Data & 12 Official Languages (2023 Amendment)', publisher: 'Statistics South Africa / World Bank', url: 'https://www.statssa.gov.za', year: '2023' },
     ],
   },
+  ...AFRICA_EXPANSION,
 };
