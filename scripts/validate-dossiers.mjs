@@ -66,6 +66,10 @@ const UNCHANGED_CONTINENT_COUNTS = {
   Africa: 11,
 };
 
+const EXPECTED_OCEANIA_ALL_14 = [
+  'au', 'fj', 'ki', 'mh', 'fm', 'nr', 'nz', 'pw', 'pg', 'ws', 'sb', 'to', 'tv', 'vu',
+];
+
 function parseCliExpectations(argv) {
   const opts = {
     expectTotal: null,
@@ -297,6 +301,28 @@ try {
 
   const oceaniaRow = report.byContinent.find((r) => r.continent === 'Oceania');
   const europeRow = report.byContinent.find((r) => r.continent === 'Europe');
+
+  // Verify every canonical Oceania country is strictly complete and mapped
+  const oceaniaCountries = countries.filter((c) => c.continent === 'Oceania');
+  if (oceaniaCountries.length !== EXPECTED_OCEANIA_ALL_14.length) {
+    errors.push(
+      `Expected ${EXPECTED_OCEANIA_ALL_14.length} Oceania countries in canonical dataset, got ${oceaniaCountries.length}.`
+    );
+  }
+  for (const oc of oceaniaCountries) {
+    const lower = oc.code.toLowerCase();
+    if (!EXPECTED_OCEANIA_ALL_14.includes(lower)) {
+      errors.push(`Unexpected Oceania country code "${lower}" (${oc.name}).`);
+    }
+    if (getCountryCoverageStatus(lower) !== 'complete') {
+      errors.push(`Oceania country "${oc.name}" (${lower}) is not complete.`);
+    }
+  }
+  if (!oceaniaRow || oceaniaRow.completeCount !== oceaniaCountries.length || oceaniaRow.awaitingCount !== 0) {
+    errors.push(
+      `Oceania must reach 100% coverage (${oceaniaCountries.length}/${oceaniaCountries.length}), got ${oceaniaRow?.completeCount}/${oceaniaRow?.totalCountries}.`
+    );
+  }
 
   if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
     errors.push(
