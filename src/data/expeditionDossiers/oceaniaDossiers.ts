@@ -1,6 +1,7 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
 import { FIJI_DOSSIER } from './oceania/fj';
 import { KIRIBATI_DOSSIER } from './oceania/ki';
+import { MARSHALL_ISLANDS_DOSSIER } from './oceania/mh';
 
 export const OCEANIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   au: {
@@ -576,4 +577,5 @@ export const OCEANIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   },
   fj: FIJI_DOSSIER,
   ki: KIRIBATI_DOSSIER,
+  mh: MARSHALL_ISLANDS_DOSSIER,
 };
