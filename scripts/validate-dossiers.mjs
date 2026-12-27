@@ -125,10 +125,11 @@ const vite = await createServer({
 });
 
 try {
-  const [{ countries }, { COUNTRY_GEO_META }, dossiersMod] = await Promise.all([
+  const [{ countries }, { COUNTRY_GEO_META }, dossiersMod, richTextMod] = await Promise.all([
     vite.ssrLoadModule('/src/data/countries.ts'),
     vite.ssrLoadModule('/src/data/countryGeoMeta.ts'),
     vite.ssrLoadModule('/src/data/expeditionDossiers/index.ts'),
+    vite.ssrLoadModule('/src/utils/richText.ts'),
   ]);
 
   const {
@@ -137,6 +138,20 @@ try {
     getCountryCoverageStatus,
     getExpeditionCoverageReport,
   } = dossiersMod;
+  const { auditRichTextArtifacts, parseInlineRichText, stripRichTextToPlain } = richTextMod;
+
+  const collectDossierStrings = (node, trail, out) => {
+    if (typeof node === 'string') {
+      out.push({ path: trail, value: node });
+    } else if (Array.isArray(node)) {
+      node.forEach((item, idx) => collectDossierStrings(item, `${trail}[${idx}]`, out));
+    } else if (node && typeof node === 'object') {
+      for (const [k, v] of Object.entries(node)) {
+        if (k === 'sources' || k === 'hex' || k === 'colors' || k === 'code') continue;
+        collectDossierStrings(v, trail ? `${trail}.${k}` : k, out);
+      }
+    }
+  };
 
   const countryByCode = new Map(countries.map((c) => [c.code.toLowerCase(), c]));
   const dossierCodes = Object.keys(ALL_DOSSIERS);
@@ -284,6 +299,50 @@ try {
         errors.push(`Invalid source URL "${src.url}" in "${code}".`);
       }
     }
+
+    // Validate all educational strings render cleanly with zero unmatched Markdown/HTML artifacts
+    const stringEntries = [];
+    collectDossierStrings(
+      { partA: dossier.partA, chapters: dossier.chapters, krisCompletion: dossier.krisCompletion },
+      '',
+      stringEntries
+    );
+    for (const entry of stringEntries) {
+      const findings = auditRichTextArtifacts(entry.value);
+      for (const f of findings) {
+        errors.push(
+          `Formatting artifact [${f.kind}] in "${code}" (${entry.path}): "${f.snippet}"`
+        );
+      }
+    }
+  }
+
+  // Validate 195-country facts & hints strings for formatting artifacts
+  for (const c of countries) {
+    for (const [idx, fact] of c.facts.entries()) {
+      for (const f of auditRichTextArtifacts(fact)) {
+        errors.push(`Formatting artifact [${f.kind}] in countries.ts "${c.code}".facts[${idx}]: "${f.snippet}"`);
+      }
+    }
+    for (const [idx, hint] of (c.hints || []).entries()) {
+      for (const f of auditRichTextArtifacts(hint)) {
+        errors.push(`Formatting artifact [${f.kind}] in countries.ts "${c.code}".hints[${idx}]: "${f.snippet}"`);
+      }
+    }
+  }
+
+  // Explicit Fiji Chapter 03 regression check: **Mount Tomanivi (1,324 m)** and **Viti Levu** render bold without asterisks
+  const fijiLandscape = ALL_DOSSIERS['fj']?.chapters?.country?.landscapeOverview || '';
+  const fijiInlineNodes = parseInlineRichText(fijiLandscape);
+  const fijiPlain = stripRichTextToPlain(fijiLandscape);
+  const boldValues = fijiInlineNodes
+    .filter((n) => n.type === 'bold')
+    .map((n) => n.children.map((c) => (c.type === 'text' ? c.value : '')).join(''));
+  if (!boldValues.includes('Mount Tomanivi (1,324 m)') || !boldValues.includes('Viti Levu')) {
+    errors.push('Fiji Ch.03 landscapeOverview expected parsed bold nodes for Mount Tomanivi (1,324 m) and Viti Levu.');
+  }
+  if (fijiPlain.includes('*')) {
+    errors.push(`Fiji Ch.03 stripped text still contains asterisks: "${fijiPlain}"`);
   }
 
   const report = getExpeditionCoverageReport();
