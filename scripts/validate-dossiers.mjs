@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { createServer } from 'vite';
 
 const REPO = process.cwd();
@@ -36,40 +38,51 @@ const VALID_DYK_CATEGORIES = new Set([
   'Nature',
 ]);
 
-const EXPECTED_BASELINE_24 = [
-  // Asia (6)
+const PLACEHOLDER_REGEX = /\b(lorem ipsum|todo|tbd|coming soon|to be researched|placeholder)\b/i;
+
+const EXPECTED_BASELINE_50 = [
+  // Asia (16)
   'kh', 'cn', 'in', 'jp', 'np', 'kr',
-  // North America (3)
+  'vn', 'th', 'id', 'tr', 'ir', 'sa', 'pk', 'kz', 'bt', 'jo',
+  // North America (8)
   'ca', 'mx', 'us',
-  // South America (2)
+  'cu', 'jm', 'cr', 'pa', 'gt',
+  // South America (7)
   'br', 'pe',
-  // Africa (5)
+  'ar', 'cl', 'co', 'ec', 'bo',
+  // Africa (11)
   'eg', 'et', 'ke', 'ma', 'za',
+  'ng', 'gh', 'tz', 'sn', 'mg', 'na',
   // Europe (6)
   'fr', 'gr', 'is', 'it', 'ch', 'gb',
   // Oceania (2)
   'au', 'nz',
 ];
 
-const EXPECTED_EXPANSION_26 = [
-  // Asia (+10)
-  'vn', 'th', 'id', 'tr', 'ir', 'sa', 'pk', 'kz', 'bt', 'jo',
-  // North America (+5)
-  'cu', 'jm', 'cr', 'pa', 'gt',
-  // South America (+5)
-  'ar', 'cl', 'co', 'ec', 'bo',
-  // Africa (+6)
-  'ng', 'gh', 'tz', 'sn', 'mg', 'na',
-];
-
-const EXPECTED_CONTINENT_COUNTS = {
+const UNCHANGED_CONTINENT_COUNTS = {
   Asia: 16,
   'North America': 8,
   'South America': 7,
   Africa: 11,
-  Europe: 6,
-  Oceania: 2,
 };
+
+function parseCliExpectations(argv) {
+  const opts = {
+    expectTotal: null,
+    expectOceania: null,
+    expectEurope: null,
+  };
+  for (const arg of argv) {
+    if (arg.startsWith('--expect-total=')) {
+      opts.expectTotal = Number(arg.split('=')[1]);
+    } else if (arg.startsWith('--expect-oceania=')) {
+      opts.expectOceania = Number(arg.split('=')[1]);
+    } else if (arg.startsWith('--expect-europe=')) {
+      opts.expectEurope = Number(arg.split('=')[1]);
+    }
+  }
+  return opts;
+}
 
 const isHexColor = (value) => typeof value === 'string' && /^#[0-9A-Fa-f]{6}$/.test(value);
 const isCoords = (coords) =>
@@ -81,6 +94,19 @@ const isCoords = (coords) =>
   coords[0] <= 180 &&
   coords[1] >= -90 &&
   coords[1] <= 90;
+
+const cliOpts = parseCliExpectations(process.argv.slice(2));
+const worldAtlas = JSON.parse(
+  fs.readFileSync(path.join(REPO, 'public/data/expedition-world.json'), 'utf8')
+);
+const flagRatios = JSON.parse(
+  fs.readFileSync(path.join(REPO, 'src/data/flagRatios.json'), 'utf8')
+);
+const mapFeaturesByCode = new Map(
+  worldAtlas.features
+    .filter((f) => f.properties?.isCountry && f.properties?.code)
+    .map((f) => [f.properties.code.toLowerCase(), f])
+);
 
 const vite = await createServer({
   root: REPO,
@@ -103,32 +129,29 @@ try {
     getExpeditionCoverageReport,
   } = dossiersMod;
 
-  const countryByCode = new Map(countries.map((c) => [c.code, c]));
+  const countryByCode = new Map(countries.map((c) => [c.code.toLowerCase(), c]));
   const dossierCodes = Object.keys(ALL_DOSSIERS);
   const errors = [];
 
   assert.equal(countries.length, 195, 'Expected exactly 195 countries in countries.ts');
-  assert.equal(dossierCodes.length, 50, `Expected exactly 50 dossier records, got ${dossierCodes.length}`);
+  assert.ok(
+    dossierCodes.length >= 50,
+    `Expected at least 50 baseline dossier records, got ${dossierCodes.length}`
+  );
 
-  // Confirm zero overlap between baseline 24 and expansion 26, and exact match with ALL_DOSSIERS
-  const expectedSet = new Set([...EXPECTED_BASELINE_24, ...EXPECTED_EXPANSION_26]);
-  assert.equal(expectedSet.size, 50, 'Expected 24 + 26 distinct country codes');
-
-  for (const code of expectedSet) {
+  for (const code of EXPECTED_BASELINE_50) {
     if (!ALL_DOSSIERS[code]) {
-      errors.push(`Missing expected dossier for country code "${code}".`);
+      errors.push(`Missing preserved baseline dossier for "${code}".`);
     }
   }
-  for (const code of dossierCodes) {
-    if (!expectedSet.has(code)) {
-      errors.push(`Unexpected extra dossier code "${code}" found.`);
-    }
-  }
+
+  const seenIntroStrings = new Map();
 
   for (const code of dossierCodes) {
     const dossier = ALL_DOSSIERS[code];
     const country = countryByCode.get(code);
     const geo = COUNTRY_GEO_META[code];
+    const mapFeat = mapFeaturesByCode.get(code);
 
     if (!country) {
       errors.push(`Dossier "${code}" does not match any country in src/data/countries.ts.`);
@@ -136,8 +159,30 @@ try {
     }
     if (!geo) {
       errors.push(`Dossier "${code}" missing metadata in src/data/countryGeoMeta.ts.`);
-    } else if (EXPECTED_EXPANSION_26.includes(code) && geo.populationYear !== 2023) {
-      errors.push(`Expansion country "${code}" expected populationYear 2023 in countryGeoMeta.ts, got ${geo.populationYear}.`);
+    } else {
+      if (geo.populationYear !== 2023) {
+        errors.push(`Country "${code}" populationYear expected 2023, got ${geo.populationYear}.`);
+      }
+      if (!isCoords(geo.capitalCoords)) {
+        errors.push(`Country "${code}" has invalid capitalCoords ${JSON.stringify(geo.capitalCoords)}.`);
+      }
+    }
+
+    if (!mapFeat) {
+      errors.push(`Dossier "${code}" (${country.name}) missing vector feature in public/data/expedition-world.json.`);
+    } else if (mapFeat.properties.continent !== country.continent) {
+      errors.push(
+        `Continent mismatch for "${code}": countries.ts="${country.continent}" vs map="${mapFeat.properties.continent}".`
+      );
+    }
+
+    if (typeof flagRatios[code] !== 'number' || !Number.isFinite(flagRatios[code]) || flagRatios[code] <= 0) {
+      errors.push(`Missing valid flag ratio for "${code}" in src/data/flagRatios.json.`);
+    }
+    for (const dir of ['public/flags', 'src/assets/flags']) {
+      if (!fs.existsSync(path.join(REPO, dir, `${code}.svg`))) {
+        errors.push(`Missing SVG flag asset ${dir}/${code}.svg for "${country.name}".`);
+      }
     }
 
     if (dossier.code !== code) {
@@ -150,7 +195,34 @@ try {
       errors.push(`getCountryCoverageStatus("${code}") did not return "complete".`);
     }
 
-    // Validate all nested expressions, categories, layouts, hex colors, and coordinates
+    // Ensure no placeholder phrasing anywhere inside the serialized dossier
+    const rawText = JSON.stringify(dossier);
+    const placeholderHit = rawText.match(PLACEHOLDER_REGEX);
+    if (placeholderHit) {
+      errors.push(`Dossier "${code}" contains placeholder phrase "${placeholderHit[0]}".`);
+    }
+
+    // Check key intro paragraphs are unique across countries (zero boilerplate copy-paste)
+    for (const [field, val] of [
+      ['partA.introHook', dossier.partA.introHook],
+      ['partA.locationExplanation', dossier.partA.locationExplanation],
+      ['flag.intro', dossier.chapters.flag.intro],
+      ['history.intro', dossier.chapters.history.intro],
+      ['country.intro', dossier.chapters.country.intro],
+      ['didYouKnow.intro', dossier.chapters.didYouKnow.intro],
+    ]) {
+      const normalized = String(val || '').trim().toLowerCase();
+      if (normalized.length < 40) {
+        errors.push(`Dossier "${code}" ${field} is unexpectedly short (${normalized.length} chars).`);
+      }
+      const key = `${field}:${normalized}`;
+      if (seenIntroStrings.has(key)) {
+        errors.push(`Duplicate prose detected between "${seenIntroStrings.get(key)}" and "${code}" on ${field}.`);
+      } else {
+        seenIntroStrings.set(key, code);
+      }
+    }
+
     const krisLines = [
       dossier.partA.krisA1,
       dossier.partA.krisA2,
@@ -209,23 +281,35 @@ try {
   if (report.totalCountries !== 195) {
     errors.push(`Expected report.totalCountries === 195, got ${report.totalCountries}`);
   }
-  if (report.completeCount !== 50) {
-    errors.push(`Expected report.completeCount === 50, got ${report.completeCount}`);
-  }
   if (report.partialCount !== 0) {
     errors.push(`Expected report.partialCount === 0, got ${report.partialCount}`);
   }
-  if (report.awaitingResearchCount !== 145) {
-    errors.push(`Expected report.awaitingResearchCount === 145, got ${report.awaitingResearchCount}`);
+  if (report.completeCount + report.awaitingResearchCount !== 195) {
+    errors.push('Coverage totals do not sum to 195.');
   }
 
-  for (const contSummary of report.byContinent) {
-    const expected = EXPECTED_CONTINENT_COUNTS[contSummary.continent];
-    if (contSummary.completeCount !== expected) {
-      errors.push(
-        `Continent "${contSummary.continent}" expected ${expected} complete dossiers, got ${contSummary.completeCount}.`
-      );
+  for (const [cont, expected] of Object.entries(UNCHANGED_CONTINENT_COUNTS)) {
+    const row = report.byContinent.find((r) => r.continent === cont);
+    if (!row || row.completeCount !== expected) {
+      errors.push(`Continent "${cont}" expected ${expected} preserved dossiers, got ${row?.completeCount}.`);
     }
+  }
+
+  const oceaniaRow = report.byContinent.find((r) => r.continent === 'Oceania');
+  const europeRow = report.byContinent.find((r) => r.continent === 'Europe');
+
+  if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
+    errors.push(
+      `Expected Oceania completeCount === ${cliOpts.expectOceania}, got ${oceaniaRow?.completeCount}.`
+    );
+  }
+  if (cliOpts.expectEurope !== null && europeRow?.completeCount !== cliOpts.expectEurope) {
+    errors.push(
+      `Expected Europe completeCount === ${cliOpts.expectEurope}, got ${europeRow?.completeCount}.`
+    );
+  }
+  if (cliOpts.expectTotal !== null && report.completeCount !== cliOpts.expectTotal) {
+    errors.push(`Expected total completeCount === ${cliOpts.expectTotal}, got ${report.completeCount}.`);
   }
 
   if (errors.length > 0) {
@@ -236,7 +320,7 @@ try {
       .map((c) => `${c.continent}: ${c.completeCount}/${c.totalCountries}`)
       .join(' | ');
     console.log(
-      `ALL 50 EXPEDITION DOSSIERS PASSED VALIDATION (${breakdown}; Total: ${report.completeCount}/${report.totalCountries}, Missing/Pending: ${report.awaitingResearchCount}).`
+      `ALL ${report.completeCount} EXPEDITION DOSSIERS PASSED VALIDATION (${breakdown}; Total: ${report.completeCount}/${report.totalCountries}, Awaiting: ${report.awaitingResearchCount}).`
     );
   }
 } finally {
