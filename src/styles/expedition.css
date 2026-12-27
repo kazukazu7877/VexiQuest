@@ -2437,7 +2437,9 @@
 }
 
 .anatomy-fact-row p,
-.anatomy-note-callout p {
+.anatomy-fact-row .vq-rt-body,
+.anatomy-note-callout p,
+.anatomy-note-callout .vq-rt-body {
   margin: 4px 0 0;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 15.5px;
@@ -2637,7 +2639,8 @@
   color: #E8DDBD;
 }
 
-.evo-text-col p {
+.evo-text-col p,
+.evo-text-col .vq-rt-body {
   margin: 0;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 15.5px;
@@ -2706,7 +2709,8 @@
   color: #E8DDBD;
 }
 
-.timeline-focus-card p {
+.timeline-focus-card p,
+.timeline-focus-card .vq-rt-body {
   margin: 0;
   max-width: 66ch;
   font-family: 'IBM Plex Mono', monospace;
@@ -3529,6 +3533,7 @@
   .parta-location-copy,
   .symbol-explanation-body,
   .timeline-focus-card p,
+  .timeline-focus-card .vq-rt-body,
   .dyk-fact-panel p,
   .recap-bullet-list {
     font-size: 16px;
@@ -4240,4 +4245,79 @@
     width: 100%;
     justify-content: center;
   }
+}
+
+/* ============================================================================
+   RICH TEXT RENDERER (.vq-rt-*) — Native VexiQuest Typography
+   ============================================================================ */
+
+.vq-rt-bold {
+  font-weight: 700;
+  color: #FAF4E4;
+}
+
+.kris-bubble-text .vq-rt-bold {
+  color: #FDF7E2;
+}
+
+.vq-rt-italic {
+  font-style: italic;
+  color: inherit;
+}
+
+.vq-rt-code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.92em;
+  padding: 0 5px;
+  border-radius: 2px;
+  background: rgba(252, 211, 77, 0.09);
+  border: 1px solid rgba(197, 174, 128, 0.28);
+  color: #F6DC97;
+}
+
+.vq-rt-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65em;
+}
+
+.vq-rt-para {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.vq-rt-heading {
+  margin: 0.35em 0 0.1em;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #FCD34D;
+  letter-spacing: 0.04em;
+}
+
+.vq-rt-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+
+.vq-rt-quote {
+  margin: 0;
+  padding-left: 12px;
+  border-left: 2px solid #C5AE80;
+  color: #D9CFAF;
+}
+
+.vq-rt-link {
+  color: #FCD34D;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.vq-rt-link:hover {
+  color: #FFE793;
 }

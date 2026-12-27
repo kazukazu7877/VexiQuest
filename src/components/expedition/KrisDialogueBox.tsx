@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import type { KrisExpression } from '../../types/expedition';
 import { ArrowRight } from '../Icons';
 import { soundEngine } from '../../utils/soundEngine';
+import { stripRichTextToPlain } from '../../utils/richText';
+import { RichText } from '../RichText';
 
 // Prevent duplicate trigger of identical utterance across React StrictMode double-effect mounts
 let lastUtterancePlayed: { text: string; time: number } | null = null;
@@ -61,13 +63,16 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
   actions,
   className = '',
 }) => {
+  const plainText = stripRichTextToPlain(text);
+  const plainLength = plainText.length;
+
   const [prevText, setPrevText] = useState<string>(text);
   const [revealedCount, setRevealedCount] = useState<number>(() => {
     if (
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
     ) {
-      return text.length;
+      return plainLength;
     }
     return 0;
   });
@@ -80,7 +85,7 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
     const reduced =
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    setRevealedCount(reduced ? text.length : 0);
+    setRevealedCount(reduced ? plainLength : 0);
   }
 
   // Play Mr. Kris's signature dialogue cue exactly once per new speaking turn
@@ -101,18 +106,18 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
     soundEngine.playKrisSpeak(expression);
   }, [text, expression]);
 
-  const isTyping = revealedCount < text.length;
+  const isTyping = revealedCount < plainLength;
 
   useEffect(() => {
     if (!isTyping) return;
     timerRef.current = window.setInterval(() => {
       setRevealedCount((prev) => {
-        if (prev + 2 >= text.length) {
+        if (prev + 2 >= plainLength) {
           if (timerRef.current !== null) {
             window.clearInterval(timerRef.current);
             timerRef.current = null;
           }
-          return text.length;
+          return plainLength;
         }
         return prev + 2;
       });
@@ -124,19 +129,17 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
         timerRef.current = null;
       }
     };
-  }, [text, isTyping]);
+  }, [text, plainLength, isTyping]);
 
   const handleBoxClick = (e: React.MouseEvent) => {
     if ((e.target as HTMLElement).closest('button, a')) return;
     if (isTyping) {
       // Revealing remaining dialogue does NOT trigger an extra voice cue
-      setRevealedCount(text.length);
+      setRevealedCount(plainLength);
     } else if (onAdvance) {
       onAdvance();
     }
   };
-
-  const displayedText = text.slice(0, revealedCount);
 
   return (
     <div
@@ -148,14 +151,14 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
         if (e.key === 'Enter' || e.key === ' ') {
           if (isTyping) {
             e.preventDefault();
-            setRevealedCount(text.length);
+            setRevealedCount(plainLength);
           } else if (onAdvance) {
             e.preventDefault();
             onAdvance();
           }
         }
       }}
-      aria-label={`Dialogue from ${speakerLabel}: ${text}`}
+      aria-label={`Dialogue from ${speakerLabel}: ${plainText}`}
     >
       <KrisPortrait
         expression={expression}
@@ -171,7 +174,7 @@ export const KrisDialogueBox: React.FC<KrisDialogueBoxProps> = ({
         </div>
 
         <p className="kris-bubble-text">
-          {displayedText}
+          <RichText text={text} inline maxPlainChars={isTyping ? revealedCount : undefined} />
           {isTyping && <span className="kris-caret" aria-hidden="true">▌</span>}
         </p>
 

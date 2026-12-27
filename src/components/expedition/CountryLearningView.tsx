@@ -21,6 +21,7 @@ import { KrisDialogueBox, KrisPortrait } from './KrisDialogueBox';
 import { CountryGeoMap } from './CountryGeoMap';
 import { ChapterLessonContent } from './ChapterLessonViews';
 import { DiscoveryTicketView } from './DiscoveryTicketView';
+import { RichText } from '../RichText';
 import {
   generateDiscoveryCardPng,
   triggerCountryDiscoveryShare,
@@ -321,7 +322,7 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
                     <span className="parta-kicker">{country.continent.toUpperCase()} · {meta.subregion.toUpperCase()}</span>
                     <h1 className="parta-country-heading">{country.name}</h1>
                     <p className="parta-intro-paragraph">
-                      {dossier ? dossier.partA.introHook : country.facts[0]}
+                      <RichText text={dossier ? dossier.partA.introHook : country.facts[0]} inline />
                     </p>
                   </div>
                 </div>
@@ -358,9 +359,14 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
                     </div>
 
                     <p className="parta-location-copy">
-                      {dossier
-                        ? dossier.partA.locationExplanation
-                        : `${country.name} lies within ${meta.subregion} (${country.continent}), governed from its capital ${country.capital} at ${meta.capitalCoords[1].toFixed(2)}° latitude, ${meta.capitalCoords[0].toFixed(2)}° longitude.`}
+                      <RichText
+                        text={
+                          dossier
+                            ? dossier.partA.locationExplanation
+                            : `${country.name} lies within ${meta.subregion} (${country.continent}), governed from its capital ${country.capital} at ${meta.capitalCoords[1].toFixed(2)}° latitude, ${meta.capitalCoords[0].toFixed(2)}° longitude.`
+                        }
+                        inline
+                      />
                     </p>
                   </div>
                 </div>
@@ -403,7 +409,9 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
 
                 <div className="parta-highlight-box">
                   <span className="highlight-badge">FIELD NOTE</span>
-                  <p>{dossier ? dossier.partA.nationalHighlight : country.facts[0]}</p>
+                  <p>
+                    <RichText text={dossier ? dossier.partA.nationalHighlight : country.facts[0]} inline />
+                  </p>
                 </div>
               </section>
             )}
@@ -629,10 +637,14 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
                 <h4>KEY FACTS FOR {country.name.toUpperCase()}</h4>
                 <ul>
                   {country.facts.map((f, idx) => (
-                    <li key={idx}>{f}</li>
+                    <li key={idx}>
+                      <RichText text={f} inline />
+                    </li>
                   ))}
                   {country.hints.map((h, idx) => (
-                    <li key={`h-${idx}`}>{h}</li>
+                    <li key={`h-${idx}`}>
+                      <RichText text={h} inline />
+                    </li>
                   ))}
                 </ul>
               </div>

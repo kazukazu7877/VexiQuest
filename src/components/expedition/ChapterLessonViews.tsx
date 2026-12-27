@@ -10,6 +10,7 @@ import { getFlagRatio } from '../../utils/flagAssets';
 import { FlagAssetImage } from '../FlagAssetImage';
 import { CountryGeoMap, type MapMarkerPin } from './CountryGeoMap';
 import { Check, Flag, Compass, MapPin, BookOpen } from '../Icons';
+import { RichText } from '../RichText';
 
 type SpotlightZone =
   | 'top-third'
@@ -312,7 +313,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
               </div>
             </div>
             <div className="anatomy-details-col">
-              <p className="lesson-prose-lead">{ch.intro}</p>
+              <div className="lesson-prose-lead">
+                <RichText text={ch.intro} />
+              </div>
               <div className="lesson-meta-strip">
                 <div>
                   <span>Adopted</span>
@@ -348,14 +351,20 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
               </div>
             </div>
             <div className="anatomy-details-col">
-              <p className="lesson-prose">{ch.overview}</p>
+              <div className="lesson-prose">
+                <RichText text={ch.overview} />
+              </div>
               <div className="anatomy-fact-row">
                 <span>History &amp; Design</span>
-                <p>{ch.designerOrOrigin}</p>
+                <div className="vq-rt-body">
+                  <RichText text={ch.designerOrOrigin} />
+                </div>
               </div>
               {ch.emblemNote && (
                 <div className="anatomy-note-callout">
-                  <p>{ch.emblemNote}</p>
+                  <div className="vq-rt-body">
+                    <RichText text={ch.emblemNote} />
+                  </div>
                 </div>
               )}
             </div>
@@ -417,11 +426,15 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                 </div>
 
                 {selected.officialMeaning && (
-                  <p className="symbol-explanation-body">{selected.officialMeaning}</p>
+                  <div className="symbol-explanation-body">
+                    <RichText text={selected.officialMeaning} />
+                  </div>
                 )}
 
                 {selected.commonInterpretation && (
-                  <p className="symbol-explanation-secondary">{selected.commonInterpretation}</p>
+                  <div className="symbol-explanation-secondary">
+                    <RichText text={selected.commonInterpretation} />
+                  </div>
                 )}
               </div>
             )}
@@ -460,8 +473,12 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                     )}
                   </div>
                   <div className="evo-text-col">
-                    <h4>{ver.title}</h4>
-                    <p>{ver.summary}</p>
+                    <h4>
+                      <RichText text={ver.title} inline />
+                    </h4>
+                    <div className="vq-rt-body">
+                      <RichText text={ver.summary} />
+                    </div>
                   </div>
                 </div>
               );
@@ -499,8 +516,12 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                     )}
                   </div>
                   <div className="evo-text-col">
-                    <h4>{ver.title}</h4>
-                    <p>{ver.summary}</p>
+                    <h4>
+                      <RichText text={ver.title} inline />
+                    </h4>
+                    <div className="vq-rt-body">
+                      <RichText text={ver.summary} />
+                    </div>
                   </div>
                 </div>
               );
@@ -520,7 +541,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <h2 className="lesson-stage-heading">What We Learned About the Flag</h2>
           <ul className="recap-bullet-list">
             {ch.recap.map((pt, i) => (
-              <li key={i}>{pt}</li>
+              <li key={i}>
+                <RichText text={pt} inline />
+              </li>
             ))}
           </ul>
           <UnobtrusiveSourcesFooter dossier={dossier} />
@@ -543,7 +566,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Chapter 02 · A Little History</span>
           </div>
           <h2 className="lesson-stage-heading">How {country.name} Was Shaped</h2>
-          <p className="lesson-prose-lead">{ch.intro}</p>
+          <div className="lesson-prose-lead">
+            <RichText text={ch.intro} />
+          </div>
           <div className="history-overview-strip">
             <div className="hist-pill-stat">
               <span>Key Eras</span>
@@ -566,7 +591,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Early Foundations</span>
           </div>
           <h2 className="lesson-stage-heading">Earliest Civilisations &amp; Roots</h2>
-          <p className="lesson-prose-expanded">{ch.ancientRoots}</p>
+          <div className="lesson-prose-expanded">
+            <RichText text={ch.ancientRoots} />
+          </div>
         </div>
       );
     }
@@ -596,11 +623,18 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           {m && (
             <div className="timeline-focus-card">
               <span className="tl-focus-period">{m.period}</span>
-              <h3>{m.title}</h3>
-              <p>{m.summary}</p>
+              <h3>
+                <RichText text={m.title} inline />
+              </h3>
+              <div className="vq-rt-body">
+                <RichText text={m.summary} />
+              </div>
               {m.keyFigure && (
                 <div className="tl-key-figure">
-                  <span>Key Figure:</span> <strong>{m.keyFigure}</strong>
+                  <span>Key Figure:</span>{' '}
+                  <strong>
+                    <RichText text={m.keyFigure} inline />
+                  </strong>
                 </div>
               )}
             </div>
@@ -617,7 +651,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Modern Nation</span>
           </div>
           <h2 className="lesson-stage-heading">{country.name} Today</h2>
-          <p className="lesson-prose-expanded">{ch.modernNation}</p>
+          <div className="lesson-prose-expanded">
+            <RichText text={ch.modernNation} />
+          </div>
           <div className="lesson-meta-strip">
             <div>
               <span>Population ({meta.populationYear})</span>
@@ -641,7 +677,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
         <h2 className="lesson-stage-heading">A Little History — Recap</h2>
         <ul className="recap-bullet-list">
           {ch.recap.map((pt, i) => (
-            <li key={i}>{pt}</li>
+            <li key={i}>
+              <RichText text={pt} inline />
+            </li>
           ))}
         </ul>
         <UnobtrusiveSourcesFooter dossier={dossier} />
@@ -665,7 +703,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Chapter 03 · The Country</span>
           </div>
           <h2 className="lesson-stage-heading">Physical Geography of {country.name}</h2>
-          <p className="lesson-prose-lead">{ch.intro}</p>
+          <div className="lesson-prose-lead">
+            <RichText text={ch.intro} />
+          </div>
           <div className="lesson-meta-strip">
             <div>
               <span>Land Area</span>
@@ -688,7 +728,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Landscapes &amp; Terrain</span>
           </div>
           <h2 className="lesson-stage-heading">Mountains, Plains &amp; Waters</h2>
-          <p className="lesson-prose-expanded">{ch.landscapeOverview}</p>
+          <div className="lesson-prose-expanded">
+            <RichText text={ch.landscapeOverview} />
+          </div>
         </div>
       );
     }
@@ -701,7 +743,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
             <span>Climate &amp; Wildlife</span>
           </div>
           <h2 className="lesson-stage-heading">Climate Zones &amp; Ecosystems</h2>
-          <p className="lesson-prose-expanded">{ch.climateAndEcosystems}</p>
+          <div className="lesson-prose-expanded">
+            <RichText text={ch.climateAndEcosystems} />
+          </div>
         </div>
       );
     }
@@ -741,8 +785,12 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                     <span className="geo-feat-cat">{feat.category}</span>
                     {feat.metric && <span className="geo-feat-metric">{feat.metric}</span>}
                   </div>
-                  <h4>{feat.name}</h4>
-                  <p>{feat.summary}</p>
+                  <h4>
+                    <RichText text={feat.name} inline />
+                  </h4>
+                  <p>
+                    <RichText text={feat.summary} inline />
+                  </p>
                 </div>
               ))}
               {!hasSplitFeatures && (
@@ -804,8 +852,12 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
                     <span className="geo-feat-cat">{feat.category}</span>
                     {feat.metric && <span className="geo-feat-metric">{feat.metric}</span>}
                   </div>
-                  <h4>{feat.name}</h4>
-                  <p>{feat.summary}</p>
+                  <h4>
+                    <RichText text={feat.name} inline />
+                  </h4>
+                  <p>
+                    <RichText text={feat.summary} inline />
+                  </p>
                 </div>
               ))}
               <div className="geo-cities-compact">
@@ -832,7 +884,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <h2 className="lesson-stage-heading">The Country — Recap</h2>
           <ul className="recap-bullet-list">
             {ch.recap.map((pt, i) => (
-              <li key={i}>{pt}</li>
+              <li key={i}>
+                <RichText text={pt} inline />
+              </li>
             ))}
           </ul>
           <UnobtrusiveSourcesFooter dossier={dossier} />
@@ -853,7 +907,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <span>Chapter 04 · Did You Know?</span>
         </div>
         <h2 className="lesson-stage-heading">Surprising Stories Beyond the Map</h2>
-        <p className="lesson-prose-lead">{ch.intro}</p>
+        <div className="lesson-prose-lead">
+          <RichText text={ch.intro} />
+        </div>
       </div>
     );
   }
@@ -871,9 +927,17 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           {pair.map((item) => (
             <div key={item.title} className="dyk-fact-panel">
               <span className="dyk-category-tag">{item.category}</span>
-              <h3>{item.title}</h3>
-              <p>{item.detail}</p>
-              {item.contextNote && <p className="dyk-context-note">{item.contextNote}</p>}
+              <h3>
+                <RichText text={item.title} inline />
+              </h3>
+              <p>
+                <RichText text={item.detail} inline />
+              </p>
+              {item.contextNote && (
+                <p className="dyk-context-note">
+                  <RichText text={item.contextNote} inline />
+                </p>
+              )}
             </div>
           ))}
         </div>
@@ -890,7 +954,9 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
       <h2 className="lesson-stage-heading">Did You Know? — Recap</h2>
       <ul className="recap-bullet-list">
         {ch.recap.map((pt, i) => (
-          <li key={i}>{pt}</li>
+          <li key={i}>
+            <RichText text={pt} inline />
+          </li>
         ))}
       </ul>
       <UnobtrusiveSourcesFooter dossier={dossier} />

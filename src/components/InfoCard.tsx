@@ -3,6 +3,7 @@ import type { Country } from '../data/countries';
 import type { AnswerResult } from '../types/game';
 import { MapPin, Globe, BookOpen, ArrowRight, Check, X } from './Icons';
 import { FlagAssetImage } from './FlagAssetImage';
+import { RichText } from './RichText';
 
 interface InfoCardProps {
   country: Country;
@@ -110,7 +111,9 @@ export const InfoCard: React.FC<InfoCardProps> = ({
                 <BookOpen size={11} />
                 <span>EXPEDITION ARCHIVE NOTE</span>
               </div>
-              <p className="fact-quote">“{fact}”</p>
+              <p className="fact-quote">
+                “<RichText text={fact} inline />”
+              </p>
             </div>
           )}
 
