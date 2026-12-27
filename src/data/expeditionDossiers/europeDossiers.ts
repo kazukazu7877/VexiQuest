@@ -1,5 +1,6 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
 import { PORTUGAL_DOSSIER } from './europe/pt';
+import { SPAIN_DOSSIER } from './europe/es';
 
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
@@ -1741,4 +1742,5 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
     ],
   },
   pt: PORTUGAL_DOSSIER,
+  es: SPAIN_DOSSIER,
 };
