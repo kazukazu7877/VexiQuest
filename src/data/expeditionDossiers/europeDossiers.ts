@@ -1,4 +1,5 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
+import { PORTUGAL_DOSSIER } from './europe/pt';
 
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
@@ -1739,4 +1740,5 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
       { title: 'Switzerland Data Profile', publisher: 'Swiss Federal Statistical Office', url: 'https://www.bfs.admin.ch', year: '2023' },
     ],
   },
+  pt: PORTUGAL_DOSSIER,
 };
