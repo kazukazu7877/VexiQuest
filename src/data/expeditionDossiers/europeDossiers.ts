@@ -5,6 +5,7 @@ import { IRELAND_DOSSIER } from './europe/ie';
 import { NETHERLANDS_DOSSIER } from './europe/nl';
 import { GERMANY_DOSSIER } from './europe/de';
 import { AUSTRIA_DOSSIER } from './europe/at';
+import { NORWAY_DOSSIER } from './europe/no';
 
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
@@ -1751,4 +1752,5 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   nl: NETHERLANDS_DOSSIER,
   de: GERMANY_DOSSIER,
   at: AUSTRIA_DOSSIER,
+  no: NORWAY_DOSSIER,
 };
