@@ -172,7 +172,7 @@ export const ExpeditionWorldMap: React.FC<ExpeditionWorldMapProps> = ({
           <div className="world-status-right">
             <span className="status-tag">195 COUNTRIES MAPPED</span>
             <span className="status-tag status-tag-ready">
-              {coverageReport.completeCount} FULL CHAPTER GUIDES
+              {coverageReport.completeCount} FULL DOSSIERS
             </span>
           </div>
         </div>

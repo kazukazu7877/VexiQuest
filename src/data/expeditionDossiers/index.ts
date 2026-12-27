@@ -102,6 +102,107 @@ export function getCountryByCode(code: string): Country | undefined {
   return countries.find((c) => c.code.toLowerCase() === lower);
 }
 
+const hasNonEmptyText = (value: unknown): boolean =>
+  typeof value === 'string' && value.trim().length > 0;
+
+const hasValidKrisLine = (line: { text?: string; expression?: string } | undefined): boolean =>
+  Boolean(line && hasNonEmptyText(line.text) && hasNonEmptyText(line.expression));
+
+/**
+ * Authoritatively validates that a dossier contains complete Part A content,
+ * all four Part B chapters with Guided/Self-guided parity, and source citations.
+ */
+export function isDossierComplete(dossier: CountryExpeditionDossier | null | undefined): boolean {
+  if (!dossier) return false;
+  if (dossier.coverageStatus !== 'complete') return false;
+
+  const { chapterCoverage, partA, chapters, krisCompletion, sources } = dossier;
+  if (!chapterCoverage.flag || !chapterCoverage.history || !chapterCoverage.country || !chapterCoverage.didYouKnow) {
+    return false;
+  }
+
+  if (
+    !hasNonEmptyText(partA?.introHook) ||
+    !hasNonEmptyText(partA?.locationExplanation) ||
+    !hasNonEmptyText(partA?.nationalHighlight) ||
+    !hasValidKrisLine(partA?.krisA1) ||
+    !hasValidKrisLine(partA?.krisA2) ||
+    !hasValidKrisLine(partA?.krisA3)
+  ) {
+    return false;
+  }
+
+  const { flag, history, country, didYouKnow } = chapters;
+
+  if (
+    !hasNonEmptyText(flag?.intro) ||
+    !hasNonEmptyText(flag?.adoptedDate) ||
+    !hasNonEmptyText(flag?.designerOrOrigin) ||
+    !hasNonEmptyText(flag?.overview) ||
+    (flag?.symbolsAndColors?.length ?? 0) < 2 ||
+    (flag?.evolution?.length ?? 0) < 2 ||
+    (flag?.recap?.length ?? 0) < 3 ||
+    !hasValidKrisLine(flag?.krisCommentary?.intro) ||
+    !hasValidKrisLine(flag?.krisCommentary?.anatomy) ||
+    !hasValidKrisLine(flag?.krisCommentary?.meanings) ||
+    !hasValidKrisLine(flag?.krisCommentary?.evolution) ||
+    !hasValidKrisLine(flag?.krisCommentary?.recap)
+  ) {
+    return false;
+  }
+
+  if (
+    !hasNonEmptyText(history?.intro) ||
+    !hasNonEmptyText(history?.ancientRoots) ||
+    !hasNonEmptyText(history?.modernNation) ||
+    (history?.milestones?.length ?? 0) < 3 ||
+    (history?.recap?.length ?? 0) < 3 ||
+    !hasValidKrisLine(history?.krisCommentary?.intro) ||
+    !hasValidKrisLine(history?.krisCommentary?.roots) ||
+    !hasValidKrisLine(history?.krisCommentary?.timeline) ||
+    !hasValidKrisLine(history?.krisCommentary?.modern) ||
+    !hasValidKrisLine(history?.krisCommentary?.recap)
+  ) {
+    return false;
+  }
+
+  if (
+    !hasNonEmptyText(country?.intro) ||
+    !hasNonEmptyText(country?.landscapeOverview) ||
+    !hasNonEmptyText(country?.climateAndEcosystems) ||
+    (country?.features?.length ?? 0) < 3 ||
+    (country?.majorCities?.length ?? 0) < 2 ||
+    (country?.recap?.length ?? 0) < 3 ||
+    !hasValidKrisLine(country?.krisCommentary?.intro) ||
+    !hasValidKrisLine(country?.krisCommentary?.landscape) ||
+    !hasValidKrisLine(country?.krisCommentary?.climate) ||
+    !hasValidKrisLine(country?.krisCommentary?.landmarks) ||
+    !hasValidKrisLine(country?.krisCommentary?.recap)
+  ) {
+    return false;
+  }
+
+  if (
+    !hasNonEmptyText(didYouKnow?.intro) ||
+    (didYouKnow?.items?.length ?? 0) < 3 ||
+    (didYouKnow?.recap?.length ?? 0) < 3 ||
+    !hasValidKrisLine(didYouKnow?.krisCommentary?.intro) ||
+    !hasValidKrisLine(didYouKnow?.krisCommentary?.discoveriesA) ||
+    !hasValidKrisLine(didYouKnow?.krisCommentary?.discoveriesB) ||
+    !hasValidKrisLine(didYouKnow?.krisCommentary?.recap)
+  ) {
+    return false;
+  }
+
+  if (!hasValidKrisLine(krisCompletion) || !Array.isArray(sources) || sources.length < 2) {
+    return false;
+  }
+
+  return sources.every(
+    (s) => hasNonEmptyText(s.title) && hasNonEmptyText(s.publisher) && hasNonEmptyText(s.url)
+  );
+}
+
 export function getCountryDossier(code: string): CountryExpeditionDossier | null {
   return ALL_DOSSIERS[code.toLowerCase()] || null;
 }
@@ -109,7 +210,8 @@ export function getCountryDossier(code: string): CountryExpeditionDossier | null
 export function getCountryCoverageStatus(code: string): CoverageStatus {
   const dossier = getCountryDossier(code);
   if (!dossier) return 'awaiting-research';
-  return dossier.coverageStatus;
+  if (isDossierComplete(dossier)) return 'complete';
+  return dossier.coverageStatus === 'complete' ? 'partial' : dossier.coverageStatus;
 }
 
 export function getResolvedCountry(code: string): ResolvedExpeditionCountry | null {
