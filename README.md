@@ -68,7 +68,7 @@ An interactive geography and vexillology guide hosted by **Mr. Kris**:
 - **Guided vs. Self-guided styles:** In **Guided** mode, Mr. Kris provides companion commentary across hub and chapter screens; **Self-guided** mode lets players browse lessons independently and can be toggled at any time.
 - **Completion & MY ATLAS:** Completing all four chapters for a country awards an atlas stamp, unlocks a downloadable/shareable Country Discovery Pass (`SAVE PNG TICKET` / `COPY SHARE MESSAGE`), and records completion inside **MY ATLAS**.
 
-Currently, 24 countries include full four-chapter dossiers while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
+Currently, **50 countries** include full four-chapter dossiers (16 in Asia, 15 in the Americas—8 North and 7 South—11 in Africa, 6 in Europe, and 2 in Oceania), while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
 
 #### Learning Expedition Chapters
 
@@ -98,13 +98,13 @@ Every complete country dossier follows four chapters:
 
 ## Features
 
-- 195 sovereign country flags with aspect-ratio-accurate SVG mounting (including square and non-rectangular flags such as Switzerland and Nepal)
+- 195 sovereign country flags bundled through Vite (`src/assets/flags` and `public/flags`) with explicit SVG dimensions, eager preloading, bounded fallback recovery, and aspect-ratio accuracy (including square and non-rectangular flags such as Switzerland and Nepal)
 - Classic Mode with three difficulty tiers, clue economy, and repeat-prevented randomized decks
 - 60-second Flag Rush with `HINT -5 SEC`, `SKIP -3 SEC`, strict streak rules, and run review logs
 - Accuracy calculation excluding skipped and unanswered flags, plus tailored Learning Expedition recommendations
 - Interactive rotating D3 orthographic Earth on the homepage supporting pointer/touch drag
 - Seven-continent world and regional SVG maps built from Natural Earth TopoJSON geometry
-- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (24 complete guides, 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
+- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (50 complete dossiers, 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
 - Procedural retro chiptune BGM and sound effects synthesized live with the Web Audio API
 - Local browser persistence via `localStorage` for high scores, settings, and atlas progress
 - Responsive layouts tailored for both desktop and mobile viewports
@@ -148,9 +148,10 @@ npm install
 npm run dev
 ```
 
-4. Run linting and build for production:
+4. Validate assets and dossiers, lint, and build for production:
 
 ```bash
+npm run validate
 npm run lint
 npm run build
 ```
@@ -173,16 +174,18 @@ VexiQuest/
 ├── public/
 │   ├── branding/                 # Pixel-art VexiQuest wordmark
 │   ├── characters/               # Mr. Kris portrait sprites
-│   ├── flags/                    # 195 sovereign country flag SVGs
+│   ├── flags/                    # 195 normalized sovereign flag SVGs (fallback mirror)
 │   ├── social/                   # Versioned Open Graph social sharing image
 │   └── ...                       # Favicons, robots.txt, sitemap.xml, webmanifest
+├── scripts/                      # SVG normalizer, 195-flag validator, and 50-dossier validator
 ├── src/
-│   ├── components/               # Core screens, HUD, globe, modals, and results
+│   ├── assets/flags/             # 195 Vite-bundled sovereign flag SVGs
+│   ├── components/               # Core screens, HUD, FlagAssetImage, globe, modals, results
 │   │   └── expedition/           # Intro, world/continent maps, chapters, ticket, MY ATLAS
-│   ├── data/                     # Country database, difficulty pools, flag ratios, dossiers
+│   ├── data/                     # Country database, difficulty pools, flag ratios, 50 dossiers
 │   ├── styles/                   # Learning Expedition stylesheets
 │   ├── types/                    # TypeScript interfaces and difficulty configuration
-│   ├── utils/                    # Answer checker, accuracy math, audio synth, storage
+│   ├── utils/                    # Flag asset loader, answer checker, accuracy math, audio, storage
 │   ├── App.tsx                   # Top-level routing and game state
 │   └── main.tsx                  # Application entry point
 ├── index.html                    # Entry HTML and Open Graph / Twitter metadata
