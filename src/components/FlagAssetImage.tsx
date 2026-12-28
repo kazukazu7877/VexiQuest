@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  getFlagRatio,
   reportFlagLoadDiagnostic,
   resolveFlagAsset,
 } from '../utils/flagAssets';
@@ -8,6 +9,7 @@ export interface FlagAssetImageProps {
   countryCode: string;
   alt: string;
   className?: string;
+  style?: React.CSSProperties;
   loading?: 'eager' | 'lazy';
   decorative?: boolean;
   hideSpoilerOnError?: boolean;
@@ -22,12 +24,14 @@ export const FlagAssetImage: React.FC<FlagAssetImageProps> = ({
   countryCode,
   alt,
   className = '',
+  style,
   loading = 'eager',
   decorative = false,
   hideSpoilerOnError = false,
   onStatusChange,
 }) => {
   const asset = resolveFlagAsset(countryCode);
+  const ratio = getFlagRatio(asset.code);
   const imgRef = useRef<HTMLImageElement | null>(null);
   const onStatusRef = useRef(onStatusChange);
 
@@ -163,6 +167,7 @@ export const FlagAssetImage: React.FC<FlagAssetImageProps> = ({
       alt={decorative ? '' : alt}
       aria-hidden={decorative ? true : undefined}
       className={`${className} ${status === 'loaded' ? 'loaded' : 'loading'}`.trim()}
+      style={{ '--flag-ratio': String(ratio), ...style } as React.CSSProperties}
       loading={loading}
       decoding="async"
       onLoad={handleLoad}
