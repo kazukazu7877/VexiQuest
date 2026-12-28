@@ -44,7 +44,7 @@ export const FlagCard: React.FC<FlagCardProps> = ({ country, revealed = false })
 
           <div
             className={`flag-frame-mount ${isNepal ? 'flag-frame-nepal' : 'flag-frame-rectangular'}`}
-            style={{ aspectRatio: `${ratio}` }}
+            style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
           >
             <FlagAssetImage
               countryCode={code}
