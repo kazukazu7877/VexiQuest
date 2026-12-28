@@ -14,6 +14,7 @@ import { LESOTHO_DOSSIER } from './africa/ls';
 import { MALI_DOSSIER } from './africa/ml';
 import { MAURITANIA_DOSSIER } from './africa/mr';
 import { MAURITIUS_DOSSIER } from './africa/mu';
+import { MOZAMBIQUE_DOSSIER } from './africa/mz';
 
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
@@ -1472,4 +1473,5 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   ml: MALI_DOSSIER,
   mr: MAURITANIA_DOSSIER,
   mu: MAURITIUS_DOSSIER,
+  mz: MOZAMBIQUE_DOSSIER,
 };
