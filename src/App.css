@@ -2526,20 +2526,22 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: #0B1415;
-  border: 1px solid #1C3435;
-  border-radius: 3px;
-  padding: 16px;
-  min-height: 170px;
+  background: transparent;
+  border: none;
+  padding: 6px 0;
+  min-height: 176px;
 }
 
 .rush-flag-mount {
-  max-width: 250px;
-  width: 75%;
+  --rush-flag-max-w: 280px;
+  --rush-flag-max-h: 165px;
+  width: min(100%, var(--rush-flag-max-w), calc(var(--rush-flag-max-h) * var(--flag-ratio, 1.5)));
+  max-width: var(--rush-flag-max-w);
+  max-height: var(--rush-flag-max-h);
+  height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
 }
 
 .rush-flag-img {
@@ -3055,12 +3057,12 @@
 }
 
 .review-flag-thumb {
-  width: 24px;
-  height: 16px;
+  width: min(28px, calc(18px * var(--flag-ratio, 1.5)));
+  height: auto;
+  aspect-ratio: var(--flag-ratio, 1.5);
   object-fit: contain;
-  background: #081012;
-  border: 1px solid #284B45;
-  border-radius: 1px;
+  display: block;
+  flex-shrink: 0;
 }
 
 .review-details {
@@ -3655,7 +3657,12 @@
   }
 
   .rush-flag-viewport {
-    min-height: 80px;
+    min-height: 136px;
+  }
+
+  .rush-flag-mount {
+    --rush-flag-max-w: 220px;
+    --rush-flag-max-h: 130px;
   }
 
   .countdown-number {

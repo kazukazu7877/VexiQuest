@@ -347,7 +347,7 @@ export const FlagRushScreen: React.FC<FlagRushScreenProps> = ({ onFinish, onExit
             <div className="rush-flag-viewport">
               <div
                 className={`rush-flag-mount ${isNepal ? 'flag-frame-nepal' : 'flag-frame-rectangular'}`}
-                style={{ aspectRatio: `${flagRatio}` }}
+                style={{ '--flag-ratio': String(flagRatio), aspectRatio: `${flagRatio}` } as React.CSSProperties}
               >
                 <FlagAssetImage
                   countryCode={countryCode}
