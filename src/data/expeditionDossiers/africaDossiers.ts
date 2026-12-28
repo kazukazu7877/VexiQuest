@@ -1,6 +1,7 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
 import { AFRICA_EXPANSION } from './africaExpansion';
 import { ALGERIA_DOSSIER } from './africa/dz';
+import { ANGOLA_DOSSIER } from './africa/ao';
 
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
@@ -1446,4 +1447,5 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   },
   ...AFRICA_EXPANSION,
   dz: ALGERIA_DOSSIER,
+  ao: ANGOLA_DOSSIER,
 };
