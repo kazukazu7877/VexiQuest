@@ -3314,9 +3314,11 @@
 }
 
 .atlas-flag-slot img {
-  width: 100%;
-  height: 100%;
+  width: min(52px, calc(35px * var(--flag-ratio, 1.5)));
+  height: auto;
+  aspect-ratio: var(--flag-ratio, 1.5);
   object-fit: contain;
+  display: block;
 }
 
 .atlas-card-text {
@@ -3889,11 +3891,12 @@
 }
 
 .ticket-flag-wrap {
-  width: 100%;
-  max-width: 210px;
-  max-height: 136px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
-  border: 1px solid rgba(232, 221, 189, 0.2);
+  --ticket-flag-max-w: 210px;
+  --ticket-flag-max-h: 136px;
+  width: min(100%, var(--ticket-flag-max-w), calc(var(--ticket-flag-max-h) * var(--flag-ratio, 1.5)));
+  max-width: var(--ticket-flag-max-w);
+  max-height: var(--ticket-flag-max-h);
+  height: auto;
 }
 
 .ticket-flag-img {
@@ -3998,8 +4001,12 @@
 }
 
 .stub-flag-mini {
-  width: 82px;
-  border: 1px solid rgba(232, 221, 189, 0.2);
+  --stub-flag-max-w: 82px;
+  --stub-flag-max-h: 56px;
+  width: min(var(--stub-flag-max-w), calc(var(--stub-flag-max-h) * var(--flag-ratio, 1.5)));
+  max-width: var(--stub-flag-max-w);
+  max-height: var(--stub-flag-max-h);
+  height: auto;
 }
 
 .stub-flag-mini img {
@@ -4206,7 +4213,8 @@
   }
 
   .ticket-flag-wrap {
-    max-width: 155px;
+    --ticket-flag-max-w: 155px;
+    --ticket-flag-max-h: 108px;
   }
 
   .ticket-country-title {
@@ -4239,7 +4247,8 @@
   }
 
   .stub-flag-mini {
-    width: 58px;
+    --stub-flag-max-w: 58px;
+    --stub-flag-max-h: 42px;
   }
 
   .stub-code-tag {

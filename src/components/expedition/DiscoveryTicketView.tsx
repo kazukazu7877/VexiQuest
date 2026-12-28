@@ -224,7 +224,10 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
           </div>
 
           <div className="ticket-visual-col">
-            <div className="ticket-flag-wrap" style={{ aspectRatio: `${ratio}` }}>
+            <div
+              className="ticket-flag-wrap"
+              style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+            >
               <FlagAssetImage
                 countryCode={codeLower}
                 alt={`Official flag of ${countryName}`}
@@ -254,7 +257,10 @@ export const DiscoveryTicketView: React.FC<DiscoveryTicketViewProps> = ({
         <span className="stub-header-label">EXPEDITION STUB</span>
 
         <div className="stub-mid-content">
-          <div className="stub-flag-mini" style={{ aspectRatio: `${ratio}` }}>
+          <div
+            className="stub-flag-mini"
+            style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+          >
             <FlagAssetImage countryCode={codeLower} alt="" decorative />
           </div>
           <div className="stub-code-tag">{codeUpper}</div>

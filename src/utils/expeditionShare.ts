@@ -283,17 +283,8 @@ export async function generateDiscoveryCardPng(
     const fx = stubX - 42 - maxFW + (maxFW - drawW) / 2;
     const fy = ty + 124 + (maxFH - drawH) / 2;
 
-    // Subtle elevation + hairline rim so flag stays clean and unaltered
-    ctx.save();
-    ctx.shadowColor = 'rgba(0, 0, 0, 0.65)';
-    ctx.shadowBlur = 16;
-    ctx.shadowOffsetY = 6;
+    // Render unframed flag at exact natural aspect ratio
     ctx.drawImage(loadedFlag, fx, fy, drawW, drawH);
-    ctx.restore();
-
-    ctx.strokeStyle = 'rgba(232, 221, 189, 0.22)';
-    ctx.lineWidth = 1.5;
-    ctx.strokeRect(fx, fy, drawW, drawH);
   } catch {
     // ignore if offline
   }
@@ -362,9 +353,6 @@ export async function generateDiscoveryCardPng(
     const sx = stubCx - sw / 2;
     const sy = ty + 118 + (sMaxH - sh) / 2;
     ctx.drawImage(loadedFlag, sx, sy, sw, sh);
-    ctx.strokeStyle = 'rgba(232, 221, 189, 0.2)';
-    ctx.lineWidth = 1;
-    ctx.strokeRect(sx, sy, sw, sh);
   }
 
   // VT323 Display Country Abbreviation on Stub
