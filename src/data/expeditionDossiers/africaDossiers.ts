@@ -5,6 +5,7 @@ import { ANGOLA_DOSSIER } from './africa/ao';
 import { BENIN_DOSSIER } from './africa/bj';
 import { BOTSWANA_DOSSIER } from './africa/bw';
 import { CABO_VERDE_DOSSIER } from './africa/cv';
+import { CAMEROON_DOSSIER } from './africa/cm';
 
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
@@ -1454,4 +1455,5 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   bj: BENIN_DOSSIER,
   bw: BOTSWANA_DOSSIER,
   cv: CABO_VERDE_DOSSIER,
+  cm: CAMEROON_DOSSIER,
 };
