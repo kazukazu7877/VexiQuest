@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "validate:assets": "node scripts/validate-assets.mjs",
     "validate:dossiers": "node scripts/validate-dossiers.mjs",
-    "validate": "npm run validate:assets && npm run validate:dossiers"
+    "validate:flags": "node scripts/validate-flag-presentation.mjs",
+    "validate": "npm run validate:assets && npm run validate:dossiers && npm run validate:flags"
   },
   "dependencies": {
     "@types/d3-geo": "^3.1.1",
