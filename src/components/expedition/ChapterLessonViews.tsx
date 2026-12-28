@@ -159,7 +159,10 @@ const FlagSpotlightVisual: React.FC<{
   };
 
   return (
-    <div className="flag-spotlight-frame" style={{ aspectRatio: `${ratio}` }}>
+    <div
+      className="flag-spotlight-frame"
+      style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+    >
       <FlagAssetImage
         countryCode={countryCode}
         alt={`Flag of ${countryName}`}
@@ -304,7 +307,10 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <h2 className="lesson-stage-heading">The National Flag of {country.name}</h2>
           <div className="lesson-flag-anatomy-grid">
             <div className="lesson-flag-hero compact-hero">
-              <div className="lesson-flag-box" style={{ aspectRatio: `${ratio}` }}>
+              <div
+                className="lesson-flag-box"
+                style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+              >
                 <FlagAssetImage
                   countryCode={country.code}
                   alt={`Official flag of ${country.name}`}
@@ -342,7 +348,10 @@ export const ChapterLessonContent: React.FC<ChapterLessonContentProps> = ({
           <h2 className="lesson-stage-heading">How the Flag Is Arranged</h2>
           <div className="lesson-flag-anatomy-grid">
             <div className="lesson-flag-hero compact-hero">
-              <div className="lesson-flag-box anatomy-flag-box" style={{ aspectRatio: `${ratio}` }}>
+              <div
+                className="lesson-flag-box anatomy-flag-box"
+                style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+              >
                 <FlagAssetImage
                   countryCode={country.code}
                   alt={`Flag arrangement of ${country.name}`}

@@ -507,7 +507,7 @@ export const ExpeditionContinentMap: React.FC<ExpeditionContinentMapProps> = ({
                   <div className="preview-flag-stage">
                     <div
                       className="preview-flag-box"
-                      style={{ aspectRatio: `${ratio}` }}
+                      style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
                     >
                       <FlagAssetImage
                         countryCode={selectedCountry.code}

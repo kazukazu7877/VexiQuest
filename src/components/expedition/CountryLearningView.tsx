@@ -310,7 +310,10 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
               <section className="parta-card parta-first-look">
                 <div className="lesson-flag-anatomy-grid">
                   <div className="parta-flag-showcase compact-hero">
-                    <div className="parta-flag-frame" style={{ aspectRatio: `${ratio}` }}>
+                    <div
+                      className="parta-flag-frame"
+                      style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+                    >
                       <FlagAssetImage
                         countryCode={country.code}
                         alt={`National flag of ${country.name}`}
@@ -778,7 +781,10 @@ export const CountryLearningView: React.FC<CountryLearningViewProps> = ({
               </div>
             </div>
 
-            <div className="celebration-flag-wrap" style={{ aspectRatio: `${ratio}` }}>
+            <div
+              className="celebration-flag-wrap"
+              style={{ '--flag-ratio': String(ratio), aspectRatio: `${ratio}` } as React.CSSProperties}
+            >
               <FlagAssetImage
                 countryCode={country.code}
                 alt={country.name}
