@@ -1,6 +1,7 @@
 import type { CountryExpeditionDossier } from '../../types/expedition';
 import { ASIA_EXPANSION_A } from './asiaExpansionA';
 import { ASIA_EXPANSION_B } from './asiaExpansionB';
+import { BANGLADESH_DOSSIER } from './asia/bd';
 
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
@@ -1805,4 +1806,5 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   },
   ...ASIA_EXPANSION_A,
   ...ASIA_EXPANSION_B,
+  bd: BANGLADESH_DOSSIER,
 };
