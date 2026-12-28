@@ -4,6 +4,7 @@ import { ASIA_EXPANSION_B } from './asiaExpansionB';
 import { BANGLADESH_DOSSIER } from './asia/bd';
 import { GEORGIA_DOSSIER } from './asia/ge';
 import { LAOS_DOSSIER } from './asia/la';
+import { MALAYSIA_DOSSIER } from './asia/my';
 
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
@@ -1811,4 +1812,5 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   bd: BANGLADESH_DOSSIER,
   ge: GEORGIA_DOSSIER,
   la: LAOS_DOSSIER,
+  my: MALAYSIA_DOSSIER,
 };
