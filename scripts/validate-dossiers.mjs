@@ -61,7 +61,7 @@ const EXPECTED_BASELINE_50 = [
 
 const EXPECTED_CONTINENT_COUNTS = {
   Africa: 34,
-  Asia: 16,
+  Asia: 27,
   Europe: 20,
   'North America': 8,
   'South America': 7,
@@ -441,8 +441,19 @@ try {
     }
   }
 
-  if (report.completeCount !== 99) {
-    errors.push(`Expected overall completeCount === 99 (76 + 23 Africa), got ${report.completeCount}.`);
+  // Verify Asia reaches 27 complete dossiers (16 baseline + 11 new)
+  const completeAsiaCodes = asiaRow?.completeCodes || [];
+  if (!asiaRow || asiaRow.completeCount !== 27 || completeAsiaCodes.length !== 27) {
+    errors.push(`Asia must reach exactly 27 complete dossiers, got ${asiaRow?.completeCount}.`);
+  }
+  for (const asCode of EXPECTED_ASIA_27) {
+    if (!completeAsiaCodes.includes(asCode) || getCountryCoverageStatus(asCode) !== 'complete') {
+      errors.push(`Expected complete Asian dossier missing or incomplete: "${asCode}".`);
+    }
+  }
+
+  if (report.completeCount !== 110) {
+    errors.push(`Expected overall completeCount === 110 (76 + 23 Africa + 11 Asia), got ${report.completeCount}.`);
   }
 
   if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
