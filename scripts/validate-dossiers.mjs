@@ -59,11 +59,13 @@ const EXPECTED_BASELINE_50 = [
   'au', 'nz',
 ];
 
-const UNCHANGED_CONTINENT_COUNTS = {
+const EXPECTED_CONTINENT_COUNTS = {
+  Africa: 34,
   Asia: 16,
+  Europe: 20,
   'North America': 8,
   'South America': 7,
-  Africa: 11,
+  Oceania: 14,
 };
 
 const EXPECTED_OCEANIA_ALL_14 = [
@@ -75,11 +77,32 @@ const EXPECTED_EUROPE_20 = [
   'pt', 'es', 'ie', 'nl', 'de', 'at', 'no', 'se', 'fi', 'pl', 'cz', 'hr', 'ro', 'ua',
 ];
 
+const EXPECTED_AFRICA_NEW_23 = [
+  'dz', 'ao', 'bj', 'bw', 'cv', 'cm', 'ci', 'cd', 'dj', 'ga', 'ls', 'ml',
+  'mr', 'mu', 'mz', 'rw', 'st', 'sc', 'sl', 'tg', 'tn', 'ug', 'zm',
+];
+
+const EXPECTED_AFRICA_34 = [
+  'eg', 'et', 'gh', 'ke', 'mg', 'ma', 'na', 'ng', 'sn', 'za', 'tz',
+  ...EXPECTED_AFRICA_NEW_23,
+];
+
+const EXPECTED_ASIA_NEW_11 = [
+  'bd', 'ge', 'la', 'my', 'mv', 'mn', 'om', 'ph', 'sg', 'lk', 'uz',
+];
+
+const EXPECTED_ASIA_27 = [
+  'bt', 'kh', 'cn', 'in', 'id', 'ir', 'jp', 'jo', 'kz', 'np', 'pk', 'sa', 'kr', 'th', 'tr', 'vn',
+  ...EXPECTED_ASIA_NEW_11,
+];
+
 function parseCliExpectations(argv) {
   const opts = {
     expectTotal: null,
     expectOceania: null,
     expectEurope: null,
+    expectAfrica: null,
+    expectAsia: null,
   };
   for (const arg of argv) {
     if (arg.startsWith('--expect-total=')) {
@@ -88,6 +111,10 @@ function parseCliExpectations(argv) {
       opts.expectOceania = Number(arg.split('=')[1]);
     } else if (arg.startsWith('--expect-europe=')) {
       opts.expectEurope = Number(arg.split('=')[1]);
+    } else if (arg.startsWith('--expect-africa=')) {
+      opts.expectAfrica = Number(arg.split('=')[1]);
+    } else if (arg.startsWith('--expect-asia=')) {
+      opts.expectAsia = Number(arg.split('=')[1]);
     }
   }
   return opts;
@@ -356,15 +383,17 @@ try {
     errors.push('Coverage totals do not sum to 195.');
   }
 
-  for (const [cont, expected] of Object.entries(UNCHANGED_CONTINENT_COUNTS)) {
+  for (const [cont, expected] of Object.entries(EXPECTED_CONTINENT_COUNTS)) {
     const row = report.byContinent.find((r) => r.continent === cont);
     if (!row || row.completeCount !== expected) {
-      errors.push(`Continent "${cont}" expected ${expected} preserved dossiers, got ${row?.completeCount}.`);
+      errors.push(`Continent "${cont}" expected ${expected} dossiers, got ${row?.completeCount}.`);
     }
   }
 
   const oceaniaRow = report.byContinent.find((r) => r.continent === 'Oceania');
   const europeRow = report.byContinent.find((r) => r.continent === 'Europe');
+  const africaRow = report.byContinent.find((r) => r.continent === 'Africa');
+  const asiaRow = report.byContinent.find((r) => r.continent === 'Asia');
 
   // Verify every canonical Oceania country is strictly complete and mapped
   const oceaniaCountries = countries.filter((c) => c.continent === 'Oceania');
@@ -400,8 +429,20 @@ try {
       errors.push(`Expected complete European dossier missing or incomplete: "${euCode}".`);
     }
   }
-  if (report.completeCount !== 76) {
-    errors.push(`Expected overall completeCount === 76 (50 + 12 Oceania + 14 Europe), got ${report.completeCount}.`);
+
+  // Verify Africa reaches 34 complete dossiers (11 baseline + 23 new)
+  const completeAfricaCodes = africaRow?.completeCodes || [];
+  if (!africaRow || africaRow.completeCount !== 34 || completeAfricaCodes.length !== 34) {
+    errors.push(`Africa must reach exactly 34 complete dossiers, got ${africaRow?.completeCount}.`);
+  }
+  for (const afCode of EXPECTED_AFRICA_34) {
+    if (!completeAfricaCodes.includes(afCode) || getCountryCoverageStatus(afCode) !== 'complete') {
+      errors.push(`Expected complete African dossier missing or incomplete: "${afCode}".`);
+    }
+  }
+
+  if (report.completeCount !== 99) {
+    errors.push(`Expected overall completeCount === 99 (76 + 23 Africa), got ${report.completeCount}.`);
   }
 
   if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
@@ -412,6 +453,16 @@ try {
   if (cliOpts.expectEurope !== null && europeRow?.completeCount !== cliOpts.expectEurope) {
     errors.push(
       `Expected Europe completeCount === ${cliOpts.expectEurope}, got ${europeRow?.completeCount}.`
+    );
+  }
+  if (cliOpts.expectAfrica !== null && africaRow?.completeCount !== cliOpts.expectAfrica) {
+    errors.push(
+      `Expected Africa completeCount === ${cliOpts.expectAfrica}, got ${africaRow?.completeCount}.`
+    );
+  }
+  if (cliOpts.expectAsia !== null && asiaRow?.completeCount !== cliOpts.expectAsia) {
+    errors.push(
+      `Expected Asia completeCount === ${cliOpts.expectAsia}, got ${asiaRow?.completeCount}.`
     );
   }
   if (cliOpts.expectTotal !== null && report.completeCount !== cliOpts.expectTotal) {
