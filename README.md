@@ -68,7 +68,7 @@ An interactive geography and vexillology guide hosted by **Mr. Kris**:
 - **Guided vs. Self-guided styles:** In **Guided** mode, Mr. Kris provides companion commentary across hub and chapter screens; **Self-guided** mode lets players browse lessons independently and can be toggled at any time.
 - **Completion & MY ATLAS:** Completing all four chapters for a country awards an atlas stamp, unlocks a downloadable/shareable Country Discovery Pass (`SAVE PNG TICKET` / `COPY SHARE MESSAGE`), and records completion inside **MY ATLAS**.
 
-Currently, **76 countries** include full four-chapter dossiers (all **14/14** in Oceania, **20** in Europe, **16** in Asia, **15** in the Americas—8 North and 7 South—and **11** in Africa), while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
+Currently, **110 countries** include full four-chapter dossiers (**34/54** in Africa, **27/47** in Asia, **20/45** in Europe, all **14/14** in Oceania, and **15** in the Americas—8 North and 7 South), while all 195 sovereign nations include interactive maps, capitals, flag metadata, hints, and facts.
 
 #### Learning Expedition Chapters
 
@@ -104,7 +104,7 @@ Every complete country dossier follows four chapters:
 - Accuracy calculation excluding skipped and unanswered flags, plus tailored Learning Expedition recommendations
 - Interactive rotating D3 orthographic Earth on the homepage supporting pointer/touch drag
 - Seven-continent world and regional SVG maps built from Natural Earth TopoJSON geometry
-- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (76 complete dossiers including all 14 Oceanian nations and 20 European nations, plus 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
+- Learning Expedition with Mr. Kris companion dialogue, four-chapter dossiers (110 complete dossiers across Africa [34/54], Asia [27/47], Europe [20/45], North America [8/23], South America [7/12], and Oceania [14/14], plus all 195 country profiles), Guided/Self-guided modes, Discovery Passes, and MY ATLAS stamps
 - Procedural retro chiptune BGM and sound effects synthesized live with the Web Audio API
 - Local browser persistence via `localStorage` for high scores, settings, and atlas progress
 - Responsive layouts tailored for both desktop and mobile viewports
@@ -177,12 +177,12 @@ VexiQuest/
 │   ├── flags/                    # 195 normalized sovereign flag SVGs (fallback mirror)
 │   ├── social/                   # Versioned Open Graph social sharing image
 │   └── ...                       # Favicons, robots.txt, sitemap.xml, webmanifest
-├── scripts/                      # SVG normalizer, 195-flag validator, and 76-dossier validator
+├── scripts/                      # SVG normalizer, 195-flag validator, and 110-dossier validator
 ├── src/
 │   ├── assets/flags/             # 195 Vite-bundled sovereign flag SVGs
 │   ├── components/               # Core screens, HUD, FlagAssetImage, globe, modals, results
 │   │   └── expedition/           # Intro, world/continent maps, chapters, ticket, MY ATLAS
-│   ├── data/                     # Country database, difficulty pools, flag ratios, 76 dossiers
+│   ├── data/                     # Country database, difficulty pools, flag ratios, 110 dossiers
 │   ├── styles/                   # Learning Expedition stylesheets
 │   ├── types/                    # TypeScript interfaces and difficulty configuration
 │   ├── utils/                    # Flag asset loader, answer checker, accuracy math, audio, storage
