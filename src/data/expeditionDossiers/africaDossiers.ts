@@ -19,6 +19,7 @@ import { RWANDA_DOSSIER } from './africa/rw';
 import { SAO_TOME_AND_PRINCIPE_DOSSIER } from './africa/st';
 import { SEYCHELLES_DOSSIER } from './africa/sc';
 import { SIERRA_LEONE_DOSSIER } from './africa/sl';
+import { TOGO_DOSSIER } from './africa/tg';
 
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
@@ -1482,4 +1483,5 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   st: SAO_TOME_AND_PRINCIPE_DOSSIER,
   sc: SEYCHELLES_DOSSIER,
   sl: SIERRA_LEONE_DOSSIER,
+  tg: TOGO_DOSSIER,
 };
