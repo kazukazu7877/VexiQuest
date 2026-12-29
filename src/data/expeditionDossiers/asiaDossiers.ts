@@ -27,6 +27,7 @@ import { MYANMAR_DOSSIER } from './asia/mm';
 import { NORTH_KOREA_DOSSIER } from './asia/kp';
 import { PALESTINE_DOSSIER } from './asia/ps';
 import { QATAR_DOSSIER } from './asia/qa';
+import { SYRIA_DOSSIER } from './asia/sy';
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
     code: 'in',
@@ -1869,4 +1870,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   ps: PALESTINE_DOSSIER,
 
   qa: QATAR_DOSSIER,
+
+  sy: SYRIA_DOSSIER,
 };
