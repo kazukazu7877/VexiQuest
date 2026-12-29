@@ -24,6 +24,7 @@ import { TUNISIA_DOSSIER } from './africa/tn';
 import { UGANDA_DOSSIER } from './africa/ug';
 import { ZAMBIA_DOSSIER } from './africa/zm';
 
+import { BURKINA_FASO_DOSSIER } from './africa/bf';
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
     code: 'eg',
@@ -1490,4 +1491,6 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   tn: TUNISIA_DOSSIER,
   ug: UGANDA_DOSSIER,
   zm: ZAMBIA_DOSSIER,
+
+  bf: BURKINA_FASO_DOSSIER,
 };
