@@ -21,6 +21,7 @@ import { BRUNEI_DOSSIER } from './asia/bn';
 import { IRAQ_DOSSIER } from './asia/iq';
 import { ISRAEL_DOSSIER } from './asia/il';
 import { KUWAIT_DOSSIER } from './asia/kw';
+import { KYRGYZSTAN_DOSSIER } from './asia/kg';
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
     code: 'in',
@@ -1851,4 +1852,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   il: ISRAEL_DOSSIER,
 
   kw: KUWAIT_DOSSIER,
+
+  kg: KYRGYZSTAN_DOSSIER,
 };
