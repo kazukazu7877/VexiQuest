@@ -28,6 +28,7 @@ import { BURKINA_FASO_DOSSIER } from './africa/bf';
 import { BURUNDI_DOSSIER } from './africa/bi';
 import { CAR_DOSSIER } from './africa/cf';
 import { CHAD_DOSSIER } from './africa/td';
+import { COMOROS_DOSSIER } from './africa/km';
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
     code: 'eg',
@@ -1502,4 +1503,6 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   cf: CAR_DOSSIER,
 
   td: CHAD_DOSSIER,
+
+  km: COMOROS_DOSSIER,
 };
