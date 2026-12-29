@@ -13,6 +13,7 @@ import { SINGAPORE_DOSSIER } from './asia/sg';
 import { SRI_LANKA_DOSSIER } from './asia/lk';
 import { UZBEKISTAN_DOSSIER } from './asia/uz';
 
+import { AFGHANISTAN_DOSSIER } from './asia/af';
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
     code: 'in',
@@ -1827,4 +1828,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   sg: SINGAPORE_DOSSIER,
   lk: SRI_LANKA_DOSSIER,
   uz: UZBEKISTAN_DOSSIER,
+
+  af: AFGHANISTAN_DOSSIER,
 };
