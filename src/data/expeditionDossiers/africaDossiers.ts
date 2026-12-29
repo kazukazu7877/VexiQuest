@@ -41,6 +41,7 @@ import { LIBYA_DOSSIER } from './africa/ly';
 import { MALAWI_DOSSIER } from './africa/mw';
 import { NIGER_DOSSIER } from './africa/ne';
 import { SOMALIA_DOSSIER } from './africa/so';
+import { SOUTH_SUDAN_DOSSIER } from './africa/ss';
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
     code: 'eg',
@@ -1541,4 +1542,6 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   ne: NIGER_DOSSIER,
 
   so: SOMALIA_DOSSIER,
+
+  ss: SOUTH_SUDAN_DOSSIER,
 };
