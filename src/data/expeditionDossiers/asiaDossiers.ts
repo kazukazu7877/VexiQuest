@@ -32,6 +32,7 @@ import { TAJIKISTAN_DOSSIER } from './asia/tj';
 import { TIMOR_LESTE_DOSSIER } from './asia/tl';
 import { TURKMENISTAN_DOSSIER } from './asia/tm';
 import { UAE_DOSSIER } from './asia/ae';
+import { YEMEN_DOSSIER } from './asia/ye';
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
     code: 'in',
@@ -1884,4 +1885,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   tm: TURKMENISTAN_DOSSIER,
 
   ae: UAE_DOSSIER,
+
+  ye: YEMEN_DOSSIER,
 };
