@@ -32,6 +32,7 @@ import { COMOROS_DOSSIER } from './africa/km';
 import { REPUBLIC_OF_CONGO_DOSSIER } from './africa/cg';
 import { EQUATORIAL_GUINEA_DOSSIER } from './africa/gq';
 import { ERITREA_DOSSIER } from './africa/er';
+import { ESWATINI_DOSSIER } from './africa/sz';
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
     code: 'eg',
@@ -1514,4 +1515,6 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gq: EQUATORIAL_GUINEA_DOSSIER,
 
   er: ERITREA_DOSSIER,
+
+  sz: ESWATINI_DOSSIER,
 };
