@@ -38,6 +38,7 @@ import { GUINEA_DOSSIER } from './africa/gn';
 import { GUINEA_BISSAU_DOSSIER } from './africa/gw';
 import { LIBERIA_DOSSIER } from './africa/lr';
 import { LIBYA_DOSSIER } from './africa/ly';
+import { MALAWI_DOSSIER } from './africa/mw';
 export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   eg: {
     code: 'eg',
@@ -1532,4 +1533,6 @@ export const AFRICA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   lr: LIBERIA_DOSSIER,
 
   ly: LIBYA_DOSSIER,
+
+  mw: MALAWI_DOSSIER,
 };
