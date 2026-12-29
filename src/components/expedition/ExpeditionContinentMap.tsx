@@ -30,6 +30,7 @@ interface ExpeditionContinentMapProps {
 
 const TINY_PIN_CODES = new Set([
   'va', 'mc', 'sm', 'li', 'ad', 'mt', 'lu', 'sg', 'mv', 'bh', 'ps', 'cy',
+  'bn', 'qa', 'tl', 'dj', 'sz', 'gm', 'gw',
   'sc', 'mu', 'km', 'cv', 'st', 'ag', 'bs', 'bb', 'dm', 'gd', 'kn', 'lc',
   'vc', 'tt', 'nr', 'tv', 'pw', 'fm', 'mh', 'ki', 'to', 'ws', 'fj', 'sb', 'vu',
 ]);
