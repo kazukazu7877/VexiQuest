@@ -60,8 +60,8 @@ const EXPECTED_BASELINE_50 = [
 ];
 
 const EXPECTED_CONTINENT_COUNTS = {
-  Africa: 34,
-  Asia: 27,
+  Africa: 54,
+  Asia: 47,
   Europe: 20,
   'North America': 8,
   'South America': 7,
@@ -87,6 +87,16 @@ const EXPECTED_AFRICA_34 = [
   ...EXPECTED_AFRICA_NEW_23,
 ];
 
+const EXPECTED_AFRICA_NEW_20 = [
+  'bf', 'bi', 'cf', 'td', 'km', 'cg', 'gq', 'er', 'sz', 'gm',
+  'gn', 'gw', 'lr', 'ly', 'mw', 'ne', 'so', 'ss', 'sd', 'zw',
+];
+
+const EXPECTED_AFRICA_54 = [
+  ...EXPECTED_AFRICA_34,
+  ...EXPECTED_AFRICA_NEW_20,
+];
+
 const EXPECTED_ASIA_NEW_11 = [
   'bd', 'ge', 'la', 'my', 'mv', 'mn', 'om', 'ph', 'sg', 'lk', 'uz',
 ];
@@ -94,6 +104,16 @@ const EXPECTED_ASIA_NEW_11 = [
 const EXPECTED_ASIA_27 = [
   'bt', 'kh', 'cn', 'in', 'id', 'ir', 'jp', 'jo', 'kz', 'np', 'pk', 'sa', 'kr', 'th', 'tr', 'vn',
   ...EXPECTED_ASIA_NEW_11,
+];
+
+const EXPECTED_ASIA_NEW_20 = [
+  'af', 'am', 'az', 'bh', 'bn', 'iq', 'il', 'kw', 'kg', 'lb',
+  'mm', 'kp', 'ps', 'qa', 'sy', 'tj', 'tl', 'tm', 'ae', 'ye',
+];
+
+const EXPECTED_ASIA_47 = [
+  ...EXPECTED_ASIA_27,
+  ...EXPECTED_ASIA_NEW_20,
 ];
 
 function parseCliExpectations(argv) {
@@ -430,30 +450,42 @@ try {
     }
   }
 
-  // Verify Africa reaches 34 complete dossiers (11 baseline + 23 new)
+  // Verify Africa reaches 100% coverage (54/54 sovereign countries)
+  const africaCountries = countries.filter((c) => c.continent === 'Africa');
   const completeAfricaCodes = africaRow?.completeCodes || [];
-  if (!africaRow || africaRow.completeCount !== 34 || completeAfricaCodes.length !== 34) {
-    errors.push(`Africa must reach exactly 34 complete dossiers, got ${africaRow?.completeCount}.`);
+  if (africaCountries.length !== EXPECTED_AFRICA_54.length) {
+    errors.push(`Expected ${EXPECTED_AFRICA_54.length} Africa countries in canonical dataset, got ${africaCountries.length}.`);
   }
-  for (const afCode of EXPECTED_AFRICA_34) {
+  if (!africaRow || africaRow.completeCount !== africaCountries.length || africaRow.awaitingCount !== 0) {
+    errors.push(
+      `Africa must reach 100% coverage (${africaCountries.length}/${africaCountries.length}), got ${africaRow?.completeCount}/${africaRow?.totalCountries}.`
+    );
+  }
+  for (const afCode of EXPECTED_AFRICA_54) {
     if (!completeAfricaCodes.includes(afCode) || getCountryCoverageStatus(afCode) !== 'complete') {
       errors.push(`Expected complete African dossier missing or incomplete: "${afCode}".`);
     }
   }
 
-  // Verify Asia reaches 27 complete dossiers (16 baseline + 11 new)
+  // Verify Asia reaches 100% coverage (47/47 sovereign countries)
+  const asiaCountries = countries.filter((c) => c.continent === 'Asia');
   const completeAsiaCodes = asiaRow?.completeCodes || [];
-  if (!asiaRow || asiaRow.completeCount !== 27 || completeAsiaCodes.length !== 27) {
-    errors.push(`Asia must reach exactly 27 complete dossiers, got ${asiaRow?.completeCount}.`);
+  if (asiaCountries.length !== EXPECTED_ASIA_47.length) {
+    errors.push(`Expected ${EXPECTED_ASIA_47.length} Asia countries in canonical dataset, got ${asiaCountries.length}.`);
   }
-  for (const asCode of EXPECTED_ASIA_27) {
+  if (!asiaRow || asiaRow.completeCount !== asiaCountries.length || asiaRow.awaitingCount !== 0) {
+    errors.push(
+      `Asia must reach 100% coverage (${asiaCountries.length}/${asiaCountries.length}), got ${asiaRow?.completeCount}/${asiaRow?.totalCountries}.`
+    );
+  }
+  for (const asCode of EXPECTED_ASIA_47) {
     if (!completeAsiaCodes.includes(asCode) || getCountryCoverageStatus(asCode) !== 'complete') {
       errors.push(`Expected complete Asian dossier missing or incomplete: "${asCode}".`);
     }
   }
 
-  if (report.completeCount !== 110) {
-    errors.push(`Expected overall completeCount === 110 (76 + 23 Africa + 11 Asia), got ${report.completeCount}.`);
+  if (report.completeCount !== 150) {
+    errors.push(`Expected overall completeCount === 150 (110 + 20 Africa + 20 Asia), got ${report.completeCount}.`);
   }
 
   if (cliOpts.expectOceania !== null && oceaniaRow?.completeCount !== cliOpts.expectOceania) {
