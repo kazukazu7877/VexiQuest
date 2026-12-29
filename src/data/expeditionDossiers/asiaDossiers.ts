@@ -29,6 +29,7 @@ import { PALESTINE_DOSSIER } from './asia/ps';
 import { QATAR_DOSSIER } from './asia/qa';
 import { SYRIA_DOSSIER } from './asia/sy';
 import { TAJIKISTAN_DOSSIER } from './asia/tj';
+import { TIMOR_LESTE_DOSSIER } from './asia/tl';
 export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   in: {
     code: 'in',
@@ -1875,4 +1876,6 @@ export const ASIA_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   sy: SYRIA_DOSSIER,
 
   tj: TAJIKISTAN_DOSSIER,
+
+  tl: TIMOR_LESTE_DOSSIER,
 };
