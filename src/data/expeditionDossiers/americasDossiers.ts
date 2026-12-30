@@ -4,6 +4,7 @@ import { AMERICAS_SOUTH_EXPANSION } from './americasSouthExpansion';
 
 import { ANTIGUA_AND_BARBUDA_DOSSIER } from './americas/ag';
 import { BAHAMAS_DOSSIER } from './americas/bs';
+import { BARBADOS_DOSSIER } from './americas/bb';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1443,4 +1444,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   ag: ANTIGUA_AND_BARBUDA_DOSSIER,
 
   bs: BAHAMAS_DOSSIER,
+
+  bb: BARBADOS_DOSSIER,
 };
