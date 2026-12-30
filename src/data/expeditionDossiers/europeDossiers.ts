@@ -18,6 +18,7 @@ import { ALBANIA_DOSSIER } from './europe/al';
 import { ANDORRA_DOSSIER } from './europe/ad';
 import { BELARUS_DOSSIER } from './europe/by';
 import { BELGIUM_DOSSIER } from './europe/be';
+import { BOSNIA_AND_HERZEGOVINA_DOSSIER } from './europe/ba';
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
     code: 'gb',
@@ -1779,4 +1780,6 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   by: BELARUS_DOSSIER,
 
   be: BELGIUM_DOSSIER,
+
+  ba: BOSNIA_AND_HERZEGOVINA_DOSSIER,
 };
