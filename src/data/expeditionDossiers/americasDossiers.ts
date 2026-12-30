@@ -11,6 +11,7 @@ import { DOMINICAN_REPUBLIC_DOSSIER } from './americas/do';
 import { EL_SALVADOR_DOSSIER } from './americas/sv';
 import { GRENADA_DOSSIER } from './americas/gd';
 import { HAITI_DOSSIER } from './americas/ht';
+import { HONDURAS_DOSSIER } from './americas/hn';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1464,4 +1465,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gd: GRENADA_DOSSIER,
 
   ht: HAITI_DOSSIER,
+
+  hn: HONDURAS_DOSSIER,
 };
