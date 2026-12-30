@@ -38,6 +38,7 @@ import { SAN_MARINO_DOSSIER } from './europe/sm';
 import { SERBIA_DOSSIER } from './europe/rs';
 import { SLOVAKIA_DOSSIER } from './europe/sk';
 import { SLOVENIA_DOSSIER } from './europe/si';
+import { VATICAN_CITY_DOSSIER } from './europe/va';
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
     code: 'gb',
@@ -1839,4 +1840,6 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   sk: SLOVAKIA_DOSSIER,
 
   si: SLOVENIA_DOSSIER,
+
+  va: VATICAN_CITY_DOSSIER,
 };
