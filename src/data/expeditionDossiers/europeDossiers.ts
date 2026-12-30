@@ -16,6 +16,7 @@ import { UKRAINE_DOSSIER } from './europe/ua';
 
 import { ALBANIA_DOSSIER } from './europe/al';
 import { ANDORRA_DOSSIER } from './europe/ad';
+import { BELARUS_DOSSIER } from './europe/by';
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
     code: 'gb',
@@ -1773,4 +1774,6 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   al: ALBANIA_DOSSIER,
 
   ad: ANDORRA_DOSSIER,
+
+  by: BELARUS_DOSSIER,
 };
