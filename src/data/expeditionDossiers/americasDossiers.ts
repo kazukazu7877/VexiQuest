@@ -19,6 +19,7 @@ import { SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER } from './americas/vc';
 import { TRINIDAD_AND_TOBAGO_DOSSIER } from './americas/tt';
 import { GUYANA_DOSSIER } from './americas/gy';
 import { PARAGUAY_DOSSIER } from './americas/py';
+import { SURINAME_DOSSIER } from './americas/sr';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1488,4 +1489,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gy: GUYANA_DOSSIER,
 
   py: PARAGUAY_DOSSIER,
+
+  sr: SURINAME_DOSSIER,
 };
