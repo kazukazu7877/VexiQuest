@@ -21,6 +21,7 @@ import { GUYANA_DOSSIER } from './americas/gy';
 import { PARAGUAY_DOSSIER } from './americas/py';
 import { SURINAME_DOSSIER } from './americas/sr';
 import { URUGUAY_DOSSIER } from './americas/uy';
+import { VENEZUELA_DOSSIER } from './americas/ve';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1494,4 +1495,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   sr: SURINAME_DOSSIER,
 
   uy: URUGUAY_DOSSIER,
+
+  ve: VENEZUELA_DOSSIER,
 };
