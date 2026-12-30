@@ -22,6 +22,7 @@ import { BOSNIA_AND_HERZEGOVINA_DOSSIER } from './europe/ba';
 import { BULGARIA_DOSSIER } from './europe/bg';
 import { CYPRUS_DOSSIER } from './europe/cy';
 import { DENMARK_DOSSIER } from './europe/dk';
+import { ESTONIA_DOSSIER } from './europe/ee';
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
     code: 'gb',
@@ -1791,4 +1792,6 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   cy: CYPRUS_DOSSIER,
 
   dk: DENMARK_DOSSIER,
+
+  ee: ESTONIA_DOSSIER,
 };
