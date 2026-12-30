@@ -7,6 +7,7 @@ import { BAHAMAS_DOSSIER } from './americas/bs';
 import { BARBADOS_DOSSIER } from './americas/bb';
 import { BELIZE_DOSSIER } from './americas/bz';
 import { DOMINICA_DOSSIER } from './americas/dm';
+import { DOMINICAN_REPUBLIC_DOSSIER } from './americas/do';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1452,4 +1453,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   bz: BELIZE_DOSSIER,
 
   dm: DOMINICA_DOSSIER,
+
+  do: DOMINICAN_REPUBLIC_DOSSIER,
 };
