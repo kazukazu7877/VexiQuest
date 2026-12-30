@@ -26,6 +26,7 @@ import { ESTONIA_DOSSIER } from './europe/ee';
 import { HUNGARY_DOSSIER } from './europe/hu';
 import { LATVIA_DOSSIER } from './europe/lv';
 import { LIECHTENSTEIN_DOSSIER } from './europe/li';
+import { LITHUANIA_DOSSIER } from './europe/lt';
 export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   gb: {
     code: 'gb',
@@ -1803,4 +1804,6 @@ export const EUROPE_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   lv: LATVIA_DOSSIER,
 
   li: LIECHTENSTEIN_DOSSIER,
+
+  lt: LITHUANIA_DOSSIER,
 };
