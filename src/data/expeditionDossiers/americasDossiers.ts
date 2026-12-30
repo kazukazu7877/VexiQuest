@@ -15,6 +15,7 @@ import { HONDURAS_DOSSIER } from './americas/hn';
 import { NICARAGUA_DOSSIER } from './americas/ni';
 import { SAINT_KITTS_AND_NEVIS_DOSSIER } from './americas/kn';
 import { SAINT_LUCIA_DOSSIER } from './americas/lc';
+import { SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER } from './americas/vc';
 export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   us: {
     code: 'us',
@@ -1476,4 +1477,6 @@ export const AMERICAS_DOSSIERS: Record<string, CountryExpeditionDossier> = {
   kn: SAINT_KITTS_AND_NEVIS_DOSSIER,
 
   lc: SAINT_LUCIA_DOSSIER,
+
+  vc: SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER,
 };
