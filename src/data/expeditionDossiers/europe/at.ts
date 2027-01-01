@@ -27,11 +27,11 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Rooted in the Babenberg ducal *Bindenschild* shield attested reliably in 1230 under Duke Frederick II of Austria (and famed in medieval chronicler legend around 1191 Acre), Austria’s horizontal red-white-red triband stands alongside Denmark’s *Dannebrog* as one of the world’s oldest continuous national flag patterns.',
+        'Rooted in the Babenberg ducal Bindenschild shield attested reliably in 1230 under Duke Frederick II of Austria (and famed in medieval chronicler legend around 1191 Acre), Austria’s horizontal red-white-red triband stands alongside Denmark’s *Dannebrog* as one of the world’s oldest continuous national flag patterns.',
       adoptedDate: '1 May 1945 (Republic 21 October 1919; Babenberg coat-of-arms documented 1230)',
       designerOrOrigin: 'Medieval Babenberg Babenberg-Habsburg Bindenschild banner (13th century)',
       overview:
-        'Three equal horizontal stripes in 2:3 ratio—crimson red, white, crimson red (*Bindenschild*); the state/service banner mounts Austria’s black single-headed eagle holding hammer, sickle (honouring workers & farmers), and broken chains (1945 liberation).',
+        'Three equal horizontal stripes in 2:3 ratio—crimson red, white, crimson red (Bindenschild); the state/service banner mounts Austria’s black single-headed eagle holding hammer, sickle (honouring workers & farmers), and broken chains (1945 liberation).',
       symbolsAndColors: [
         {
           name: 'Crimson Red Outer Bands',
@@ -51,7 +51,7 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
       evolution: [
         {
           era: '1230–1804',
-          title: 'Archduchy Babenberg–Habsburg *Bindenschild* Red–White–Red',
+          title: 'Archduchy Babenberg–Habsburg Bindenschild Red–White–Red',
           summary:
             'Flown on Austrian vessels and heraldic banners across Central Europe centuries before modern nation-states consolidated.',
           colors: ['#ED2939', '#FFFFFF'],
