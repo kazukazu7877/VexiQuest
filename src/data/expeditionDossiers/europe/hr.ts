@@ -31,7 +31,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
       adoptedDate: '21 December 1990 (constitutional adoption; 1848 tricolour roots)',
       designerOrOrigin: 'Designed by artist Miroslav Šutej (adapting 1848 Croatian tricolour & medieval arms)',
       overview:
-        'Three equal horizontal bars—red, white, and blue (`1:2` proportion)—centred on the 25-square red-and-white *Šahovnica* checkerboard shield crowned with five angled regional crests.',
+        'Three equal horizontal bars—red, white, and blue (`1:2` proportion)—centred on the 25-square red-and-white Šahovnica checkerboard shield crowned with five angled regional crests.',
       symbolsAndColors: [
         {
           name: 'Red, White & Blue Pan-Slavic Tricolour',
@@ -41,7 +41,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
             'Merged traditional heraldic reds and silvers of Croatia and Slavonia with Dalmatian royal blue in 1848—expressing unity, civic purity, and Adriatic horizon heritage.',
         },
         {
-          name: '25-Square Checkerboard (*Šahovnica*)',
+          name: '25-Square Checkerboard (Šahovnica)',
           hex: '#FF0000',
           proportionNote: '5×5 red-and-white alternating shield (starting top-left red)',
           officialMeaning:
@@ -68,14 +68,14 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
           era: '1990–Present',
           title: 'Sovereign Five-Crown Checkerboard Tricolour',
           summary:
-            'Replaced 1945–1990 socialist red-star banners permanently in 1990 with Šutej’s five-region crowned *Šahovnica* setting apart the flag cleanly from plain Netherlands or Luxembourg bars.',
+            'Replaced 1945–1990 socialist red-star banners permanently in 1990 with Šutej’s five-region crowned Šahovnica setting apart the flag cleanly from plain Netherlands or Luxembourg bars.',
           colors: ['#FF0000', '#FFFFFF', '#171796'],
           layout: 'horizontal',
         },
       ],
       recap: [
         'Traces directly to Ban Josip Jelačić’s 1848 red-white-blue unification standard.',
-        'Its central 25-square red-and-white checkerboard (*Šahovnica*) dates back over five centuries.',
+        'Its central 25-square red-and-white checkerboard (Šahovnica) dates back over five centuries.',
         'Five small crown shields showcase historic Zagreb/Croatia, Dubrovnik, Dalmatia, Istria, and Slavonia.',
       ],
       krisCommentary: {
@@ -89,7 +89,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Even Croatian football jerseys across stadiums carry the bold *Šahovnica* squares straight from medieval 15th-century royal stone carvings!",
+          text: "Even Croatian football jerseys across stadiums carry the bold Šahovnica squares straight from medieval 15th-century royal stone carvings!",
         },
         evolution: {
           expression: 'explaining',
@@ -217,7 +217,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'proud',
-          text: "Now wait until Chapter 04—check the origin of everyday neckties (*cravats*) and Dubrovnik's 1377 maritime health invention!",
+          text: "Now wait until Chapter 04—check the origin of everyday neckties (cravats) and Dubrovnik's 1377 maritime health invention!",
         },
       },
     },
@@ -256,7 +256,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Next time anyone adjusts a neatly tied business tie or bow tie, remember fashionable 1630s Parisians admiring brave Croatian horsemen's scarves—literally shouting '*à la croate*' until 'cravat' stuck permanently!",
+          text: "Next time anyone adjusts a neatly tied business tie or bow tie, remember fashionable 1630s Parisians admiring brave Croatian horsemen's scarves—literally shouting 'à la croate' until 'cravat' stuck permanently!",
         },
         discoveriesB: {
           expression: 'happy',
