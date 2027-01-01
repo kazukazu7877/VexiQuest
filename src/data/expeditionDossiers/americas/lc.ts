@@ -10,7 +10,7 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Sitting in the Windward Islands of the eastern Caribbean between Martinique to the north and Saint Vincent to the south, Saint Lucia is framed by the Caribbean Sea on the west and the Atlantic Ocean on the east.',
     nationalHighlight:
-      'Home to the UNESCO-listed **Gros Piton and Petit Piton**, the world’s only **drive-in volcano** at Sulphur Springs, and **two Nobel laureates**—the highest per-capita rate of any country on Earth.',
+      'Home to the UNESCO-listed **Gros Piton and Petit Piton**, the world’s only drive-in volcano at Sulphur Springs, and two Nobel laureates—the highest per-capita rate of any country on Earth.',
     krisA1: {
       expression: 'friendly',
       text: "Bonjou and welcome to Saint Lucia! You can call me Mr. Kris. Look at that sky-blue flag—those crisp overlapping triangles are an artistic salute to the island's famous Pitons.",
@@ -27,31 +27,31 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed by acclaimed Saint Lucian artist **Sir Dunstan St Omer** in **1967** and lightened slightly to cerulean blue in **2002**, Saint Lucia’s geometric flag ranks among the world’s most distinctive modern vexillological designs.',
+        'Designed by acclaimed Saint Lucian artist Sir Dunstan St Omer in 1967 and lightened slightly to cerulean blue in 2002, Saint Lucia’s geometric flag ranks among the world’s most distinctive modern vexillological designs.',
       adoptedDate: '1 March 1967 (independence 22 February 1979; cerulean shade updated 2002)',
       designerOrOrigin: 'Sir Dunstan St Omer (Saint Lucian painter & muralist)',
       overview:
-        'A **1:2** cerulean sky-blue field centred with an isosceles gold triangle topped by a white-edged black arrowhead triangle—symbolising the twin volcanic Pitons rising out of sea and sky.',
+        'A 1:2 cerulean sky-blue field centred with an isosceles gold triangle topped by a white-edged black arrowhead triangle—symbolising the twin volcanic Pitons rising out of sea and sky.',
       symbolsAndColors: [
         {
           name: 'Cerulean Sky-Blue Field',
           hex: '#66CCFF',
           proportionNote: 'Full background field',
           officialMeaning:
-            'Represents **fidelity**, the tropical **sky**, and the surrounding **Caribbean Sea and Atlantic Ocean**.',
+            'Represents fidelity, the tropical sky, and the surrounding Caribbean Sea and Atlantic Ocean.',
         },
         {
           name: 'Gold Triangle',
           hex: '#FCD116',
           proportionNote: 'Lower overlapping central triangle',
-          officialMeaning: 'Symbolises warm Caribbean **sunshine** and national prosperity.',
+          officialMeaning: 'Symbolises warm Caribbean sunshine and national prosperity.',
         },
         {
           name: 'Black Arrowhead & White Fimbriation',
           hex: '#000000',
           proportionNote: 'Tall central triangle edged in white (#FFFFFF)',
           officialMeaning:
-            'Black and white (`#FFFFFF`) represent the **African and European cultural heritage** of Saint Lucians living together in harmony, while the twin triangular silhouette evokes the **Pitons**.',
+            'Black and white (`#FFFFFF`) represent the African and European cultural heritage of Saint Lucians living together in harmony, while the twin triangular silhouette evokes the Pitons.',
         },
       ],
       evolution: [
@@ -110,28 +110,28 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From early **Arawak** and **Kalinago** seafarers to a 150-year Anglo-French tug-of-war that earned it the nickname **"Helen of the West Indies"**, Saint Lucia forged a vibrant Creole-English identity before gaining independence in **1979**.',
+        'From early Arawak and Kalinago seafarers to a 150-year Anglo-French tug-of-war that earned it the nickname "Helen of the West Indies", Saint Lucia forged a vibrant Creole-English identity before gaining independence in 1979.',
       ancientRoots:
-        '**Arawak** farmers settled Saint Lucia around 200–400 CE, calling it *Louanalao* ("island where the iguana is found"), before **Kalinago** warriors arrived around 800 CE and named it *Hewanorra*—the name still used for the island’s international airport.',
+        'Arawak farmers settled Saint Lucia around 200–400 CE, calling it *Louanalao* ("island where the iguana is found"), before Kalinago warriors arrived around 800 CE and named it *Hewanorra*—the name still used for the island’s international airport.',
       milestones: [
         {
           period: '1660–1814',
           title: 'Fourteen Switches: "Helen of the West Indies"',
           summary:
-            'Prized for deep natural harbours like Castries and fertile sugar valleys, Saint Lucia changed hands **14 times** between France and Britain—seven times each—before Britain secured permanent control in **1814**.',
+            'Prized for deep natural harbours like Castries and fertile sugar valleys, Saint Lucia changed hands 14 times between France and Britain—seven times each—before Britain secured permanent control in 1814.',
           keyFigure: 'Sir John Moore & French Governor Nogues',
         },
         {
           period: '1834–1967',
           title: 'Emancipation, Banana Boom & Creole Culture',
           summary:
-            'Following **1834** emancipation, French-lexicon *Kwéyòl* (Saint Lucian Creole) remained the daily heartbeat alongside English, while **banana farming** replaced sugar as the island’s main export in the 20th century.',
+            'Following 1834 emancipation, French-lexicon *Kwéyòl* (Saint Lucian Creole) remained the daily heartbeat alongside English, while banana farming replaced sugar as the island’s main export in the 20th century.',
         },
         {
           period: '1979–Present',
           title: 'Independence & Cultural Renown',
           summary:
-            'Led by Prime Minister **Sir John Compton**, Saint Lucia became an independent Commonwealth nation on **22 February 1979**.',
+            'Led by Prime Minister Sir John Compton, Saint Lucia became an independent Commonwealth nation on 22 February 1979.',
           keyFigure: 'Sir John Compton',
         },
       ],
@@ -167,11 +167,11 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Shaped by ancient volcanic eruptions, Saint Lucia’s **617 km²** landscape packs jagged mountain spires, dense interior rainforest, and sheltered Caribbean coves into a compact teardrop island.',
+        'Shaped by ancient volcanic eruptions, Saint Lucia’s 617 km² landscape packs jagged mountain spires, dense interior rainforest, and sheltered Caribbean coves into a compact teardrop island.',
       landscapeOverview:
-        'A rugged central spine culminates in **Mount Gimie (950 m)**, flanked by lush river valleys and the **Edmund Forest Reserve**. Along the southwest coast near Soufrière, two sheer volcanic plugs—**Gros Piton (771 m)** and **Petit Piton (743 m)**—rise dramatically from the sea beside the **Qualibou Caldera**.',
+        'A rugged central spine culminates in Mount Gimie (950 m), flanked by lush river valleys and the Edmund Forest Reserve. Along the southwest coast near Soufrière, two sheer volcanic plugs—Gros Piton (771 m) and Petit Piton (743 m)—rise dramatically from the sea beside the **Qualibou Caldera**.',
       climateAndEcosystems:
-        'Trade winds bring warm tropical weather year-round; rainforests protect the endangered **Saint Lucia parrot (*Jacquot*)**, while west-coast coral reefs and Anse Chastanet waters teem with parrotfish and sea turtles.',
+        'Trade winds bring warm tropical weather year-round; rainforests protect the endangered Saint Lucia parrot (*Jacquot*), while west-coast coral reefs and Anse Chastanet waters teem with parrotfish and sea turtles.',
       features: [
         {
           name: 'Pitons Management Area (Gros & Petit Piton)',
@@ -236,19 +236,19 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Two Nobel Laureates from an Island of ~180,000 People',
           detail:
-            'Saint Lucia boasts **two Nobel Prize winners**—economist **Sir Arthur Lewis** (1979 Economics) and poet-playwright **Derek Walcott** (1992 Literature)—giving it the highest number of Nobel laureates per capita in the world.',
+            'Saint Lucia boasts two Nobel Prize winners—economist Sir Arthur Lewis (1979 Economics) and poet-playwright Derek Walcott (1992 Literature)—giving it the highest number of Nobel laureates per capita in the world.',
         },
         {
           category: 'Geography',
           title: 'The World’s Only "Drive-In Volcano"',
           detail:
-            'At **Sulphur Springs** near Soufrière, a paved road leads visitors directly into the collapsed **Qualibou volcanic caldera**, where bubbling mineral mud pools and steam vents reach over 170 °C.',
+            'At Sulphur Springs near Soufrière, a paved road leads visitors directly into the collapsed Qualibou volcanic caldera, where bubbling mineral mud pools and steam vents reach over 170 °C.',
         },
         {
           category: 'Nature',
           title: 'Saving the Saint Lucia Amazon Parrot (*Jacquot*)',
           detail:
-            'Reduced to fewer than 100 birds in the 1970s, the endemic **Saint Lucia amazon** (*Amazona versicolor*) rebounded to over 1,500 birds thanks to community rainforest protection and education.',
+            'Reduced to fewer than 100 birds in the 1970s, the endemic Saint Lucia amazon (*Amazona versicolor*) rebounded to over 1,500 birds thanks to community rainforest protection and education.',
         },
       ],
       recap: [
