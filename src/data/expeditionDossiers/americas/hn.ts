@@ -6,11 +6,11 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Spanning Central America from the coral-fringed **Bay Islands** of the Caribbean Sea to lush cloud forests and a short Pacific outlet on the Gulf of Fonseca, Honduras unites ancient **Maya Copán** stone art with vast tropical wilderness.',
+      'Spanning Central America from the coral-fringed Bay Islands of the Caribbean Sea to lush cloud forests and a short Pacific outlet on the Gulf of Fonseca, Honduras unites ancient Maya Copán stone art with vast tropical wilderness.',
     locationExplanation:
       'Bordered by Guatemala to the northwest, El Salvador to the southwest, and Nicaragua to the southeast, Honduras sits at the broad heart of the Central American isthmus.',
     nationalHighlight:
-      'Renowned for **Copán** Maya hieroglyphic ruins (UNESCO), the **Río Plátano Biosphere Reserve** (UNESCO "Mosquitia" rainforest), **Roatán** on the Mesoamerican Reef, and the vibrant **scarlet macaw**.',
+      'Renowned for **Copán** Maya hieroglyphic ruins (UNESCO), the Río Plátano Biosphere Reserve (UNESCO "Mosquitia" rainforest), Roatán on the Mesoamerican Reef, and the vibrant scarlet macaw.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Honduras! Notice those bright turquoise-blue stripes—updated officially in 2022—framing five stars arranged like an X for the five Central American Federation republics!",
@@ -27,7 +27,7 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted originally on **16 February 1866**—and updated in **January 2022** to its constitutionally specified **turquoise-blue** (*azul turquesa*) shade—Honduras’s 1:2 banner honours the historic **Central American Federation**.',
+        'Adopted originally on 16 February 1866—and updated in January 2022 to its constitutionally specified turquoise-blue (*azul turquesa*) shade—Honduras’s 1:2 banner honours the historic Central American Federation.',
       adoptedDate: '16 February 1866 (turquoise shade restored 27 January 2022)',
       designerOrOrigin: 'Adapted from 1823 United Provinces of Central America triband',
       overview:
@@ -52,11 +52,11 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
           hex: '#00BCE4',
           proportionNote: 'Arranged in an X-shaped quincunx at the centre',
           officialMeaning:
-            'Commemorates the **five original states** of the Central American Federation (Honduras, Guatemala, El Salvador, Nicaragua, and Costa Rica) and the hope of regional brotherhood.',
+            'Commemorates the five original states of the Central American Federation (Honduras, Guatemala, El Salvador, Nicaragua, and Costa Rica) and the hope of regional brotherhood.',
         },
       ],
       emblemNote:
-        'Although the 1866 decree specified *azul turquesa*, darker navy blue became common over decades until **January 2022**, when the Honduran government officially restored bright **turquoise-blue** across state flags.',
+        'Although the 1866 decree specified *azul turquesa*, darker navy blue became common over decades until January 2022, when the Honduran government officially restored bright turquoise-blue across state flags.',
       evolution: [
         {
           era: '1823–1838',
@@ -113,29 +113,29 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From the artistic heights of **Classic Maya Copán** and indigenous **Lenca** resistance to **1821** independence and **Francisco Morazán’s** federalist vision, Honduras carries deep Central American roots.',
+        'From the artistic heights of Classic Maya Copán and indigenous Lenca resistance to 1821 independence and Francisco Morazán’s federalist vision, Honduras carries deep Central American roots.',
       ancientRoots:
-        'Western Honduras hosted **Copán**, one of the most brilliant **Classic Maya** cities (426–820 CE), celebrated for intricate three-dimensional stone stelae, astronomy, and hieroglyphic sculpture, while **Lenca**, **Pech**, **Tolupan**, and **Miskito** peoples inhabited surrounding highlands and forests.',
+        'Western Honduras hosted Copán, one of the most brilliant Classic Maya cities (426–820 CE), celebrated for intricate three-dimensional stone stelae, astronomy, and hieroglyphic sculpture, while Lenca, Pech, Tolupan, and Miskito peoples inhabited surrounding highlands and forests.',
       milestones: [
         {
           period: '1537–1539',
           title: 'Lenca Leader Lempira & Spanish Colonisation',
           summary:
-            'In the western mountains, **Lenca** chieftain **Lempira** united over 200 communities in fierce resistance against Spanish conquistadors—honoured today on Honduras’s national currency, the *lempira*.',
+            'In the western mountains, Lenca chieftain Lempira united over 200 communities in fierce resistance against Spanish conquistadors—honoured today on Honduras’s national currency, the *lempira*.',
           keyFigure: 'Lempira (Lenca leader)',
         },
         {
           period: '1821–1842',
           title: 'Independence & Francisco Morazán’s Federation',
           summary:
-            'Following independence from Spain on **15 September 1821**, Honduran statesman **Francisco Morazán** led the **Federal Republic of Central America** as President before Honduras became an independent republic in 1838.',
+            'Following independence from Spain on 15 September 1821, Honduran statesman Francisco Morazán led the Federal Republic of Central America as President before Honduras became an independent republic in 1838.',
           keyFigure: 'General Francisco Morazán',
         },
         {
           period: '1900s–Present',
           title: 'Banana Republic Era, Constitutional Democracy & Modern Growth',
           summary:
-            'Early 20th-century foreign banana companies heavily shaped northern ports and railways; since **1982**, Honduras has maintained civilian constitutional government while tackling economic and climate challenges.',
+            'Early 20th-century foreign banana companies heavily shaped northern ports and railways; since 1982, Honduras has maintained civilian constitutional government while tackling economic and climate challenges.',
         },
       ],
       modernNation:
@@ -170,9 +170,9 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Honduras is the second-largest country in Central America—a ruggedly mountainous land bordered by the **Mesoamerican Barrier Reef** in the north and wild **La Mosquitia** wetlands in the east.',
+        'Honduras is the second-largest country in Central America—a ruggedly mountainous land bordered by the Mesoamerican Barrier Reef in the north and wild **La Mosquitia** wetlands in the east.',
       landscapeOverview:
-        'Mountain ranges cover roughly 80% of Honduras, peaking at **Cerro Las Minas (2,870 m)** in Celaque National Park. Fertile river valleys like the **Sula Valley** around San Pedro Sula contrast with eastern **La Mosquitia**, Central America’s largest intact tropical rainforest wilderness, and the offshore **Bay Islands** (**Roatán**, **Utila**, **Guanaja**).',
+        'Mountain ranges cover roughly 80% of Honduras, peaking at Cerro Las Minas (2,870 m) in Celaque National Park. Fertile river valleys like the Sula Valley around San Pedro Sula contrast with eastern La Mosquitia, Central America’s largest intact tropical rainforest wilderness, and the offshore Bay Islands (Roatán, Utila, Guanaja).',
       climateAndEcosystems:
         'Caribbean trade winds drench eastern jungles—home to jaguars, harpy eagles, and tapirs—while central highland valleys enjoy mild spring-like temperatures and cloud forests.',
       features: [
@@ -239,19 +239,19 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Copán’s Hieroglyphic Stairway Holds the Longest Known Maya Text',
           detail:
-            'Ascending a steep pyramid at **Copán**, the **Hieroglyphic Stairway** features **63 stone steps** carved with more than **2,200 Maya glyphs**—recording the dynastic history of Copán’s rulers in the longest continuous Maya inscription ever found.',
+            'Ascending a steep pyramid at Copán, the Hieroglyphic Stairway features 63 stone steps carved with more than 2,200 Maya glyphs—recording the dynastic history of Copán’s rulers in the longest continuous Maya inscription ever found.',
         },
         {
           category: 'Nature',
           title: 'The Scarlet Macaw (*Guacamaya*) Soars as the National Bird',
           detail:
-            'Dressed in brilliant red, yellow, and cobalt feathers, the **scarlet macaw** (*Ara macao*) is Honduras’s national bird—revered in ancient Copán ballcourt carvings and thriving today through community protection around Copán Ruinas and La Mosquitia.',
+            'Dressed in brilliant red, yellow, and cobalt feathers, the scarlet macaw (*Ara macao*) is Honduras’s national bird—revered in ancient Copán ballcourt carvings and thriving today through community protection around Copán Ruinas and La Mosquitia.',
         },
         {
           category: 'Food',
           title: 'Baleadas Are Honduras’s Favourite Street-Food Classic',
           detail:
-            'Originating on the northern Caribbean coast, a **baleada** folds a thick, pillowy handmade **wheat-flour tortilla** around creamy mashed red beans, crumbly *queso duro* cheese, and tangy *mantequilla* crema—often topped with avocado or scrambled eggs.',
+            'Originating on the northern Caribbean coast, a baleada folds a thick, pillowy handmade wheat-flour tortilla around creamy mashed red beans, crumbly *queso duro* cheese, and tangy *mantequilla* crema—often topped with avocado or scrambled eggs.',
         },
       ],
       recap: [
