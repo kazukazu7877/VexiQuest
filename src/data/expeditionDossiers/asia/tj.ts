@@ -6,60 +6,60 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Where **towering Pamir ice peaks soar past seven thousand metres** above glacial valleys and Silk Road caravans once wound past **5,500-year-old Sarazm**, Tajikistan is the mountainous heartland of Persian-speaking Central Asia.',
+      'Where towering Pamir ice peaks soar past seven thousand metres above glacial valleys and Silk Road caravans once wound past 5,500-year-old Sarazm, Tajikistan is the mountainous heartland of Persian-speaking Central Asia.',
     locationExplanation:
-      'Tucked in southeastern **Central Asia**, landlocked Tajikistan borders **Uzbekistan** to the west, **Kyrgyzstan** to the north, **China** across the Pamirs to the east, and **Afghanistan** along the Panj and Amu Darya rivers to the south.',
+      'Tucked in southeastern Central Asia, landlocked Tajikistan borders Uzbekistan to the west, Kyrgyzstan to the north, China across the Pamirs to the east, and Afghanistan along the Panj and Amu Darya rivers to the south.',
     nationalHighlight:
-      'The **Pamir "Roof of the World"**, **Fedchenko Glacier** (Earth’s longest non-polar glacier), the **golden Samanid crown** on its flag, and Persian golden-age poets like **Rudaki** define Tajikistan.',
+      'The Pamir "Roof of the World", **Fedchenko Glacier** (Earth’s longest non-polar glacier), the golden Samanid crown on its flag, and Persian golden-age poets like Rudaki define Tajikistan.',
     krisA1: {
       expression: 'friendly',
-      text: "Salom! Welcome to Tajikistan—spot that gleaming **golden crown arched by seven five-pointed stars** perched across a wide snow-white band!",
+      text: "Salom! Welcome to Tajikistan—spot that gleaming golden crown arched by seven five-pointed stars perched across a wide snow-white band!",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Zoom in on the relief map: **93% of Tajikistan** rises into rugged alpine peaks—climbers call the eastern **Pamir Mountains** the **Roof of the World**.",
+      text: "Zoom in on the relief map: 93% of Tajikistan rises into rugged alpine peaks—climbers call the eastern Pamir Mountains the Roof of the World.",
     },
     krisA3: {
       expression: 'curious',
-      text: "Wait until you hear how a **77-kilometre river of ice** winds through those peaks—and why the capital **Dushanbe** literally means **Monday**! Let's go.",
+      text: "Wait until you hear how a 77-kilometre river of ice winds through those peaks—and why the capital Dushanbe literally means Monday! Let's go.",
     },
   },
   chapters: {
     flag: {
       intro:
-        'Adopted on **24 November 1992** after independence from the Soviet Union, Tajikistan’s flag arranges **red, wider white, and green** horizontal stripes (`2:3:2` height ratio) bearing a **golden Samanid crown** arched by **seven gold stars**.',
+        'Adopted on 24 November 1992 after independence from the Soviet Union, Tajikistan’s flag arranges red, wider white, and green horizontal stripes (`2:3:2` height ratio) bearing a golden Samanid crown arched by seven gold stars.',
       adoptedDate: '24 November 1992',
       designerOrOrigin: 'Designed by artist Zuhur Habibullaev and team following a 1992 national competition',
       overview:
-        'Drawn in **1:2** proportion, the middle **white** stripe measures **one-and-a-half times** taller (`3/7`) than the outer red and green bands (`2/7` each), echoing historic Iranian tricolour tones while setting a golden stylized crown and star arc cleanly at the centre.',
+        'Drawn in 1:2 proportion, the middle white stripe measures one-and-a-half times taller (`3/7`) than the outer red and green bands (`2/7` each), echoing historic Iranian tricolour tones while setting a golden stylized crown and star arc cleanly at the centre.',
       symbolsAndColors: [
         {
           name: 'Crimson Red Top Stripe',
           hex: '#CC0000',
           proportionNote: 'Top horizontal band (2/7 height)',
           officialMeaning:
-            'Symbolises **sovereignty, freedom**, and the **rising sun** over high peaks.',
+            'Symbolises sovereignty, freedom, and the rising sun over high peaks.',
         },
         {
           name: 'Wide Snow-White Middle Band',
           hex: '#FFFFFF',
           proportionNote: 'Wider central band (3/7 height — 2:3:2 proportions)',
           officialMeaning:
-            'Honours **purity, snow-capped Pamir summits**, and Tajikistan’s valuable **cotton** harvests.',
+            'Honours purity, snow-capped Pamir summits, and Tajikistan’s valuable cotton harvests.',
         },
         {
           name: 'Emerald Green Bottom Stripe',
           hex: '#006600',
           proportionNote: 'Bottom horizontal band (2/7 height)',
           officialMeaning:
-            'Celebrates **fertile river valleys**, orchards, and the natural rebirth of **Nowruz** spring.',
+            'Celebrates fertile river valleys, orchards, and the natural rebirth of Nowruz spring.',
         },
         {
           name: 'Golden Crown & Seven Five-Pointed Stars',
           hex: '#F8C300',
           proportionNote: 'Centred stylized royal crown beneath seven arched gold stars',
           officialMeaning:
-            'Recalls the **Samanid dynasty** (golden age of Tajik-Persian culture), while **seven** signifies perfection and the historic regions/heavenly spheres of Persian tradition.',
+            'Recalls the Samanid dynasty (golden age of Tajik-Persian culture), while seven signifies perfection and the historic regions/heavenly spheres of Persian tradition.',
         },
       ],
       evolution: [
@@ -96,55 +96,55 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Spot the smart geometric twist separating **Tajikistan** from **Hungary** and **Iran**! Tajikistan's white stripe stretches **50% wider** than its red and green stripes (`2:3:2`).",
+          text: "Spot the smart geometric twist separating Tajikistan from Hungary and Iran! Tajikistan's white stripe stretches 50% wider than its red and green stripes (`2:3:2`).",
         },
         anatomy: {
           expression: 'explaining',
-          text: "Count the seven golden stars arching smoothly like a rainbow over that stylized three-peaked **Samanid crown**—and look closely at the crown's base showing stylized lotus-petals of **Tajik** identity (since *toj* means **crown** in Persian!).",
+          text: "Count the seven golden stars arching smoothly like a rainbow over that stylized three-peaked Samanid crown—and look closely at the crown's base showing stylized lotus-petals of Tajik identity (since *toj* means crown in Persian!).",
         },
         meanings: {
           expression: 'happy',
-          text: "Wait—did you catch that wordplay?! **Tajikistan** literally connects to *toj* ('crown')—so putting a bright golden **crown** at the flag's heart matches the country's very name!",
+          text: "Wait—did you catch that wordplay?! Tajikistan literally connects to *toj* ('crown')—so putting a bright golden crown at the flag's heart matches the country's very name!",
         },
         evolution: {
           expression: 'surprised',
-          text: "Even before 1991, Tajikistan's Soviet-era flag featured **red, white, and green** bars—allowing artists in 1992 to keep familiar mountain-snow and valley-green colours while restoring the Samanid emblem!",
+          text: "Even before 1991, Tajikistan's Soviet-era flag featured red, white, and green bars—allowing artists in 1992 to keep familiar mountain-snow and valley-green colours while restoring the Samanid emblem!",
         },
         recap: {
           expression: 'determined',
-          text: "Time to explore 5,500-year-old **Sarazm**, **Samanid scholars**, and modern Tajikistan in Chapter 02.",
+          text: "Time to explore 5,500-year-old Sarazm, Samanid scholars, and modern Tajikistan in Chapter 02.",
         },
       },
     },
     history: {
       intro:
-        'Rooted in Bronze Age **Sarazm**, ancient **Bactria and Sogdia**, and the luminous 9th–10th century **Samanid Empire**, Tajikistan entered the Russian sphere in the late 1800s, became a **Soviet republic (1929)**, won **1991 independence**, and rebuilt after a painful civil war.',
+        'Rooted in Bronze Age Sarazm, ancient Bactria and Sogdia, and the luminous 9th–10th century Samanid Empire, Tajikistan entered the Russian sphere in the late 1800s, became a Soviet republic (1929), won 1991 independence, and rebuilt after a painful civil war.',
       ancientRoots:
-        'Dating back to **3500 BCE**, **Sarazm** mined turquoise and copper along the Zeravshan Valley; centuries later, Sogdian Silk Road traders linked China and Persia before **Ismoil Somoni’s Samanid Empire (819–999)** revived **New Persian literature**, patronizing **Rudaki** and polymath physician **Ibn Sina (Avicenna)**.',
+        'Dating back to 3500 BCE, Sarazm mined turquoise and copper along the Zeravshan Valley; centuries later, Sogdian Silk Road traders linked China and Persia before Ismoil Somoni’s Samanid Empire (819–999) revived New Persian literature, patronizing Rudaki and polymath physician Ibn Sina (Avicenna).',
       milestones: [
         {
           period: '875–999 CE',
           title: 'The Samanid Golden Age of Literature & Science',
           summary:
-            'Ruling Transoxiana and Khorasan from Bukhara and Samarkand, **Ismoil Somoni** fostered a Persian-Tajik cultural renaissance led by poet **Rudaki** and medical philosopher **Ibn Sina**.',
+            'Ruling Transoxiana and Khorasan from Bukhara and Samarkand, Ismoil Somoni fostered a Persian-Tajik cultural renaissance led by poet Rudaki and medical philosopher Ibn Sina.',
           keyFigure: 'Ismoil Somoni',
         },
         {
           period: '1924–1991',
           title: 'Soviet Republic & 1991 Independence',
           summary:
-            'Formed as an autonomous republic in 1924 and full **Tajik SSR** in **1929**, Tajikistan gained sovereign independence upon the USSR’s breakup on **9 September 1991**.',
+            'Formed as an autonomous republic in 1924 and full Tajik SSR in 1929, Tajikistan gained sovereign independence upon the USSR’s breakup on 9 September 1991.',
         },
         {
           period: '1992–Present',
           title: 'Civil War Peace Accord & Hydropower Development',
           summary:
-            'After a devastating **1992–1997 civil war** ended via UN-backed peace accords, Tajikistan stabilized under President Emomali Rahmon while investing in giant mountain hydroelectric dams such as **Nurek** and **Rogun**.',
+            'After a devastating 1992–1997 civil war ended via UN-backed peace accords, Tajikistan stabilized under President Emomali Rahmon while investing in giant mountain hydroelectric dams such as Nurek and Rogun.',
           keyFigure: 'Emomali Rahmon',
         },
       ],
       modernNation:
-        'Closely tied to Central Asian trade and labour remittances alongside enormous **glacial hydropower** potential, Tajikistan cherishes its Persian-Tajik literary identity distinct from Turkic-speaking neighbours.',
+        'Closely tied to Central Asian trade and labour remittances alongside enormous glacial hydropower potential, Tajikistan cherishes its Persian-Tajik literary identity distinct from Turkic-speaking neighbours.',
       recap: [
         'UNESCO-listed Sarazm reveals 5,500-year-old metallurgy and Silk Road beginnings in the Zeravshan Valley.',
         'Ismoil Somoni’s Samanid Empire nurtured Persian poetry (Rudaki) and science (Avicenna).',
@@ -153,33 +153,33 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Unlike its four Turkic-speaking Central Asian neighbours, **Tajikistan** speaks **Tajik**, a close cousin of **Persian**—tracing straight back to Sogdian oases and the **Samanid golden age**.",
+          text: "Unlike its four Turkic-speaking Central Asian neighbours, Tajikistan speaks Tajik, a close cousin of Persian—tracing straight back to Sogdian oases and the Samanid golden age.",
         },
         roots: {
           expression: 'curious',
-          text: "More than a thousand years ago, blind poet **Rudaki** and physician **Ibn Sina** (*Avicenna*) wrote verses and medical textbooks still studied across universities worldwide.",
+          text: "More than a thousand years ago, blind poet Rudaki and physician Ibn Sina (*Avicenna*) wrote verses and medical textbooks still studied across universities worldwide.",
         },
         timeline: {
           expression: 'friendly',
-          text: "Because **1929 Soviet border-drawing** placed historic Persian-speaking cities like **Samarkand** and **Bukhara** inside neighbouring Uzbekistan, Tajikistan honours **Ismoil Somoni**—the Samanid founder—everywhere from mountain peaks to its **Somoni currency**!",
+          text: "Because 1929 Soviet border-drawing placed historic Persian-speaking cities like Samarkand and Bukhara inside neighbouring Uzbekistan, Tajikistan honours Ismoil Somoni—the Samanid founder—everywhere from mountain peaks to its Somoni currency!",
         },
         modern: {
           expression: 'surprised',
-          text: "Towering at **300 metres**, Tajikistan's earthfill **Nurek Dam** stood for decades as the **tallest dam on Earth**—harnessing roaring snowmelt rivers to light the country!",
+          text: "Towering at 300 metres, Tajikistan's earthfill Nurek Dam stood for decades as the tallest dam on Earth—harnessing roaring snowmelt rivers to light the country!",
         },
         recap: {
           expression: 'determined',
-          text: "Grab warm mittens—let's climb past **7,495-metre summits** and **77-km glaciers** in Chapter 03.",
+          text: "Grab warm mittens—let's climb past 7,495-metre summits and 77-km glaciers in Chapter 03.",
         },
       },
     },
     country: {
       intro:
-        'Roughly **93% mountainous** with over half the country lying above **3,000 metres**, Tajikistan forms a dramatic alpine fortress of icy glaciers, deep river gorges, and glowing turquoise mountain lakes.',
+        'Roughly 93% mountainous with over half the country lying above 3,000 metres, Tajikistan forms a dramatic alpine fortress of icy glaciers, deep river gorges, and glowing turquoise mountain lakes.',
       landscapeOverview:
-        'The eastern **Pamir** plateau merges westward into the jagged **Alay**, **Turkestan**, **Zeravshan**, and **Fann** ranges—culminating at **Ismoil Somoni Peak (7,495 m)**—while fertile western lowlands around **Dushanbe** and northern **Fergana Valley** (**Khujand**) gather melting snow via the **Amu Darya** and **Syr Darya** tributaries.',
+        'The eastern **Pamir** plateau merges westward into the jagged Alay, Turkestan, Zeravshan, and Fann ranges—culminating at Ismoil Somoni Peak (7,495 m)—while fertile western lowlands around Dushanbe and northern Fergana Valley (Khujand) gather melting snow via the Amu Darya and Syr Darya tributaries.',
       climateAndEcosystems:
-        'Steep elevation creates striking vertical zones: hot arid summer valleys (`40 °C`) sit just hours below **permanent alpine glaciers** sustaining rare **snow leopards**, curved-horn **Marco Polo argali sheep**, and high-altitude **tugai** riverbank thickets.',
+        'Steep elevation creates striking vertical zones: hot arid summer valleys (`40 °C`) sit just hours below permanent alpine glaciers sustaining rare snow leopards, curved-horn Marco Polo argali sheep, and high-altitude tugai riverbank thickets.',
       features: [
         {
           name: 'Ismoil Somoni Peak (Pamir Range)',
@@ -231,23 +231,23 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Picture an entire nation tilted upright into the clouds: **93% mountains** and more than **half the land sitting higher than 3,000 metres** above sea level!",
+          text: "Picture an entire nation tilted upright into the clouds: 93% mountains and more than half the land sitting higher than 3,000 metres above sea level!",
         },
         landscape: {
           expression: 'explaining',
-          text: "High in the Pamirs winds the **77-km Fedchenko Glacier**—Earth's **longest glacier anywhere outside Greenland and Antarctica**—slowly melting to water cotton and orchards far downstream along the Amu Darya.",
+          text: "High in the Pamirs winds the 77-km Fedchenko Glacier—Earth's longest glacier anywhere outside Greenland and Antarctica—slowly melting to water cotton and orchards far downstream along the Amu Darya.",
         },
         climate: {
           expression: 'curious',
-          text: "High above **4,000 metres** along the eastern Pamir border roam majestic **Marco Polo sheep**—famed for giant corkscrew horns curling over **1.5 metres** around.",
+          text: "High above 4,000 metres along the eastern Pamir border roam majestic Marco Polo sheep—famed for giant corkscrew horns curling over 1.5 metres around.",
         },
         landmarks: {
           expression: 'happy',
-          text: "Check out the famous **Pamir Highway (M41)** winding past **Khorugh** through passes topping **4,655 metres**—one of the highest paved mountain roads on Earth!",
+          text: "Check out the famous Pamir Highway (M41) winding past Khorugh through passes topping 4,655 metres—one of the highest paved mountain roads on Earth!",
         },
         recap: {
           expression: 'determined',
-          text: "Ready to learn why Dushanbe means **Monday**, how **Lake Sarez** appeared overnight, and why **Tajik *osh* pilaf** unites neighbours in Chapter 04?",
+          text: "Ready to learn why Dushanbe means Monday, how Lake Sarez appeared overnight, and why Tajik *osh* pilaf unites neighbours in Chapter 04?",
         },
       },
     },
@@ -257,21 +257,21 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Culture',
-          title: 'Capital City **Dushanbe** Literally Means **"Monday"** in Tajik',
+          title: 'Capital City Dushanbe Literally Means "Monday" in Tajik',
           detail:
-            'Before expanding into Tajikistan’s tree-lined capital in the 1920s, **Dushanbe** (*Du-shanbe*, literally "two days after Saturday") was a small crossroads village famous for its bustling **Monday bazaar** where mountain farmers traded fruit, wool, and spices.',
+            'Before expanding into Tajikistan’s tree-lined capital in the 1920s, Dushanbe (*Du-shanbe*, literally "two days after Saturday") was a small crossroads village famous for its bustling Monday bazaar where mountain farmers traded fruit, wool, and spices.',
         },
         {
           category: 'Nature',
           title: 'Earth’s Youngest Giant Alpine Lake (*Sarez*) Formed Overnight in 1911',
           detail:
-            'On **18 February 1911**, a massive **7.4-magnitude earthquake** collapsed an entire mountainside across the **Murgab River**—forming the **567-metre-tall Usoi natural landslide dam** and birthing **55-km Lake Sarez** deep inside the Pamirs.',
+            'On 18 February 1911, a massive 7.4-magnitude earthquake collapsed an entire mountainside across the Murgab River—forming the 567-metre-tall Usoi natural landslide dam and birthing 55-km Lake Sarez deep inside the Pamirs.',
         },
         {
           category: 'Food',
           title: 'Communal *Oshi Palav* Rice Pilaf Joined UNESCO’s Heritage List',
           detail:
-            'Known affectionately as the **"King of Meals"** (*Oshi Palav*), Tajikistan’s rich spiced **rice, yellow-carrot, onion, and tender lamb** dish cooked in iron *qazan* cauldrons brings extended neighbourhoods together—earning **UNESCO Intangible Cultural Heritage** recognition in **2016**.',
+            'Known affectionately as the "King of Meals" (*Oshi Palav*), Tajikistan’s rich spiced rice, yellow-carrot, onion, and tender lamb dish cooked in iron *qazan* cauldrons brings extended neighbourhoods together—earning UNESCO Intangible Cultural Heritage recognition in 2016.',
         },
       ],
       recap: [
@@ -282,15 +282,15 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'excited',
-          text: "A city named **Monday**, an earthquake-made lake, and golden carrot pilaf—Chapter 04!",
+          text: "A city named Monday, an earthquake-made lake, and golden carrot pilaf—Chapter 04!",
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Wait until you taste yellow-carrot **Oshi Palav** cooked in Dushanbe's open-air teahouses (*choykhona*)—yellow carrots add sweet earthy colour completely different from orange supermarket carrots!",
+          text: "Wait until you taste yellow-carrot Oshi Palav cooked in Dushanbe's open-air teahouses (*choykhona*)—yellow carrots add sweet earthy colour completely different from orange supermarket carrots!",
         },
         discoveriesB: {
           expression: 'curious',
-          text: "And imagine geologists monitoring **Lake Sarez** today: at **567 metres tall**, the natural **Usoi Dam** holding back billions of cubic metres of Pamir snowmelt is taller than every skyscraper in Europe.",
+          text: "And imagine geologists monitoring Lake Sarez today: at 567 metres tall, the natural Usoi Dam holding back billions of cubic metres of Pamir snowmelt is taller than every skyscraper in Europe.",
         },
         recap: {
           expression: 'proud',
