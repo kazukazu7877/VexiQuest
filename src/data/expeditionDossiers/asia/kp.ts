@@ -60,7 +60,7 @@ export const NORTH_KOREA_DOSSIER: CountryExpeditionDossier = {
           era: '1945–1948',
           title: 'Early Post-Liberation *Taegeukgi* Usage',
           summary:
-            'Immediately after Japanese colonial rule ended in August 1945, northern provisional administrations briefly used the traditional white Korean *Taegeukgi* banner before drafting a distinct state emblem.',
+            'Immediately after Japanese colonial rule ended in August 1945, northern provisional administrations briefly used the traditional white Korean Taegeukgi banner before drafting a distinct state emblem.',
           colors: ['#FFFFFF', '#ED1C27', '#024FA2', '#000000'],
           layout: 'emblem',
         },
@@ -166,7 +166,7 @@ export const NORTH_KOREA_DOSSIER: CountryExpeditionDossier = {
         'A crisp continental monsoon climate brings bitterly cold, dry Siberian-wind winters and warm, rainy summers; high uplands harbour Siberian pine, birch, larch forests, and wildlife such as the Amur goral and red-crowned cranes stopping along coastal wetlands.',
       features: [
         {
-          name: 'Mount Paektu (Baekdu) & Heaven Lake (*Chonji*)',
+          name: 'Mount Paektu (Baekdu) & Heaven Lake (Chonji)',
           category: 'Mountain',
           coords: [128.08, 41.99],
           metric: '2,744 m — highest peak on the entire Korean Peninsula',
@@ -234,9 +234,9 @@ export const NORTH_KOREA_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Geography',
-          title: 'Mount Paektu’s *Chonji* Caldera Formed in a Massive 946 CE Eruption',
+          title: 'Mount Paektu’s Chonji Caldera Formed in a Massive 946 CE Eruption',
           detail:
-            'Around 946 CE, Mount Paektu unleashed one of the largest volcanic eruptions of the past two millennia—carving a 5-km-wide crater now filled by Heaven Lake (*Chonji*), reaching up to 384 m deep at over 2,189 m above sea level.',
+            'Around 946 CE, Mount Paektu unleashed one of the largest volcanic eruptions of the past two millennia—carving a 5-km-wide crater now filled by Heaven Lake (Chonji), reaching up to 384 m deep at over 2,189 m above sea level.',
         },
         {
           category: 'Culture',
@@ -252,7 +252,7 @@ export const NORTH_KOREA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Mount Paektu’s 946 CE mega-eruption created deep alpine Heaven Lake (*Chonji*) straddling the Chinese border.',
+        'Mount Paektu’s 946 CE mega-eruption created deep alpine Heaven Lake (Chonji) straddling the Chinese border.',
         'UNESCO-listed Goguryeo tombs preserve vivid 5th–7th century astronomical and mythological frescoes.',
         'Pyongyang’s subway reaches roughly 110 metres underground beneath the Taedong basin.',
       ],
