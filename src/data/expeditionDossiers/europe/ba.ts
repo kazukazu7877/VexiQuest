@@ -113,7 +113,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'From a medieval Kingdom of Bosnia and four centuries of Ottoman rule to Austro-Hungarian governance, the 1914 Sarajevo spark of World War I, and the devastating 1992–1995 war ended by the **Dayton Accords**, few European nations hold such layered history.',
       ancientRoots:
-        'Illyrian tribes and Roman provinces (*Dalmatia* and *Pannonia*) preceded Slavic settlement in the 6th–7th centuries; by the 14th century, King Tvrtko I forged an independent Kingdom of Bosnia marked by distinctive carved *stećci* tombstones.',
+        'Illyrian tribes and Roman provinces (Dalmatia and Pannonia) preceded Slavic settlement in the 6th–7th centuries; by the 14th century, King Tvrtko I forged an independent Kingdom of Bosnia marked by distinctive carved *stećci* tombstones.',
       milestones: [
         {
           period: '1463–1878',
@@ -138,7 +138,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
       modernNation:
         'Today Bosnia and Herzegovina focuses on hydropower, forestry, metalwork, EU candidacy, and rebuilding tourism around Sarajevo’s 1984 Olympic heritage and historic towns.',
       recap: [
-        'Medieval King Tvrtko I’s Bosnia left thousands of UNESCO-listed *stećci* stone tombs.',
+        'Medieval King Tvrtko I’s Bosnia left thousands of UNESCO-listed stećci stone tombs.',
         'Ottoman and Austro-Hungarian eras gave Sarajevo and Mostar distinct architectural layers.',
         'The 1995 Dayton Accords ended the 1992–1995 war and shaped today’s decentralized state.',
       ],
@@ -149,7 +149,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: 'Scattered across highland meadows are over 60,000 mysterious medieval *stećci*—giant carved limestone tombstones decorated with spirals, deer, and raised hands.',
+          text: 'Scattered across highland meadows are over 60,000 mysterious medieval stećci—giant carved limestone tombstones decorated with spirals, deer, and raised hands.',
         },
         timeline: {
           expression: 'surprised',
@@ -235,7 +235,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Architecture',
-          title: 'Mostar’s *Stari Most* & Its 450-Year-Old Diving Tradition',
+          title: 'Mostar’s Stari Most & Its 450-Year-Old Diving Tradition',
           detail:
             'Completed in 1566 by Ottoman architect Mimar Hayruddin, the single-arch limestone **Stari Most** ("Old Bridge") spans 29 metres above the Neretva River. Destroyed in 1993 and painstakingly rebuilt with original stone in 2004 as a UNESCO site, it hosts daring annual diving competitions from 24 metres up.',
         },
@@ -249,13 +249,13 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Slow-Brewed *Bosanska Kahva* in Copper *Džezva* Pots',
           detail:
-            'Unfiltered Bosnian coffee is brewed carefully in a long-handled copper *džezva*, poured into handleless *fildžan* cups, and savoured slowly with a sugar cube dipped directly into the foam alongside grilled *ćevapi* flatbread.',
+            'Unfiltered Bosnian coffee is brewed carefully in a long-handled copper džezva, poured into handleless *fildžan* cups, and savoured slowly with a sugar cube dipped directly into the foam alongside grilled *ćevapi* flatbread.',
         },
       ],
       recap: [
         'Mostar’s 1566 Stari Most was faithfully reconstructed in 2004 and holds UNESCO status.',
         'Central Sarajevo’s historic quarter places mosque, synagogue, and cathedrals steps apart.',
-        'Traditional Bosnian coffee is served in copper *džezva* pots as a ritual of unhurried hospitality.',
+        'Traditional Bosnian coffee is served in copper džezva pots as a ritual of unhurried hospitality.',
       ],
       krisCommentary: {
         intro: {
