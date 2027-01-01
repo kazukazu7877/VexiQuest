@@ -13,7 +13,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
       'Celebrated for the 1804 Haitian Revolution led by Toussaint Louverture and Jean-Jacques Dessalines, the mountaintop UNESCO **Citadelle Laferrière**, Pic la Selle (2,680 m), and vibrant Haitian Creole (*Kreyòl*) culture.',
     krisA1: {
       expression: 'friendly',
-      text: "Bonjou! Welcome to Haiti! Look at that bold blue-over-red bicolour—forged during the 1803–1804 independence struggle with a central coat of arms declaring *L'Union Fait La Force*!",
+      text: "Bonjou! Welcome to Haiti! Look at that bold blue-over-red bicolour—forged during the 1803–1804 independence struggle with a central coat of arms declaring L'Union Fait La Force!",
     },
     krisA2: {
       expression: 'explaining',
@@ -21,7 +21,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
     },
     krisA3: {
       expression: 'curious',
-      text: "The Americas' second independent nation, a colossal mountaintop fortress, and expressive *Kreyòl* art—ready for Chapter 01?",
+      text: "The Americas' second independent nation, a colossal mountaintop fortress, and expressive Kreyòl art—ready for Chapter 01?",
     },
   },
   chapters: {
@@ -45,14 +45,14 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
           hex: '#D21034',
           proportionNote: 'Bottom horizontal half',
           officialMeaning:
-            'Traditionally represents mixed-heritage (*affranchis*) citizens uniting with formerly enslaved people—and the blood shed for freedom.',
+            'Traditionally represents mixed-heritage (affranchis) citizens uniting with formerly enslaved people—and the blood shed for freedom.',
         },
         {
           name: 'White Centre & Coat of Arms',
           hex: '#FFFFFF',
           proportionNote: 'Centred rectangular panel',
           officialMeaning:
-            'Displays a royal palm crowned with a red-and-blue Phrygian cap of liberty, surrounded by cannons, bayonets, anchors, and the motto *L’Union Fait La Force* ("Unity Makes Strength").',
+            'Displays a royal palm crowned with a red-and-blue Phrygian cap of liberty, surrounded by cannons, bayonets, anchors, and the motto L’Union Fait La Force ("Unity Makes Strength").',
         },
       ],
       emblemNote:
@@ -99,7 +99,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'explaining',
-          text: "Notice the motto *L'Union Fait La Force* ('Unity Makes Strength')—celebrating how enslaved workers and free Black soldiers joined forces to win freedom.",
+          text: "Notice the motto L'Union Fait La Force ('Unity Makes Strength')—celebrating how enslaved workers and free Black soldiers joined forces to win freedom.",
         },
         evolution: {
           expression: 'surprised',
@@ -151,7 +151,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "When Dessalines chose the new country's name in 1804, he deliberately revived the indigenous Taíno word *Ayiti*—'Land of High Mountains.'",
+          text: "When Dessalines chose the new country's name in 1804, he deliberately revived the indigenous Taíno word Ayiti—'Land of High Mountains.'",
         },
         timeline: {
           expression: 'explaining',
@@ -159,7 +159,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'happy',
-          text: "Even through immense hardship, Haitian painters, *rara* bands, and *compas* musicians radiate unforgettable creativity.",
+          text: "Even through immense hardship, Haitian painters, rara bands, and compas musicians radiate unforgettable creativity.",
         },
         recap: {
           expression: 'determined',
@@ -250,7 +250,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Haitian Creole (Kreyòl) Is Spoken Nationwide Alongside French',
           detail:
-            'Born from 17th–18th century contact between French and West/Central African languages, Haitian Creole (*Kreyòl ayisyen*) is an official national language spoken by virtually every Haitian—famed for vivid proverbs and literature.',
+            'Born from 17th–18th century contact between French and West/Central African languages, Haitian Creole (Kreyòl ayisyen) is an official national language spoken by virtually every Haitian—famed for vivid proverbs and literature.',
         },
       ],
       recap: [
@@ -269,7 +269,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'curious',
-          text: "Listen to a favourite Haitian Creole proverb: *Men anpil, chay pa lou*—'Many hands make the load light!'",
+          text: "Listen to a favourite Haitian Creole proverb: Men anpil, chay pa lou—'Many hands make the load light!'",
         },
         recap: {
           expression: 'proud',
