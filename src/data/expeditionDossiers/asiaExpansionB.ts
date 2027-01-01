@@ -448,7 +448,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Pakistan divides cleanly into three stark landscapes: monumental northern mountain walls, the broad irrigated Indus–Punjab floodplain down the centre, and arid Balochistan plateau west.',
         landscapeOverview:
-          'Where the Himalaya, Hindu Kush, and Karakoram collide up north rises **K2** (`8,611 m`) alongside giant valley glaciers; southward, five rivers (*Jhelum, Chenab, Ravi, Sutlej, Beas*—giving Punjab its name "Five Waters") feed the Indus through fertile croplands bordered east by the Thar/Cholistan desert, while arid Balochistan hills run toward Makran’s coast.',
+          'Where the Himalaya, Hindu Kush, and Karakoram collide up north rises **K2** (`8,611 m`) alongside giant valley glaciers; southward, five rivers (Jhelum, Chenab, Ravi, Sutlej, Beas—giving Punjab its name "Five Waters") feed the Indus through fertile croplands bordered east by the Thar/Cholistan desert, while arid Balochistan hills run toward Makran’s coast.',
         climateAndEcosystems:
           'Sweeping from perpetual alpine snowfields and alpine Ibex meadows in Gilgit-Baltistan through scorching summer Indus plains, cool winter monsoon breaks, and subtropical coastal mangrove deltas near Karachi.',
         features: [
