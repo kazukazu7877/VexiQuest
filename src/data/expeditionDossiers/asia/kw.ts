@@ -38,28 +38,28 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
           hex: '#007A3D',
           proportionNote: 'Top one-third horizontal stripe',
           officialMeaning:
-            'Symbolises the fertility of Kuwait’s land and hopeful renewal—echoing al-Hilli’s line *"Green are our pastures"* (or fields).',
+            'Symbolises the fertility of Kuwait’s land and hopeful renewal—echoing al-Hilli’s line "Green are our pastures" (or fields).',
         },
         {
           name: 'White Centre Stripe',
           hex: '#FFFFFF',
           proportionNote: 'Middle one-third horizontal stripe',
           officialMeaning:
-            'Represents pure deeds, peaceful intentions, and integrity—*"White are our deeds"*.',
+            'Represents pure deeds, peaceful intentions, and integrity—"White are our deeds".',
         },
         {
           name: 'Red Bottom Stripe',
           hex: '#CE1126',
           proportionNote: 'Bottom one-third horizontal stripe',
           officialMeaning:
-            'Honours courage and blood shed defending the homeland—*"Red are our swords"*.',
+            'Honours courage and blood shed defending the homeland—"Red are our swords".',
         },
         {
           name: 'Black Hoist Trapezoid',
           hex: '#000000',
           proportionNote: 'Isosceles trapezoid extending one-quarter way across the hoist',
           officialMeaning:
-            'Signifies triumph over enemies and strength in battle—*"Black are our battles"*—while linking cleanly to Pan-Arab heritage.',
+            'Signifies triumph over enemies and strength in battle—"Black are our battles"—while linking cleanly to Pan-Arab heritage.',
         },
       ],
       evolution: [
@@ -67,7 +67,7 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
           era: '1914–1961',
           title: 'Crimson Banner with Arabic "Kuwait"',
           summary:
-            'Before 1961 independence, Kuwait flew a traditional red Gulf flag bordered along the hoist by a white wavy band and white Arabic calligraphy spelling *Kuwait* (plus the *Shahada* on state variants).',
+            'Before 1961 independence, Kuwait flew a traditional red Gulf flag bordered along the hoist by a white wavy band and white Arabic calligraphy spelling Kuwait (plus the Shahada on state variants).',
           colors: ['#CE1126', '#FFFFFF'],
           layout: 'emblem',
         },
@@ -88,7 +88,7 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Look closely at the left edge—Jordan, Palestine, and Sudan use sharp *triangles*, whereas Kuwait slices the corner flat into a clean trapezoid!",
+          text: "Look closely at the left edge—Jordan, Palestine, and Sudan use sharp triangles, whereas Kuwait slices the corner flat into a clean trapezoid!",
         },
         anatomy: {
           expression: 'explaining',
@@ -96,7 +96,7 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "I love the poetic origin behind those four shades: fourteenth-century Iraqi-born poet Safi al-Din al-Hilli wrote, *'White are our deeds, black our battles, green our pastures, red our swords.'*",
+          text: "I love the poetic origin behind those four shades: fourteenth-century Iraqi-born poet Safi al-Din al-Hilli wrote, 'White are our deeds, black our battles, green our pastures, red our swords.'",
         },
         evolution: {
           expression: 'surprised',
@@ -148,7 +148,7 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Even the name Kuwait comes from *Kut*—an old Arabic word meaning a small coastal fort built by water.",
+          text: "Even the name Kuwait comes from Kut—an old Arabic word meaning a small coastal fort built by water.",
         },
         timeline: {
           expression: 'surprised',
@@ -183,7 +183,7 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
           name: 'Failaka Island Archaeological Site',
           category: 'Island',
           coords: [48.3333, 29.4333],
-          metric: 'Bronze Age Dilmun & Hellenistic Greek (*Ikaros*) ruins',
+          metric: 'Bronze Age Dilmun & Hellenistic Greek (Ikaros) ruins',
           summary: 'Historic Gulf island preserving 4,000-year-old temples and coastal heritage.',
         },
         {
@@ -239,9 +239,9 @@ export const KUWAIT_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Tradition',
-          title: '*Diwaniya* Gatherings Anchor Kuwaiti Hospitality & Civic Debate',
+          title: 'Diwaniya Gatherings Anchor Kuwaiti Hospitality & Civic Debate',
           detail:
-            'Originating as welcoming courtyard reception tents for desert travellers and pearl merchants, diwaniyas remain vibrant evening salons where neighbours, scholars, and politicians gather over cardamom Arabic coffee (*qahwa*) to debate current affairs freely.',
+            'Originating as welcoming courtyard reception tents for desert travellers and pearl merchants, diwaniyas remain vibrant evening salons where neighbours, scholars, and politicians gather over cardamom Arabic coffee (qahwa) to debate current affairs freely.',
         },
         {
           category: 'Culture',
