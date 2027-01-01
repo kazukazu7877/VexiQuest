@@ -239,8 +239,8 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Installed in 1410, Prague’s Astronomical Clock (*Orloj*) still measures Sun, Moon, and zodiac hourly.',
-        'Karel and Josef Čapek introduced the global word “robot” in 1920 from Czech *robota*.',
+        'Installed in 1410, Prague’s Astronomical Clock (Orloj) still measures Sun, Moon, and zodiac hourly.',
+        'Karel and Josef Čapek introduced the global word “robot” in 1920 from Czech robota.',
         'Chemist Otto Wichterle cast the first soft contact lenses in 1961 using his sons’ Merkur toy.',
       ],
       krisCommentary: {
@@ -254,7 +254,7 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And whenever engineers say 'robot'—remember Karel and Josef Čapek writing *R.U.R.* back in Prague in 1920—plus Prague Castle ranking in Guinness records as the world's largest continuous historic castle precinct!",
+          text: "And whenever engineers say 'robot'—remember Karel and Josef Čapek writing R.U.R. back in Prague in 1920—plus Prague Castle ranking in Guinness records as the world's largest continuous historic castle precinct!",
         },
         recap: {
           expression: 'proud',
