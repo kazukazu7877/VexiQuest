@@ -197,7 +197,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'At 603,500 km², Ukraine is the largest nation situated entirely within Europe.',
         'The sweeping Dnipro divides Ukraine neatly down toward the Black Sea while Carpathian Hoverla climbs 2,061 m.',
-        'Deep black *chernozem* loam underpins world-scale wheat, corn, and sunflower oil harvests.',
+        'Deep black chernozem loam underpins world-scale wheat, corn, and sunflower oil harvests.',
       ],
       krisCommentary: {
         intro: {
@@ -206,7 +206,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'surprised',
-          text: "Check soil maps across Europe: Ukraine holds nearly one-third of Earth's prized fertile *chernozem* ('black soil') belt—rich, deep, dark topsoil sometimes exceeding a full metre deep!",
+          text: "Check soil maps across Europe: Ukraine holds nearly one-third of Earth's prized fertile chernozem ('black soil') belt—rich, deep, dark topsoil sometimes exceeding a full metre deep!",
         },
         climate: {
           expression: 'curious',
@@ -236,19 +236,19 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Antonov *An-225 Mriya* (“Dream”) — Heaviest Aircraft Ever Built',
           detail:
-            'Engineered at Kyiv’s Antonov Design Bureau in 1988 originally to ferry space shuttles piggyback across continents, the six-engine An-225 *Mriya* carried up to 250-tonne payloads globally—inspiring national resilience vows to rebuild it after tragic 2022 destruction at Hostomel.',
+            'Engineered at Kyiv’s Antonov Design Bureau in 1988 originally to ferry space shuttles piggyback across continents, the six-engine An-225 Mriya carried up to 250-tonne payloads globally—inspiring national resilience vows to rebuild it after tragic 2022 destruction at Hostomel.',
         },
         {
           category: 'Geography',
-          title: 'Global Grain & Sunflower Powerhouse Powered by *Chernozem* Soil',
+          title: 'Global Grain & Sunflower Powerhouse Powered by Chernozem Soil',
           detail:
             'Deep humus-rich chernozem black steppe earth historically fed millions worldwide, consistently ranking Ukraine among Earth’s very largest producers of sunflower seed oil alongside vital wheat and barley shipments.',
         },
       ],
       recap: [
         'Opened in 1960, Kyiv’s Arsenalna Metro station sits ~105.5 metres beneath the Dnipro bluffs.',
-        'Kyiv engineers created the record-heavy six-engine An-225 *Mriya* cargo aircraft in 1988.',
-        'Deep black *chernozem* loam sustains global wheat and sunflower oil harvests.',
+        'Kyiv engineers created the record-heavy six-engine An-225 Mriya cargo aircraft in 1988.',
+        'Deep black chernozem loam sustains global wheat and sunflower oil harvests.',
       ],
       krisCommentary: {
         intro: {
@@ -272,7 +272,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Sky-and-wheat banner, Kyivan St Sophia domes, and *chernozem* plains—Ukraine is stamped in MY ATLAS!",
+    text: "Sky-and-wheat banner, Kyivan St Sophia domes, and chernozem plains—Ukraine is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Constitution of Ukraine (Art. 20 State Flag & Trident), 1991 Independence & Diia', publisher: 'Verkhovna Rada & Cabinet of Ministers of Ukraine', url: 'https://www.kmu.gov.ua', year: '2024' },
