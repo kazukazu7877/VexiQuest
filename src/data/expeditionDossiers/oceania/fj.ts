@@ -168,7 +168,7 @@ export const FIJI_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Centered on two rugged volcanic mainlands ringed by hundreds of coral cays and barrier reefs, Fiji spans wet rainforest slopes on eastern shores and dry sugarcane plains to the west.',
       landscapeOverview:
-        'High volcanic ridge **Mount Tomanivi (1,324 m)** crowns heavily forested central **Viti Levu**, feeding navigable rivers like the Rewa southward toward Suva while steep ranges shield western Nadi plains from southeast trade rains; northeast lies **Vanua Levu** flanked across deep channels by garden island **Taveuni** and the **Lau Group**.',
+        'High volcanic ridge Mount Tomanivi (1,324 m) crowns heavily forested central Viti Levu, feeding navigable rivers like the Rewa southward toward Suva while steep ranges shield western Nadi plains from southeast trade rains; northeast lies Vanua Levu flanked across deep channels by garden island Taveuni and the Lau Group.',
       climateAndEcosystems:
         'Warm tropical trade winds keep coasts balmy year-round; windward southeastern Suva sees lush rainfall nurturing orchids and tree ferns, while leeward western Mamanuca reefs glow golden beneath calm turquoise lagoons.',
       features: [
