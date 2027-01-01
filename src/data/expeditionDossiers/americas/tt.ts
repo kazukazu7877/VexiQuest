@@ -8,7 +8,7 @@ export const TRINIDAD_AND_TOBAGO_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Sitting just off South America’s northeastern coast, the twin-island republic of Trinidad and Tobago blends lively Carnival rhythms, ancient rainforest ridges, and rich natural energy reserves.',
     locationExplanation:
-      'Anchored at the southern end of the Lesser Antilles only 11 kilometres from Venezuela across the Gulf of Paria, larger industrial **Trinidad** pairs with smaller reef-ringed **Tobago**.',
+      'Anchored at the southern end of the Lesser Antilles only 11 kilometres from Venezuela across the Gulf of Paria, larger industrial Trinidad pairs with smaller reef-ringed Tobago.',
     nationalHighlight:
       'Birthplace of the **steelpan**—the only acoustic musical instrument invented in the 20th century—and home to La Brea’s **Pitch Lake**, Earth’s largest natural deposit of liquid asphalt.',
     krisA1: {
@@ -27,32 +27,32 @@ export const TRINIDAD_AND_TOBAGO_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted at independence on **31 August 1962**, the national flag of Trinidad and Tobago was designed by renowned local artist **Carlisle Chang**.',
+        'Adopted at independence on 31 August 1962, the national flag of Trinidad and Tobago was designed by renowned local artist Carlisle Chang.',
       adoptedDate: '31 August 1962',
       designerOrOrigin: 'Carlisle Chang (Trinidadian artist, 1962)',
       overview:
-        'A **3:5** crimson red field crossed diagonally from upper hoist to lower fly by a black band edged in white, uniting three symbolic elements: earth, water, and fire.',
+        'A 3:5 crimson red field crossed diagonally from upper hoist to lower fly by a black band edged in white, uniting three symbolic elements: earth, water, and fire.',
       symbolsAndColors: [
         {
           name: 'Crimson Red Field',
           hex: '#CE1126',
           proportionNote: 'Upper-fly and lower-hoist triangular fields',
           officialMeaning:
-            'Represents the **vitality of the land and people**, the warmth and energy of the **sun**, and the courage and friendliness of Trinbagonians.',
+            'Represents the vitality of the land and people, the warmth and energy of the sun, and the courage and friendliness of Trinbagonians.',
         },
         {
           name: 'Black Diagonal Band',
           hex: '#000000',
           proportionNote: 'Central descending diagonal band',
           officialMeaning:
-            'Symbolises the **dedication**, **unity**, and **strength** of the nation, as well as the rich **earth** (including oil and Pitch Lake asphalt).',
+            'Symbolises the dedication, unity, and strength of the nation, as well as the rich earth (including oil and Pitch Lake asphalt).',
         },
         {
           name: 'White Edge Borders',
           hex: '#FFFFFF',
           proportionNote: 'Crisp fimbriation flanking the black band',
           officialMeaning:
-            'Represents the **sea** that binds Trinidad and Tobago together, the **purity** of national aspirations, and the equality of all citizens.',
+            'Represents the sea that binds Trinidad and Tobago together, the purity of national aspirations, and the equality of all citizens.',
         },
       ],
       evolution: [
@@ -103,28 +103,28 @@ export const TRINIDAD_AND_TOBAGO_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Settled by Indigenous **Arawak** and **Carib** peoples over 7,000 years ago, Trinidad and Tobago absorbed Spanish, French, British, African, Indian, Chinese, and Middle Eastern influences before winning independence in **1962**.',
+        'Settled by Indigenous Arawak and Carib peoples over 7,000 years ago, Trinidad and Tobago absorbed Spanish, French, British, African, Indian, Chinese, and Middle Eastern influences before winning independence in 1962.',
       ancientRoots:
-        'Trinidad (*Iëre*, "Land of the Hummingbird") and Tobago (*Tobago*, linked to tobacco) hold some of the earliest human sites in the Caribbean—including **Banwari Trace** (~5000 BCE)—before Christopher Columbus sighted both islands in **1498**.',
+        'Trinidad (*Iëre*, "Land of the Hummingbird") and Tobago (*Tobago*, linked to tobacco) hold some of the earliest human sites in the Caribbean—including Banwari Trace (~5000 BCE)—before Christopher Columbus sighted both islands in 1498.',
       milestones: [
         {
           period: '1783–1889',
           title: 'Plantations, Emancipation & Indenture',
           summary:
-            'Spanish Trinidad welcomed French planters and enslaved Africans under the 1783 *Cédula de Población* before Britain seized Trinidad in **1797**. After **1834** emancipation, over 140,000 **Indian indentured workers** arrived—shaping a deeply multicultural society—before Trinidad and Tobago united administratively in **1889**.',
+            'Spanish Trinidad welcomed French planters and enslaved Africans under the 1783 *Cédula de Población* before Britain seized Trinidad in 1797. After 1834 emancipation, over 140,000 Indian indentured workers arrived—shaping a deeply multicultural society—before Trinidad and Tobago united administratively in 1889.',
         },
         {
           period: '1907–1956',
           title: 'Oil Discovery & Eric Williams’ Independence Movement',
           summary:
-            'Commercial **oil drilling** began in southern Trinidad in the early 1900s, while historian **Dr. Eric Williams** founded the People’s National Movement in **1956** to champion self-rule.',
+            'Commercial oil drilling began in southern Trinidad in the early 1900s, while historian Dr. Eric Williams founded the People’s National Movement in 1956 to champion self-rule.',
           keyFigure: 'Dr. Eric Williams',
         },
         {
           period: '1962 & 1976–Present',
           title: 'Independence & Republic Status',
           summary:
-            'Trinidad and Tobago became independent on **31 August 1962** and transitioned into a parliamentary republic on **1 August 1976**.',
+            'Trinidad and Tobago became independent on 31 August 1962 and transitioned into a parliamentary republic on 1 August 1976.',
           keyFigure: 'Sir Ellis Clarke (First President)',
         },
       ],
@@ -160,11 +160,11 @@ export const TRINIDAD_AND_TOBAGO_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Geologically an extension of South America’s coastal Andes rather than a volcanic arc, **Trinidad** (4,768 km²) and **Tobago** (300 km²) feature lush mountain ranges, mangrove swamps, and coral reefs.',
+        'Geologically an extension of South America’s coastal Andes rather than a volcanic arc, Trinidad (4,768 km²) and Tobago (300 km²) feature lush mountain ranges, mangrove swamps, and coral reefs.',
       landscapeOverview:
-        'In northern Trinidad, the misty **Northern Range** rises to **El Cerro del Aripo (940 m)** above fertile central plains, the **Caroni Swamp** mangroves, and southern oil-and-asphalt hills. Thirty-two kilometres northeast, **Tobago** is bisected by the **Main Ridge** forest spine overlooking coral bays like **Buccoo Reef**.',
+        'In northern Trinidad, the misty Northern Range rises to El Cerro del Aripo (940 m) above fertile central plains, the Caroni Swamp mangroves, and southern oil-and-asphalt hills. Thirty-two kilometres northeast, Tobago is bisected by the Main Ridge forest spine overlooking coral bays like Buccoo Reef.',
       climateAndEcosystems:
-        'Warm tropical trade winds fuel lush rainforests, leatherback turtle nesting beaches at **Matura**, and flocks of bright **scarlet ibis**—Trinidad’s national bird—roosting at dusk in Caroni Swamp.',
+        'Warm tropical trade winds fuel lush rainforests, leatherback turtle nesting beaches at Matura, and flocks of bright scarlet ibis—Trinidad’s national bird—roosting at dusk in Caroni Swamp.',
       features: [
         {
           name: 'Pitch Lake (La Brea)',
@@ -229,19 +229,19 @@ export const TRINIDAD_AND_TOBAGO_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Birthplace of the Steelpan (Only 20th-Century Acoustic Instrument)',
           detail:
-            'In the 1930s–1940s, innovative musicians in Port of Spain—including **Winston "Spree" Simon** and **Ellie Mannette**—transformed discarded 55-gallon steel oil drums into tuned melodic **steelpans**, creating the only new acoustic instrument invented in the 20th century.',
+            'In the 1930s–1940s, innovative musicians in Port of Spain—including Winston "Spree" Simon and Ellie Mannette—transformed discarded 55-gallon steel oil drums into tuned melodic steelpans, creating the only new acoustic instrument invented in the 20th century.',
         },
         {
           category: 'Geography',
           title: 'Earth’s Largest Natural Asphalt Deposit at Pitch Lake',
           detail:
-            'Containing an estimated 10 million tonnes of natural bitumen, **Pitch Lake** at La Brea has supplied durable road-paving asphalt around the globe since the 19th century—and even Sir Walter Raleigh caulked his ships there in **1595**.',
+            'Containing an estimated 10 million tonnes of natural bitumen, Pitch Lake at La Brea has supplied durable road-paving asphalt around the globe since the 19th century—and even Sir Walter Raleigh caulked his ships there in 1595.',
         },
         {
           category: 'Culture',
           title: 'Home of Calypso, Soca & World-Renowned Carnival',
           detail:
-            'Trinidad’s annual **Carnival**—filled with towering feathered masquerade bands, witty **Calypso** storytelling, and high-energy **Soca**—is celebrated worldwide as a masterwork of Caribbean music and street theatre.',
+            'Trinidad’s annual Carnival—filled with towering feathered masquerade bands, witty Calypso storytelling, and high-energy Soca—is celebrated worldwide as a masterwork of Caribbean music and street theatre.',
         },
       ],
       recap: [
