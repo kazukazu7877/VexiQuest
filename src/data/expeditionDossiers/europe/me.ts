@@ -56,7 +56,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Historically, Montenegrin flags often featured red-blue-white Pan-Slavic stripes; the 2004 design revived the crimson-and-gold royal war banner (*Alaj-barjak*).',
+        'Historically, Montenegrin flags often featured red-blue-white Pan-Slavic stripes; the 2004 design revived the crimson-and-gold royal war banner (Alaj-barjak).',
       evolution: [
         {
           era: '1852–1918',
@@ -86,7 +86,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Adopted in 2004, the 1:2 flag places a golden double-headed eagle inside a gold-bordered crimson field.',
         'The blue chest shield bears a golden lion passant from Montenegro’s historic Petrović-Njegoš arms.',
-        'Crimson and gold revive the historic *Alaj-barjak* standard rather than the earlier Pan-Slavic stripes.',
+        'Crimson and gold revive the historic Alaj-barjak standard rather than the earlier Pan-Slavic stripes.',
       ],
       krisCommentary: {
         intro: {
@@ -151,7 +151,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: 'Even the name *Crna Gora*—translated into Venetian Italian as *Monte Negro*—came from the dark pine forests cloaking Mount Lovćen.',
+          text: 'Even the name Crna Gora—translated into Venetian Italian as *Monte Negro*—came from the dark pine forests cloaking Mount Lovćen.',
         },
         timeline: {
           expression: 'explaining',
@@ -245,7 +245,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Cetinje’s 1494 Oktoih: First Cyrillic Printed Book in Southeastern Europe',
           detail:
-            'Just decades after Gutenberg, Đurađ Crnojević set up a printing press at Cetinje and printed the *Oktoih* (*Octoechos*) in 1494, the earliest state-sponsored Cyrillic book in Southeastern Europe.',
+            'Just decades after Gutenberg, Đurađ Crnojević set up a printing press at Cetinje and printed the *Oktoih* (Octoechos) in 1494, the earliest state-sponsored Cyrillic book in Southeastern Europe.',
         },
         {
           category: 'Geography',
@@ -256,7 +256,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Bar’s *Stara Maslina* olive tree has survived for more than 2,000 years.',
-        'The Crnojević printing press at Cetinje produced the 1494 *Oktoih*, a landmark in Cyrillic publishing.',
+        'The Crnojević printing press at Cetinje produced the 1494 Oktoih, a landmark in Cyrillic publishing.',
         'Montenegro’s constitution explicitly defines it as an ecological state.',
       ],
       krisCommentary: {
