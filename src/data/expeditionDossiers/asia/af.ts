@@ -61,7 +61,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred across the red stripe and overlapping slightly onto black and green',
           officialMeaning:
-            'Features a mosque niche (*mihrab*) facing Mecca with a pulpit (*minbar*), two small banners, rising sun rays, wheat sheaves, the *Shahada* above, and 1298 (the Solar Hijri year matching 1919, when Afghanistan regained full foreign-policy independence).',
+            'Features a mosque niche (mihrab) facing Mecca with a pulpit (minbar), two small banners, rising sun rays, wheat sheaves, the Shahada above, and 1298 (the Solar Hijri year matching 1919, when Afghanistan regained full foreign-policy independence).',
         },
       ],
       emblemNote:
@@ -87,7 +87,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
           era: 'August 2021–Present (De Facto)',
           title: 'White Islamic Emirate Banner',
           summary:
-            'Following the August 2021 return of the Taliban to Kabul, de facto authorities replaced the tricolour inside the country with a white flag bearing the black *Shahada* inscription, though many diplomatic missions and the UN seat continue displaying the 2013 tricolour.',
+            'Following the August 2021 return of the Taliban to Kabul, de facto authorities replaced the tricolour inside the country with a white flag bearing the black Shahada inscription, though many diplomatic missions and the UN seat continue displaying the 2013 tricolour.',
           colors: ['#FFFFFF', '#000000'],
           layout: 'emblem',
         },
@@ -95,7 +95,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'The 2:3 tricolour shown uses black, crimson red, and green vertical bands with a centred white national emblem.',
         'The emblem’s mosque, wheat wreath, and Solar Hijri year 1298 commemorate 1919 independence.',
-        'Afghanistan’s flag history has shifted across royal, republican, and post-2021 white *Shahada* banners.',
+        'Afghanistan’s flag history has shifted across royal, republican, and post-2021 white Shahada banners.',
       ],
       krisCommentary: {
         intro: {
@@ -266,7 +266,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Badakhshan’s Sar-e-Sang mines supplied lapis lazuli to ancient Egypt and European master painters.',
-        'Early vertical-axis windmills (*asbad*) harnessed Sistan’s desert gales over a thousand years ago.',
+        'Early vertical-axis windmills (asbad) harnessed Sistan’s desert gales over a thousand years ago.',
         'Nowruz spring feasts and seasonal kite-flying showcase enduring Afghan community warmth.',
       ],
       krisCommentary: {
