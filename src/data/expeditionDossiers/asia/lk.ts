@@ -6,7 +6,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Known historically as "Serendib"—inspiring the English word *serendipity*—emerald teardrop island Sri Lanka lifts misty Ceylon tea mountains and 2,300-year-old ancient stone stupas directly out of warm Indian Ocean trade currents.',
+      'Known historically as "Serendib"—inspiring the English word serendipity—emerald teardrop island Sri Lanka lifts misty Ceylon tea mountains and 2,300-year-old ancient stone stupas directly out of warm Indian Ocean trade currents.',
     locationExplanation:
       'Floating southeast of peninsular India across the shallow Palk Strait and Adam’s Bridge (Rama’s Bridge) coral shoals in Southern Asia, Sri Lanka bridges Arabian Sea and Bay of Bengal shipping lanes.',
     nationalHighlight:
@@ -21,7 +21,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
     },
     krisA3: {
       expression: 'curious',
-      text: "How did this palm-ringed island inspire the word *serendipity* AND launch the world's first democratically elected woman Prime Minister? Let's start!",
+      text: "How did this palm-ringed island inspire the word serendipity AND launch the world's first democratically elected woman Prime Minister? Let's start!",
     },
   },
   chapters: {
@@ -31,21 +31,21 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       adoptedDate: '22 May 1972 (1978 Constitutional confirmation; Lion & stripes design from 1951)',
       designerOrOrigin: 'Evolved from the 1815 Royal Banner of the Kingdom of Kandy via the 1948–1951 Flag Committee',
       overview:
-        'A golden-yellow bordered rectangular banner in 1:2 ratio divided vertically at the hoist into two narrow bars (emerald green and saffron orange) and a wide crimson rectangle on the fly holding a golden walking Lion gripping a *kastane* sword flanked by four corner *bo* (pipal) leaves.',
+        'A golden-yellow bordered rectangular banner in 1:2 ratio divided vertically at the hoist into two narrow bars (emerald green and saffron orange) and a wide crimson rectangle on the fly holding a golden walking Lion gripping a kastane sword flanked by four corner bo (pipal) leaves.',
       symbolsAndColors: [
         {
           name: 'Golden Lion & Maroon-Red Field',
           hex: '#8D153A',
-          proportionNote: 'Right fly panel bearing the golden lion & *kastane* sword',
+          proportionNote: 'Right fly panel bearing the golden lion & kastane sword',
           officialMeaning:
-            'Descending straight from Kandy’s royal standard, the lion (*Simha*) symbolises bravery and Sinhala heritage; maroon-crimson evokes national dignity and resilience.',
+            'Descending straight from Kandy’s royal standard, the lion (Simha) symbolises bravery and Sinhala heritage; maroon-crimson evokes national dignity and resilience.',
         },
         {
-          name: 'Four Golden *Bo* (Pipal) Leaves',
+          name: 'Four Golden Bo (Pipal) Leaves',
           hex: '#FFBE29',
           proportionNote: 'Placed cleanly in all four corners of the red rectangle (added 1972)',
           officialMeaning:
-            'Represent the four Buddhist Brahma-viharas: *Metta* (loving-kindness), *Karuna* (compassion), *Mudita* (sympathetic joy), and *Upekkha* (equanimity).',
+            'Represent the four Buddhist Brahma-viharas: Metta (loving-kindness), Karuna (compassion), Mudita (sympathetic joy), and Upekkha (equanimity).',
         },
         {
           name: 'Green & Saffron-Orange Hoist Stripes',
@@ -74,22 +74,22 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           era: '1972–Present',
-          title: 'Republic Four-*Bo*-Leaf Standard',
+          title: 'Republic Four-Bo-Leaf Standard',
           summary:
-            'Upon becoming the Republic of Sri Lanka in 1972, rounded traditional corner spires were reshaped cleanly into four distinct *bo* tree leaves.',
+            'Upon becoming the Republic of Sri Lanka in 1972, rounded traditional corner spires were reshaped cleanly into four distinct bo tree leaves.',
           colors: ['#FFBE29', '#8D153A', '#00534E'],
           layout: 'emblem',
         },
       ],
       recap: [
         'Green and saffron-orange hoist stripes recognise Muslim and Tamil citizens alongside the maroon panel.',
-        'The golden Kandy lion clutching a kastane sword is flanked by four sacred *bo* leaves signifying kindness, compassion, joy, and balance.',
-        'Retained continuously in its current four-*bo*-leaf 1:2 form since 1972.',
+        'The golden Kandy lion clutching a kastane sword is flanked by four sacred bo leaves signifying kindness, compassion, joy, and balance.',
+        'Retained continuously in its current four-bo-leaf 1:2 form since 1972.',
       ],
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look carefully into the corners around Sri Lanka's golden lion: those aren't ordinary spears—they are delicate golden Bodhi (*Bo*) tree leaves added in 1972 representing compassion and loving-kindness!",
+          text: "Look carefully into the corners around Sri Lanka's golden lion: those aren't ordinary spears—they are delicate golden Bodhi (Bo) tree leaves added in 1972 representing compassion and loving-kindness!",
         },
         anatomy: {
           expression: 'curious',
@@ -113,11 +113,11 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Anchored in ancient dry-zone irrigation kingdoms of Anuradhapura and Polonnaruwa, spice-port rivalry across Portuguese, Dutch, and British colonial rule (*Ceylon*), peaceful 1948 independence, and 1960 democratic milestone before rebuilding after civil war (1983–2009), Sri Lanka bridges deep antiquity and modern resilience.',
       ancientRoots:
-        'From the 4th century BCE onward, early Sinhala kings at UNESCO Anuradhapura built colossal white brick stupas (*Jetavanaramaya*) and stone irrigation reservoirs (*wewa*), while northern and eastern Tamil kingdoms including Jaffna nourished South Asian Hindu maritime scholarship and temple arts.',
+        'From the 4th century BCE onward, early Sinhala kings at UNESCO Anuradhapura built colossal white brick stupas (Jetavanaramaya) and stone irrigation reservoirs (wewa), while northern and eastern Tamil kingdoms including Jaffna nourished South Asian Hindu maritime scholarship and temple arts.',
       milestones: [
         {
           period: '1505–1948',
-          title: 'Portuguese, Dutch & British *Ceylon* Spice Eras',
+          title: 'Portuguese, Dutch & British Ceylon Spice Eras',
           summary:
             'Drawn by fragrant wild Ceylon cinnamon, pearls, and rubies, Portuguese (1505) and Dutch (1658) mariners held coasts until Britain annexed even highland Kandy in 1815, introducing vast tea plantations and railways before peaceful independence on 4 February 1948.',
           keyFigure: 'King Kashyapa I (Sigiriya) & D.S. Senanayake',
@@ -154,7 +154,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: "Ancient engineers built gigantic man-made lake tanks (*wewa*) connected by sloped canals so gently slanted (*1 inch per mile!*) across north-central plains that water still irrigates emerald paddy fields today!",
+          text: "Ancient engineers built gigantic man-made lake tanks (wewa) connected by sloped canals so gently slanted (1 inch per mile!) across north-central plains that water still irrigates emerald paddy fields today!",
         },
         modern: {
           expression: 'happy',
@@ -172,7 +172,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       landscapeOverview:
         'Lush south-central mountains lift dramatically to misty Pidurutalagala (2,524 m) and sacred Sri Pada / Adam’s Peak, feeding radial rivers (Mahaweli Ganga) cascading down Horton Plains cliff-drops ("World’s End"); surrounding lowlands hold Yala leopard thorn-scrub and Galle coral bays.',
       climateAndEcosystems:
-        'Because two opposite monsoons (*Yala* southwest & *Maha* northeast) swap halves each year, sunlit skies always shine on one coast while Sinharaja UNESCO rainforest shelters colorful endemic whistling thrushes, Sri Lankan elephants, and Earth’s highest density of leopards in Yala National Park.',
+        'Because two opposite monsoons (Yala southwest & Maha northeast) swap halves each year, sunlit skies always shine on one coast while Sinharaja UNESCO rainforest shelters colorful endemic whistling thrushes, Sri Lankan elephants, and Earth’s highest density of leopards in Yala National Park.',
       features: [
         {
           name: 'Ancient Rock Fortress of Sigiriya',
@@ -226,7 +226,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'determined',
-          text: "Unlock the surprising Sri Lankan folk tale that coined the word *serendipity* and visit the Anuradhapura Sacred Fig Tree in Chapter 04!",
+          text: "Unlock the surprising Sri Lankan folk tale that coined the word serendipity and visit the Anuradhapura Sacred Fig Tree in Chapter 04!",
         },
       },
     },
@@ -236,9 +236,9 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Culture',
-          title: 'Sri Lanka’s Ancient Name *Serendib* Coined the English Word "Serendipity"',
+          title: 'Sri Lanka’s Ancient Name Serendib Coined the English Word "Serendipity"',
           detail:
-            'In 1754, writer Horace Walpole invented the word "serendipity" (finding wonderful surprises by happy accident) right after reading *The Three Princes of Serendip*—a classic Persian tale set across medieval Sri Lanka (*Serendib*).',
+            'In 1754, writer Horace Walpole invented the word "serendipity" (finding wonderful surprises by happy accident) right after reading The Three Princes of Serendip—a classic Persian tale set across medieval Sri Lanka (Serendib).',
         },
         {
           category: 'Nature',
@@ -250,13 +250,13 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'True "Ceylon Cinnamon" Comes From Rolling Sweet Paper-Thin Inner Tree Bark',
           detail:
-            'Unlike darker thicker cassia sold widely worldwide, sweet fragrant "True Cinnamon" (*Cinnamomum verum*, native to Sri Lanka) is hand-peeled from young shoots into delicate layered paper-thin quills prized since ancient Roman times.',
+            'Unlike darker thicker cassia sold widely worldwide, sweet fragrant "True Cinnamon" (Cinnamomum verum, native to Sri Lanka) is hand-peeled from young shoots into delicate layered paper-thin quills prized since ancient Roman times.',
         },
       ],
       recap: [
-        'Horace Walpole coined "serendipity" in 1754 from a tale of *Serendib* (Sri Lanka).',
+        'Horace Walpole coined "serendipity" in 1754 from a tale of Serendib (Sri Lanka).',
         'Planted in 288 BCE, Anuradhapura’s Jaya Sri Maha Bodhi is Earth’s oldest dated human-planted tree.',
-        'Sri Lanka natively produces delicate fragrant "true cinnamon" (*Cinnamomum verum*) rolled in fine layers.',
+        'Sri Lanka natively produces delicate fragrant "true cinnamon" (Cinnamomum verum) rolled in fine layers.',
       ],
       krisCommentary: {
         intro: {
