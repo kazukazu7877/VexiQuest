@@ -17,7 +17,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
     },
     krisA2: {
       expression: 'explaining',
-      text: "Zoom over southern and central Finland on the map—the land actually turns into an emerald labyrinth braided by nearly 188,000 lakes connected by wooden ridges (*eskers*)!",
+      text: "Zoom over southern and central Finland on the map—the land actually turns into an emerald labyrinth braided by nearly 188,000 lakes connected by wooden ridges (eskers)!",
     },
     krisA3: {
       expression: 'curious',
@@ -27,7 +27,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted by the Parliament of independent Finland on 29 May 1918 from an artist design by Eero Snellman and Bruno Tuukkanen (inspired by 1860s writings of Zachris Topelius and coastal Nyländska Yacht Club flags), the *Siniristilippu* paints Finland’s lakes and snowfields directly onto Nordic Cross geometry.',
+        'Adopted by the Parliament of independent Finland on 29 May 1918 from an artist design by Eero Snellman and Bruno Tuukkanen (inspired by 1860s writings of Zachris Topelius and coastal Nyländska Yacht Club flags), the Siniristilippu paints Finland’s lakes and snowfields directly onto Nordic Cross geometry.',
       adoptedDate: '29 May 1918 (proportion adjusted slightly 1920/1978)',
       designerOrOrigin: 'Artists Eero Snellman & Bruno Tuukkanen (1918; inspired by Topelius 1862)',
       overview:
@@ -59,7 +59,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
         },
         {
           era: '1918–Present',
-          title: 'Blue Cross on White (*Siniristilippu*)',
+          title: 'Blue Cross on White (Siniristilippu)',
           summary:
             'Officially enacted in May 1918—retaining identical snowy white and lake-blue cross proportions for civilian flags, while state flags square-mount the golden lion coat of arms at the cross junction.',
           colors: ['#FFFFFF', '#002F6C'],
@@ -86,7 +86,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'explaining',
-          text: "Wait until you notice Finland's Flag Day law: calendar days like Kalevala Day, Jean Sibelius Day, and Independence Day prompt apartment buildings everywhere to raise *Siniristilippu*!",
+          text: "Wait until you notice Finland's Flag Day law: calendar days like Kalevala Day, Jean Sibelius Day, and Independence Day prompt apartment buildings everywhere to raise Siniristilippu!",
         },
         recap: {
           expression: 'determined',
@@ -98,7 +98,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Distinct linguistically from neighbouring Germanic and Slavic tongues via ancient Finno-Ugric (Uralic) roots, Finland evolved cleanly under centuries of Swedish constitutional law, autonomous Russian Grand Duchy governance (1809–1917), tough wartime defence, and late-20th-century innovation.',
       ancientRoots:
-        'Speakers of early Uralic Finnic dialects settled around eastern Baltic pine forests millennia ago alongside northern Sámi reindeer herders—preserving rich oral trochaic rune poetry later woven by Elias Lönnrot into Finland’s iconic 1835 national epic *Kalevala*.',
+        'Speakers of early Uralic Finnic dialects settled around eastern Baltic pine forests millennia ago alongside northern Sámi reindeer herders—preserving rich oral trochaic rune poetry later woven by Elias Lönnrot into Finland’s iconic 1835 national epic Kalevala.',
       milestones: [
         {
           period: '1150s–1809 & 1906',
@@ -126,7 +126,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Finnish belongs to the Finno-Ugric family rather than Indo-European neighbours.',
         'Finland became the first European nation granting women full voting and parliamentary seat eligibility (1906).',
-        'Fierce *sisu* during the 1939–40 Winter War safeguarded sovereignty into modern European democracy.',
+        'Fierce sisu during the 1939–40 Winter War safeguarded sovereignty into modern European democracy.',
       ],
       krisCommentary: {
         intro: {
@@ -195,7 +195,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look at Tampere or Savonlinna on aerial maps—blue lakes outnumber green fields so starkly that long forested sandbanks (*eskers*) act like natural roads straight between clear lakes!",
+          text: "Look at Tampere or Savonlinna on aerial maps—blue lakes outnumber green fields so starkly that long forested sandbanks (eskers) act like natural roads straight between clear lakes!",
         },
         landscape: {
           expression: 'surprised',
