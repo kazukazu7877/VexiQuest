@@ -105,7 +105,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled over millennia by ocean-navigating Austronesian barangay sailboat kingdoms, unified broadly under three centuries of Spanish Pacific trade (1565–1898), shaped by José Rizal’s writings and 1898 revolution, governed under U.S. administration until 1946, and rallied in the 1986 EDSA People Power Revolution.',
       ancientRoots:
-        'Excavated 4th–13th century *Balangay* plank-built boats at Butuan, ornate golden jewellery, and maritime Laguna Copperplate Inscription (900 CE) prove vibrant Tagalog, Visayan, and Mindanao (Sulu & Maguindanao) trade ties with Srivijaya and China centuries before Magellan’s 1521 landing.',
+        'Excavated 4th–13th century Balangay plank-built boats at Butuan, ornate golden jewellery, and maritime Laguna Copperplate Inscription (900 CE) prove vibrant Tagalog, Visayan, and Mindanao (Sulu & Maguindanao) trade ties with Srivijaya and China centuries before Magellan’s 1521 landing.',
       milestones: [
         {
           period: '1565–1898',
@@ -131,7 +131,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
       modernNation:
         'Powered by vibrant BPO technology services, maritime sailors (supplying ~25%+ of global merchant marine officers!), rice-and-coconut agriculture, and global Filipino remittances, the Philippines links East Asia directly with the Pacific.',
       recap: [
-        'Ancient *balangay* sailboats and the 900 CE Laguna Copperplate reflect deep pre-Spanish maritime states.',
+        'Ancient balangay sailboats and the 900 CE Laguna Copperplate reflect deep pre-Spanish maritime states.',
         '250-year Manila–Acapulco Galleon trade connected East Asia directly across the Pacific to the Americas.',
         'Millions reclaimed democracy peacefully during the historic 1986 EDSA People Power Revolution.',
       ],
@@ -224,7 +224,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
     },
     didYouKnow: {
       intro:
-        'A three-level nested volcano lake puzzle south of Manila, a roaring Coral Triangle marine capital, and iconic Filipino *jeepneys* celebrate the archipelago.',
+        'A three-level nested volcano lake puzzle south of Manila, a roaring Coral Triangle marine capital, and iconic Filipino jeepneys celebrate the archipelago.',
       items: [
         {
           category: 'Geography',
@@ -240,7 +240,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Culture',
-          title: 'Hand-Crafted Colorful *Jeepneys* & *Tarsiers* Became Beloved National Icons',
+          title: 'Hand-Crafted Colorful Jeepneys & Tarsiers Became Beloved National Icons',
           detail:
             'Following WWII, Filipino mechanics ingeniously stretched surplus US military Jeeps into dazzling chrome-and-painted Jeepney community buses—while lush Bohol preserves the saucer-eyed Philippine tarsier, one of the world’s tiniest primates fitting neatly inside a palm.',
         },
