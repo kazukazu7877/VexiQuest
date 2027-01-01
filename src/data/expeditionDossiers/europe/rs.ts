@@ -6,53 +6,53 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Set where the mighty **Danube and Sava rivers** converge beneath white-walled **Kalemegdan Fortress**, Serbia bridges fertile **Pannonian plains**, forested **Balkan mountains**, and medieval frescoed monasteries.',
+      'Set where the mighty Danube and Sava rivers converge beneath white-walled **Kalemegdan Fortress**, Serbia bridges fertile Pannonian plains, forested Balkan mountains, and medieval frescoed monasteries.',
     locationExplanation:
-      'Landlocked at the crossroads of **Central and Southeastern Europe (the Balkans)**, Serbia borders Hungary to the north, Romania and Bulgaria to the east, North Macedonia to the south, and Croatia, Bosnia and Herzegovina, and Montenegro to the west.',
+      'Landlocked at the crossroads of Central and Southeastern Europe (the Balkans), Serbia borders Hungary to the north, Romania and Bulgaria to the east, North Macedonia to the south, and Croatia, Bosnia and Herzegovina, and Montenegro to the west.',
     nationalHighlight:
-      'Birthplace of **18 Roman emperors** (including Constantine the Great at Naissus), medieval **Studenica** frescoes, Europe’s dramatic **Danube Iron Gates gorge**, and global **raspberry** harvests distinguish Serbia.',
+      'Birthplace of 18 Roman emperors (including Constantine the Great at Naissus), medieval Studenica frescoes, Europe’s dramatic Danube Iron Gates gorge, and global raspberry harvests distinguish Serbia.',
     krisA1: {
       expression: 'friendly',
-      text: "Zdravo! Welcome to Serbia. Notice those **inverted Pan-Slavic stripes**—red, blue, white—with the crowned royal double-headed eagle offset cleanly toward the flagpole.",
+      text: "Zdravo! Welcome to Serbia. Notice those inverted Pan-Slavic stripes—red, blue, white—with the crowned royal double-headed eagle offset cleanly toward the flagpole.",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Look at **Belgrade** on the map: the wide **Sava** pours straight into the **Danube** right beneath historic Kalemegdan Citadel, dividing flat northern Vojvodina from hilly central Šumadija.",
+      text: "Look at Belgrade on the map: the wide Sava pours straight into the **Danube** right beneath historic Kalemegdan Citadel, dividing flat northern Vojvodina from hilly central Šumadija.",
     },
     krisA3: {
       expression: 'curious',
-      text: "Did you know nearly **one-fifth of all Roman emperors** were born inside modern Serbia's borders, or that Serbia ranks among the world's top raspberry growers? Let's explore.",
+      text: "Did you know nearly one-fifth of all Roman emperors were born inside modern Serbia's borders, or that Serbia ranks among the world's top raspberry growers? Let's explore.",
     },
   },
   chapters: {
     flag: {
       intro:
-        'Adopted in its modern state-and-civil forms in **2004** (updated slightly in **2010**), Serbia’s **2:3** horizontal red-blue-white tricolour pairs 19th-century Serbian Kingdom colours with the white double-headed Nemanjić eagle coat of arms.',
+        'Adopted in its modern state-and-civil forms in 2004 (updated slightly in 2010), Serbia’s 2:3 horizontal red-blue-white tricolour pairs 19th-century Serbian Kingdom colours with the white double-headed Nemanjić eagle coat of arms.',
       adoptedDate: '11 November 2010 (restored 17 August 2004; red-blue-white tricolour dates to 1835/1882)',
       designerOrOrigin: 'Restored from the 1882 Kingdom of Serbia flag, redesigned visually by Ljubodrag Grujić in 2010',
       overview:
-        'Three equal horizontal stripes in **2:3** proportion—crimson red on top, royal blue in the middle, and white below—bearing the **lesser coat of arms** (crowned red shield with white double-headed eagle and four *ocila* firesteels) centred vertically and offset left of centre (`5/14` from hoist).',
+        'Three equal horizontal stripes in 2:3 proportion—crimson red on top, royal blue in the middle, and white below—bearing the lesser coat of arms (crowned red shield with white double-headed eagle and four *ocila* firesteels) centred vertically and offset left of centre (`5/14` from hoist).',
       symbolsAndColors: [
         {
           name: 'Crimson Red Top Stripe',
           hex: '#C6363C',
           proportionNote: 'Top horizontal third',
           officialMeaning:
-            'Symbolises the **courage and blood shed** defending Serbian independence and sovereignty.',
+            'Symbolises the courage and blood shed defending Serbian independence and sovereignty.',
         },
         {
           name: 'Royal Blue Middle Stripe',
           hex: '#0C4076',
           proportionNote: 'Middle horizontal third',
           officialMeaning:
-            'Represents **clear skies, freedom**, and Serbia’s historical Slavic heritage.',
+            'Represents clear skies, freedom, and Serbia’s historical Slavic heritage.',
         },
         {
           name: 'White Bottom Stripe & Coat of Arms',
           hex: '#FFFFFF',
           proportionNote: 'Bottom third; crowned eagle shield offset toward hoist',
           officialMeaning:
-            'White denotes **purity and peaceful light**; the **white double-headed eagle** recalls the medieval **Nemanjić dynasty** while the cross and four firesteels (*ocila*) reflect traditional Serbian unity.',
+            'White denotes purity and peaceful light; the white double-headed eagle recalls the medieval Nemanjić dynasty while the cross and four firesteels (*ocila*) reflect traditional Serbian unity.',
         },
       ],
       evolution: [
@@ -89,15 +89,15 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Spot the quick rule separating **Serbia** from **Slovakia** and **Slovenia**: **Serbia** puts **red on top** and white on bottom, whereas Slovakia and Slovenia start with white on top.",
+          text: "Spot the quick rule separating Serbia from Slovakia and Slovenia: Serbia puts red on top and white on bottom, whereas Slovakia and Slovenia start with white on top.",
         },
         anatomy: {
           expression: 'curious',
-          text: "Notice how Serbia nudges its crowned eagle crest slightly **toward the flagpole**—that keeps the emblem readable even when wind curls the outer edge.",
+          text: "Notice how Serbia nudges its crowned eagle crest slightly toward the flagpole—that keeps the emblem readable even when wind curls the outer edge.",
         },
         meanings: {
           expression: 'friendly',
-          text: "Look inside the red shield on the eagle's chest: four curved C-shaped **firesteels (*ocila*)** framing a white cross.",
+          text: "Look inside the red shield on the eagle's chest: four curved C-shaped firesteels (*ocila*) framing a white cross.",
         },
         evolution: {
           expression: 'explaining',
@@ -111,29 +111,29 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From **7000 BCE Vinča** Neolithic settlements and **Roman provincial capitals** to the medieval **Nemanjić Kingdom**, Ottoman rule, **19th-century liberation**, **Yugoslavia**, and **2006** sovereignty, Serbia sits at a pivotal Balkan crossroads.',
+        'From 7000 BCE Vinča Neolithic settlements and Roman provincial capitals to the medieval Nemanjić Kingdom, Ottoman rule, 19th-century liberation, Yugoslavia, and 2006 sovereignty, Serbia sits at a pivotal Balkan crossroads.',
       ancientRoots:
-        'Mesolithic stone sculptures at **Lepenski Vir** (c. 7000 BCE) and early copper metallurgy at **Vinča** thrived beside the Danube long before Rome ruled **Singidunum (Belgrade)** and **Sirmium**; in the 12th century, **Stefan Nemanja** founded the medieval **Nemanjić** dynasty.',
+        'Mesolithic stone sculptures at Lepenski Vir (c. 7000 BCE) and early copper metallurgy at Vinča thrived beside the Danube long before Rome ruled Singidunum (Belgrade) and Sirmium; in the 12th century, Stefan Nemanja founded the medieval Nemanjić dynasty.',
       milestones: [
         {
           period: '12th–14th Century',
           title: 'Medieval Nemanjić Kingdom & Emperor Dušan',
           summary:
-            'Under **Saint Sava** (who secured an autocephalous Serbian Church in **1219**) and **Emperor Stefan Dušan**, medieval Serbia flourished with UNESCO **Studenica** and **Sopoćani** frescoes and the **1349 Dušan’s Code** before Ottoman expansion after **1389 Kosovo**.',
+            'Under Saint Sava (who secured an autocephalous Serbian Church in 1219) and Emperor Stefan Dušan, medieval Serbia flourished with UNESCO Studenica and Sopoćani frescoes and the 1349 Dušan’s Code before Ottoman expansion after 1389 Kosovo.',
           keyFigure: 'Stefan Nemanja, Saint Sava & Emperor Stefan Dušan',
         },
         {
           period: '1804–1918',
           title: 'Serbian Uprisings, Independence & Creation of Yugoslavia',
           summary:
-            'Led by **Karađorđe** (1804) and **Miloš Obrenović** (1815), Serbia won formal independence at the **1878 Congress of Berlin** before anchoring the **Kingdom of Serbs, Croats and Slovenes (Yugoslavia)** after WWI in **1918**.',
+            'Led by Karađorđe (1804) and Miloš Obrenović (1815), Serbia won formal independence at the 1878 Congress of Berlin before anchoring the Kingdom of Serbs, Croats and Slovenes (Yugoslavia) after WWI in 1918.',
           keyFigure: 'Karađorđe Petrović & Vuk Karadžić',
         },
         {
           period: '1991–Present',
           title: 'Breakup of Yugoslavia & Independent Republic (2006)',
           summary:
-            'Following the turbulent 1990s breakup of socialist Yugoslavia and Kosovo’s 2008 unilateral declaration (status disputed internationally), Serbia became a standalone sovereign republic in **June 2006** after Montenegro’s independence referendum.',
+            'Following the turbulent 1990s breakup of socialist Yugoslavia and Kosovo’s 2008 unilateral declaration (status disputed internationally), Serbia became a standalone sovereign republic in June 2006 after Montenegro’s independence referendum.',
         },
       ],
       modernNation:
@@ -146,19 +146,19 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Few European capitals share **Belgrade's** turbulent resume—historic **Kalemegdan Fortress** was fought over and rebuilt dozens of times across Roman, Byzantine, Hungarian, Ottoman, and Serbian eras.",
+          text: "Few European capitals share Belgrade's turbulent resume—historic Kalemegdan Fortress was fought over and rebuilt dozens of times across Roman, Byzantine, Hungarian, Ottoman, and Serbian eras.",
         },
         roots: {
           expression: 'surprised',
-          text: "Wait until you check Roman history: **Constantine the Great**—who legalised Christianity and founded Constantinople—was born right in **Naissus (modern Niš)** around 272 CE.",
+          text: "Wait until you check Roman history: Constantine the Great—who legalised Christianity and founded Constantinople—was born right in Naissus (modern Niš) around 272 CE.",
         },
         timeline: {
           expression: 'curious',
-          text: "Linguist **Vuk Karadžić** reformed modern Serbian spelling in the 1810s around one crisp golden rule: *'Write as you speak, read as it is written'*—one letter per single sound.",
+          text: "Linguist Vuk Karadžić reformed modern Serbian spelling in the 1810s around one crisp golden rule: *'Write as you speak, read as it is written'*—one letter per single sound.",
         },
         modern: {
           expression: 'happy',
-          text: "Walking through Belgrade today, street signs and cafés effortlessly mix **Cyrillic** and **Latin** alphabets side by side.",
+          text: "Walking through Belgrade today, street signs and cafés effortlessly mix Cyrillic and Latin alphabets side by side.",
         },
         recap: {
           expression: 'determined',
@@ -168,11 +168,11 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Divided cleanly between the flat, fertile **Vojvodina** plains of the northern **Pannonian Basin** and rugged wooded **Šumadija**, **Dinaric**, and **Balkan** mountain valleys in central and southern Serbia, the **Danube** ties the landscape together.',
+        'Divided cleanly between the flat, fertile Vojvodina plains of the northern Pannonian Basin and rugged wooded Šumadija, Dinaric, and Balkan mountain valleys in central and southern Serbia, the Danube ties the landscape together.',
       landscapeOverview:
-        'Northern **Vojvodina** forms rich black-earth farmland crossed by the **Danube, Tisza, and Sava**, while south of Belgrade terrain rises into forested hills (**Zlatibor, Kopaonik, Tara**) reaching **Midžor (2,169 m)** in the Balkan Mountains along Bulgaria, and slices through the dramatic **Iron Gates (*Đerdap*)** canyon.',
+        'Northern Vojvodina forms rich black-earth farmland crossed by the Danube, Tisza, and Sava, while south of Belgrade terrain rises into forested hills (Zlatibor, Kopaonik, Tara) reaching Midžor (2,169 m) in the Balkan Mountains along Bulgaria, and slices through the dramatic Iron Gates (*Đerdap*) canyon.',
       climateAndEcosystems:
-        'Warm summers and crisp snowy winters nourish oak-beech forests and river wetlands; **Uvac Canyon** meanders in dramatic limestone hairpins sheltering endangered **griffon vultures**, while **Đavolja Varoš** rises in eerie eroded earth pyramids.',
+        'Warm summers and crisp snowy winters nourish oak-beech forests and river wetlands; Uvac Canyon meanders in dramatic limestone hairpins sheltering endangered griffon vultures, while Đavolja Varoš rises in eerie eroded earth pyramids.',
       features: [
         {
           name: 'Iron Gates Gorge (Đerdap National Park)',
@@ -210,19 +210,19 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Trace the **Danube** across northern Serbia—it enters from Hungary, sweeps past Novi Sad and Belgrade, then squeezes dramatically between sheer cliffs at **Đerdap**.",
+          text: "Trace the Danube across northern Serbia—it enters from Hungary, sweeps past Novi Sad and Belgrade, then squeezes dramatically between sheer cliffs at Đerdap.",
         },
         landscape: {
           expression: 'surprised',
-          text: "At the narrowest bend of the **Iron Gates (*Kazan*)**, the Danube plunges up to **90 metres deep** between towering white limestone walls.",
+          text: "At the narrowest bend of the Iron Gates (*Kazan*), the Danube plunges up to 90 metres deep between towering white limestone walls.",
         },
         climate: {
           expression: 'curious',
-          text: "Above turquoise **Uvac Canyon**, birdwatchers count more than a hundred nesting pairs of huge **griffon vultures** riding warm canyon updrafts.",
+          text: "Above turquoise Uvac Canyon, birdwatchers count more than a hundred nesting pairs of huge griffon vultures riding warm canyon updrafts.",
         },
         landmarks: {
           expression: 'happy',
-          text: "Look at **Belgrade's Kalemegdan** park at sunset—standing right where the muddy brown Sava meets the wide blue Danube.",
+          text: "Look at Belgrade's Kalemegdan park at sunset—standing right where the muddy brown Sava meets the wide blue Danube.",
         },
         recap: {
           expression: 'determined',
@@ -238,19 +238,19 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Eighteen Roman Emperors Were Born Within Modern Serbia’s Borders',
           detail:
-            'Because the Danube frontier (*Limes*) hosted major legions, **around 18 Roman emperors**—roughly one-fifth of all rulers—were born in today’s Serbia, including **Constantine the Great** (Niš), **Galerius** (Gamzigrad), and **Aurelian**.',
+            'Because the Danube frontier (*Limes*) hosted major legions, around 18 Roman emperors—roughly one-fifth of all rulers—were born in today’s Serbia, including Constantine the Great (Niš), Galerius (Gamzigrad), and Aurelian.',
         },
         {
           category: 'Food',
           title: 'Serbia Consistently Ranks Among the World’s Top Raspberry Exporters',
           detail:
-            'Misty hillsides around **Arilje** and **Ivanjica** in western Serbia produce prized **Willamette and Meeker raspberries** (*malina*)—making Serbia consistently one of Earth’s top three raspberry producers and exporters.',
+            'Misty hillsides around Arilje and Ivanjica in western Serbia produce prized Willamette and Meeker raspberries (*malina*)—making Serbia consistently one of Earth’s top three raspberry producers and exporters.',
         },
         {
           category: 'Innovation',
           title: 'Belgrade Preserves the Official UNESCO Archive of Inventor Nikola Tesla',
           detail:
-            'Inscribed in **UNESCO’s Memory of the World Register**, Belgrade’s **Nikola Tesla Museum** guards over **160,000 original documents**, blueprints, and personal notebooks belonging to the pioneering Serbian-American alternating-current inventor.',
+            'Inscribed in UNESCO’s Memory of the World Register, Belgrade’s Nikola Tesla Museum guards over 160,000 original documents, blueprints, and personal notebooks belonging to the pioneering Serbian-American alternating-current inventor.',
         },
       ],
       recap: [
@@ -265,11 +265,11 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Even Belgrade's international airport bears **Nikola Tesla's** name—honouring the inventor whose AC coils still power grids worldwide.",
+          text: "Even Belgrade's international airport bears Nikola Tesla's name—honouring the inventor whose AC coils still power grids worldwide.",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Also note the **word 'vampire'** (*vampir*)—linguists trace it straight from **18th-century Serbian folklore** entering English and German dictionaries in the 1720s.",
+          text: "Also note the word 'vampire' (*vampir*)—linguists trace it straight from 18th-century Serbian folklore entering English and German dictionaries in the 1720s.",
         },
         recap: {
           expression: 'proud',
