@@ -27,18 +27,18 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Formally standardized upon independence on 9 July 1971 (tracing its maroon-and-white serrated form back to the 19th century and 1916), Qatar’s national flag pairs a white hoist band with deep Qatari maroon (*Al-Adaam*) along nine crisp white serrated points.',
+        'Formally standardized upon independence on 9 July 1971 (tracing its maroon-and-white serrated form back to the 19th century and 1916), Qatar’s national flag pairs a white hoist band with deep Qatari maroon (Al-Adaam) along nine crisp white serrated points.',
       adoptedDate: '9 July 1971 (serrated design originated in the 19th century; maroon adopted officially 1936/1949)',
       designerOrOrigin: 'Evolved from 19th-century Qatari maritime banners under Sheikh Jassim bin Mohammed Al Thani',
       overview:
         'Holding an unmistakable **11:28** (`2.5455`) aspect ratio—the widest of any UN sovereign nation—the flag places white along roughly one-third of the hoist separated by nine white triangles jutting into the rich maroon fly.',
       symbolsAndColors: [
         {
-          name: 'Qatari Maroon (*Al-Adaam*) Fly Field',
+          name: 'Qatari Maroon (Al-Adaam) Fly Field',
           hex: '#8D1B3D',
           proportionNote: 'Right two-thirds fly field',
           officialMeaning:
-            'Honours historical sacrifices and Qatari identity—deeply tied to ancient Khor Island purple-red shellfish dye (*Purpura*) that darkened naturally to maroon under intense Gulf sunshine.',
+            'Honours historical sacrifices and Qatari identity—deeply tied to ancient Khor Island purple-red shellfish dye (Purpura) that darkened naturally to maroon under intense Gulf sunshine.',
         },
         {
           name: 'Pure White Hoist Band',
@@ -66,7 +66,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
         },
         {
           era: 'Late 19th Century–1936',
-          title: 'Red-and-White Serrated *Al-Adaam* Prototype',
+          title: 'Red-and-White Serrated Al-Adaam Prototype',
           summary:
             'Under Sheikh Jassim bin Mohammed Al Thani, Qatar adopted white hoist teeth against reddish-purple cloth—often sun-cured into distinctive maroon.',
           colors: ['#FFFFFF', '#8D1B3D'],
@@ -76,7 +76,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
           era: '1971–Present',
           title: '11:28 Qatari Maroon Nine-Pointed National Flag',
           summary:
-            'Standardized upon independence in 1971 without earlier Arabic lettering, fixing exact 11:28 dimensions, nine points, and deep *Al-Adaam* maroon.',
+            'Standardized upon independence in 1971 without earlier Arabic lettering, fixing exact 11:28 dimensions, nine points, and deep Al-Adaam maroon.',
           colors: ['#FFFFFF', '#8D1B3D'],
           layout: 'vertical',
         },
@@ -84,7 +84,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Qatar flies the world’s widest national flag at an extraordinary 11:28 ratio.',
         'Nine serrated white points mark Qatar becoming the ninth member of the 1916 Gulf treaty system.',
-        'Distinctive maroon (*Al-Adaam*) evolved from local purple shellfish dye darkening in desert sun.',
+        'Distinctive maroon (Al-Adaam) evolved from local purple shellfish dye darkening in desert sun.',
       ],
       krisCommentary: {
         intro: {
@@ -101,7 +101,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'happy',
-          text: "Earlier versions in the 1930s–1950s sometimes stitched diamonds inside each zigzag point and wrote *Qatar* in Arabic script along the middle—cleaned up neatly before 1971!",
+          text: "Earlier versions in the 1930s–1950s sometimes stitched diamonds inside each zigzag point and wrote Qatar in Arabic script along the middle—cleaned up neatly before 1971!",
         },
         recap: {
           expression: 'determined',
@@ -149,7 +149,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Because Al Zubarah was abandoned suddenly in 1811 and buried slowly by soft desert sand, archaeologists uncovered intact courtyard homes, date-syrup presses (*madbasa*), and pearl-merchant scales.",
+          text: "Because Al Zubarah was abandoned suddenly in 1811 and buried slowly by soft desert sand, archaeologists uncovered intact courtyard homes, date-syrup presses (madbasa), and pearl-merchant scales.",
         },
         timeline: {
           expression: 'happy',
@@ -167,9 +167,9 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'A low, wind-sculpted limestone peninsula roughly 160 km long, Qatar contrasts flat stony *hamada* plains and salt flats (*sabkha*) with sweeping southern barchan sand dunes plunging into Khor Al Adaid.',
+        'A low, wind-sculpted limestone peninsula roughly 160 km long, Qatar contrasts flat stony hamada plains and salt flats (sabkha) with sweeping southern barchan sand dunes plunging into Khor Al Adaid.',
       landscapeOverview:
-        'Rising subtly to Qurayn Abu al Bawl (103 m) near the southwestern desert hills, Qatar lacks permanent surface rivers, relying historically on shallow wells, seasonal *wadi* depressions, and modern coastal desalination plants beside shallow Gulf bays and coral shoals.',
+        'Rising subtly to Qurayn Abu al Bawl (103 m) near the southwestern desert hills, Qatar lacks permanent surface rivers, relying historically on shallow wells, seasonal wadi depressions, and modern coastal desalination plants beside shallow Gulf bays and coral shoals.',
       climateAndEcosystems:
         'An arid subtropical desert climate brings mild, pleasant winters and intensely hot summers (`45 °C+`); tidal coastal grey mangroves around Al Thakira shelter flamingos and herons, while dugongs graze shallow seagrass beds offshore.',
       features: [
@@ -250,7 +250,7 @@ export const QATAR_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Bronze Age Islanders Extracted Royal Purple Dye from Marine Snails',
           detail:
-            'Over 3,000 years ago, Kassite-era artisans on Bin Ghannam (Purple Island) crushed millions of *Thais savignyi* sea snails to brew rare purple textile dye—sun-curing shades that directly inspired modern Qatari maroon (*Al-Adaam*).',
+            'Over 3,000 years ago, Kassite-era artisans on Bin Ghannam (Purple Island) crushed millions of Thais savignyi sea snails to brew rare purple textile dye—sun-curing shades that directly inspired modern Qatari maroon (Al-Adaam).',
         },
         {
           category: 'Nature',
