@@ -56,7 +56,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'At the centre of the white cross sits the Coat of Arms displaying a golden cross, six draped flags, a white-and-gold open Bible (traditionally opened to John 8:32, *"The truth shall make you free"*), and ribbons reading *Dios, Patria, Libertad* and *República Dominicana*.',
+        'At the centre of the white cross sits the Coat of Arms displaying a golden cross, six draped flags, a white-and-gold open Bible (traditionally opened to John 8:32, "The truth shall make you free"), and ribbons reading *Dios, Patria, Libertad* and *República Dominicana*.',
       evolution: [
         {
           era: '1822–1844',
@@ -99,7 +99,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'curious',
-          text: "Those three words on the top ribbon—*Dios, Patria, Libertad* (God, Homeland, Liberty)—served as the secret password of Duarte's independence group!",
+          text: "Those three words on the top ribbon—Dios, Patria, Libertad (God, Homeland, Liberty)—served as the secret password of Duarte's independence group!",
         },
         evolution: {
           expression: 'explaining',
@@ -152,7 +152,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Many English words we use daily—like *canoe*, *hammock*, *barbecue*, and *hurricane*—entered Spanish and English straight from Taíno!",
+          text: "Many English words we use daily—like canoe, hammock, barbecue, and hurricane—entered Spanish and English straight from Taíno!",
         },
         timeline: {
           expression: 'explaining',
@@ -239,19 +239,19 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Larimar Is a Ocean-Blue Gemstone Found Nowhere Else on Earth',
           detail:
-            'Mined exclusively in the volcanic mountains of Barahona in the southwestern Dominican Republic, larimar is a rare blue variety of pectolite coloured by trace copper—named by jeweller Miguel Méndez after his daughter Larissa and the Spanish word for sea (*mar*).',
+            'Mined exclusively in the volcanic mountains of Barahona in the southwestern Dominican Republic, larimar is a rare blue variety of pectolite coloured by trace copper—named by jeweller Miguel Méndez after his daughter Larissa and the Spanish word for sea (mar).',
         },
         {
           category: 'Nature',
           title: 'Dominican Amber Preserves Ancient Insects in Crystal Clarity',
           detail:
-            'Formed 15–40 million years ago from the resin of extinct *Hymenaea protera* trees, Dominican amber (especially rare blue amber) is prized by palaeontologists for preserving prehistoric bees, lizards, and flowers in extraordinary detail.',
+            'Formed 15–40 million years ago from the resin of extinct Hymenaea protera trees, Dominican amber (especially rare blue amber) is prized by palaeontologists for preserving prehistoric bees, lizards, and flowers in extraordinary detail.',
         },
         {
           category: 'Culture',
           title: 'Merengue & Bachata Hold UNESCO Intangible Heritage Status',
           detail:
-            'Born in the Dominican countryside with accordion, *tambora* double-headed drum, and *güira* metal scraper, merengue (inscribed 2016) and guitar-driven bachata (2019) are celebrated globally as UNESCO cultural treasures.',
+            'Born in the Dominican countryside with accordion, tambora double-headed drum, and güira metal scraper, merengue (inscribed 2016) and guitar-driven bachata (2019) are celebrated globally as UNESCO cultural treasures.',
         },
       ],
       recap: [
@@ -270,7 +270,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Hear the crisp *scrape-scrape* of a metal güira and the thump of a tambora drum, and you know a merengue song has started!",
+          text: "Hear the crisp scrape-scrape of a metal güira and the thump of a tambora drum, and you know a merengue song has started!",
         },
         recap: {
           expression: 'proud',
