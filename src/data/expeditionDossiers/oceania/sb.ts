@@ -10,7 +10,7 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Stretching southeast in two parallel island arcs across Melanesia between Papua New Guinea and Vanuatu, this 992-island archipelago encloses crystal lagoons around Guadalcanal, Malaita, New Georgia, and outer Santa Cruz.',
     nationalHighlight:
-      'Guadalcanal’s misty peaks rise above historic **Iron Bottom Sound**, while Malaita artisans still hand-polish iridescent crimson-and-white seashell discs used in ceremonial exchanges.',
+      'Guadalcanal’s misty peaks rise above historic Iron Bottom Sound, while Malaita artisans still hand-polish iridescent crimson-and-white seashell discs used in ceremonial exchanges.',
     krisA1: {
       expression: 'friendly',
       text: "Halo! Welcome to the Solomon Islands! Notice how that crisp yellow sunshine stripe cuts diagonally between Pacific ocean blue and emerald green—anchoring five crisp white stars!",
@@ -103,26 +103,26 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Human footprints across northern Solomon islands trace over thirty millennia back alongside skilled Austronesian navigators, 1568 Spanish explorers, 1893 colonial rule, decisive World War II battles at Guadalcanal, and 1978 independence.',
       ancientRoots:
-        'Pleistocene seafarers crossed open waters into **Buka** and **Guadalcanal** roughly **30,000 years ago**, followed millennia later around ~1500 BCE by Oceanic **Lapita** outriggers (and later Polynesian arrivals to outlier islands like **Rennell**, **Bellona**, and **Tikopia**).',
+        'Pleistocene seafarers crossed open waters into Buka and Guadalcanal roughly 30,000 years ago, followed millennia later around ~1500 BCE by Oceanic **Lapita** outriggers (and later Polynesian arrivals to outlier islands like Rennell, Bellona, and Tikopia).',
       milestones: [
         {
           period: '1568 & 1893',
           title: 'Mendaña’s “Solomon” Naming & British Protectorate',
           summary:
-            'Sailing from Peru in 1568, Spanish explorer **Álvaro de Mendaña** mistook alluvial gold on Guadalcanal for King Solomon’s fabled wealth, naming the islands accordingly; harsh 19th-century labour recruitment (*blackbirding*) preceded the 1893 British Protectorate.',
+            'Sailing from Peru in 1568, Spanish explorer Álvaro de Mendaña mistook alluvial gold on Guadalcanal for King Solomon’s fabled wealth, naming the islands accordingly; harsh 19th-century labour recruitment (*blackbirding*) preceded the 1893 British Protectorate.',
         },
         {
           period: '1942–1943',
           title: 'Battle of Guadalcanal Turning Point',
           summary:
-            'From August 1942 to February 1943, fierce land, sea, and air clashes around **Henderson Field** and “**Iron Bottom Sound**” saw Coastwatchers and brave local scouts like **Sir Jacob Vouza** guide Allied forces to halt wartime Japanese Pacific expansion.',
+            'From August 1942 to February 1943, fierce land, sea, and air clashes around Henderson Field and “Iron Bottom Sound” saw Coastwatchers and brave local scouts like Sir Jacob Vouza guide Allied forces to halt wartime Japanese Pacific expansion.',
           keyFigure: 'Sir Jacob Vouza',
         },
         {
           period: '7 July 1978–Present',
           title: 'Independence & National Reconciliation',
           summary:
-            'Led peacefully to independence in July 1978 under founding Prime Minister **Sir Peter Kenilorea**, the Solomons weathered fierce 1998–2003 Malaitan–Guadalcanal land tensions (“The Tensions”) stabilized by Pacific neighbours before rebuilding steady parliamentary life.',
+            'Led peacefully to independence in July 1978 under founding Prime Minister Sir Peter Kenilorea, the Solomons weathered fierce 1998–2003 Malaitan–Guadalcanal land tensions (“The Tensions”) stabilized by Pacific neighbours before rebuilding steady parliamentary life.',
           keyFigure: 'Sir Peter Kenilorea',
         },
       ],
@@ -140,7 +140,7 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Wait until you notice tiny outer islands like **Tikopia** and **Rennell**: despite sitting deep inside Melanesia, Polynesian canoe crews settled there long ago preserving closely related Polynesian speech and customs!",
+          text: "Wait until you notice tiny outer islands like Tikopia and Rennell: despite sitting deep inside Melanesia, Polynesian canoe crews settled there long ago preserving closely related Polynesian speech and customs!",
         },
         timeline: {
           expression: 'determined',
@@ -160,7 +160,7 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Running along the Pacific Ring of Fire through twin steep jungle-draped volcanic belts framed by vast barrier reefs, the Solomon Islands showcases soaring cloud forest peaks alongside Earth’s largest raised coral atoll.',
       landscapeOverview:
-        'Two lush mountainous chains span roughly 1,500 kilometres: **Guadalcanal** lifts **Mount Popomanaseu (2,335 m)** above fertile coastal plains; **New Georgia** wraps massive volcanic cones inside turquoise **Marovo Lagoon**; steep green ridges crown **Malaita**, while far south limestone **East Rennell** forms an immense raised coral ring holding inland **Lake Tegano**.',
+        'Two lush mountainous chains span roughly 1,500 kilometres: Guadalcanal lifts Mount Popomanaseu (2,335 m) above fertile coastal plains; New Georgia wraps massive volcanic cones inside turquoise Marovo Lagoon; steep green ridges crown Malaita, while far south limestone East Rennell forms an immense raised coral ring holding inland Lake Tegano.',
       climateAndEcosystems:
         'Hot equatorial humidity sustains giant buttressed canopy trees, cascading waterfalls, and reefs packed inside the **Coral Triangle** marine biodiversity hotspot—though cyclones and seismic uplift occasionally shift coastal shorelines.',
       features: [
@@ -227,7 +227,7 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Malaitan *Tafuliae* Shell Money Still Circulates Ceremonially',
           detail:
-            'In Malaita’s **Langa Langa Lagoon**, skilled artisans break, heat-treat, hand-drill, and sand thousands of tiny crimson, white, and black seashell beads strung into valuable multi-strand belts (*tafuliae* / *bata*)—accepted alongside national bank notes for land settlements, customary reconciliation, and weddings.',
+            'In Malaita’s Langa Langa Lagoon, skilled artisans break, heat-treat, hand-drill, and sand thousands of tiny crimson, white, and black seashell beads strung into valuable multi-strand belts (*tafuliae* / *bata*)—accepted alongside national bank notes for land settlements, customary reconciliation, and weddings.',
         },
         {
           category: 'Geography',
@@ -239,7 +239,7 @@ export const SOLOMON_ISLANDS_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Iron Bottom Sound Preserves Nearly 50 Historic 1942 Vessels',
           detail:
-            'Between Guadalcanal, Savo, and the Florida Islands lies **Iron Bottom Sound**—resting place of dozens of Allied and Japanese naval vessels and aircraft from the six-month Guadalcanal Campaign now encrusted in bright tropical reef life.',
+            'Between Guadalcanal, Savo, and the Florida Islands lies Iron Bottom Sound—resting place of dozens of Allied and Japanese naval vessels and aircraft from the six-month Guadalcanal Campaign now encrusted in bright tropical reef life.',
         },
       ],
       recap: [
