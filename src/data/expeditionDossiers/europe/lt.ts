@@ -6,53 +6,53 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Once Europe’s largest medieval state stretching from the **Baltic Sea to the Black Sea**, Lithuania blends Baroque **Vilnius** spires, sweeping **Curonian Spit** wind-carved sand dunes, and a fierce love of basketball.',
+      'Once Europe’s largest medieval state stretching from the Baltic Sea to the Black Sea, Lithuania blends Baroque Vilnius spires, sweeping **Curonian Spit** wind-carved sand dunes, and a fierce love of basketball.',
     locationExplanation:
-      'Southernmost of the three **Baltic States** in Northern Europe, Lithuania borders Latvia to the north, Belarus to the east and south, Poland and Russia’s Kaliningrad exclave to the southwest, and opens west onto the **Baltic Sea**.',
+      'Southernmost of the three Baltic States in Northern Europe, Lithuania borders Latvia to the north, Belarus to the east and south, Poland and Russia’s Kaliningrad exclave to the southwest, and opens west onto the Baltic Sea.',
     nationalHighlight:
-      'One of Europe’s **oldest living Indo-European languages**, the **1990** breakthrough declaring restored independence first among Soviet republics, and UNESCO’s **Curonian Spit** dunes define Lithuania.',
+      'One of Europe’s oldest living Indo-European languages, the 1990 breakthrough declaring restored independence first among Soviet republics, and UNESCO’s Curonian Spit dunes define Lithuania.',
     krisA1: {
       expression: 'friendly',
-      text: "Labas! Welcome to Lithuania. Look at that warm **yellow, green, and red** tricolour—golden grain fields above green pine forests and historic courage below.",
+      text: "Labas! Welcome to Lithuania. Look at that warm yellow, green, and red tricolour—golden grain fields above green pine forests and historic courage below.",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Check the Baltic coast on the map: that slender curved sandbar sheltering a lagoon near Klaipėda is the **Curonian Spit**, shared cleanly with Kaliningrad.",
+      text: "Check the Baltic coast on the map: that slender curved sandbar sheltering a lagoon near Klaipėda is the Curonian Spit, shared cleanly with Kaliningrad.",
     },
     krisA3: {
       expression: 'curious',
-      text: "Why do linguists study **Lithuanian** to unlock ancient Sanskrit and Latin roots—and what stands atop the famous **Hill of Crosses**? Let's find out.",
+      text: "Why do linguists study Lithuanian to unlock ancient Sanskrit and Latin roots—and what stands atop the famous Hill of Crosses? Let's find out.",
     },
   },
   chapters: {
     flag: {
       intro:
-        'Adopted originally on **19 April 1918** upon independence (and formally re-hoisted in **1988–1990** before full Soviet breakup), Lithuania’s yellow-green-red tricolour pairs bright folk-textile hues with national optimism.',
+        'Adopted originally on 19 April 1918 upon independence (and formally re-hoisted in 1988–1990 before full Soviet breakup), Lithuania’s yellow-green-red tricolour pairs bright folk-textile hues with national optimism.',
       adoptedDate: '20 March 1989 (original independence adoption 19 April 1918; 3:5 ratio confirmed 2004)',
       designerOrOrigin: 'Designed in 1918 by a Council of Lithuania commission including Jonas Basanavičius, Tadas Daugirdas, and Antanas Žmuidzinavičius',
       overview:
-        'Three equal horizontal stripes in **3:5** proportion—bright yellow on top, dark forest green in the middle, and crimson red at the bottom.',
+        'Three equal horizontal stripes in 3:5 proportion—bright yellow on top, dark forest green in the middle, and crimson red at the bottom.',
       symbolsAndColors: [
         {
           name: 'Golden Yellow Top Stripe',
           hex: '#FDB913',
           proportionNote: 'Top horizontal third',
           officialMeaning:
-            'Symbolises the **sun, light, and golden ripening fields** of prosperity.',
+            'Symbolises the sun, light, and golden ripening fields of prosperity.',
         },
         {
           name: 'Forest Green Middle Stripe',
           hex: '#006A44',
           proportionNote: 'Middle horizontal third',
           officialMeaning:
-            'Represents Lithuania’s **lush green countryside, forests**, and enduring hope.',
+            'Represents Lithuania’s lush green countryside, forests, and enduring hope.',
         },
         {
           name: 'Crimson Red Bottom Stripe',
           hex: '#C1272D',
           proportionNote: 'Bottom horizontal third',
           officialMeaning:
-            'Honours the **earth, courage**, and blood shed defending the Lithuanian homeland.',
+            'Honours the earth, courage, and blood shed defending the Lithuanian homeland.',
         },
       ],
       evolution: [
@@ -76,16 +76,16 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Yellow represents sunlight and prosperity; green honours forests and hope; red recalls courage and earth.',
         'Designed in 1918 and restored in 1989 (scaled to 3:5 proportion in 2004).',
-        'Medieval Grand Duchy **Vytis** (charging knight) remains Lithuania’s historical state banner.',
+        'Medieval Grand Duchy Vytis (charging knight) remains Lithuania’s historical state banner.',
       ],
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Wait—don't confuse **Lithuania** with Pan-African tricolours like **Ghana** or **Ethiopia**! Notice Lithuania sits cleanly in Europe without stars or emblems, pairing warm ochre-gold, forest green, and deep crimson.",
+          text: "Wait—don't confuse Lithuania with Pan-African tricolours like Ghana or Ethiopia! Notice Lithuania sits cleanly in Europe without stars or emblems, pairing warm ochre-gold, forest green, and deep crimson.",
         },
         anatomy: {
           expression: 'curious',
-          text: "Why yellow, green, and red in 1918? Designer **Antanas Žmuidzinavičius** drew straight from traditional handwoven Lithuanian folk sashes.",
+          text: "Why yellow, green, and red in 1918? Designer Antanas Žmuidzinavičius drew straight from traditional handwoven Lithuanian folk sashes.",
         },
         meanings: {
           expression: 'friendly',
@@ -93,7 +93,7 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'surprised',
-          text: "Lithuania also legally flies a second special **State Historical Flag** on castles and anniversaries—showing medieval white knight **Vytis** galloping across crimson.",
+          text: "Lithuania also legally flies a second special State Historical Flag on castles and anniversaries—showing medieval white knight Vytis galloping across crimson.",
         },
         recap: {
           expression: 'determined',
@@ -103,33 +103,33 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'United under **King Mindaugas** in **1253** and expanded under **Gediminas** and **Vytautas the Great** into Europe’s largest 14th–15th-century realm, Lithuania joined Poland in the **1569 Commonwealth**, survived partitions and Soviet rule, and became the **first Soviet republic to declare restored independence in 1990**.',
+        'United under King Mindaugas in 1253 and expanded under Gediminas and Vytautas the Great into Europe’s largest 14th–15th-century realm, Lithuania joined Poland in the 1569 Commonwealth, survived partitions and Soviet rule, and became the first Soviet republic to declare restored independence in 1990.',
       ancientRoots:
-        'Baltic tribes built wooden hillforts along the Nemunas and Neris rivers (like **Kernavė**, UNESCO) before **Mindaugas** united them and was crowned Lithuania’s sole Christian king in **1253**; later, **Grand Duke Gediminas** invited European artisans and scholars to **Vilnius** in **1323**.',
+        'Baltic tribes built wooden hillforts along the Nemunas and Neris rivers (like Kernavė, UNESCO) before Mindaugas united them and was crowned Lithuania’s sole Christian king in 1253; later, Grand Duke Gediminas invited European artisans and scholars to Vilnius in 1323.',
       milestones: [
         {
           period: '1385–1795',
           title: 'Grand Duchy Peak & Polish–Lithuanian Commonwealth',
           summary:
-            'At its 15th-century height under **Vytautas the Great**, Lithuania stretched from the Baltic Sea to the Black Sea; the **1569 Union of Lublin** merged Poland and Lithuania into one of Europe’s early constitutional parliamentary commonwealths until **1795 partitions**.',
+            'At its 15th-century height under Vytautas the Great, Lithuania stretched from the Baltic Sea to the Black Sea; the 1569 Union of Lublin merged Poland and Lithuania into one of Europe’s early constitutional parliamentary commonwealths until 1795 partitions.',
           keyFigure: 'Grand Duke Gediminas & Vytautas the Great',
         },
         {
           period: '1918–1990',
           title: 'Interwar Republic & First to Break From the USSR',
           summary:
-            'Independent from **16 February 1918** until **1940** Soviet annexation, Lithuania’s elected parliament passed the **Act of the Re-Establishment of the State on 11 March 1990**—becoming the very first republic to declare restored independence from the Soviet Union.',
+            'Independent from 16 February 1918 until 1940 Soviet annexation, Lithuania’s elected parliament passed the Act of the Re-Establishment of the State on 11 March 1990—becoming the very first republic to declare restored independence from the Soviet Union.',
           keyFigure: 'Vytautas Landsbergis & Jonas Basanavičius',
         },
         {
           period: '2004–Present',
           title: 'EU, NATO & Eurozone Integration',
           summary:
-            'Joining **NATO** and the **European Union** in **2004** and adopting the **Euro** in **2015**, modern Lithuania grew a dynamic biotech, laser-optics, and fintech hub.',
+            'Joining NATO and the European Union in 2004 and adopting the Euro in 2015, modern Lithuania grew a dynamic biotech, laser-optics, and fintech hub.',
         },
       ],
       modernNation:
-        'A vibrant Baltic democracy combining preserved medieval lake castles (**Trakai**), Europe’s oldest eastern university (**Vilnius University, 1579**), and world-leading scientific laser manufacturing.',
+        'A vibrant Baltic democracy combining preserved medieval lake castles (Trakai), Europe’s oldest eastern university (Vilnius University, 1579), and world-leading scientific laser manufacturing.',
       recap: [
         'Crowned in 1253, King Mindaugas forged a realm that later spanned Baltic-to-Black Sea under Vytautas.',
         'On 11 March 1990, Lithuania became the first Soviet republic to declare restored independence.',
@@ -138,19 +138,19 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "On a 1420 map of Europe, the **Grand Duchy of Lithuania** actually covered more territory than France or Spain.",
+          text: "On a 1420 map of Europe, the Grand Duchy of Lithuania actually covered more territory than France or Spain.",
         },
         roots: {
           expression: 'curious',
-          text: "Walk across the wooden footbridge to red-brick **Trakai Island Castle** sitting inside Lake Galvė—built by Grand Dukes Kęstutis and Vytautas in the 14th century.",
+          text: "Walk across the wooden footbridge to red-brick Trakai Island Castle sitting inside Lake Galvė—built by Grand Dukes Kęstutis and Vytautas in the 14th century.",
         },
         timeline: {
           expression: 'surprised',
-          text: "On **11 March 1990**, Vilnius lawmakers voted boldly to restore independence **more than a year before** the USSR dissolved—defended peacefully at Vilnius TV Tower in January 1991.",
+          text: "On 11 March 1990, Vilnius lawmakers voted boldly to restore independence more than a year before the USSR dissolved—defended peacefully at Vilnius TV Tower in January 1991.",
         },
         modern: {
           expression: 'happy',
-          text: "Today Lithuanian companies build a huge share of the world's ultra-fast scientific **femtosecond lasers** used in medicine and physics.",
+          text: "Today Lithuanian companies build a huge share of the world's ultra-fast scientific femtosecond lasers used in medicine and physics.",
         },
         recap: {
           expression: 'determined',
@@ -160,9 +160,9 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Shaped by receding Ice Age sheets into gentle green plains, **over 2,800 lakes**, winding **Nemunas** river valleys, and the **98-km Curonian Spit** sand peninsula, Lithuania combines calm waterways with coastal dunes.',
+        'Shaped by receding Ice Age sheets into gentle green plains, over 2,800 lakes, winding Nemunas river valleys, and the 98-km Curonian Spit sand peninsula, Lithuania combines calm waterways with coastal dunes.',
       landscapeOverview:
-        'Lowlands and rolling glacial moraines (**Aukštojas Hill, 294 m**, the highest point) weave past pine-rimmed lakes in **Aukštaitija National Park**, while the **Nemunas River** empties into the **Curonian Lagoon** behind the narrow wind-sculpted dunes of the **Curonian Spit**.',
+        'Lowlands and rolling glacial moraines (Aukštojas Hill, 294 m, the highest point) weave past pine-rimmed lakes in Aukštaitija National Park, while the Nemunas River empties into the Curonian Lagoon behind the narrow wind-sculpted dunes of the Curonian Spit.',
       climateAndEcosystems:
         'Cool maritime–continental weather brings crisp snowy winters and mild ~20 °C summers; wetlands and mixed pine-oak forests shelter white storks (Lithuania’s national bird), moose, wolves, and migrating Baltic seabirds.',
       features: [
@@ -202,7 +202,7 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look at the **Curonian Spit** on a zoomed-in map—some sections measure barely **400 metres wide** between crashing Baltic waves and the calm lagoon.",
+          text: "Look at the Curonian Spit on a zoomed-in map—some sections measure barely 400 metres wide between crashing Baltic waves and the calm lagoon.",
         },
         landscape: {
           expression: 'curious',
@@ -210,11 +210,11 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'happy',
-          text: "In summer countryside drives, you'll spot giant twig **white stork nests** balanced atop wooden poles and barns everywhere.",
+          text: "In summer countryside drives, you'll spot giant twig white stork nests balanced atop wooden poles and barns everywhere.",
         },
         landmarks: {
           expression: 'explaining',
-          text: "Meanwhile, **Kaunas** earned UNESCO World Heritage status in **2023** for its extraordinary 1920s–1930s interwar modernist architecture.",
+          text: "Meanwhile, Kaunas earned UNESCO World Heritage status in 2023 for its extraordinary 1920s–1930s interwar modernist architecture.",
         },
         recap: {
           expression: 'determined',
@@ -230,19 +230,19 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Lithuanian Preserves Ancient Indo-European Roots Older Than Modern Romance Languages',
           detail:
-            'Linguists prize **Lithuanian** (*lietuvių kalba*) as the **most conservative living Indo-European language**, retaining archaic noun cases and sound patterns closely resembling **Sanskrit** and **Ancient Greek** (*sūnus* for son, *avis* for sheep).',
+            'Linguists prize Lithuanian (*lietuvių kalba*) as the most conservative living Indo-European language, retaining archaic noun cases and sound patterns closely resembling Sanskrit and Ancient Greek (*sūnus* for son, *avis* for sheep).',
         },
         {
           category: 'Tradition',
           title: 'More Than 100,000 Crosses Stand Upon the Hill of Crosses near Šiauliai',
           detail:
-            'Beginning in the 1830s and rebuilt repeatedly by citizens even after Soviet bulldozers cleared it in the 1960s–70s, **Kryžių kalnas (Hill of Crosses)** holds **over 100,000** wooden and iron crosses celebrating faith and peaceful endurance.',
+            'Beginning in the 1830s and rebuilt repeatedly by citizens even after Soviet bulldozers cleared it in the 1960s–70s, Kryžių kalnas (Hill of Crosses) holds over 100,000 wooden and iron crosses celebrating faith and peaceful endurance.',
         },
         {
           category: 'Culture',
           title: 'Basketball Functions Like a National Religion Across Lithuania',
           detail:
-            'After winning consecutive **EuroBasket championships in 1937 and 1939** led by Pranas Lubinas (Frank Lubin), **basketball** (*krepšinis*) became Lithuania’s defining sport—producing NBA stars like **Arvydas Sabonis** and **Jonas Valančiūnas**.',
+            'After winning consecutive EuroBasket championships in 1937 and 1939 led by Pranas Lubinas (Frank Lubin), basketball (*krepšinis*) became Lithuania’s defining sport—producing NBA stars like Arvydas Sabonis and Jonas Valančiūnas.',
         },
       ],
       recap: [
@@ -257,7 +257,7 @@ export const LITHUANIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'curious',
-          text: "Linguist Antoine Meillet once remarked that anyone wanting to hear how **early Indo-European** sounded should listen to a Lithuanian farmer speaking.",
+          text: "Linguist Antoine Meillet once remarked that anyone wanting to hear how early Indo-European sounded should listen to a Lithuanian farmer speaking.",
         },
         discoveriesB: {
           expression: 'happy',
