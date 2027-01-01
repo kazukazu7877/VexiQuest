@@ -6,18 +6,18 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Known historically as **"Serendib"**—inspiring the English word *serendipity*—emerald teardrop island Sri Lanka lifts misty **Ceylon tea mountains** and 2,300-year-old ancient stone stupas directly out of warm Indian Ocean trade currents.',
+      'Known historically as "Serendib"—inspiring the English word *serendipity*—emerald teardrop island Sri Lanka lifts misty Ceylon tea mountains and 2,300-year-old ancient stone stupas directly out of warm Indian Ocean trade currents.',
     locationExplanation:
-      'Floating southeast of peninsular India across the shallow **Palk Strait** and **Adam’s Bridge (Rama’s Bridge)** coral shoals in Southern Asia, Sri Lanka bridges Arabian Sea and Bay of Bengal shipping lanes.',
+      'Floating southeast of peninsular India across the shallow Palk Strait and Adam’s Bridge (Rama’s Bridge) coral shoals in Southern Asia, Sri Lanka bridges Arabian Sea and Bay of Bengal shipping lanes.',
     nationalHighlight:
-      'The world’s **first elected female Prime Minister (Sirimavo Bandaranaike, 1960)**, 5th-century sky citadel **Sigiriya**, and **8 UNESCO World Heritage Sites** compactly grace Sri Lanka.',
+      'The world’s first elected female Prime Minister (Sirimavo Bandaranaike, 1960), 5th-century sky citadel **Sigiriya**, and 8 UNESCO World Heritage Sites compactly grace Sri Lanka.',
     krisA1: {
       expression: 'friendly',
       text: "Ayubowan and vanakkam! Welcome to Sri Lanka! Notice how proud that golden Simha lion looks clutching a gleaming sword right inside the crimson square—framed neatly beside green and saffron-orange stripes!",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Check Sri Lanka's double-hub layout on the map: historic seaside **Colombo** drives commerce while leafy suburb **Sri Jayawardenepura Kotte** serves as official legislative capital!",
+      text: "Check Sri Lanka's double-hub layout on the map: historic seaside Colombo drives commerce while leafy suburb Sri Jayawardenepura Kotte serves as official legislative capital!",
     },
     krisA3: {
       expression: 'curious',
@@ -27,7 +27,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Rooted in the historic crimson **Royal Kandyan Banner** of the last Kingdom of Kandy, Sri Lanka’s **Lion Flag** added green and saffron hoist bands in **1951** and four **sacred *Bo* leaves** in **1972** to embrace every island community.',
+        'Rooted in the historic crimson Royal Kandyan Banner of the last Kingdom of Kandy, Sri Lanka’s Lion Flag added green and saffron hoist bands in 1951 and four sacred *Bo* leaves in 1972 to embrace every island community.',
       adoptedDate: '22 May 1972 (1978 Constitutional confirmation; Lion & stripes design from 1951)',
       designerOrOrigin: 'Evolved from the 1815 Royal Banner of the Kingdom of Kandy via the 1948–1951 Flag Committee',
       overview:
@@ -45,14 +45,14 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFBE29',
           proportionNote: 'Placed cleanly in all four corners of the red rectangle (added 1972)',
           officialMeaning:
-            'Represent the four Buddhist **Brahma-viharas**: *Metta* (loving-kindness), *Karuna* (compassion), *Mudita* (sympathetic joy), and *Upekkha* (equanimity).',
+            'Represent the four Buddhist Brahma-viharas: *Metta* (loving-kindness), *Karuna* (compassion), *Mudita* (sympathetic joy), and *Upekkha* (equanimity).',
         },
         {
           name: 'Green & Saffron-Orange Hoist Stripes',
           hex: '#00534E',
           proportionNote: 'Left vertical green (#00534E) and saffron-orange (#EB7400) bands (added 1951)',
           officialMeaning:
-            'Represent Sri Lanka’s Muslim (**green**) and Tamil (**saffron/orange**) communities standing unified beside the lion within one golden border.',
+            'Represent Sri Lanka’s Muslim (green) and Tamil (saffron/orange) communities standing unified beside the lion within one golden border.',
         },
       ],
       evolution: [
@@ -89,11 +89,11 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look carefully into the corners around Sri Lanka's golden lion: those aren't ordinary spears—they are delicate golden **Bodhi (*Bo*) tree leaves** added in 1972 representing compassion and loving-kindness!",
+          text: "Look carefully into the corners around Sri Lanka's golden lion: those aren't ordinary spears—they are delicate golden Bodhi (*Bo*) tree leaves added in 1972 representing compassion and loving-kindness!",
         },
         anatomy: {
           expression: 'curious',
-          text: "Notice how every detail—from the green-and-orange left columns to the sword-bearing lion—sits tightly enclosed inside one crisp continuous golden **unity border**!",
+          text: "Notice how every detail—from the green-and-orange left columns to the sword-bearing lion—sits tightly enclosed inside one crisp continuous golden unity border!",
         },
         meanings: {
           expression: 'happy',
@@ -111,33 +111,33 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Anchored in ancient dry-zone irrigation kingdoms of **Anuradhapura** and **Polonnaruwa**, spice-port rivalry across Portuguese, Dutch, and British colonial rule (*Ceylon*), peaceful **1948 independence**, and **1960** democratic milestone before rebuilding after civil war (**1983–2009**), Sri Lanka bridges deep antiquity and modern resilience.',
+        'Anchored in ancient dry-zone irrigation kingdoms of Anuradhapura and Polonnaruwa, spice-port rivalry across Portuguese, Dutch, and British colonial rule (*Ceylon*), peaceful 1948 independence, and 1960 democratic milestone before rebuilding after civil war (1983–2009), Sri Lanka bridges deep antiquity and modern resilience.',
       ancientRoots:
-        'From the 4th century BCE onward, early **Sinhala** kings at UNESCO **Anuradhapura** built colossal white brick stupas (*Jetavanaramaya*) and stone irrigation reservoirs (*wewa*), while northern and eastern **Tamil** kingdoms including **Jaffna** nourished South Asian Hindu maritime scholarship and temple arts.',
+        'From the 4th century BCE onward, early Sinhala kings at UNESCO Anuradhapura built colossal white brick stupas (*Jetavanaramaya*) and stone irrigation reservoirs (*wewa*), while northern and eastern Tamil kingdoms including Jaffna nourished South Asian Hindu maritime scholarship and temple arts.',
       milestones: [
         {
           period: '1505–1948',
           title: 'Portuguese, Dutch & British *Ceylon* Spice Eras',
           summary:
-            'Drawn by fragrant wild **Ceylon cinnamon**, pearls, and rubies, Portuguese (1505) and Dutch (1658) mariners held coasts until **Britain** annexed even highland **Kandy** in **1815**, introducing vast tea plantations and railways before peaceful independence on **4 February 1948**.',
+            'Drawn by fragrant wild Ceylon cinnamon, pearls, and rubies, Portuguese (1505) and Dutch (1658) mariners held coasts until Britain annexed even highland Kandy in 1815, introducing vast tea plantations and railways before peaceful independence on 4 February 1948.',
           keyFigure: 'King Kashyapa I (Sigiriya) & D.S. Senanayake',
         },
         {
           period: '1960 & 1972',
           title: 'World’s First Woman Prime Minister & Republic of Sri Lanka',
           summary:
-            'In **July 1960**, voters elected **Sirimavo Bandaranaike** as Prime Minister—making modern history as **Earth’s very first elected female head of government**; in **1972**, Ceylon adopted the traditional historic name **Sri Lanka** ("Resplendent Island").',
+            'In July 1960, voters elected Sirimavo Bandaranaike as Prime Minister—making modern history as Earth’s very first elected female head of government; in 1972, Ceylon adopted the traditional historic name Sri Lanka ("Resplendent Island").',
           keyFigure: 'Sirimavo Bandaranaike',
         },
         {
           period: '1983–Present',
           title: 'Civil Conflict Recovery, Education & Coastal Renewal',
           summary:
-            'Following a painful 26-year civil war ending in **2009** and recovering through **2022–2024 economic reforms**, Sri Lanka maintains over **92% adult literacy**, universal free public healthcare/schooling, and vibrant sapphire, spice, apparel, and eco-tourism industries.',
+            'Following a painful 26-year civil war ending in 2009 and recovering through 2022–2024 economic reforms, Sri Lanka maintains over 92% adult literacy, universal free public healthcare/schooling, and vibrant sapphire, spice, apparel, and eco-tourism industries.',
         },
       ],
       modernNation:
-        'Famous for fine **Ceylon black tea**, aromatic sweet cinnamon, natural star sapphires, and busy **Port of Colombo** maritime transshipment along Asia–Europe sea lanes.',
+        'Famous for fine Ceylon black tea, aromatic sweet cinnamon, natural star sapphires, and busy Port of Colombo maritime transshipment along Asia–Europe sea lanes.',
       recap: [
         'Ancient Anuradhapura and Polonnaruwa engineered vast stone reservoirs sustaining civilization for over a millennium.',
         'Sirimavo Bandaranaike made history in 1960 as the world’s first elected female Prime Minister.',
@@ -146,19 +146,19 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Check that historic 1960 record—nearly twenty years before Margaret Thatcher in Britain or Angela Merkel in Germany, Sri Lankan voters chose **Sirimavo Bandaranaike** as the planet's first elected woman Prime Minister!",
+          text: "Check that historic 1960 record—nearly twenty years before Margaret Thatcher in Britain or Angela Merkel in Germany, Sri Lankan voters chose Sirimavo Bandaranaike as the planet's first elected woman Prime Minister!",
         },
         roots: {
           expression: 'curious',
-          text: "Even Roman Emperor Claudius welcomed ambassadors straight from ancient Sri Lanka admiring flawless island **sapphires, pearls, and true cinnamon bark**!",
+          text: "Even Roman Emperor Claudius welcomed ambassadors straight from ancient Sri Lanka admiring flawless island sapphires, pearls, and true cinnamon bark!",
         },
         timeline: {
           expression: 'explaining',
-          text: "Ancient engineers built gigantic **man-made lake tanks (*wewa*)** connected by sloped canals so gently slanted (*1 inch per mile!*) across north-central plains that water still irrigates emerald paddy fields today!",
+          text: "Ancient engineers built gigantic man-made lake tanks (*wewa*) connected by sloped canals so gently slanted (*1 inch per mile!*) across north-central plains that water still irrigates emerald paddy fields today!",
         },
         modern: {
           expression: 'happy',
-          text: "Remember capital **Sri Jayawardenepura Kotte** just inland from commercial **Colombo**—a historic 15th-century moat-fortress city serving today as Parliament's lakeside seat!",
+          text: "Remember capital Sri Jayawardenepura Kotte just inland from commercial Colombo—a historic 15th-century moat-fortress city serving today as Parliament's lakeside seat!",
         },
         recap: {
           expression: 'determined',
@@ -168,11 +168,11 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Compact at **65,610 km²** yet shifting climates quickly across two alternating monsoons, Sri Lanka circles outward from steep mist-hung **Central Highlands** tea slopes down into dry north-central jungle ruins and golden palm beaches.',
+        'Compact at 65,610 km² yet shifting climates quickly across two alternating monsoons, Sri Lanka circles outward from steep mist-hung Central Highlands tea slopes down into dry north-central jungle ruins and golden palm beaches.',
       landscapeOverview:
-        'Lush south-central mountains lift dramatically to misty **Pidurutalagala (2,524 m)** and sacred **Sri Pada / Adam’s Peak**, feeding radial rivers (**Mahaweli Ganga**) cascading down **Horton Plains** cliff-drops ("World’s End"); surrounding lowlands hold **Yala** leopard thorn-scrub and **Galle** coral bays.',
+        'Lush south-central mountains lift dramatically to misty Pidurutalagala (2,524 m) and sacred Sri Pada / Adam’s Peak, feeding radial rivers (Mahaweli Ganga) cascading down Horton Plains cliff-drops ("World’s End"); surrounding lowlands hold Yala leopard thorn-scrub and Galle coral bays.',
       climateAndEcosystems:
-        'Because **two opposite monsoons** (*Yala* southwest & *Maha* northeast) swap halves each year, sunlit skies always shine on one coast while **Sinharaja** UNESCO rainforest shelters colorful endemic whistling thrushes, **Sri Lankan elephants**, and Earth’s highest density of **leopards** in **Yala National Park**.',
+        'Because two opposite monsoons (*Yala* southwest & *Maha* northeast) swap halves each year, sunlit skies always shine on one coast while Sinharaja UNESCO rainforest shelters colorful endemic whistling thrushes, Sri Lankan elephants, and Earth’s highest density of leopards in Yala National Park.',
       features: [
         {
           name: 'Ancient Rock Fortress of Sigiriya',
@@ -210,11 +210,11 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Picture boarding a slow bright-blue scenic train climbing out of **Kandy** past mist waterfalls straight up to **Ella and Nuwara Eliya**: air drops crisply from tropical +31 °C down to sweater-chilly +15 °C tea hedges!",
+          text: "Picture boarding a slow bright-blue scenic train climbing out of Kandy past mist waterfalls straight up to Ella and Nuwara Eliya: air drops crisply from tropical +31 °C down to sweater-chilly +15 °C tea hedges!",
         },
         landscape: {
           expression: 'curious',
-          text: "Climb 1,200 stone steps past giant sculpted stone lion paws onto flat **Sigiriya Rock**: ancient builders pumped cool fountain jets gracefully skyward atop solid rock using clever gravity pressure pipes!",
+          text: "Climb 1,200 stone steps past giant sculpted stone lion paws onto flat Sigiriya Rock: ancient builders pumped cool fountain jets gracefully skyward atop solid rock using clever gravity pressure pipes!",
         },
         climate: {
           expression: 'explaining',
@@ -222,7 +222,7 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: "And right along **Mirissa** and **Trincomalee** deep submarine trenches barely 10 km offshore, majestic **blue whales** glide alongside cheerful spinner dolphin pods!",
+          text: "And right along Mirissa and Trincomalee deep submarine trenches barely 10 km offshore, majestic blue whales glide alongside cheerful spinner dolphin pods!",
         },
         recap: {
           expression: 'determined',
@@ -238,19 +238,19 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Sri Lanka’s Ancient Name *Serendib* Coined the English Word "Serendipity"',
           detail:
-            'In **1754**, writer Horace Walpole invented the word **"serendipity"** (finding wonderful surprises by happy accident) right after reading *The Three Princes of Serendip*—a classic Persian tale set across medieval Sri Lanka (*Serendib*).',
+            'In 1754, writer Horace Walpole invented the word "serendipity" (finding wonderful surprises by happy accident) right after reading *The Three Princes of Serendip*—a classic Persian tale set across medieval Sri Lanka (*Serendib*).',
         },
         {
           category: 'Nature',
           title: 'Anuradhapura Protects the Oldest Human-Planted Tree With Continuous Written Records',
           detail:
-            'Brought as a cutting from India’s original Bodhi tree and planted ceremonially in **288 BCE** in Anuradhapura, sacred fig tree **Jaya Sri Maha Bodhi** has been continuously tended for **over 2,300 years**—Earth’s oldest reliably documented planted tree.',
+            'Brought as a cutting from India’s original Bodhi tree and planted ceremonially in 288 BCE in Anuradhapura, sacred fig tree Jaya Sri Maha Bodhi has been continuously tended for over 2,300 years—Earth’s oldest reliably documented planted tree.',
         },
         {
           category: 'Innovation',
           title: 'True "Ceylon Cinnamon" Comes From Rolling Sweet Paper-Thin Inner Tree Bark',
           detail:
-            'Unlike darker thicker cassia sold widely worldwide, sweet fragrant **"True Cinnamon"** (*Cinnamomum verum*, native to Sri Lanka) is hand-peeled from young shoots into delicate layered **paper-thin quills** prized since ancient Roman times.',
+            'Unlike darker thicker cassia sold widely worldwide, sweet fragrant "True Cinnamon" (*Cinnamomum verum*, native to Sri Lanka) is hand-peeled from young shoots into delicate layered paper-thin quills prized since ancient Roman times.',
         },
       ],
       recap: [
@@ -265,11 +265,11 @@ export const SRI_LANKA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Stand peacefully beneath golden-prop supports shading **Jaya Sri Maha Bodhi** in Anuradhapura: gardeners have watched, watered, and recorded that single living tree across **twenty-three unbroken centuries**!",
+          text: "Stand peacefully beneath golden-prop supports shading Jaya Sri Maha Bodhi in Anuradhapura: gardeners have watched, watered, and recorded that single living tree across twenty-three unbroken centuries!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Check a stick of rolled cinnamon closely next time—soft crumbly multi-layered paper curls mean authentic aromatic **Ceylon cinnamon**, not stiff single-bark cassia!",
+          text: "Check a stick of rolled cinnamon closely next time—soft crumbly multi-layered paper curls mean authentic aromatic Ceylon cinnamon, not stiff single-bark cassia!",
         },
         recap: {
           expression: 'proud',
