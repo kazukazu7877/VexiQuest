@@ -6,14 +6,14 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Spanning endless windswept grassy steppes, snowy **Altai** glacier peaks, and red fossil-rich **Gobi Desert** sandstone canyons, landlocked Mongolia preserves timeless nomadic heritage alongside memories of Earth’s largest contiguous land empire.',
+      'Spanning endless windswept grassy steppes, snowy Altai glacier peaks, and red fossil-rich **Gobi Desert** sandstone canyons, landlocked Mongolia preserves timeless nomadic heritage alongside memories of Earth’s largest contiguous land empire.',
     locationExplanation:
-      'Tucked cleanly across inner **Eastern Asia** sandwiched strictly between Russia across the north and China across the east, south, and west, Mongolia sits high upon the vast Central-East Asian Plateau.',
+      'Tucked cleanly across inner Eastern Asia sandwiched strictly between Russia across the north and China across the east, south, and west, Mongolia sits high upon the vast Central-East Asian Plateau.',
     nationalHighlight:
-      'The intricate **Soyombo** golden emblem atop crimson and eternal sky blue, **Gobi Desert** dinosaur fossils, and portable circular felt **gers** define Mongolia.',
+      'The intricate **Soyombo** golden emblem atop crimson and eternal sky blue, Gobi Desert dinosaur fossils, and portable circular felt gers define Mongolia.',
     krisA1: {
       expression: 'friendly',
-      text: "Sain bainuu! Welcome to Mongolia! Examine that crisp golden symbol stacked neatly in the left crimson band—each geometric flame, sun, moon, triangle, and yin-yang piece of the **Soyombo** tells its own story!",
+      text: "Sain bainuu! Welcome to Mongolia! Examine that crisp golden symbol stacked neatly in the left crimson band—each geometric flame, sun, moon, triangle, and yin-yang piece of the Soyombo tells its own story!",
     },
     krisA2: {
       expression: 'explaining',
@@ -27,7 +27,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted in its clean democratic form under the **1992 Constitution**, Mongolia’s red–blue–red vertical banner pairs the historic **Eternal Blue Sky** (*Möngkh Khökh Tenger*) with the sacred multi-part golden **Soyombo** ideogram.',
+        'Adopted in its clean democratic form under the 1992 Constitution, Mongolia’s red–blue–red vertical banner pairs the historic Eternal Blue Sky (*Möngkh Khökh Tenger*) with the sacred multi-part golden Soyombo ideogram.',
       adoptedDate: '12 January 1992 (Soyombo triband pattern originated 1940–1945)',
       designerOrOrigin: 'Adapted from 1940 national design removing the 1945–1992 socialist star above the Soyombo',
       overview:
@@ -45,14 +45,14 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#0066B3',
           proportionNote: 'Centre vertical third',
           officialMeaning:
-            'Honours the sacred Mongolian **Eternal Blue Sky** (*Khökh Tenger*), symbolising loyalty, peace, and clear sky fidelity.',
+            'Honours the sacred Mongolian Eternal Blue Sky (*Khökh Tenger*), symbolising loyalty, peace, and clear sky fidelity.',
         },
         {
           name: 'Golden *Soyombo* Symbol',
           hex: '#FFD900',
           proportionNote: 'Hoist stripe emblem stacking flame, sun, crescent, triangles, bars & *Arga-Bilig*',
           officialMeaning:
-            'Created in 1686 by scholar **Zanabazar**: the three-tongued flame embodies past, present, and future prosperity; sun and crescent invoke eternity; two triangles warn vigilance against foes; horizontal bars represent honesty and uprightness; central paired fishes (*Arga-Bilig*) embody vigilance (eyes never shut!) and harmony; vertical walls protect the state like fortifications.',
+            'Created in 1686 by scholar Zanabazar: the three-tongued flame embodies past, present, and future prosperity; sun and crescent invoke eternity; two triangles warn vigilance against foes; horizontal bars represent honesty and uprightness; central paired fishes (*Arga-Bilig*) embody vigilance (eyes never shut!) and harmony; vertical walls protect the state like fortifications.',
         },
       ],
       evolution: [
@@ -89,7 +89,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "No symbol on any flag carries quite as much encoded wisdom as Mongolia's **Soyombo**! Buddhist scholar-sculptor **Zanabazar** actually invented it back in **1686** as the opening glyph of a Mongolian writing alphabet!",
+          text: "No symbol on any flag carries quite as much encoded wisdom as Mongolia's Soyombo! Buddhist scholar-sculptor Zanabazar actually invented it back in 1686 as the opening glyph of a Mongolian writing alphabet!",
         },
         anatomy: {
           expression: 'curious',
@@ -97,7 +97,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Step outside onto open Mongolian pasture on a crisp October noon and you'll instantly understand why **Eternal Sky Blue** fills the centre third!",
+          text: "Step outside onto open Mongolian pasture on a crisp October noon and you'll instantly understand why Eternal Sky Blue fills the centre third!",
         },
         evolution: {
           expression: 'explaining',
@@ -111,33 +111,33 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Home to mounted **Xiongnu**, **Göktürk**, and **Chinggis Khan’s 1206 Mongol Empire** (linking East Asia cleanly across Silk Roads to Europe), Mongolia later navigated **Qing rule**, a 1921 revolution backed by Soviet allies, and a peaceful **1990 democratic transformation**.',
+        'Home to mounted Xiongnu, Göktürk, and Chinggis Khan’s 1206 Mongol Empire (linking East Asia cleanly across Silk Roads to Europe), Mongolia later navigated Qing rule, a 1921 revolution backed by Soviet allies, and a peaceful 1990 democratic transformation.',
       ancientRoots:
-        'Steppe horse-riders forged powerful mobile confederations across the Orkhon Valley centuries BCE—leaving carved runic **Orkhon inscriptions** and **Xiongnu** royal tombs before Temüjin united rival tribes as **Chinggis Khan** in **1206**.',
+        'Steppe horse-riders forged powerful mobile confederations across the Orkhon Valley centuries BCE—leaving carved runic Orkhon inscriptions and Xiongnu royal tombs before Temüjin united rival tribes as Chinggis Khan in 1206.',
       milestones: [
         {
           period: '1206–1368',
           title: 'The Mongol Empire & Capital Karakorum',
           summary:
-            'Establishing mounted horse-relay **Örtöö / Yam** postal stations, diplomatic passports (**Paiza**), religious tolerance, and paper money across Eurasia from steppe capital **Karakorum**, Mongol rule connected China, Persia, and Rus’ under *Pax Mongolica* trade.',
+            'Establishing mounted horse-relay Örtöö / Yam postal stations, diplomatic passports (Paiza), religious tolerance, and paper money across Eurasia from steppe capital Karakorum, Mongol rule connected China, Persia, and Rus’ under *Pax Mongolica* trade.',
           keyFigure: 'Chinggis Khan & Khubilai Khan',
         },
         {
           period: '1691–1924',
           title: 'Qing Sovereignty, 1911 Revival & 1921 Revolution',
           summary:
-            'After two centuries under Manchu Qing administration, Mongolia proclaimed restoration in **1911**, regained independence through revolutionary commander **Damdin Sükhbaatar** (**1921**), and formed the **Mongolian People’s Republic (1924)**.',
+            'After two centuries under Manchu Qing administration, Mongolia proclaimed restoration in 1911, regained independence through revolutionary commander Damdin Sükhbaatar (1921), and formed the Mongolian People’s Republic (1924).',
           keyFigure: 'Damdin Sükhbaatar & Queen Mandukhai',
         },
         {
           period: '1990–Present',
           title: 'Peaceful Democratic Transition & Nomadic–Urban Balance',
           summary:
-            'Mass peaceful hunger strikes and rallies on Ulaanbaatar’s Sükhbaatar Square in **1990** ended single-party rule without bloodshed—ushering democratic elections, copper/gold mining (**Oyu Tolgoi**), and proud cultural revival.',
+            'Mass peaceful hunger strikes and rallies on Ulaanbaatar’s Sükhbaatar Square in 1990 ended single-party rule without bloodshed—ushering democratic elections, copper/gold mining (Oyu Tolgoi), and proud cultural revival.',
         },
       ],
       modernNation:
-        'Holding Asia’s lowest population density (~2 people per km² across **1,564,116 km²**), modern Mongolia blends pastoral cashmere and livestock herding with mining, renewable wind/solar arrays, and democratic parliamentary debate.',
+        'Holding Asia’s lowest population density (~2 people per km² across 1,564,116 km²), modern Mongolia blends pastoral cashmere and livestock herding with mining, renewable wind/solar arrays, and democratic parliamentary debate.',
       recap: [
         'In 1206, Chinggis Khan united steppe tribes from Karakorum, creating history’s largest contiguous land empire.',
         'Mongolia regained independence in 1921 after Qing rule collapsed.',
@@ -146,19 +146,19 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Think about what **Chinggis Khan**'s relay post riders achieved across Eurasia in the 1200s: wearing silver or gold **Paiza** belt tablets, couriers galloped fresh horses every 30 km, crossing a continent faster than Europe saw again until modern railways!",
+          text: "Think about what Chinggis Khan's relay post riders achieved across Eurasia in the 1200s: wearing silver or gold Paiza belt tablets, couriers galloped fresh horses every 30 km, crossing a continent faster than Europe saw again until modern railways!",
         },
         roots: {
           expression: 'curious',
-          text: "Out in central **Orkhon Valley**, archaeologists uncovered monumental granite steles carved cleanly in 8th-century Göktürk runic letters long before European medieval chronicles!",
+          text: "Out in central Orkhon Valley, archaeologists uncovered monumental granite steles carved cleanly in 8th-century Göktürk runic letters long before European medieval chronicles!",
         },
         timeline: {
           expression: 'happy',
-          text: "During freezing January **1990** nights in Ulaanbaatar, peaceful protesters stood calmly in −30 °C cold winning multi-party elections without firing a single shot!",
+          text: "During freezing January 1990 nights in Ulaanbaatar, peaceful protesters stood calmly in −30 °C cold winning multi-party elections without firing a single shot!",
         },
         modern: {
           expression: 'surprised',
-          text: "Even Mongolia's postal service remains legendary—today traditional nomad families still pack **felt *gers*** onto trucks and camels following lush summer grass!",
+          text: "Even Mongolia's postal service remains legendary—today traditional nomad families still pack felt *gers* onto trucks and camels following lush summer grass!",
         },
         recap: {
           expression: 'determined',
@@ -168,11 +168,11 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'High, bright, and astonishingly wide—averaging roughly **1,580 metres** elevation across **1.56 million km²**—Mongolia rises westward to snow-capped **Altai** peaks while sweeping south across the gravelly fossil-filled **Gobi Desert** and north into Siberian pine taiga.',
+        'High, bright, and astonishingly wide—averaging roughly 1,580 metres elevation across 1.56 million km²—Mongolia rises westward to snow-capped Altai peaks while sweeping south across the gravelly fossil-filled Gobi Desert and north into Siberian pine taiga.',
       landscapeOverview:
-        'Jagged western **Altai Mountains** peak at **Khüiten Peak (4,374 m)** overlooking clear sapphire mountain lakes like **Khövsgöl Nuur** ("Blue Pearl of Mongolia" holding ~70% of national fresh surface water); central rolling green **Khangai** steppe slopes eastward into endless grasslands before dropping smoothly across red sandstone cliffs of **Flaming Cliffs (Bayanzag)** in the dry **Gobi**.',
+        'Jagged western Altai Mountains peak at Khüiten Peak (4,374 m) overlooking clear sapphire mountain lakes like Khövsgöl Nuur ("Blue Pearl of Mongolia" holding ~70% of national fresh surface water); central rolling green Khangai steppe slopes eastward into endless grasslands before dropping smoothly across red sandstone cliffs of Flaming Cliffs (Bayanzag) in the dry Gobi.',
       climateAndEcosystems:
-        'Extreme continental climate sparks **300+ crisp sunny days** per year alongside bitter winter freezes (−30 to −40 °C), sheltering wild **Przewalski’s horses (*takhi*)** restored from captivity, elusive **snow leopards**, **Bactrian two-humped camels**, and rare **Gobi bears** (*Mazaalai*).',
+        'Extreme continental climate sparks 300+ crisp sunny days per year alongside bitter winter freezes (−30 to −40 °C), sheltering wild Przewalski’s horses (*takhi*) restored from captivity, elusive snow leopards, Bactrian two-humped camels, and rare Gobi bears (*Mazaalai*).',
       features: [
         {
           name: 'Flaming Cliffs (Bayanzag) & Gobi Desert',
@@ -210,19 +210,19 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Forget movies showing all desert as endless soft sand—most of Mongolia's **Gobi** looks like sweeping crisp gravel flats studded with glowing orange sandstone cliffs and wild herds of **two-humped Bactrian camels**!",
+          text: "Forget movies showing all desert as endless soft sand—most of Mongolia's Gobi looks like sweeping crisp gravel flats studded with glowing orange sandstone cliffs and wild herds of two-humped Bactrian camels!",
         },
         landscape: {
           expression: 'curious',
-          text: "In 1923, explorers digging at glowing red **Bayanzag (Flaming Cliffs)** cracked open prehistoric nests holding the **very first scientifically verified dinosaur eggs**!",
+          text: "In 1923, explorers digging at glowing red Bayanzag (Flaming Cliffs) cracked open prehistoric nests holding the very first scientifically verified dinosaur eggs!",
         },
         climate: {
           expression: 'explaining',
-          text: "Wait until you check Mongolia's weather nickname: **'Land of the Eternal Blue Sky'**—because crisp high-pressure skies shine sunny blue over **260–300 days** every year, even at −25 °C!",
+          text: "Wait until you check Mongolia's weather nickname: 'Land of the Eternal Blue Sky'—because crisp high-pressure skies shine sunny blue over 260–300 days every year, even at −25 °C!",
         },
         landmarks: {
           expression: 'happy',
-          text: "Over in central Hustai National Park, wild short-legged **Takhi (Przewalski's horses)**—once totally extinct in the wild!—gallop freely across golden grass once again!",
+          text: "Over in central Hustai National Park, wild short-legged Takhi (Przewalski's horses)—once totally extinct in the wild!—gallop freely across golden grass once again!",
         },
         recap: {
           expression: 'determined',
@@ -238,19 +238,19 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: '*Khöömii* Throat Singers Produce Two Distinct Notes From One Voice',
           detail:
-            'Inscribed by UNESCO alongside the two-stringed horsehead fiddle (**Morin Khuur**), nomadic **Khöömii** vocalists shape breath and tongue resonance across a deep low drone while whistling a crystal-clear high melody **overtone simultaneously**—mimicking wind across mountain valleys.',
+            'Inscribed by UNESCO alongside the two-stringed horsehead fiddle (Morin Khuur), nomadic Khöömii vocalists shape breath and tongue resonance across a deep low drone while whistling a crystal-clear high melody overtone simultaneously—mimicking wind across mountain valleys.',
         },
         {
           category: 'Architecture',
           title: 'The Circular Felt *Ger* Packs Onto One Truck Yet Withstands −40 °C Gales',
           detail:
-            'Built with collapsing willow-wood *khana* lattice walls, bright painted roof poles radiating from a central *toono* skylight wheel, and thick sheep-wool **felt insulation**, a family **ger** packs cleanly in ~60–90 minutes and deflects fierce circular steppe gales naturally.',
+            'Built with collapsing willow-wood *khana* lattice walls, bright painted roof poles radiating from a central *toono* skylight wheel, and thick sheep-wool felt insulation, a family ger packs cleanly in ~60–90 minutes and deflects fierce circular steppe gales naturally.',
         },
         {
           category: 'Tradition',
           title: 'Every July’s *Naadam* Festival Features "Three Games of Courage"',
           detail:
-            'Uniting communities nationwide each July, **Naadam** (*Eriin Gurvan Naadam*) showcases **Bökh** traditional wrestling, **horse racing** (up to 15–30 km across open steppe ridden fearlessly by young child jockeys!), and composite-bow **archery**—now welcoming women archers and girls too.',
+            'Uniting communities nationwide each July, Naadam (*Eriin Gurvan Naadam*) showcases Bökh traditional wrestling, horse racing (up to 15–30 km across open steppe ridden fearlessly by young child jockeys!), and composite-bow archery—now welcoming women archers and girls too.',
         },
       ],
       recap: [
@@ -265,7 +265,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Step inside a cosy Mongolia **ger** right during a −30 °C February blizzard: its round aerodynamic curves turn tearing gales gently aside while a central stove keeps tea piping warm!",
+          text: "Step inside a cosy Mongolia ger right during a −30 °C February blizzard: its round aerodynamic curves turn tearing gales gently aside while a central stove keeps tea piping warm!",
         },
         discoveriesB: {
           expression: 'happy',
