@@ -146,7 +146,7 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Even the name 'Bahamas' echoes Spanish *Baja Mar*—meaning 'shallow sea'—for the vast turquoise banks beneath the islands.",
+          text: "Even the name 'Bahamas' echoes Spanish Baja Mar—meaning 'shallow sea'—for the vast turquoise banks beneath the islands.",
         },
         roots: {
           expression: 'curious',
