@@ -6,18 +6,18 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Guarded by snow-crowned **Hindu Kush** peaks and crossed for millennia by Silk Road caravans carrying **Badakhshan lapis lazuli**, Afghanistan links Central, Southern, and Western Asia along dramatic high-altitude passes.',
+      'Guarded by snow-crowned **Hindu Kush** peaks and crossed for millennia by Silk Road caravans carrying Badakhshan lapis lazuli, Afghanistan links Central, Southern, and Western Asia along dramatic high-altitude passes.',
     locationExplanation:
-      'A landlocked country at the crossroads of **Southern and Central Asia**, Afghanistan borders Iran to the west, Turkmenistan, Uzbekistan, and Tajikistan to the north, China through the narrow **Wakhan Corridor** in the far northeast, and Pakistan to the east and south.',
+      'A landlocked country at the crossroads of Southern and Central Asia, Afghanistan borders Iran to the west, Turkmenistan, Uzbekistan, and Tajikistan to the north, China through the narrow Wakhan Corridor in the far northeast, and Pakistan to the east and south.',
     nationalHighlight:
-      'Ancient **Bactrian and Gandharan** Silk Road crossroads, the soaring brick **Minaret of Jam**, turquoise travertine dams at **Band-e-Amir**, and towering **Noshaq** (7,492 m) showcase Afghanistan’s rugged heritage.',
+      'Ancient Bactrian and Gandharan Silk Road crossroads, the soaring brick Minaret of Jam, turquoise travertine dams at Band-e-Amir, and towering Noshaq (7,492 m) showcase Afghanistan’s rugged heritage.',
     krisA1: {
       expression: 'friendly',
       text: "Salaam! Welcome to Afghanistan. Look at this black, crimson, and green vertical tricolour—inside the white emblem sits a mosque pulpit framed by sheaves of wheat and the solar year 1298.",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Trace that thin finger of land stretching east in the upper corner on the map—that's the **Wakhan Corridor**, threading between towering mountain ranges all the way to China.",
+      text: "Trace that thin finger of land stretching east in the upper corner on the map—that's the Wakhan Corridor, threading between towering mountain ranges all the way to China.",
     },
     krisA3: {
       expression: 'curious',
@@ -27,11 +27,11 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Shown here is the 2:3 vertical tricolour of **black, crimson red, and green** adopted under Afghanistan’s **2004 constitution** (and slightly refined in **2013**), centring the white national emblem across the middle band.',
+        'Shown here is the 2:3 vertical tricolour of black, crimson red, and green adopted under Afghanistan’s 2004 constitution (and slightly refined in 2013), centring the white national emblem across the middle band.',
       adoptedDate: '4 January 2004 (2013 emblem refinement; Taliban white Shahada banner adopted in August 2021)',
       designerOrOrigin: 'Rooted in King Amanullah Khan’s 1928–1929 tricolour tradition and modernised by the 2004 Constitutional Loya Jirga',
       overview:
-        'Three equal vertical bands of black (hoist), crimson red (centre), and green (fly) in 2:3 proportion, displaying a detailed white emblem with a mosque *mihrab* and *minbar*, twin small flags, wheat wreath, *Shahada*, and **1298 SH** (1919 CE).',
+        'Three equal vertical bands of black (hoist), crimson red (centre), and green (fly) in 2:3 proportion, displaying a detailed white emblem with a mosque *mihrab* and *minbar*, twin small flags, wheat wreath, *Shahada*, and 1298 SH (1919 CE).',
       symbolsAndColors: [
         {
           name: 'Black Hoist Band',
@@ -61,11 +61,11 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred across the red stripe and overlapping slightly onto black and green',
           officialMeaning:
-            'Features a mosque niche (*mihrab*) facing Mecca with a pulpit (*minbar*), two small banners, rising sun rays, wheat sheaves, the *Shahada* above, and **1298** (the Solar Hijri year matching **1919**, when Afghanistan regained full foreign-policy independence).',
+            'Features a mosque niche (*mihrab*) facing Mecca with a pulpit (*minbar*), two small banners, rising sun rays, wheat sheaves, the *Shahada* above, and 1298 (the Solar Hijri year matching 1919, when Afghanistan regained full foreign-policy independence).',
         },
       ],
       emblemNote:
-        'Notice the Solar Hijri date **1298** beneath the mosque—it marks **1919 CE**, rather than the Islamic lunar year, making Afghanistan’s emblem uniquely tied to the Persian-solar calendar.',
+        'Notice the Solar Hijri date 1298 beneath the mosque—it marks 1919 CE, rather than the Islamic lunar year, making Afghanistan’s emblem uniquely tied to the Persian-solar calendar.',
       evolution: [
         {
           era: '1928–1973',
@@ -94,7 +94,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'The 2:3 tricolour shown uses black, crimson red, and green vertical bands with a centred white national emblem.',
-        'The emblem’s mosque, wheat wreath, and Solar Hijri year **1298** commemorate **1919** independence.',
+        'The emblem’s mosque, wheat wreath, and Solar Hijri year 1298 commemorate 1919 independence.',
         'Afghanistan’s flag history has shifted across royal, republican, and post-2021 white *Shahada* banners.',
       ],
       krisCommentary: {
@@ -108,7 +108,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'friendly',
-          text: "Look at the Arabic numerals at the base: **١٢٩٨** reads **1298** in the Solar Hijri calendar, pointing straight to **1919 CE**.",
+          text: "Look at the Arabic numerals at the base: ١٢٩٨ reads 1298 in the Solar Hijri calendar, pointing straight to 1919 CE.",
         },
         evolution: {
           expression: 'explaining',
@@ -122,22 +122,22 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Positioned at Asia’s strategic hinge, Afghanistan nurtured ancient **Bactrian** cities and Buddhist **Gandharan** monasteries along the Silk Road before **Ahmad Shah Durrani** forged the modern Afghan state in **1747**.',
+        'Positioned at Asia’s strategic hinge, Afghanistan nurtured ancient Bactrian cities and Buddhist Gandharan monasteries along the Silk Road before Ahmad Shah Durrani forged the modern Afghan state in 1747.',
       ancientRoots:
-        'Archaeological sites such as **Mundigak** and **Shortugai** linked Indus Valley traders to Central Asian mines by 2000 BCE; later, **Bactria**, the **Kushan Empire**, and **Ghaznavid** and **Timurid** courts turned Balkh, Ghazni, and Herat into luminous centres of Persian poetry, astronomy, and tilework.',
+        'Archaeological sites such as Mundigak and Shortugai linked Indus Valley traders to Central Asian mines by 2000 BCE; later, Bactria, the Kushan Empire, and Ghaznavid and Timurid courts turned Balkh, Ghazni, and Herat into luminous centres of Persian poetry, astronomy, and tilework.',
       milestones: [
         {
           period: '1747',
           title: 'Founding of the Durrani Empire',
           summary:
-            'A council (*loya jirga*) of tribal leaders in **Kandahar** elected **Ahmad Shah Durrani** ruler, uniting Afghan provinces into an empire stretching from Khorasan toward the Indus and Kashmir.',
+            'A council (*loya jirga*) of tribal leaders in Kandahar elected Ahmad Shah Durrani ruler, uniting Afghan provinces into an empire stretching from Khorasan toward the Indus and Kashmir.',
           keyFigure: 'Ahmad Shah Durrani',
         },
         {
           period: '1919',
           title: 'Third Anglo-Afghan War & Full Sovereignty',
           summary:
-            'After decades of nineteenth-century British–Russian "Great Game" rivalry, **King Amanullah Khan** secured complete diplomatic independence in the **1919 Treaty of Rawalpindi** and launched sweeping modernisation reforms.',
+            'After decades of nineteenth-century British–Russian "Great Game" rivalry, King Amanullah Khan secured complete diplomatic independence in the 1919 Treaty of Rawalpindi and launched sweeping modernisation reforms.',
           keyFigure: 'King Amanullah Khan',
         },
         {
@@ -161,15 +161,15 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'surprised',
-          text: "Standing 65 metres tall in a steep gorge along the Hari River, the twelfth-century brick **Minaret of Jam** survived centuries hidden away from major roads with intricate terracotta calligraphy still intact.",
+          text: "Standing 65 metres tall in a steep gorge along the Hari River, the twelfth-century brick Minaret of Jam survived centuries hidden away from major roads with intricate terracotta calligraphy still intact.",
         },
         timeline: {
           expression: 'curious',
-          text: "Notice how traditional **Loya Jirga** grand councils have shaped key turning points—from electing Ahmad Shah Durrani in 1747 to adopting the 2004 constitution.",
+          text: "Notice how traditional Loya Jirga grand councils have shaped key turning points—from electing Ahmad Shah Durrani in 1747 to adopting the 2004 constitution.",
         },
         modern: {
           expression: 'friendly',
-          text: "In western **Herat**, farmers have turned dry fields into some of the world's finest **saffron** harvests, prized globally for deep aroma and crimson threads.",
+          text: "In western Herat, farmers have turned dry fields into some of the world's finest saffron harvests, prized globally for deep aroma and crimson threads.",
         },
         recap: {
           expression: 'determined',
@@ -179,11 +179,11 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Anchored by the jagged **Hindu Kush** mountain spine slicing northeast to southwest, Afghanistan climbs from irrigated northern river plains and southern sand deserts to glaciated **7,000-metre** peaks.',
+        'Anchored by the jagged Hindu Kush mountain spine slicing northeast to southwest, Afghanistan climbs from irrigated northern river plains and southern sand deserts to glaciated 7,000-metre peaks.',
       landscapeOverview:
-        'Mountains above 2,000 metres cover nearly two-thirds of the country, culminating at **Noshaq (7,492 m)** in the **Wakhan Corridor** between the Pamir and Karakoram ranges. To the north lie fertile Amu Darya steppes, while the arid **Registan** and **Sistan** basins stretch across the south and west.',
+        'Mountains above 2,000 metres cover nearly two-thirds of the country, culminating at Noshaq (7,492 m) in the Wakhan Corridor between the Pamir and Karakoram ranges. To the north lie fertile Amu Darya steppes, while the arid Registan and Sistan basins stretch across the south and west.',
       climateAndEcosystems:
-        'Continental extremes bring crisp snowy winters and hot, dry summers, feeding seasonal meltwater rivers (**Helmand**, **Kabul**, **Hari**). High alpine valleys shelter elusive **snow leopards**, **Marco Polo sheep**, and **Siberian ibex**, alongside wild pistachio woodlands.',
+        'Continental extremes bring crisp snowy winters and hot, dry summers, feeding seasonal meltwater rivers (Helmand, Kabul, Hari). High alpine valleys shelter elusive snow leopards, Marco Polo sheep, and Siberian ibex, alongside wild pistachio woodlands.',
       features: [
         {
           name: 'Mount Noshaq & Wakhan Corridor',
@@ -214,22 +214,22 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
         { name: 'Kandahar', role: 'Southern Historical Capital & Pomegranate Valley', coords: [65.7101, 31.6289] },
       ],
       recap: [
-        'The **Hindu Kush** dominates central and northeastern Afghanistan, rising to **Noshaq (7,492 m)**.',
-        '**Band-e-Amir** in Bamyan forms six vivid blue alpine lakes behind natural travertine mineral dams.',
+        'The Hindu Kush dominates central and northeastern Afghanistan, rising to Noshaq (7,492 m).',
+        'Band-e-Amir in Bamyan forms six vivid blue alpine lakes behind natural travertine mineral dams.',
         'Snowmelt from high peaks nourishes oasis cities like Kabul, Herat, and Kandahar across arid basins.',
       ],
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look at the elevation shading across Afghanistan—the **Hindu Kush** acts like a giant stone wall dividing Central Asian steppes from the Indus plains.",
+          text: "Look at the elevation shading across Afghanistan—the Hindu Kush acts like a giant stone wall dividing Central Asian steppes from the Indus plains.",
         },
         landscape: {
           expression: 'surprised',
-          text: "Hard to believe until you see it: **Band-e-Amir** isn't built with concrete! Mineral-rich spring water slowly deposited natural white travertine walls that dammed six cobalt-blue lakes in the middle of dusty Bamyan canyon.",
+          text: "Hard to believe until you see it: Band-e-Amir isn't built with concrete! Mineral-rich spring water slowly deposited natural white travertine walls that dammed six cobalt-blue lakes in the middle of dusty Bamyan canyon.",
         },
         climate: {
           expression: 'curious',
-          text: "Even Kabul sits higher than Denver—around **1,790 metres** above sea level—so winter snowstorms blanketing the city give way to crisp, sunny summers.",
+          text: "Even Kabul sits higher than Denver—around 1,790 metres above sea level—so winter snowstorms blanketing the city give way to crisp, sunny summers.",
         },
         landmarks: {
           expression: 'happy',
@@ -243,25 +243,25 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     didYouKnow: {
       intro:
-        'Royal blue **lapis lazuli** prized by Egyptian pharaohs and Renaissance painters, medieval wind-powered grain mills, and **Buzkashi** equestrian tradition reveal Afghanistan’s ingenuity.',
+        'Royal blue **lapis lazuli** prized by Egyptian pharaohs and Renaissance painters, medieval wind-powered grain mills, and Buzkashi equestrian tradition reveal Afghanistan’s ingenuity.',
       items: [
         {
           category: 'Geography',
           title: 'Badakhshan Supplied the Ancient World’s Finest Lapis Lazuli',
           detail:
-            'For over **6,000 years**, miners at **Sar-e-Sang** high in Afghanistan’s Badakhshan mountains extracted deep ultramarine **lapis lazuli**—inlaid into **Tutankhamun’s** golden burial mask in Egypt and ground into rare blue pigment for **Renaissance** paintings.',
+            'For over 6,000 years, miners at Sar-e-Sang high in Afghanistan’s Badakhshan mountains extracted deep ultramarine lapis lazuli—inlaid into Tutankhamun’s golden burial mask in Egypt and ground into rare blue pigment for Renaissance paintings.',
         },
         {
           category: 'Innovation',
           title: 'Medieval Afghan & Persian Engineers Built Vertical-Axis Windmills',
           detail:
-            'Long before European post windmills appeared, tenth-century engineers across arid **Sistan** (straddling western Afghanistan and eastern Iran) erected **panemone windmills** (*asbad*) harnessing fierce seasonal winds to grind wheat and lift irrigation water.',
+            'Long before European post windmills appeared, tenth-century engineers across arid Sistan (straddling western Afghanistan and eastern Iran) erected panemone windmills (*asbad*) harnessing fierce seasonal winds to grind wheat and lift irrigation water.',
         },
         {
           category: 'Culture',
           title: 'Nowruz Spring & Kite-Flying Traditions Brighten Mountain Valleys',
           detail:
-            'Welcoming the vernal equinox (**Nowruz**) on 21 March brings *haft-mewa* seven-fruit compote, poetry gatherings, and festive **kite-flying** (*gudiparan bazi*), where colourful tissue-paper kites dance over Kabul’s terraced hillsides.',
+            'Welcoming the vernal equinox (Nowruz) on 21 March brings *haft-mewa* seven-fruit compote, poetry gatherings, and festive kite-flying (*gudiparan bazi*), where colourful tissue-paper kites dance over Kabul’s terraced hillsides.',
         },
       ],
       recap: [
@@ -276,7 +276,7 @@ export const AFGHANISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Renaissance painters in Italy literally called lapis-lazuli pigment **ultramarine**—meaning 'beyond the sea'—because it arrived by caravan and ship all the way from Badakhshan.",
+          text: "Renaissance painters in Italy literally called lapis-lazuli pigment ultramarine—meaning 'beyond the sea'—because it arrived by caravan and ship all the way from Badakhshan.",
         },
         discoveriesB: {
           expression: 'happy',
