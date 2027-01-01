@@ -86,7 +86,7 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'surprised',
-          text: "Norwegian sailors cheerfully nicknamed the 1844–1899 blended union corner-badge *Sildesalaten*—literally 'the Herring Salad'—before cheering its removal!",
+          text: "Norwegian sailors cheerfully nicknamed the 1844–1899 blended union corner-badge Sildesalaten—literally 'the Herring Salad'—before cheering its removal!",
         },
         recap: {
           expression: 'determined',
@@ -152,7 +152,7 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Shaped like an elongated granite spine sliced transversely along its Atlantic side by colossal U-shaped drowned glacier valleys (*fjords*), Norway climbs sharply from sea surf straight to snowy alpine glaciers.',
+        'Shaped like an elongated granite spine sliced transversely along its Atlantic side by colossal U-shaped drowned glacier valleys (fjords), Norway climbs sharply from sea surf straight to snowy alpine glaciers.',
       landscapeOverview:
         'The ancient Scandinavian Mountains rise starkly from coastal western shores—peaking at Galdhøpiggen (2,469 m) in Jotunheimen—dropping dramatically along colossal **Sognefjord (205 km long, 1,308 m deep)** and Geirangerfjord while sloping gently east toward evergreen Glomma timber valleys around Oslo, soaring north past the Lofoten granite needles to North Cape (Nordkapp).',
       climateAndEcosystems:
