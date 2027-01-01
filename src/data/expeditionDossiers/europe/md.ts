@@ -251,7 +251,7 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Cricova’s Underground Streets Named After Grape Varieties',
           detail:
-            'Like Mileștii Mici, the neighbouring Cricova cellar forms a full subterranean town where delivery vans drive down wide limestone avenues named *Cabernet*, *Chardonnay*, and *Fetească*.',
+            'Like Mileștii Mici, the neighbouring Cricova cellar forms a full subterranean town where delivery vans drive down wide limestone avenues named Cabernet, Chardonnay, and *Fetească*.',
         },
       ],
       recap: [
