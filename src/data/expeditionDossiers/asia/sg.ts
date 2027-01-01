@@ -105,7 +105,7 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Known early in 14th-century chronicles as sea-port Temasek before Srivijaya prince Sang Nila Utama christened it Singapura ("Lion City"), the island evolved from 1819 British free port and 1942–1945 wartime hardship into independent 1965 republic under Lee Kuan Yew.',
       ancientRoots:
-        'Excavations on Fort Canning Hill (*Bukit Larangan*) unearthed 14th-century Javanese gold ornaments, Chinese celadon ceramics, and the carved Singapore Stone inscription proving Temasek thrived long before Sir Stamford Raffles inked an 1819 British trading-post treaty.',
+        'Excavations on Fort Canning Hill (Bukit Larangan) unearthed 14th-century Javanese gold ornaments, Chinese celadon ceramics, and the carved Singapore Stone inscription proving Temasek thrived long before Sir Stamford Raffles inked an 1819 British trading-post treaty.',
       milestones: [
         {
           period: '1819–1945',
@@ -228,13 +228,13 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Culture',
-          title: 'Singapore’s Street *Hawker Culture* Joined UNESCO Intangible Heritage in 2020',
+          title: 'Singapore’s Street Hawker Culture Joined UNESCO Intangible Heritage in 2020',
           detail:
-            'Honouring thousands of affordable open-air hawker centres (*Maxwell, Tiong Bahru, Lau Pa Sat*) serving Malay *nasi lemak*, Hainanese chicken rice, Tamil *roti prata*, and spicy *laksa* cleanly side by side, UNESCO inscribed Singapore Hawker Culture in 2020 as community dining rooms.',
+            'Honouring thousands of affordable open-air hawker centres (Maxwell, Tiong Bahru, Lau Pa Sat) serving Malay nasi lemak, Hainanese chicken rice, Tamil roti prata, and spicy laksa cleanly side by side, UNESCO inscribed Singapore Hawker Culture in 2020 as community dining rooms.',
         },
         {
           category: 'Innovation',
-          title: 'Singapore Engineered "Four National Taps" Including *NEWater* Ultra-Pure Recycling',
+          title: 'Singapore Engineered "Four National Taps" Including NEWater Ultra-Pure Recycling',
           detail:
             'Lacking natural lakes or deep aquifers, Singapore collects rainfall from two-thirds of land area into reservoirs, desalinates seawater, and treats used municipal water cleanly via microfiltration, reverse osmosis, and UV light into ultra-pure NEWater safe for microchip fabs and drinking.',
         },
@@ -257,7 +257,7 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'happy',
-          text: "Ever heard of reserving a Hawker table cleanly with a packet of tissues (*chope*!)? That friendly unspoken Singapore street rule lets diners go queue safely for sizzling *char kway teow*!",
+          text: "Ever heard of reserving a Hawker table cleanly with a packet of tissues (chope!)? That friendly unspoken Singapore street rule lets diners go queue safely for sizzling char kway teow!",
         },
         discoveriesB: {
           expression: 'surprised',
