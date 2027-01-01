@@ -6,53 +6,53 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Where snowy **Julian Alps** drop past emerald **Lake Bled** into subterranean **karst** limestone caverns and a sunlit sliver of the **Adriatic Sea**, Slovenia packs extraordinary European diversity into a forest-rich alpine nation.',
+      'Where snowy Julian Alps drop past emerald Lake Bled into subterranean **karst** limestone caverns and a sunlit sliver of the Adriatic Sea, Slovenia packs extraordinary European diversity into a forest-rich alpine nation.',
     locationExplanation:
-      'Situated at the meeting point of the **Alps, the Mediterranean, and the Pannonian Basin** in Southern-Central Europe, Slovenia borders Italy to the west, Austria to the north, Hungary to the northeast, Croatia to the south and east, and meets the **Adriatic Sea** along a 47-km coast.',
+      'Situated at the meeting point of the Alps, the Mediterranean, and the Pannonian Basin in Southern-Central Europe, Slovenia borders Italy to the west, Austria to the north, Hungary to the northeast, Croatia to the south and east, and meets the Adriatic Sea along a 47-km coast.',
     nationalHighlight:
-      'Home to the **Karst Plateau** (giving Earth’s geology the global term **"karst"**), **Mount Triglav (2,864 m)** depicted right on its flag, **500-year-old Idrija mercury heritage**, and **Lipica’s Lipizzaner** horses.',
+      'Home to the Karst Plateau (giving Earth’s geology the global term "karst"), **Mount Triglav (2,864 m)** depicted right on its flag, 500-year-old Idrija mercury heritage, and Lipica’s Lipizzaner horses.',
     krisA1: {
       expression: 'friendly',
-      text: "Živjo! Welcome to Slovenia. Look closely inside that upper-left crest—white jagged **Mount Triglav**, three golden stars, and two blue Adriatic wave lines.",
+      text: "Živjo! Welcome to Slovenia. Look closely inside that upper-left crest—white jagged Mount Triglav, three golden stars, and two blue Adriatic wave lines.",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Check the Adriatic corner on the map: Slovenia reaches the Mediterranean through historic Venetian port towns like **Piran** and **Koper** tucked neatly between Italy and Croatia.",
+      text: "Check the Adriatic corner on the map: Slovenia reaches the Mediterranean through historic Venetian port towns like Piran and Koper tucked neatly between Italy and Croatia.",
     },
     krisA3: {
       expression: 'curious',
-      text: "Did you know Slovenia gave the world the scientific word **karst**, or that it guards Europe's oldest known wooden wheel (~5,200 years old)? Let's explore.",
+      text: "Did you know Slovenia gave the world the scientific word karst, or that it guards Europe's oldest known wooden wheel (~5,200 years old)? Let's explore.",
     },
   },
   chapters: {
     flag: {
       intro:
-        'Adopted upon declaring independence on **25 June 1991**, Slovenia’s **1:2** horizontal white-blue-red tricolour pairs traditional Carniolan colours with a modern geometric shield designed by **Marko Pogačnik**.',
+        'Adopted upon declaring independence on 25 June 1991, Slovenia’s 1:2 horizontal white-blue-red tricolour pairs traditional Carniolan colours with a modern geometric shield designed by Marko Pogačnik.',
       adoptedDate: '25 June 1991 (coat of arms designed 1991 by Marko Pogačnik)',
       designerOrOrigin: 'Adapted from the 1848 Carniolan tricolour with modern 1991 Mount Triglav emblem by sculptor Marko Pogačnik',
       overview:
-        'Three equal horizontal stripes in **1:2** proportion—white on top, blue in the middle, and red below—charged in the upper hoist across white and blue with a **blue shield edged in red** depicting **white three-peaked Mount Triglav**, two wavy blue lines, and **three six-pointed golden stars**.',
+        'Three equal horizontal stripes in 1:2 proportion—white on top, blue in the middle, and red below—charged in the upper hoist across white and blue with a blue shield edged in red depicting white three-peaked Mount Triglav, two wavy blue lines, and three six-pointed golden stars.',
       symbolsAndColors: [
         {
           name: 'White, Blue & Red Horizontal Stripes',
           hex: '#005DA4',
           proportionNote: 'White (#FFFFFF), blue (#005DA4), and red (#ED1C24) equal thirds',
           officialMeaning:
-            'Derived from the **1848 Duchy of Carniola** (*Kranjska*) colours echoing Slavic heritage and national unity.',
+            'Derived from the 1848 Duchy of Carniola (*Kranjska*) colours echoing Slavic heritage and national unity.',
         },
         {
           name: 'Mount Triglav & Adriatic Waves',
           hex: '#FFFFFF',
           proportionNote: 'Three-peaked white silhouette above twin blue waves',
           officialMeaning:
-            'Honours Slovenia’s highest summit, **Mount Triglav (2,864 m)**, and its **rivers and Adriatic coastline**.',
+            'Honours Slovenia’s highest summit, Mount Triglav (2,864 m), and its rivers and Adriatic coastline.',
         },
         {
           name: 'Three Golden Six-Pointed Stars',
           hex: '#FFDD00',
           proportionNote: 'Inverted triangle of gold stars above Mount Triglav',
           officialMeaning:
-            'Taken from the medieval **Counts of Celje** (*Grofje Celjski*) coat of arms, symbolising sovereign historical continuity.',
+            'Taken from the medieval Counts of Celje (*Grofje Celjski*) coat of arms, symbolising sovereign historical continuity.',
         },
       ],
       evolution: [
@@ -81,19 +81,19 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Spot the quick way to tell **Slovenia** and **Slovakia** apart: **Slovenia's shield sits tucked right onto the white-and-blue seam** showing **three golden stars** above white **Mount Triglav** in a **1:2** wide banner.",
+          text: "Spot the quick way to tell Slovenia and Slovakia apart: Slovenia's shield sits tucked right onto the white-and-blue seam showing three golden stars above white Mount Triglav in a 1:2 wide banner.",
         },
         anatomy: {
           expression: 'curious',
-          text: "Notice how sculptor **Marko Pogačnik** drew Mount Triglav and the waves cleanly like a minimalist geometric logo rather than old medieval heraldry.",
+          text: "Notice how sculptor Marko Pogačnik drew Mount Triglav and the waves cleanly like a minimalist geometric logo rather than old medieval heraldry.",
         },
         meanings: {
           expression: 'friendly',
-          text: "Three gold six-pointed stars above Triglav link straight back to the powerful 14th–15th-century **Counts of Celje**.",
+          text: "Three gold six-pointed stars above Triglav link straight back to the powerful 14th–15th-century Counts of Celje.",
         },
         evolution: {
           expression: 'happy',
-          text: "Local tradition says every Slovene should climb real **Mount Triglav** at least once in their lifetime—the exact mountain pictured right on the flag.",
+          text: "Local tradition says every Slovene should climb real Mount Triglav at least once in their lifetime—the exact mountain pictured right on the flag.",
         },
         recap: {
           expression: 'determined',
@@ -103,33 +103,33 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Rooted in early medieval Slavic **Carantania**—where princes took power in an ancient vernacular stone-throne ceremony—Slovenia spent centuries under **Habsburg** rule before joining **Yugoslavia (1918–1991)** and emerging peacefully as an EU and Eurozone nation.',
+        'Rooted in early medieval Slavic Carantania—where princes took power in an ancient vernacular stone-throne ceremony—Slovenia spent centuries under Habsburg rule before joining Yugoslavia (1918–1991) and emerging peacefully as an EU and Eurozone nation.',
       ancientRoots:
-        'Marsh dwellers at **Ljubljana Marshes** crafted Europe’s oldest known wooden wheel (~3200 BCE) millennia before Roman **Emona (Ljubljana)** and the 7th-century Alpine Slavic principality of **Carantania** (*Karantanija*).',
+        'Marsh dwellers at Ljubljana Marshes crafted Europe’s oldest known wooden wheel (~3200 BCE) millennia before Roman Emona (Ljubljana) and the 7th-century Alpine Slavic principality of Carantania (*Karantanija*).',
       milestones: [
         {
           period: '1550–1918',
           title: 'First Printed Slovene Books & Habsburg Enlightenment',
           summary:
-            'Reformer **Primož Trubar** printed the very first books in Slovene (*Abecedarium* & *Catechismus*, **1550**), cementing national literature across centuries of Habsburg rule until **1918**.',
+            'Reformer Primož Trubar printed the very first books in Slovene (*Abecedarium* & *Catechismus*, 1550), cementing national literature across centuries of Habsburg rule until 1918.',
           keyFigure: 'Primož Trubar & poet France Prešeren',
         },
         {
           period: '1918–1991',
           title: 'Yugoslavia & Ten-Day Independence War (1991)',
           summary:
-            'Joining Yugoslavia after WWI, Slovenia held a decisive independence referendum and declared sovereignty on **25 June 1991**, securing freedom after the brief **Ten-Day War** via the Brioni Agreement.',
+            'Joining Yugoslavia after WWI, Slovenia held a decisive independence referendum and declared sovereignty on 25 June 1991, securing freedom after the brief Ten-Day War via the Brioni Agreement.',
           keyFigure: 'Milan Kučan & Jože Pučnik',
         },
         {
           period: '2004–Present',
           title: 'EU, Schengen & First Ex-Yugoslav Eurozone Nation',
           summary:
-            'Joining the **European Union** and **NATO (2004)** and becoming the first former Yugoslav state to adopt the **Euro (2007)**, Slovenia built a green, high-value manufacturing and tourism economy.',
+            'Joining the European Union and NATO (2004) and becoming the first former Yugoslav state to adopt the Euro (2007), Slovenia built a green, high-value manufacturing and tourism economy.',
         },
       ],
       modernNation:
-        'A stable parliamentary republic praised for high literacy, **60% forest cover**, **Jože Plečnik’s** Ljubljana riverfront architecture, and sustainable Alpine-Mediterranean development.',
+        'A stable parliamentary republic praised for high literacy, 60% forest cover, Jože Plečnik’s Ljubljana riverfront architecture, and sustainable Alpine-Mediterranean development.',
       recap: [
         'Early medieval Carantania pioneered Slavic participatory prince-enthronement traditions.',
         'Primož Trubar printed the first Slovene books in 1550, preserving linguistic identity.',
@@ -138,19 +138,19 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Even Thomas Jefferson read about **Carantania's ancient Prince's Stone** ceremony, where medieval rulers swore in the local Slovene tongue to uphold justice before taking office.",
+          text: "Even Thomas Jefferson read about Carantania's ancient Prince's Stone ceremony, where medieval rulers swore in the local Slovene tongue to uphold justice before taking office.",
         },
         roots: {
           expression: 'surprised',
-          text: "Archaeologists dredging **Ljubljana Marshes** unearthed a preserved **ash-wood wheel and axle dating back roughly 5,200 years**—Earth's oldest known wooden wheel.",
+          text: "Archaeologists dredging Ljubljana Marshes unearthed a preserved ash-wood wheel and axle dating back roughly 5,200 years—Earth's oldest known wooden wheel.",
         },
         timeline: {
           expression: 'curious',
-          text: "Did you notice Slovenia's national anthem (*Zdravljica*, 'A Toast') by **France Prešeren** celebrates peace and friendship among all nations rather than battle?",
+          text: "Did you notice Slovenia's national anthem (*Zdravljica*, 'A Toast') by France Prešeren celebrates peace and friendship among all nations rather than battle?",
         },
         modern: {
           expression: 'happy',
-          text: "Architect **Jože Plečnik** reshaped central Ljubljana's Triple Bridge, riverside market colonnades, and library into a UNESCO-listed outdoor living room.",
+          text: "Architect Jože Plečnik reshaped central Ljubljana's Triple Bridge, riverside market colonnades, and library into a UNESCO-listed outdoor living room.",
         },
         recap: {
           expression: 'determined',
@@ -160,11 +160,11 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Rising from warm **Adriatic** salt pans and limestone **Karst** caves in the southwest straight up into snowy **Julian Alps** peaks—then sloping east into **Pannonian** vineyards—Slovenia compresses four major European regions into just **20,273 km²**.',
+        'Rising from warm Adriatic salt pans and limestone Karst caves in the southwest straight up into snowy Julian Alps peaks—then sloping east into Pannonian vineyards—Slovenia compresses four major European regions into just 20,273 km².',
       landscapeOverview:
-        'Alpine peaks crown **Triglav National Park** at **Mount Triglav (2,864 m)** beside turquoise **Lake Bled** and the glacial **Soča River**, while the porous **Kras (Karst) Plateau** hides vast underground river canyons at **Škocjan** and **Postojna** amidst **~58–60% forest cover**.',
+        'Alpine peaks crown Triglav National Park at Mount Triglav (2,864 m) beside turquoise Lake Bled and the glacial Soča River, while the porous Kras (Karst) Plateau hides vast underground river canyons at Škocjan and Postojna amidst ~58–60% forest cover.',
       climateAndEcosystems:
-        'Mediterranean sunshine warms coastal **Piran** while Alpine winters blanket **Kranjska Gora**; intact Dinaric beech-fir forests sustain Europe’s healthiest **brown bear**, **lynx**, and blind cave-dwelling **olm (*Proteus anguinus*)** salamanders.',
+        'Mediterranean sunshine warms coastal Piran while Alpine winters blanket Kranjska Gora; intact Dinaric beech-fir forests sustain Europe’s healthiest brown bear, lynx, and blind cave-dwelling olm (*Proteus anguinus*) salamanders.',
       features: [
         {
           name: 'Triglav National Park & Lake Bled',
@@ -202,19 +202,19 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Imagine skiing snowy **Julian Alps** peaks in the morning and sipping seaside espresso on **Piran's Adriatic square** two hours later.",
+          text: "Imagine skiing snowy Julian Alps peaks in the morning and sipping seaside espresso on Piran's Adriatic square two hours later.",
         },
         landscape: {
           expression: 'surprised',
-          text: "Walk inside UNESCO **Škocjan Caves** and you cross a narrow footbridge suspended nearly **50 metres above an underground roaring river** inside a cavern huge enough for a cathedral.",
+          text: "Walk inside UNESCO Škocjan Caves and you cross a narrow footbridge suspended nearly 50 metres above an underground roaring river inside a cavern huge enough for a cathedral.",
         },
         climate: {
           expression: 'curious',
-          text: "Deep inside **Postojna Cave** lives the pale blind **olm (*human fish*)**—a tiny pink cave salamander that can live nearly a century.",
+          text: "Deep inside Postojna Cave lives the pale blind olm (*human fish*)—a tiny pink cave salamander that can live nearly a century.",
         },
         landmarks: {
           expression: 'happy',
-          text: "And in eastern **Maribor** grows **Stara trta**—over **400 years old**, recognised as the world's oldest still-bearing grapevine.",
+          text: "And in eastern Maribor grows Stara trta—over 400 years old, recognised as the world's oldest still-bearing grapevine.",
         },
         recap: {
           expression: 'determined',
@@ -230,19 +230,19 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Slovenia’s *Kras* Plateau Gave Geology the Global Word "Karst"',
           detail:
-            'Because 19th-century geologists first mapped disappearing rivers, sinkholes, and limestone caverns across southwestern Slovenia’s **Kras** (German *Karst*) plateau, **"karst"** became the universal scientific name for soluble-rock landscapes worldwide.',
+            'Because 19th-century geologists first mapped disappearing rivers, sinkholes, and limestone caverns across southwestern Slovenia’s Kras (German *Karst*) plateau, "karst" became the universal scientific name for soluble-rock landscapes worldwide.',
         },
         {
           category: 'Tradition',
           title: 'Beekeeping & Painted Beehive Fronts (*Panjes*) Are Deeply Cherished Heritage',
           detail:
-            'Recognised by **UNESCO (2022)**, Slovenia counts **over 11,000 beekeepers** caring for gentle native **Carniolan honeybees** (*Apis mellifera carnica*)—traditionally housed in colourful wooden beehives painted with witty folk stories (**panjske končnice**), plus **UN World Bee Day (20 May)** proposed by Slovenia.',
+            'Recognised by UNESCO (2022), Slovenia counts over 11,000 beekeepers caring for gentle native Carniolan honeybees (*Apis mellifera carnica*)—traditionally housed in colourful wooden beehives painted with witty folk stories (panjske končnice), plus UN World Bee Day (20 May) proposed by Slovenia.',
         },
         {
           category: 'Nature',
           title: 'The Famous Lipizzaner Stallions Originated at Lipica Stud Farm (1580)',
           detail:
-            'Founded by Habsburg Archduke Charles II in **1580** inside Slovenia’s karst pastures, **Lipica Stud Farm** has bred **Lipizzaner** classical dressage horses (born dark and turning luminous white with age) for over **440 continuous years**.',
+            'Founded by Habsburg Archduke Charles II in 1580 inside Slovenia’s karst pastures, Lipica Stud Farm has bred Lipizzaner classical dressage horses (born dark and turning luminous white with age) for over 440 continuous years.',
         },
       ],
       recap: [
@@ -257,11 +257,11 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'curious',
-          text: "Every **20 May**, the UN celebrates **World Bee Day** worldwide on the birthday of **Anton Janša (1734–1773)**, Slovenia's pioneering royal beekeeping teacher.",
+          text: "Every 20 May, the UN celebrates World Bee Day worldwide on the birthday of Anton Janša (1734–1773), Slovenia's pioneering royal beekeeping teacher.",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And next time you read about 'karst towers' in Vietnam or China, remember that exact word started in **Slovenia's Kras**.",
+          text: "And next time you read about 'karst towers' in Vietnam or China, remember that exact word started in Slovenia's Kras.",
         },
         recap: {
           expression: 'proud',
