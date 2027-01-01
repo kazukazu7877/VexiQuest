@@ -244,7 +244,7 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Yogurt’s Signature Bacterium Is Named *Lactobacillus bulgaricus*',
           detail:
-            'In 1905, Bulgarian physician Stamen Grigorov identified the specific lactic-acid bacterium—*Lactobacillus delbrueckii subsp. bulgaricus*—that gives traditional Bulgarian *kiselo mlyako* yogurt its tangy taste and probiotic health benefits.',
+            'In 1905, Bulgarian physician Stamen Grigorov identified the specific lactic-acid bacterium—Lactobacillus delbrueckii subsp. bulgaricus—that gives traditional Bulgarian kiselo mlyako yogurt its tangy taste and probiotic health benefits.',
         },
         {
           category: 'Culture',
@@ -255,8 +255,8 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Kazanlak’s Rose Valley distills roughly 3,500 kg of petals per kilogram of rose oil.',
-        'Dr. Stamen Grigorov discovered *Lactobacillus bulgaricus* in traditional Bulgarian yogurt in 1905.',
-        '24 May celebrates the Cyrillic alphabet alongside living folk traditions like *Kukeri*.',
+        'Dr. Stamen Grigorov discovered Lactobacillus bulgaricus in traditional Bulgarian yogurt in 1905.',
+        '24 May celebrates the Cyrillic alphabet alongside living folk traditions like Kukeri.',
       ],
       krisCommentary: {
         intro: {
