@@ -210,7 +210,7 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'curious',
-          text: "Deep inside Postojna Cave lives the pale blind olm (*human fish*)—a tiny pink cave salamander that can live nearly a century.",
+          text: "Deep inside Postojna Cave lives the pale blind olm (human fish)—a tiny pink cave salamander that can live nearly a century.",
         },
         landmarks: {
           expression: 'happy',
@@ -228,9 +228,9 @@ export const SLOVENIA_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Geography',
-          title: 'Slovenia’s *Kras* Plateau Gave Geology the Global Word "Karst"',
+          title: 'Slovenia’s Kras Plateau Gave Geology the Global Word "Karst"',
           detail:
-            'Because 19th-century geologists first mapped disappearing rivers, sinkholes, and limestone caverns across southwestern Slovenia’s Kras (German *Karst*) plateau, "karst" became the universal scientific name for soluble-rock landscapes worldwide.',
+            'Because 19th-century geologists first mapped disappearing rivers, sinkholes, and limestone caverns across southwestern Slovenia’s Kras (German Karst) plateau, "karst" became the universal scientific name for soluble-rock landscapes worldwide.',
         },
         {
           category: 'Tradition',
