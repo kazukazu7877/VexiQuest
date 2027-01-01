@@ -8,9 +8,9 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Tucked along the Caribbean coast of Central America where dense Maya-studded rainforest meets the second-largest barrier reef on Earth, Belize blends Caribbean warmth with Central American wildness.',
     locationExplanation:
-      'Bordered by Mexico to the north, Guatemala to the west and south, and the Caribbean Sea to the east, Belize is the only Central American nation where **English** is the official language.',
+      'Bordered by Mexico to the north, Guatemala to the west and south, and the Caribbean Sea to the east, Belize is the only Central American nation where English is the official language.',
     nationalHighlight:
-      'Home to the UNESCO **Belize Barrier Reef Reserve System**, the circular **Great Blue Hole**, ancient Maya cities like **Caracol** and **Xunantunich**, and inland hurricane-safe capital **Belmopan**.',
+      'Home to the UNESCO **Belize Barrier Reef Reserve System**, the circular **Great Blue Hole**, ancient Maya cities like Caracol and Xunantunich, and inland hurricane-safe capital Belmopan.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Belize! Spot that royal blue banner edged top and bottom in red, with a white disc showing woodcutters beside a mahogany tree and the motto *Sub Umbra Floreo*.",
@@ -27,7 +27,7 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **21 September 1981**—Independence Day—the 3:5 Belizean flag adapts the 1950 People’s United Party banner by adding red borders and placing the historic national **coat of arms** squarely at the centre.',
+        'Adopted on 21 September 1981—Independence Day—the 3:5 Belizean flag adapts the 1950 People’s United Party banner by adding red borders and placing the historic national coat of arms squarely at the centre.',
       adoptedDate: '21 September 1981 (standardised 2019)',
       designerOrOrigin: 'Everal Waight and Inez Sanchez (incorporating colonial/national arms)',
       overview:
@@ -52,11 +52,11 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred circle with 50-leaf wreath and shield',
           officialMeaning:
-            'Features a **mahogany tree** (historic timber backbone), logging tools (paddle, squaring axe, beating axe, two-man saw), a sailing ship, Mestizo and Afro-Belizean woodcutters, and the Latin motto *Sub Umbra Floreo* ("Under the Shade I Flourish").',
+            'Features a mahogany tree (historic timber backbone), logging tools (paddle, squaring axe, beating axe, two-man saw), a sailing ship, Mestizo and Afro-Belizean woodcutters, and the Latin motto *Sub Umbra Floreo* ("Under the Shade I Flourish").',
         },
       ],
       emblemNote:
-        'The **50 leaves** framing the white disc commemorate **1950**, the year Belize’s organised nationalist movement began.',
+        'The 50 leaves framing the white disc commemorate 1950, the year Belize’s organised nationalist movement began.',
       evolution: [
         {
           era: '1919–1981',
@@ -113,28 +113,28 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Belize’s history stretches from **Classic Maya** temple-cities of over 100,000 people through British **Baymen** timber camps, **Garifuna** coastal arrivals, and **1981** independence.',
+        'Belize’s history stretches from Classic Maya temple-cities of over 100,000 people through British Baymen timber camps, Garifuna coastal arrivals, and 1981 independence.',
       ancientRoots:
-        'For more than two millennia, **Maya** civilisation flourished across Belize—building towering stepped pyramids, astronomical plazas, and jade-traded centres at **Caracol**, **Xunantunich**, **Lamanai**, and **Altun Ha**.',
+        'For more than two millennia, Maya civilisation flourished across Belize—building towering stepped pyramids, astronomical plazas, and jade-traded centres at Caracol, Xunantunich, Lamanai, and Altun Ha.',
       milestones: [
         {
           period: '1638–1862',
           title: 'Baymen Logwood Cutters & British Honduras',
           summary:
-            'English and Scottish sailors known as **Baymen** settled the coast to harvest logwood and mahogany using enslaved African labour; after repelling a Spanish fleet at the **1798 Battle of St. George’s Caye**, the territory formally became the colony of **British Honduras** in 1862.',
+            'English and Scottish sailors known as Baymen settled the coast to harvest logwood and mahogany using enslaved African labour; after repelling a Spanish fleet at the 1798 Battle of St. George’s Caye, the territory formally became the colony of British Honduras in 1862.',
         },
         {
           period: '1961–1970',
           title: 'Hurricane Hattie & Building Belmopan',
           summary:
-            'After **Hurricane Hattie** devastated coastal Belize City in **1961**, planners constructed a brand-new, hurricane-safe inland capital at **Belmopan** in **1970**.',
+            'After Hurricane Hattie devastated coastal Belize City in 1961, planners constructed a brand-new, hurricane-safe inland capital at Belmopan in 1970.',
           keyFigure: 'George Cadle Price (Father of the Nation)',
         },
         {
           period: '1981–Present',
           title: 'Independent Belize',
           summary:
-            'Renamed **Belize** in 1973, the country achieved full independence on **21 September 1981** under Prime Minister **George Cadle Price**, maintaining strong ties to both CARICOM and Central America.',
+            'Renamed Belize in 1973, the country achieved full independence on 21 September 1981 under Prime Minister George Cadle Price, maintaining strong ties to both CARICOM and Central America.',
         },
       ],
       modernNation:
@@ -169,11 +169,11 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Belize packs dramatic ecological variety into a compact territory—sweeping from low mangrove coasts and **450+ offshore cays** up into the forested **Maya Mountains**.',
+        'Belize packs dramatic ecological variety into a compact territory—sweeping from low mangrove coasts and 450+ offshore cays up into the forested Maya Mountains.',
       landscapeOverview:
-        'Northern Belize forms flat limestone plains dotted with lagoons, while the south rises steeply across the **Maya Mountains** and **Mountain Pine Ridge** to **Doyle’s Delight (1,124 m)**. Just offshore, the **300-km Belize Barrier Reef** shelters crystal lagoons and three rare Caribbean coral atolls.',
+        'Northern Belize forms flat limestone plains dotted with lagoons, while the south rises steeply across the Maya Mountains and Mountain Pine Ridge to Doyle’s Delight (1,124 m). Just offshore, the 300-km Belize Barrier Reef shelters crystal lagoons and three rare Caribbean coral atolls.',
       climateAndEcosystems:
-        'Tropical monsoon rains nourish broadleaf rainforests sheltering jaguars (protected at **Cockscomb Basin Wildlife Sanctuary**), Baird’s tapirs, scarlet macaws, and coastal West Indian manatees.',
+        'Tropical monsoon rains nourish broadleaf rainforests sheltering jaguars (protected at Cockscomb Basin Wildlife Sanctuary), Baird’s tapirs, scarlet macaws, and coastal West Indian manatees.',
       features: [
         {
           name: 'Belize Barrier Reef & Great Blue Hole',
@@ -238,19 +238,19 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'The Great Blue Hole Was Once a Dry Limestone Cave',
           detail:
-            'Measuring **318 metres across** and **124 metres deep** inside Lighthouse Reef Atoll, the **Great Blue Hole** formed during Ice Age low sea levels as an underground cavern whose roof collapsed before rising oceans flooded it—popularised worldwide by **Jacques Cousteau** in 1971.',
+            'Measuring 318 metres across and 124 metres deep inside Lighthouse Reef Atoll, the Great Blue Hole formed during Ice Age low sea levels as an underground cavern whose roof collapsed before rising oceans flooded it—popularised worldwide by Jacques Cousteau in 1971.',
         },
         {
           category: 'Culture',
           title: 'Central America’s Only English-Official Nation',
           detail:
-            'Surrounded by Spanish-speaking neighbours, Belize is the **only country in Central America with English as its official language**—spoken alongside Belizean Kriol, Spanish, Maya languages, and Garifuna.',
+            'Surrounded by Spanish-speaking neighbours, Belize is the only country in Central America with English as its official language—spoken alongside Belizean Kriol, Spanish, Maya languages, and Garifuna.',
         },
         {
           category: 'Tradition',
           title: 'Garifuna Language, Dance & Music Hold UNESCO Heritage Status',
           detail:
-            'Coastal towns like **Dangriga** and **Hopkins** celebrate **Garifuna** culture—born from Afro-Indigenous Caribbean heritage—famous for *punta* drumming, turtle-shell percussion, and *cassava* bread.',
+            'Coastal towns like Dangriga and Hopkins celebrate Garifuna culture—born from Afro-Indigenous Caribbean heritage—famous for *punta* drumming, turtle-shell percussion, and *cassava* bread.',
         },
       ],
       recap: [
