@@ -209,7 +209,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: 'Estonians joke that their country has five seasons instead of four: spring, summer, autumn, winter, and *flood season* in Soomaa!',
+          text: 'Estonians joke that their country has five seasons instead of four: spring, summer, autumn, winter, and flood season in Soomaa!',
         },
         landscape: {
           expression: 'curious',
@@ -225,7 +225,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'determined',
-          text: 'Time for Chapter 04—paperless e-government, Tallinn’s UNESCO Old Town, and the wild 360-degree swing sport called *kiiking*!',
+          text: 'Time for Chapter 04—paperless e-government, Tallinn’s UNESCO Old Town, and the wild 360-degree swing sport called kiiking!',
         },
       },
     },
@@ -247,15 +247,15 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Tradition',
-          title: '*Kiiking*: The Estonian Sport of Swinging Full 360° Loops',
+          title: 'Kiiking: The Estonian Sport of Swinging Full 360° Loops',
           detail:
             'Invented in Estonia in the 1990s, kiiking (from *kiik*, meaning "swing") straps athletes onto rigid steel-shaft swings up to seven metres long, pumping their legs until they whirl completely over the top bar in full 360-degree circles!',
         },
       ],
       recap: [
         'Estonia became the first nation to offer nationwide online voting in 2005.',
-        'Tallinn’s Old Town preserves 14th-century walls and *Raeapteek*, operating since 1422.',
-        '*Kiiking* is a uniquely Estonian sport of pumping rigid swings full 360 degrees over the bar.',
+        'Tallinn’s Old Town preserves 14th-century walls and Raeapteek, operating since 1422.',
+        'Kiiking is a uniquely Estonian sport of pumping rigid swings full 360 degrees over the bar.',
       ],
       krisCommentary: {
         intro: {
@@ -264,11 +264,11 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'curious',
-          text: 'That medieval *Raeapteek* pharmacy on Tallinn’s Town Hall Square has been mixing remedies for over 600 years—medieval customers once bought unicorn-horn powder there!',
+          text: 'That medieval Raeapteek pharmacy on Tallinn’s Town Hall Square has been mixing remedies for over 600 years—medieval customers once bought unicorn-horn powder there!',
         },
         discoveriesB: {
           expression: 'surprised',
-          text: 'And *kiiking* is no playground swing: athletes strap their feet and wrists in tight because spinning a full 360-degree loop over a seven-metre steel bar takes serious core strength.',
+          text: 'And kiiking is no playground swing: athletes strap their feet and wrists in tight because spinning a full 360-degree loop over a seven-metre steel bar takes serious core strength.',
         },
         recap: {
           expression: 'proud',
@@ -279,7 +279,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: 'Singing Revolution, Soomaa’s fifth season, and *kiiking*—Estonia is stamped in MY ATLAS!',
+    text: 'Singing Revolution, Soomaa’s fifth season, and kiiking—Estonia is stamped in MY ATLAS!',
   },
   sources: [
     { title: 'Historic Centre (Old Town) of Tallinn', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org', year: '2024' },
