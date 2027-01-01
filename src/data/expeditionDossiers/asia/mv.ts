@@ -58,9 +58,9 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
       evolution: [
         {
           era: '1903–1953',
-          title: 'Sultanate Black–White *Dhandimathi* Hoist Banner',
+          title: 'Sultanate Black–White Dhandimathi Hoist Banner',
           summary:
-            'Traditional crimson sultanate flags added alternating diagonal black-and-white hoist bars (*Dhandimathi*) alongside the central green crescent box.',
+            'Traditional crimson sultanate flags added alternating diagonal black-and-white hoist bars (Dhandimathi) alongside the central green crescent box.',
           colors: ['#000000', '#FFFFFF', '#D21034'],
           layout: 'canton',
         },
@@ -105,7 +105,7 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled over 2,500 years ago by seafarers out of South Asia and early Southeast Asia, Maldives thrived first as a Buddhist realm before converting cleanly to Islam in 1153, resisting 16th-century Portuguese takeover, signing a British protection pact, and achieving independence in 1965.',
       ancientRoots:
-        'For centuries across the medieval Indian Ocean, Maldivian atolls supplied practically the global currency standard of small money cowrie shells (*Cypraea moneta*) shipped cleanly to West Africa, Bengal, and China alongside dried skipjack tuna and coconut fibre rope (*coir*).',
+        'For centuries across the medieval Indian Ocean, Maldivian atolls supplied practically the global currency standard of small money cowrie shells (*Cypraea moneta*) shipped cleanly to West Africa, Bengal, and China alongside dried skipjack tuna and coconut fibre rope (coir).',
       milestones: [
         {
           period: '1153 & 1558–1573',
@@ -138,11 +138,11 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Wait until you hear what medieval Maldivian islands traded for food and silk: billions of tiny white *cowrie seashells* plucked off reefs—used straight as everyday pocket cash clear across Mali, Ghana, and China!",
+          text: "Wait until you hear what medieval Maldivian islands traded for food and silk: billions of tiny white cowrie seashells plucked off reefs—used straight as everyday pocket cash clear across Mali, Ghana, and China!",
         },
         roots: {
           expression: 'curious',
-          text: "In downtown Malé, check Old Friday Mosque (*Hukuru Miskiy*, 1656)—craftsmen carved interlocking Porites brain-coral blocks so snugly together without messy mortar you can barely slide a knife blade between joints!",
+          text: "In downtown Malé, check Old Friday Mosque (Hukuru Miskiy, 1656)—craftsmen carved interlocking Porites brain-coral blocks so snugly together without messy mortar you can barely slide a knife blade between joints!",
         },
         timeline: {
           expression: 'explaining',
@@ -228,9 +228,9 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Culture',
-          title: 'The English Word *"Atoll"* Comes Straight From Maldivian *Dhivehi*',
+          title: 'The English Word "Atoll" Comes Straight From Maldivian Dhivehi',
           detail:
-            'Charles Darwin himself popularised the term globally in 1842 after borrowing "atoll" directly from the Maldivian *Dhivehi* word **atholhu**—meaning an administrative ring of coral islands cradling an inner lagoon.',
+            'Charles Darwin himself popularised the term globally in 1842 after borrowing "atoll" directly from the Maldivian Dhivehi word **atholhu**—meaning an administrative ring of coral islands cradling an inner lagoon.',
         },
         {
           category: 'Innovation',
@@ -246,7 +246,7 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Geography’s word "atoll" derives directly from Maldivian Dhivehi *atholhu*.',
+        'Geography’s word "atoll" derives directly from Maldivian Dhivehi atholhu.',
         'In 2009, Maldives’ cabinet signed climate pledges underwater in scuba gear to warn of rising oceans.',
         'At 300 km² and ~2.4 m maximum natural elevation, Maldives is Asia’s smallest and Earth’s flattest country.',
       ],
@@ -261,7 +261,7 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "On calm warm nights along Vaadhoo and Mudhdhoo shores, tiny glowing plankton (*ostracods* and dinoflagellates) turn wet footprints into starry neon blue constellations right along white coral sand!",
+          text: "On calm warm nights along Vaadhoo and Mudhdhoo shores, tiny glowing plankton (ostracods and dinoflagellates) turn wet footprints into starry neon blue constellations right along white coral sand!",
         },
         recap: {
           expression: 'proud',
@@ -272,7 +272,7 @@ export const MALDIVES_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "26 coral atolls, Earth's lowest natural profile, and the *atholhu* ocean heritage—Maldives is stamped in MY ATLAS!",
+    text: "26 coral atolls, Earth's lowest natural profile, and the atholhu ocean heritage—Maldives is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Baa Atoll Biosphere Reserve & Coral-Stone Mosques', publisher: 'UNESCO World Heritage & MAB', url: 'https://www.unesco.org', year: '2024' },
