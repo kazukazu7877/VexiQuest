@@ -226,7 +226,7 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'proud',
-          text: 'Time for Chapter 04—the Atomium’s giant iron crystal, *Tintin* and *The Smurfs*, and Adolphe Sax’s saxophone!',
+          text: 'Time for Chapter 04—the Atomium’s giant iron crystal, Tintin and *The Smurfs*, and Adolphe Sax’s saxophone!',
         },
       },
     },
@@ -242,9 +242,9 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Culture',
-          title: 'World Capital of Franco-Belgian Comics (*Tintin* & *The Smurfs*)',
+          title: 'World Capital of Franco-Belgian Comics (Tintin & The Smurfs)',
           detail:
-            'Belgian cartoonists pioneered the *ligne claire* ("clear line") comic style—giving the world Hergé’s *Tintin*, Peyo’s *The Smurfs* (*Les Schtroumpfs*), and *Lucky Luke*, celebrated on dozens of painted building murals across Brussels.',
+            'Belgian cartoonists pioneered the *ligne claire* ("clear line") comic style—giving the world Hergé’s Tintin, Peyo’s The Smurfs (*Les Schtroumpfs*), and *Lucky Luke*, celebrated on dozens of painted building murals across Brussels.',
         },
         {
           category: 'Innovation',
@@ -255,7 +255,7 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Brussels’s 1958 Atomium depicts an iron crystal magnified 165 billion times.',
-        'Belgium birthed *The Adventures of Tintin* and *The Smurfs*.',
+        'Belgium birthed The Adventures of Tintin and The Smurfs.',
         'Dinant-born Adolphe Sax invented the saxophone in the 1840s.',
       ],
       krisCommentary: {
