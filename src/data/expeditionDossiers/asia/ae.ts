@@ -260,7 +260,7 @@ export const UAE_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Saving the Arabian oryx remains one of modern conservation's proudest comebacks—going from *Extinct in the Wild* cleanly back to healthy wild herds.",
+          text: "Saving the Arabian oryx remains one of modern conservation's proudest comebacks—going from Extinct in the Wild cleanly back to healthy wild herds.",
         },
         recap: {
           expression: 'proud',
