@@ -725,7 +725,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Kazakhstan spans nine times the size of Britain across low Caspian depressions, rolling grass plains, stony deserts, and glacier-crowned southeastern mountains.',
         landscapeOverview:
-          'Western lowlands plunge 132 metres below sea level near the Caspian shoreline (Karagiye Depression) before broadening eastward across central **Kazakh Steppe** grasslands and the Kyzylkum desert; only along far eastern/southern borders do the **Altai** and **Tian Shan** mountains rise sharply over `7,000 m`.',
+          'Western lowlands plunge 132 metres below sea level near the Caspian shoreline (Karagiye Depression) before broadening eastward across central **Kazakh Steppe** grasslands and the Kyzylkum desert; only along far eastern/southern borders do the Altai and Tian Shan mountains rise sharply over `7,000 m`.',
         climateAndEcosystems:
           'Classic extreme continental climate: blistering dry 35°C+ summer afternoons across arid semi-deserts plunge into bitter -20°C Siberian-style winters across northern Astana—home to roving *saiga* antelopes across boundless *steppe* grasslands.',
         features: [
