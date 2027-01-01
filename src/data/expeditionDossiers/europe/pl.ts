@@ -8,9 +8,9 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Sweeping from sandy Baltic beaches and primeval European bison forests southward up to alpine High Tatras ridges, Poland’s story bridges Copernicus, Europe’s first modern 1791 constitution, and resilient postwar rebirth.',
     locationExplanation:
-      'Sitting centrally across the North European Plain between Germany, the Czech Republic, Slovakia, Ukraine, Belarus, Lithuania, Russia (Kaliningrad), and the Baltic Sea, Poland centres along the sweeping **Vistula** and **Oder** river valleys.',
+      'Sitting centrally across the North European Plain between Germany, the Czech Republic, Slovakia, Ukraine, Belarus, Lithuania, Russia (Kaliningrad), and the Baltic Sea, Poland centres along the sweeping Vistula and Oder river valleys.',
     nationalHighlight:
-      'From a literal salt cathedral carved 100 metres underground inside medieval **Wieliczka** to Warsaw’s lovingly hand-rebuilt brick Old Town and Europe’s last wild **Białowieża** bison woods, Polish heritage rewards careful exploration.',
+      'From a literal salt cathedral carved 100 metres underground inside medieval Wieliczka to Warsaw’s lovingly hand-rebuilt brick Old Town and Europe’s last wild Białowieża bison woods, Polish heritage rewards careful exploration.',
     krisA1: {
       expression: 'friendly',
       text: "Cześć! Welcome to Poland! Look cleanly at that 5:8 snowy-white-over-crimson bicolour—WHITE sits always on TOP because it mirrors Poland's medieval silver-white crowned eagle above a crimson field!",
@@ -27,7 +27,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Rooted in Poland’s centuries-old royal coat of arms—a silver-white eagle upon a crimson shield—Parliament officially enacted white-over-crimson national colours during the **1831 November Uprising** and codified the clean **5:8** bicolour on **1 August 1919** following restored independence.',
+        'Rooted in Poland’s centuries-old royal coat of arms—a silver-white eagle upon a crimson shield—Parliament officially enacted white-over-crimson national colours during the 1831 November Uprising and codified the clean 5:8 bicolour on 1 August 1919 following restored independence.',
       adoptedDate: '1 August 1919 (Sejm colour resolution 7 February 1831)',
       designerOrOrigin: 'Derived from medieval Piast silver White Eagle upon crimson shield',
       overview:
@@ -38,7 +38,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Upper horizontal half',
           officialMeaning:
-            'Ranks top position under Polish heraldic precedence because the **White Eagle** (*Orzeł Biały*) is the senior emblem above the red field—symbolising silver heraldry, water/light, peace, and civic purity.',
+            'Ranks top position under Polish heraldic precedence because the White Eagle (*Orzeł Biały*) is the senior emblem above the red field—symbolising silver heraldry, water/light, peace, and civic purity.',
         },
         {
           name: 'Crimson Red Lower Band',
@@ -96,29 +96,29 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From medieval Piast dukes unifying Vistula plains in 966 CE through the vast tolerant **Polish–Lithuanian Commonwealth**, tragic 18th-century partitions, devastating WWII destruction, and the shipyard-born **Solidarity** movement toppling authoritarian rule peacefully in 1989, Polish history exemplifies resilience.',
+        'From medieval Piast dukes unifying Vistula plains in 966 CE through the vast tolerant Polish–Lithuanian Commonwealth, tragic 18th-century partitions, devastating WWII destruction, and the shipyard-born **Solidarity** movement toppling authoritarian rule peacefully in 1989, Polish history exemplifies resilience.',
       ancientRoots:
-        'Western Slavic Polanie tribes gathered around fortified oak ramparts at **Gniezno** and Poznań before **Duke Mieszko I** accepted Christian baptism in **966 CE**, uniting Poland into medieval Europe alongside the 1364-founded **Jagiellonian University** in Kraków where **Nicolaus Copernicus** later formulated heliocentric astronomy.',
+        'Western Slavic Polanie tribes gathered around fortified oak ramparts at Gniezno and Poznań before Duke Mieszko I accepted Christian baptism in 966 CE, uniting Poland into medieval Europe alongside the 1364-founded Jagiellonian University in Kraków where Nicolaus Copernicus later formulated heliocentric astronomy.',
       milestones: [
         {
           period: '1569 & 3 May 1791',
           title: 'Polish–Lithuanian Commonwealth & Europe’s First Written Constitution',
           summary:
-            'Joined cleanly by the 1569 Union of Lublin into one of Europe’s largest, most religiously tolerant multi-ethnic parliamentary republics—which in **May 1791** enacted **Europe’s first modern codified national Constitution** before Russia, Prussia, and Austria partitioned Poland completely off maps by 1795 until **1918**.',
+            'Joined cleanly by the 1569 Union of Lublin into one of Europe’s largest, most religiously tolerant multi-ethnic parliamentary republics—which in May 1791 enacted Europe’s first modern codified national Constitution before Russia, Prussia, and Austria partitioned Poland completely off maps by 1795 until 1918.',
           keyFigure: 'Nicolaus Copernicus & Tadeusz Kościuszko',
         },
         {
           period: '1939–1945 & Post-War',
           title: 'World War II Catastrophe, Holocaust & Rebuilt Warsaw',
           summary:
-            'Invasion by Nazi Germany and the Soviet Union in September 1939 triggered horrific occupation, the Nazi **Holocaust** murdering ~3 million Polish Jews alongside millions of non-Jewish Poles, and Warsaw’s near-total razing after the 1944 Uprising—before citizens astonishingly rebuilt **Warsaw’s Historic Centre** brick by brick beneath postwar Communist rule.',
+            'Invasion by Nazi Germany and the Soviet Union in September 1939 triggered horrific occupation, the Nazi Holocaust murdering ~3 million Polish Jews alongside millions of non-Jewish Poles, and Warsaw’s near-total razing after the 1944 Uprising—before citizens astonishingly rebuilt Warsaw’s Historic Centre brick by brick beneath postwar Communist rule.',
           keyFigure: 'Marie Skłodowska-Curie & Irena Sendler',
         },
         {
           period: '1980–1989 & Present',
           title: 'Solidarity (*Solidarność*) & 1989 Democratic Breakthrough',
           summary:
-            'Led by shipyard electrician **Lech Wałęsa** in Gdańsk (1980), Europe’s pioneering independent trade union **Solidarity** forced historic **1989 semi-free Round Table elections**, cascading democracy cleanly across Central Europe prior to Poland joining NATO (1999) and the EU (2004).',
+            'Led by shipyard electrician Lech Wałęsa in Gdańsk (1980), Europe’s pioneering independent trade union Solidarity forced historic 1989 semi-free Round Table elections, cascading democracy cleanly across Central Europe prior to Poland joining NATO (1999) and the EU (2004).',
           keyFigure: 'Lech Wałęsa',
         },
       ],
@@ -136,7 +136,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Remember **Nicolaus Copernicus** in 1543 and Warsaw-born **Marie Skłodowska-Curie**—the very first person on Earth awarded TWO Nobel Prizes across TWO different sciences (Physics 1903 & Chemistry 1911)!",
+          text: "Remember Nicolaus Copernicus in 1543 and Warsaw-born Marie Skłodowska-Curie—the very first person on Earth awarded TWO Nobel Prizes across TWO different sciences (Physics 1903 & Chemistry 1911)!",
         },
         timeline: {
           expression: 'determined',
@@ -144,7 +144,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'happy',
-          text: "And inside Gdańsk Shipyard in 1980, brave workers led by Lech Wałęsa forged **Solidarność**, starting peaceful ballot liberation across an entire divided half of Europe in June 1989!",
+          text: "And inside Gdańsk Shipyard in 1980, brave workers led by Lech Wałęsa forged Solidarność, starting peaceful ballot liberation across an entire divided half of Europe in June 1989!",
         },
         recap: {
           expression: 'excited',
@@ -156,9 +156,9 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Open across lush Baltic moraine lake districts in the north and fertile Vistula agricultural plains centrally before climbing sharply onto snowy granite High Tatras spires along the Slovakian edge, Poland spans broad temperate terrain.',
       landscapeOverview:
-        'Low coastal **Pomerania** beaches (with mobile wind-blown sand dunes along **Słowiński**) and the **2,000-lake Masurian District** feed gentle central plains drained northward by the **1,047-km Vistula (Wisła)**; southward rise ancient wooded **Sudetes** and chalk plateaus toward **Rysy (2,499 m)** atop the alpine **High Tatras**.',
+        'Low coastal Pomerania beaches (with mobile wind-blown sand dunes along Słowiński) and the 2,000-lake Masurian District feed gentle central plains drained northward by the 1,047-km Vistula (Wisła); southward rise ancient wooded Sudetes and chalk plateaus toward Rysy (2,499 m) atop the alpine High Tatras.',
       climateAndEcosystems:
-        'Maritime Atlantic moisture transitions smoothly east into crisp continental winters cradling ancient lowlands of **Białowieża Forest**, where Europe’s heaviest land mammals—wild **European bison (*żubr*)**—still roam among towering oaks.',
+        'Maritime Atlantic moisture transitions smoothly east into crisp continental winters cradling ancient lowlands of **Białowieża Forest**, where Europe’s heaviest land mammals—wild European bison (*żubr*)—still roam among towering oaks.',
       features: [
         {
           name: 'Białowieża Primeval Forest',
@@ -200,7 +200,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'curious',
-          text: "Down near medieval Kraków sits **Wieliczka**—over 240 kilometres of eerie salt-mine corridors where medieval and modern miners literally carved giant sparkling rock-salt chandeliers and whole chapels far underground!",
+          text: "Down near medieval Kraków sits Wieliczka—over 240 kilometres of eerie salt-mine corridors where medieval and modern miners literally carved giant sparkling rock-salt chandeliers and whole chapels far underground!",
         },
         climate: {
           expression: 'happy',
@@ -208,7 +208,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'excited',
-          text: "Up along sunny Baltic coasts near Gdańsk, centuries of pine resin fossilised into golden **Baltic amber** wash ashore after winter gales!",
+          text: "Up along sunny Baltic coasts near Gdańsk, centuries of pine resin fossilised into golden Baltic amber wash ashore after winter gales!",
         },
         recap: {
           expression: 'proud',
@@ -224,13 +224,13 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Wieliczka Miners Sculpted an Entire Underground Cathedral Out of Salt',
           detail:
-            'Operating continuously from the **13th century until 1996** down past **327 metres**, Wieliczka’s miners carved vast crystal caverns, underground brine lakes, statues, and the soaring **Chapel of St Kinga**—floor, altar, bas-reliefs, and glowing crystal chandeliers crafted strictly from translucent rock salt!',
+            'Operating continuously from the 13th century until 1996 down past 327 metres, Wieliczka’s miners carved vast crystal caverns, underground brine lakes, statues, and the soaring Chapel of St Kinga—floor, altar, bas-reliefs, and glowing crystal chandeliers crafted strictly from translucent rock salt!',
         },
         {
           category: 'Nature',
           title: 'Saved the European Bison (*Żubr*) From Complete Wild Extinction',
           detail:
-            'After World War I poaching killed the **very last wild Białowieża European bison** in 1919, naturalists carefully bred just ~12 surviving zoo individuals inside Poland—restoring wild breeding herds back past thousands across Białowieża and Carpathian valleys today!',
+            'After World War I poaching killed the very last wild Białowieża European bison in 1919, naturalists carefully bred just ~12 surviving zoo individuals inside Poland—restoring wild breeding herds back past thousands across Białowieża and Carpathian valleys today!',
         },
         {
           category: 'Culture',
