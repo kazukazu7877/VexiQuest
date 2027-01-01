@@ -6,11 +6,11 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Rising across the rugged western third of **Hispaniola**—whose Taíno name **Ayiti** means "Land of High Mountains"—Haiti changed world history in **1804** as the first independent Black-led republic on Earth.',
+      'Rising across the rugged western third of Hispaniola—whose Taíno name Ayiti means "Land of High Mountains"—Haiti changed world history in **1804** as the first independent Black-led republic on Earth.',
     locationExplanation:
       'Bordered by the Dominican Republic to the east and framed by the Windward Passage toward Cuba and Jamaica, Haiti spans two dramatic mountainous peninsulas wrapping around the Gulf of Gonâve.',
     nationalHighlight:
-      'Celebrated for the **1804 Haitian Revolution** led by **Toussaint Louverture** and **Jean-Jacques Dessalines**, the mountaintop UNESCO **Citadelle Laferrière**, **Pic la Selle (2,680 m)**, and vibrant **Haitian Creole** (*Kreyòl*) culture.',
+      'Celebrated for the 1804 Haitian Revolution led by Toussaint Louverture and Jean-Jacques Dessalines, the mountaintop UNESCO **Citadelle Laferrière**, Pic la Selle (2,680 m), and vibrant Haitian Creole (*Kreyòl*) culture.',
     krisA1: {
       expression: 'friendly',
       text: "Bonjou! Welcome to Haiti! Look at that bold blue-over-red bicolour—forged during the 1803–1804 independence struggle with a central coat of arms declaring *L'Union Fait La Force*!",
@@ -27,7 +27,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Born at the **18 May 1803** Congress of Arcahaie—where revolutionary leader **Jean-Jacques Dessalines** tore the white stripe from the French tricolour—Haiti’s 3:5 blue-and-red bicolour was restored in **1986** with its historic **1807** coat of arms.',
+        'Born at the 18 May 1803 Congress of Arcahaie—where revolutionary leader Jean-Jacques Dessalines tore the white stripe from the French tricolour—Haiti’s 3:5 blue-and-red bicolour was restored in 1986 with its historic 1807 coat of arms.',
       adoptedDate: '18 May 1803 / 1 January 1804 (restored 25 February 1986)',
       designerOrOrigin: 'Jean-Jacques Dessalines (sewn by Catherine Flon, 1803)',
       overview:
@@ -52,7 +52,7 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred rectangular panel',
           officialMeaning:
-            'Displays a royal palm crowned with a red-and-blue **Phrygian cap of liberty**, surrounded by cannons, bayonets, anchors, and the motto *L’Union Fait La Force* ("Unity Makes Strength").',
+            'Displays a royal palm crowned with a red-and-blue Phrygian cap of liberty, surrounded by cannons, bayonets, anchors, and the motto *L’Union Fait La Force* ("Unity Makes Strength").',
         },
       ],
       emblemNote:
@@ -113,28 +113,28 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From **Taíno Ayiti** to France’s wealthiest sugar colony **Saint-Domingue**, Haiti forged a watershed moment in human freedom with the **1791–1804 Haitian Revolution**—becoming the **second independent nation in the Americas**.',
+        'From Taíno Ayiti to France’s wealthiest sugar colony Saint-Domingue, Haiti forged a watershed moment in human freedom with the 1791–1804 Haitian Revolution—becoming the second independent nation in the Americas.',
       ancientRoots:
-        'Indigenous **Taíno** people named the mountainous island **Ayiti** ("Land of High Mountains"), cultivating maize and cassava until Spanish conquest and later French colonisation of western **Saint-Domingue** in 1697.',
+        'Indigenous Taíno people named the mountainous island Ayiti ("Land of High Mountains"), cultivating maize and cassava until Spanish conquest and later French colonisation of western Saint-Domingue in 1697.',
       milestones: [
         {
           period: '1791–1804',
           title: 'The Haitian Revolution & 1804 Independence',
           summary:
-            'Beginning with a massive **1791** uprising of enslaved Africans led by **Toussaint Louverture**, Haitian forces defeated European armies; on **1 January 1804**, **Jean-Jacques Dessalines** proclaimed independent **Haiti**—abolishing slavery permanently and creating the world’s first Black-led republic.',
+            'Beginning with a massive 1791 uprising of enslaved Africans led by Toussaint Louverture, Haitian forces defeated European armies; on 1 January 1804, Jean-Jacques Dessalines proclaimed independent Haiti—abolishing slavery permanently and creating the world’s first Black-led republic.',
           keyFigure: 'Toussaint Louverture & Jean-Jacques Dessalines',
         },
         {
           period: '1825–1934',
           title: 'Independence Indemnity Debt & US Occupation',
           summary:
-            'Forced in **1825** to pay France a crippling financial indemnity for lost colonial property—draining the treasury for over a century—Haiti later endured a **1915–1934** US military occupation.',
+            'Forced in 1825 to pay France a crippling financial indemnity for lost colonial property—draining the treasury for over a century—Haiti later endured a 1915–1934 US military occupation.',
         },
         {
           period: '1957–1986 & Present',
           title: 'Duvalier Era, 2010 Earthquake & Resilience',
           summary:
-            'After escaping the Duvalier dictatorship in **1986**, Haiti struggled through political instability and the devastating **2010 earthquake**, yet Haitian civil society, diaspora, and arts remain deeply resilient.',
+            'After escaping the Duvalier dictatorship in 1986, Haiti struggled through political instability and the devastating 2010 earthquake, yet Haitian civil society, diaspora, and arts remain deeply resilient.',
         },
       ],
       modernNation:
@@ -169,11 +169,11 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'True to its Taíno name, **mountains cover roughly 80% of Haiti**—creating dramatic ridges, limestone karst plateaus, and sheltered coastal bays.',
+        'True to its Taíno name, mountains cover roughly 80% of Haiti—creating dramatic ridges, limestone karst plateaus, and sheltered coastal bays.',
       landscapeOverview:
-        'Northern ranges overlook the historic **Plaine-du-Nord** and **Cap-Haïtien**, central valleys follow the **Artibonite River** (Hispaniola’s longest river), and southern ranges soar along the **Massif de la Selle** to **Pic la Selle (2,680 m)** and the jagged **Pic Macaya** cloud forests.',
+        'Northern ranges overlook the historic Plaine-du-Nord and Cap-Haïtien, central valleys follow the Artibonite River (Hispaniola’s longest river), and southern ranges soar along the Massif de la Selle to Pic la Selle (2,680 m) and the jagged Pic Macaya cloud forests.',
       climateAndEcosystems:
-        'Tropical warmth varies sharply with altitude—from dry cactus coasts in the northwest to cool mountain pine forests in **La Visite** and **Macaya** national parks that shelter endemic solenodons and Hispaniolan trogons.',
+        'Tropical warmth varies sharply with altitude—from dry cactus coasts in the northwest to cool mountain pine forests in La Visite and Macaya national parks that shelter endemic solenodons and Hispaniolan trogons.',
       features: [
         {
           name: 'Citadelle Laferrière & Sans-Souci Palace',
@@ -238,19 +238,19 @@ export const HAITI_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Citadelle Laferrière Is the Largest Fortress in the Americas',
           detail:
-            'Constructed between **1805 and 1820** atop **Bonnet à l’Évêque** mountain by **Henri Christophe**, the **UNESCO Citadelle Laferrière** could shelter 5,000 soldiers and still holds hundreds of 19th-century cannons and cannonballs.',
+            'Constructed between 1805 and 1820 atop Bonnet à l’Évêque mountain by Henri Christophe, the UNESCO Citadelle Laferrière could shelter 5,000 soldiers and still holds hundreds of 19th-century cannons and cannonballs.',
         },
         {
           category: 'Food',
           title: 'UNESCO-Listed Soup Joumou Celebrates 1804 Freedom Every New Year’s Day',
           detail:
-            'Once forbidden to enslaved people under French colonial rule, golden squash-and-beef **soup joumou** became a sacred symbol of liberty on **1 January 1804**—eaten every New Year’s Day and inscribed by **UNESCO** in 2021.',
+            'Once forbidden to enslaved people under French colonial rule, golden squash-and-beef soup joumou became a sacred symbol of liberty on 1 January 1804—eaten every New Year’s Day and inscribed by UNESCO in 2021.',
         },
         {
           category: 'Culture',
           title: 'Haitian Creole (Kreyòl) Is Spoken Nationwide Alongside French',
           detail:
-            'Born from 17th–18th century contact between French and West/Central African languages, **Haitian Creole (*Kreyòl ayisyen*)** is an official national language spoken by virtually every Haitian—famed for vivid proverbs and literature.',
+            'Born from 17th–18th century contact between French and West/Central African languages, Haitian Creole (*Kreyòl ayisyen*) is an official national language spoken by virtually every Haitian—famed for vivid proverbs and literature.',
         },
       ],
       recap: [
