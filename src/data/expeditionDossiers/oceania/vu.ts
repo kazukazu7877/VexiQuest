@@ -6,11 +6,11 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Forming a steep volcanic Y-shape of roughly 83 lush tropical islands across southern Melanesia, Vanuatu preserves over a hundred indigenous languages, continually glowing *Mount Yasur*, and ancestral vine land diving on Pentecost.',
+      'Forming a steep volcanic Y-shape of roughly 83 lush tropical islands across southern Melanesia, Vanuatu preserves over a hundred indigenous languages, continually glowing Mount Yasur, and ancestral vine land diving on Pentecost.',
     locationExplanation:
-      'Arched northwest to southeast between the Solomon Islands, Fiji, and New Caledonia across the Coral Sea, the Republic of Vanuatu links forested **Espiritu Santo** in the north past central capital island **Efate** down to active volcano island **Tanna**.',
+      'Arched northwest to southeast between the Solomon Islands, Fiji, and New Caledonia across the Coral Sea, the Republic of Vanuatu links forested Espiritu Santo in the north past central capital island Efate down to active volcano island Tanna.',
     nationalHighlight:
-      'Uniquely governed before 1980 as a dual British–French colonial Condominium, Vanuatu today stands among Earth’s highest per-capita concentrations of distinct living languages unified calmly by shared **Bislama**.',
+      'Uniquely governed before 1980 as a dual British–French colonial Condominium, Vanuatu today stands among Earth’s highest per-capita concentrations of distinct living languages unified calmly by shared Bislama.',
     krisA1: {
       expression: 'excited',
       text: "Halo! Welcome to Vanuatu! Look right onto the black hoist triangle framed inside that bright yellow Y—a curved golden boar's tusk cradling two crossed *namele* peace ferns!",
@@ -27,7 +27,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **18 February 1980** ahead of independence on **30 July 1980**, Vanuatu’s national flag adapted **Kalontas Malon’s** Vanua’aku Pati liberation colours into a distinctive Y-shaped palladium carrying customary ni-Vanuatu emblems.',
+        'Adopted on 18 February 1980 ahead of independence on 30 July 1980, Vanuatu’s national flag adapted Kalontas Malon’s Vanua’aku Pati liberation colours into a distinctive Y-shaped palladium carrying customary ni-Vanuatu emblems.',
       adoptedDate: '18 February 1980 (flown at independence 30 July 1980)',
       designerOrOrigin: 'Adapted from Kalontas Malon’s design; refined by local artists & parliamentary committee',
       overview:
@@ -38,7 +38,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
           hex: '#FDCE12',
           proportionNote: 'Horizontal bar branching symmetrically toward hoist corners',
           officialMeaning:
-            'Maps the approximate **Y-shape** of the Vanuatu archipelago across Pacific waters while symbolizing golden sunshine warming the nation.',
+            'Maps the approximate Y-shape of the Vanuatu archipelago across Pacific waters while symbolizing golden sunshine warming the nation.',
         },
         {
           name: 'Crimson Red & Forest Green Bars',
@@ -105,7 +105,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Archaeology at Teouma exposes some of the Pacific’s earliest Lapita voyages alongside wise medieval chieftaincy around Efate, an eccentric Anglo-French dual-colony “Condominium,” and Father Walter Lini’s peaceful push to 1980 nationhood.',
       ancientRoots:
-        'Around **3,000 years ago**, early **Lapita voyagers** anchored canoes at **Teouma (Efate)**—leaving richly incised pottery burials revealing eastward migrations—while centuries later revered high chief **Roi Mata** (~1600 CE) forged broad non-violent clan alliances remembered across UNESCO-listed Efate shrines.',
+        'Around 3,000 years ago, early **Lapita voyagers** anchored canoes at Teouma (Efate)—leaving richly incised pottery burials revealing eastward migrations—while centuries later revered high chief Roi Mata (~1600 CE) forged broad non-violent clan alliances remembered across UNESCO-listed Efate shrines.',
       milestones: [
         {
           period: '1906–1980',
@@ -123,7 +123,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
           period: '30 July 1980–Present',
           title: 'Walter Lini & Independence as Vanuatu',
           summary:
-            'Led by Anglican priest and independence champion **Father Walter Lini**, the new nation won peaceful independence on **30 July 1980**—naming the republic **Vanuatu** (“Our Land Forever”) and backing anti-nuclear Pacific solidarity.',
+            'Led by Anglican priest and independence champion Father Walter Lini, the new nation won peaceful independence on 30 July 1980—naming the republic Vanuatu (“Our Land Forever”) and backing anti-nuclear Pacific solidarity.',
           keyFigure: 'Father Walter Lini & Chief Roi Mata',
         },
       ],
@@ -145,7 +145,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: "Notice how three official languages still live side by side cleanly in Vanuatu: **English**, **French**, and unifying Melanesian creole **Bislama**!",
+          text: "Notice how three official languages still live side by side cleanly in Vanuatu: English, French, and unifying Melanesian creole Bislama!",
         },
         modern: {
           expression: 'determined',
@@ -159,9 +159,9 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Rising along an active oceanic plate collision forming the dramatic **New Hebrides Trench**, Vanuatu blends rugged cloud forests, sapphire limestone *blue holes*, and simmering volcanoes stretching ~1,300 kilometres north to south.',
+        'Rising along an active oceanic plate collision forming the dramatic New Hebrides Trench, Vanuatu blends rugged cloud forests, sapphire limestone blue holes, and simmering volcanoes stretching ~1,300 kilometres north to south.',
       landscapeOverview:
-        'Roughly 83 mostly mountainous volcanic and raised-reef islands scatter along twin arms: largest northwest island **Espiritu Santo** rises to **Mount Tabwemasana (1,879 m)** above sparkling freshwater karst pools; **Ambrym** and **Ambae** hold brooding lava calderas; central **Efate** shelters capital **Port Vila**, while southern **Tanna** sparks continuously atop **Mount Yasur**.',
+        'Roughly 83 mostly mountainous volcanic and raised-reef islands scatter along twin arms: largest northwest island Espiritu Santo rises to Mount Tabwemasana (1,879 m) above sparkling freshwater karst pools; Ambrym and Ambae hold brooding lava calderas; central Efate shelters capital Port Vila, while southern Tanna sparks continuously atop Mount Yasur.',
       climateAndEcosystems:
         'Humid southeastern trade rains nourish wild banyan jungles, orchids, and dugong seagrass meadows inside deep reefs, while seasonal cyclones occasionally lash eastern coasts.',
       features: [
@@ -204,7 +204,7 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'explaining',
-          text: "Up north on Espiritu Santo, rainwater filtering down through ancient uplifted coral limestone bursts back up at surface level inside vivid sapphire freshwater pools called **blue holes**!",
+          text: "Up north on Espiritu Santo, rainwater filtering down through ancient uplifted coral limestone bursts back up at surface level inside vivid sapphire freshwater pools called blue holes!",
         },
         climate: {
           expression: 'curious',
@@ -228,13 +228,13 @@ export const VANUATU_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Pentecost Island’s *Nagol* Land Diving Inspired Modern Bungee Jumping',
           detail:
-            'Long before elastic cords existed, men on southern **Pentecost Island** hand-built towering 20-to-30-metre lashed sapling scaffolds each April–June (*Nagol*), tying measured flexible *liana* vines to their ankles and diving headfirst toward softened hillside earth so their hair brushed dirt to bless the annual yam crop—sparking 1970s Oxford/New Zealand experiments that launched global bungee jumping!',
+            'Long before elastic cords existed, men on southern Pentecost Island hand-built towering 20-to-30-metre lashed sapling scaffolds each April–June (*Nagol*), tying measured flexible *liana* vines to their ankles and diving headfirst toward softened hillside earth so their hair brushed dirt to bless the annual yam crop—sparking 1970s Oxford/New Zealand experiments that launched global bungee jumping!',
         },
         {
           category: 'Culture',
           title: 'World’s Highest Language Density Per Capita (110+ Languages)',
           detail:
-            'With roughly 334,000 citizens speaking over 110 distinct Indigenous Oceanic languages alongside English, French, and shared **Bislama**, Vanuatu averages barely 2,500–3,000 speakers per tongue—the highest language density per inhabitant anywhere on Earth.',
+            'With roughly 334,000 citizens speaking over 110 distinct Indigenous Oceanic languages alongside English, French, and shared Bislama, Vanuatu averages barely 2,500–3,000 speakers per tongue—the highest language density per inhabitant anywhere on Earth.',
         },
         {
           category: 'Nature',
