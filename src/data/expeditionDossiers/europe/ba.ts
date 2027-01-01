@@ -10,7 +10,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Located in the western Balkans of Southeastern Europe, Bosnia and Herzegovina borders Croatia, Serbia, and Montenegro, with a narrow 20-kilometre Adriatic window at Neum.',
     nationalHighlight:
-      'Its **1998** royal-blue and gold flag—with white stars cut off at the top and bottom edges to signify infinity—symbolizes unity among its three constituent peoples.',
+      'Its 1998 royal-blue and gold flag—with white stars cut off at the top and bottom edges to signify infinity—symbolizes unity among its three constituent peoples.',
     krisA1: {
       expression: 'friendly',
       text: 'Dobar dan! Welcome to Bosnia and Herzegovina. Notice how the top and bottom white stars on that diagonal line are sliced right at the flag’s edge—designers did that to represent an endless chain of stars.',
@@ -27,7 +27,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Introduced on **4 February 1998** under UN High Representative Carlos Westendorp after parliamentary deadlock, Bosnia and Herzegovina’s 1:2 flag uses neutral European blue and gold alongside a triangle echoing the country’s geographic shape.',
+        'Introduced on 4 February 1998 under UN High Representative Carlos Westendorp after parliamentary deadlock, Bosnia and Herzegovina’s 1:2 flag uses neutral European blue and gold alongside a triangle echoing the country’s geographic shape.',
       adoptedDate: '4 February 1998 (confirmed by law in 2001)',
       designerOrOrigin: 'Selected in 1998 from proposals overseen by the Office of the High Representative',
       overview:
@@ -111,28 +111,28 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From a medieval **Kingdom of Bosnia** and four centuries of **Ottoman** rule to **Austro-Hungarian** governance, the **1914** Sarajevo spark of World War I, and the devastating **1992–1995** war ended by the **Dayton Accords**, few European nations hold such layered history.',
+        'From a medieval Kingdom of Bosnia and four centuries of Ottoman rule to Austro-Hungarian governance, the 1914 Sarajevo spark of World War I, and the devastating 1992–1995 war ended by the **Dayton Accords**, few European nations hold such layered history.',
       ancientRoots:
-        'Illyrian tribes and Roman provinces (*Dalmatia* and *Pannonia*) preceded Slavic settlement in the 6th–7th centuries; by the 14th century, **King Tvrtko I** forged an independent **Kingdom of Bosnia** marked by distinctive carved *stećci* tombstones.',
+        'Illyrian tribes and Roman provinces (*Dalmatia* and *Pannonia*) preceded Slavic settlement in the 6th–7th centuries; by the 14th century, King Tvrtko I forged an independent Kingdom of Bosnia marked by distinctive carved *stećci* tombstones.',
       milestones: [
         {
           period: '1463–1878',
           title: 'Ottoman Era & Architectural Flourishing',
           summary:
-            'Following Ottoman conquest in 1463, cities like **Sarajevo** and **Mostar** flourished with bazaars, mosques, synagogues, and masterpieces like the **1566 Stari Most** bridge.',
+            'Following Ottoman conquest in 1463, cities like Sarajevo and Mostar flourished with bazaars, mosques, synagogues, and masterpieces like the 1566 Stari Most bridge.',
           keyFigure: 'Mimar Hayruddin (architect of Stari Most)',
         },
         {
           period: '1878–1918',
           title: 'Austro-Hungarian Rule & 1914 Sarajevo Spark',
           summary:
-            'Administered by Austria-Hungary from 1878, Sarajevo’s **Latin Bridge** became the site of Archduke Franz Ferdinand’s assassination on **28 June 1914**, triggering World War I.',
+            'Administered by Austria-Hungary from 1878, Sarajevo’s Latin Bridge became the site of Archduke Franz Ferdinand’s assassination on 28 June 1914, triggering World War I.',
         },
         {
           period: '1992–1995 & Present',
           title: 'Independence, War & the Dayton Peace Accords',
           summary:
-            'Declaring independence from Yugoslavia in March **1992**, the country endured a tragic multi-sided war until the **1995 Dayton Agreement** established its two-entity federal structure (Federation of BiH and Republika Srpska) plus Brčko District.',
+            'Declaring independence from Yugoslavia in March 1992, the country endured a tragic multi-sided war until the 1995 Dayton Agreement established its two-entity federal structure (Federation of BiH and Republika Srpska) plus Brčko District.',
         },
       ],
       modernNation:
@@ -153,7 +153,7 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'surprised',
-          text: 'Just ten years before war struck in the 1990s, Sarajevo joyfully hosted the **1984 Winter Olympics**, welcoming skaters and skiers from around the world.',
+          text: 'Just ten years before war struck in the 1990s, Sarajevo joyfully hosted the 1984 Winter Olympics, welcoming skaters and skiers from around the world.',
         },
         modern: {
           expression: 'friendly',
@@ -167,11 +167,11 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Dominated by the forested ridges and karst limestone canyons of the **Dinaric Alps**, Bosnia and Herzegovina drains northward toward the Sava–Danube basin and southward to the Adriatic Sea.',
+        'Dominated by the forested ridges and karst limestone canyons of the Dinaric Alps, Bosnia and Herzegovina drains northward toward the Sava–Danube basin and southward to the Adriatic Sea.',
       landscapeOverview:
-        'Over half the country is forested highland rising to **Maglić (2,386 m)** on the Montenegrin border. Northward, fertile **Posavina** plains flank the Sava River, while southern **Herzegovina** turns sunnier, rockier, and Mediterranean around the **Neretva** valley and the 20-kilometre Adriatic coast at **Neum**.',
+        'Over half the country is forested highland rising to Maglić (2,386 m) on the Montenegrin border. Northward, fertile Posavina plains flank the Sava River, while southern Herzegovina turns sunnier, rockier, and Mediterranean around the Neretva valley and the 20-kilometre Adriatic coast at Neum.',
       climateAndEcosystems:
-        'Cold snowy winters in central mountain valleys contrast with hot, dry summers in southern Herzegovina; limestone karst feeds emerald rivers, subterranean caves, and **Perućica**—one of Europe’s last primeval beech-fir forests.',
+        'Cold snowy winters in central mountain valleys contrast with hot, dry summers in southern Herzegovina; limestone karst feeds emerald rivers, subterranean caves, and Perućica—one of Europe’s last primeval beech-fir forests.',
       features: [
         {
           name: 'Sutjeska & Perućica Primeval Forest',
@@ -237,19 +237,19 @@ export const BOSNIA_AND_HERZEGOVINA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Mostar’s *Stari Most* & Its 450-Year-Old Diving Tradition',
           detail:
-            'Completed in **1566** by Ottoman architect Mimar Hayruddin, the single-arch limestone **Stari Most** ("Old Bridge") spans 29 metres above the Neretva River. Destroyed in 1993 and painstakingly rebuilt with original stone in **2004** as a UNESCO site, it hosts daring annual diving competitions from **24 metres** up.',
+            'Completed in 1566 by Ottoman architect Mimar Hayruddin, the single-arch limestone **Stari Most** ("Old Bridge") spans 29 metres above the Neretva River. Destroyed in 1993 and painstakingly rebuilt with original stone in 2004 as a UNESCO site, it hosts daring annual diving competitions from 24 metres up.',
         },
         {
           category: 'Culture',
           title: 'Sarajevo’s "Jerusalem of Europe" Historic Quarter',
           detail:
-            'Within a few hundred metres in central Sarajevo stand the **1530 Gazi Husrev-beg Mosque**, the **16th-century Old Orthodox Church**, the **Sephardic Synagogue**, and the **Sacred Heart Cathedral**—reflecting centuries of shared urban life.',
+            'Within a few hundred metres in central Sarajevo stand the 1530 Gazi Husrev-beg Mosque, the 16th-century Old Orthodox Church, the Sephardic Synagogue, and the Sacred Heart Cathedral—reflecting centuries of shared urban life.',
         },
         {
           category: 'Food',
           title: 'Slow-Brewed *Bosanska Kahva* in Copper *Džezva* Pots',
           detail:
-            'Unfiltered **Bosnian coffee** is brewed carefully in a long-handled copper *džezva*, poured into handleless *fildžan* cups, and savoured slowly with a sugar cube dipped directly into the foam alongside grilled *ćevapi* flatbread.',
+            'Unfiltered Bosnian coffee is brewed carefully in a long-handled copper *džezva*, poured into handleless *fildžan* cups, and savoured slowly with a sugar cube dipped directly into the foam alongside grilled *ćevapi* flatbread.',
         },
       ],
       recap: [
