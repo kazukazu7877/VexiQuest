@@ -6,18 +6,18 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Guarding the dramatic **Strait of Hormuz** rocky fjords while unfolding south across **Arabia’s Grand Canyon (Jebel Shams)**, turquoise *wadis*, and frankincense coastal cliffs, Oman bridges ancient seafaring heritage with tranquil modern oasis towns.',
+      'Guarding the dramatic Strait of Hormuz rocky fjords while unfolding south across Arabia’s Grand Canyon (Jebel Shams), turquoise *wadis*, and frankincense coastal cliffs, Oman bridges ancient seafaring heritage with tranquil modern oasis towns.',
     locationExplanation:
-      'Occupying the southeastern corner of the Arabian Peninsula overlooking the **Arabian Sea**, **Gulf of Oman**, and **Strait of Hormuz**, Oman borders the United Arab Emirates, Saudi Arabia, and Yemen—plus its separated northern **Musandam** cape.',
+      'Occupying the southeastern corner of the Arabian Peninsula overlooking the Arabian Sea, Gulf of Oman, and Strait of Hormuz, Oman borders the United Arab Emirates, Saudi Arabia, and Yemen—plus its separated northern Musandam cape.',
     nationalHighlight:
-      '2,000-year-old UNESCO **Aflaj** gravity water channels, the **Land of Frankincense** around green monsoon **Dhofar**, and traditional curved **khanjar** daggers define the Sultanate of Oman.',
+      '2,000-year-old UNESCO **Aflaj** gravity water channels, the Land of Frankincense around green monsoon Dhofar, and traditional curved **khanjar** daggers define the Sultanate of Oman.',
     krisA1: {
       expression: 'friendly',
-      text: "Marhaba! Welcome to Oman! Look closely at the crimson vertical hoist bar—spot that curved Omani **Khanjar dagger** resting neatly across twin crossed scimitars!",
+      text: "Marhaba! Welcome to Oman! Look closely at the crimson vertical hoist bar—spot that curved Omani Khanjar dagger resting neatly across twin crossed scimitars!",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Trace Oman carefully up onto the northern tip of Arabia—did you spot **Musandam Peninsula** separated cleanly by the UAE, forming dramatic steep sea cliffs right atop the Strait of Hormuz?!",
+      text: "Trace Oman carefully up onto the northern tip of Arabia—did you spot Musandam Peninsula separated cleanly by the UAE, forming dramatic steep sea cliffs right atop the Strait of Hormuz?!",
     },
     krisA3: {
       expression: 'curious',
@@ -27,11 +27,11 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted officially on **17 December 1970** under Sultan Qaboos bin Said and standardised in 1995 proportions, Oman pairs a vertical crimson band bearing the **Khanjar and crossed swords** with three horizontal bars of white, red, and green.',
+        'Adopted officially on 17 December 1970 under Sultan Qaboos bin Said and standardised in 1995 proportions, Oman pairs a vertical crimson band bearing the Khanjar and crossed swords with three horizontal bars of white, red, and green.',
       adoptedDate: '17 December 1970 (proportions refined 1995)',
       designerOrOrigin: 'Introduced by the Sultanate of Oman under Sultan Qaboos bin Said (1970)',
       overview:
-        'In 1:2 ratio, a wide red vertical hoist stripe charged in the upper corner with the white national emblem (**khanjar dagger** over two crossed swords and belt), meeting three equal horizontal fly stripes of white (top), red (middle), and green (bottom).',
+        'In 1:2 ratio, a wide red vertical hoist stripe charged in the upper corner with the white national emblem (khanjar dagger over two crossed swords and belt), meeting three equal horizontal fly stripes of white (top), red (middle), and green (bottom).',
       symbolsAndColors: [
         {
           name: 'Red Vertical Bar & Centre Stripe',
@@ -45,14 +45,14 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Top horizontal fly bar + white emblem at upper hoist',
           officialMeaning:
-            'White represents **peace and prosperity** alongside Oman’s historic coastal imamate; the **Khanjar** curved dagger over twin crossed scimitars is Oman’s cherished traditional emblem of heritage and honour.',
+            'White represents peace and prosperity alongside Oman’s historic coastal imamate; the Khanjar curved dagger over twin crossed scimitars is Oman’s cherished traditional emblem of heritage and honour.',
         },
         {
           name: 'Green Horizontal Stripe',
           hex: '#008000',
           proportionNote: 'Bottom horizontal fly bar',
           officialMeaning:
-            'Symbolises the **Green Mountain (Jebel Akhdar)** highlands, lush palm oases, and fertility.',
+            'Symbolises the Green Mountain (Jebel Akhdar) highlands, lush palm oases, and fertility.',
         },
       ],
       evolution: [
@@ -81,7 +81,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look how smoothly Oman built modern symbolism straight onto history: before 1970, Oman's flag was simply **solid crimson red**—just adding peaceful white, Jebel Akhdar green, and the **Khanjar** turned it instantly recognisable!",
+          text: "Look how smoothly Oman built modern symbolism straight onto history: before 1970, Oman's flag was simply solid crimson red—just adding peaceful white, Jebel Akhdar green, and the Khanjar turned it instantly recognisable!",
         },
         anatomy: {
           expression: 'curious',
@@ -89,7 +89,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Traditional silver-sheathed **Khanjar** J-curved daggers remain an everyday symbol of formal Omani national dress—tucked proudly at belt waists during Eid and weddings!",
+          text: "Traditional silver-sheathed Khanjar J-curved daggers remain an everyday symbol of formal Omani national dress—tucked proudly at belt waists during Eid and weddings!",
         },
         evolution: {
           expression: 'explaining',
@@ -103,33 +103,33 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Known 4,500 years ago as Mesopotamian copper-source **Magan** and southern Arabia’s **Frankincense Trail** origin, Oman built a formidable 17th–19th century **maritime Indian Ocean empire** spanning Muscat down to Zanzibar before the post-**1970 Omani Renaissance** transformed quiet desert forts.',
+        'Known 4,500 years ago as Mesopotamian copper-source Magan and southern Arabia’s Frankincense Trail origin, Oman built a formidable 17th–19th century maritime Indian Ocean empire spanning Muscat down to Zanzibar before the post-1970 Omani Renaissance transformed quiet desert forts.',
       ancientRoots:
-        'Ancient Sumerian tablets imported smelted copper ingots and gleaming **diorite stone** from coastal Omani **Magan** (*Bat, Al-Khutm, Al-Ayn* UNESCO tombs) while **Dhofar** hills tapped aromatic white **Boswellia sacra** frankincense resin prized across Rome, Egypt, and Han China.',
+        'Ancient Sumerian tablets imported smelted copper ingots and gleaming diorite stone from coastal Omani Magan (*Bat, Al-Khutm, Al-Ayn* UNESCO tombs) while Dhofar hills tapped aromatic white Boswellia sacra frankincense resin prized across Rome, Egypt, and Han China.',
       milestones: [
         {
           period: '1650–1856',
           title: 'Yaruba & Al Bu Said Maritime Empire (Muscat to Zanzibar)',
           summary:
-            'Expelling Portuguese fort garrisons from Muscat in **1650**, Omani wooden **dhows** and warships patrolled East African and Persian Gulf coasts—under **Said bin Sultan** turning Muscat and spice-island **Zanzibar** into twin Indian Ocean capitals until 1856 succession split.',
+            'Expelling Portuguese fort garrisons from Muscat in 1650, Omani wooden dhows and warships patrolled East African and Persian Gulf coasts—under Said bin Sultan turning Muscat and spice-island Zanzibar into twin Indian Ocean capitals until 1856 succession split.',
           keyFigure: 'Imam Sultan bin Saif & Sayyid Said bin Sultan',
         },
         {
           period: '1890s–1970',
           title: 'Coastal Ties, Discovery of Oil & Quiet Isolation',
           summary:
-            'While maintaining warm maritime treaties with Britain (never formally colonised!), inland imamate vs coastal Muscat persisted in steep isolation with barely three public schools before **July 1970**.',
+            'While maintaining warm maritime treaties with Britain (never formally colonised!), inland imamate vs coastal Muscat persisted in steep isolation with barely three public schools before July 1970.',
         },
         {
           period: '1970–Present',
           title: 'Sultan Qaboos, Omani Renaissance & Neutral Diplomacy',
           summary:
-            'Launching transformative modernization in **1970** (**Sultan Qaboos bin Said**, followed peacefully in 2020 by **Sultan Haitham bin Tariq**), Oman paved highways, built universal education/healthcare, guarded heritage mud-forts (**Nizwa, Bahla**), and earned praise as the Gulf’s neutral peace mediator.',
+            'Launching transformative modernization in 1970 (Sultan Qaboos bin Said, followed peacefully in 2020 by Sultan Haitham bin Tariq), Oman paved highways, built universal education/healthcare, guarded heritage mud-forts (Nizwa, Bahla), and earned praise as the Gulf’s neutral peace mediator.',
           keyFigure: 'Sultan Qaboos bin Said',
         },
       ],
       modernNation:
-        'Combining hydrocarbons with bustling **Duqm / Sohar / Salalah ports**, limestone tourism, fisheries, and sustainable solar-hydrogen plans, Oman preserves strict traditional white-and-earth architectural harmony across Muscat.',
+        'Combining hydrocarbons with bustling Duqm / Sohar / Salalah ports, limestone tourism, fisheries, and sustainable solar-hydrogen plans, Oman preserves strict traditional white-and-earth architectural harmony across Muscat.',
       recap: [
         '4,500-year-old Omani Magan copper tombs and Dhofar’s Frankincense Trail linked early world trade.',
         'Following 1650 liberation from Portugal, Oman built a powerful Indian Ocean maritime empire reaching Zanzibar.',
@@ -138,19 +138,19 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Few travelers realize Oman once governed **Zanzibar and East Africa's Swahili coast** as a maritime sea empire! In **1840**, an Omani ship named *Sultana* even sailed directly to New York City!",
+          text: "Few travelers realize Oman once governed Zanzibar and East Africa's Swahili coast as a maritime sea empire! In 1840, an Omani ship named *Sultana* even sailed directly to New York City!",
         },
         roots: {
           expression: 'curious',
-          text: "Walk around restored **Bahla Fort** (UNESCO) or **Nizwa's** round cannon tower: thick sun-baked mud bricks kept desert interiors naturally calm long before electricity!",
+          text: "Walk around restored Bahla Fort (UNESCO) or Nizwa's round cannon tower: thick sun-baked mud bricks kept desert interiors naturally calm long before electricity!",
         },
         timeline: {
           expression: 'explaining',
-          text: "Think of 1970's change: Oman leapt from barely **10 kilometres of paved asphalt road** and **3 schools** in 1970 into gleaming highways, hospitals, and universities smoothly within two decades!",
+          text: "Think of 1970's change: Oman leapt from barely 10 kilometres of paved asphalt road and 3 schools in 1970 into gleaming highways, hospitals, and universities smoothly within two decades!",
         },
         modern: {
           expression: 'happy',
-          text: "Walk cleanly down white **Muscat** avenues—building rules even today gently steer architecture away from glassy mega-skyscrapers toward traditional arches and cool ivory plaster!",
+          text: "Walk cleanly down white Muscat avenues—building rules even today gently steer architecture away from glassy mega-skyscrapers toward traditional arches and cool ivory plaster!",
         },
         recap: {
           expression: 'determined',
@@ -160,11 +160,11 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Wrapping **~3,165 km** of sculpted Arabian Sea and Gulf coastline around dramatic limestone **Al Hajar** ridges, vast orange **Wahiba Sands**, misty green **Dhofar monsoon hills**, and fjord-like northern **Musandam**, Oman breaks every desert cliché.',
+        'Wrapping ~3,165 km of sculpted Arabian Sea and Gulf coastline around dramatic limestone Al Hajar ridges, vast orange Wahiba Sands, misty green Dhofar monsoon hills, and fjord-like northern Musandam, Oman breaks every desert cliché.',
       landscapeOverview:
-        'Rugged dark jagged **Al Hajar Mountains** slice across northern Oman—plummeting beside deep **Wadi Ghul ("Grand Canyon of Arabia")** beneath **Jebel Shams (3,009 m)** and **Jebel Akhdar** rose-terraces—before sinking south past swirling orange dunes of **Sharqiya (Wahiba) Sands** and the empty **Rub’ al Khali** into lush southern **Dhofar** sea cliffs.',
+        'Rugged dark jagged Al Hajar Mountains slice across northern Oman—plummeting beside deep Wadi Ghul ("Grand Canyon of Arabia") beneath Jebel Shams (3,009 m) and Jebel Akhdar rose-terraces—before sinking south past swirling orange dunes of Sharqiya (Wahiba) Sands and the empty Rub’ al Khali into lush southern Dhofar sea cliffs.',
       climateAndEcosystems:
-        'Sizzling desert summers bake northern gravel basins, yet between June and September the Indian Ocean **Khareef monsoon** blankets southern **Salalah / Dhofar** in cool misty green fog and seasonal waterfalls—while coastal **Ras al Jinz** beaches shelter tens of thousands of nesting **green sea turtles**.',
+        'Sizzling desert summers bake northern gravel basins, yet between June and September the Indian Ocean Khareef monsoon blankets southern Salalah / Dhofar in cool misty green fog and seasonal waterfalls—while coastal Ras al Jinz beaches shelter tens of thousands of nesting green sea turtles.',
       features: [
         {
           name: 'Jebel Shams & Wadi Ghul Canyon (Al Hajar)',
@@ -202,19 +202,19 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Fly south from sun-baked +44 °C **Muscat** into **Salalah** during July or August and step straight out into **cool misty green drizzle (+25 °C)**—the Arabian Peninsula's lone **Khareef summer monsoon** miracle!",
+          text: "Fly south from sun-baked +44 °C Muscat into Salalah during July or August and step straight out into cool misty green drizzle (+25 °C)—the Arabian Peninsula's lone Khareef summer monsoon miracle!",
         },
         landscape: {
           expression: 'curious',
-          text: "Stand carefully at the unfenced rim of **Wadi Ghul** up on **Jebel Shams (3,009 m)**: sheer canyon walls drop straight past tiny terraced cliff villages **a full kilometre** straight down!",
+          text: "Stand carefully at the unfenced rim of Wadi Ghul up on Jebel Shams (3,009 m): sheer canyon walls drop straight past tiny terraced cliff villages a full kilometre straight down!",
         },
         climate: {
           expression: 'happy',
-          text: "Down by **Wadi Shab** and **Bimmah Sinkhole**, clear turquoise mountain spring pools wind silently between sheer pale canyon rocks shaded by wild fig and date palms!",
+          text: "Down by Wadi Shab and Bimmah Sinkhole, clear turquoise mountain spring pools wind silently between sheer pale canyon rocks shaded by wild fig and date palms!",
         },
         landmarks: {
           expression: 'explaining',
-          text: "Up along **Musandam Peninsula** (*exclave* separated neatly by UAE terrain!), Oman calls dramatic flooded sea cliffs **'Norway of Arabia'**—perfect for spotting wild spinner dolphins from wooden dhows!",
+          text: "Up along Musandam Peninsula (*exclave* separated neatly by UAE terrain!), Oman calls dramatic flooded sea cliffs 'Norway of Arabia'—perfect for spotting wild spinner dolphins from wooden dhows!",
         },
         recap: {
           expression: 'determined',
@@ -230,19 +230,19 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'UNESCO *Aflaj* Canals Have Guided Mountain Water by Pure Gravity for 2,000+ Years',
           detail:
-            'Inscribed by UNESCO in **2006**, five historic Omani **Aflaj irrigation systems** (*Dariz, Khatmeen, Malki, Muyassar, Jeela*) tap deep mountain aquifers using sloped stone channels and sundial/star-timed community sharing clocks so every desert village drinks equitably.',
+            'Inscribed by UNESCO in 2006, five historic Omani Aflaj irrigation systems (*Dariz, Khatmeen, Malki, Muyassar, Jeela*) tap deep mountain aquifers using sloped stone channels and sundial/star-timed community sharing clocks so every desert village drinks equitably.',
         },
         {
           category: 'Culture',
           title: 'Oman’s Dhofar Groves Remain Home to Prized Royal *Hojari* Frankincense',
           detail:
-            'Tapping pale peeling **Boswellia sacra** bark across misty dry limestone wadis around **Wadi Dawkah**, aromatic translucent white-green **Hojari frankincense tears** travelled for millennia by camel and dhow across ancient empires—preserving UNESCO *Land of Frankincense* status.',
+            'Tapping pale peeling Boswellia sacra bark across misty dry limestone wadis around Wadi Dawkah, aromatic translucent white-green Hojari frankincense tears travelled for millennia by camel and dhow across ancient empires—preserving UNESCO *Land of Frankincense* status.',
         },
         {
           category: 'Nature',
           title: 'Ras al Jinz Protects Over 20,000 Nesting *Green Sea Turtles* Annually',
           detail:
-            'Right at the **easternmost cape of the entire Arabian Peninsula**, dark moonlit sands at **Ras al Jinz Turtle Reserve** draw **thousands of endangered green sea turtles (*Chelonia mydas*)** each year—guided carefully by Omani rangers.',
+            'Right at the easternmost cape of the entire Arabian Peninsula, dark moonlit sands at Ras al Jinz Turtle Reserve draw thousands of endangered green sea turtles (*Chelonia mydas*) each year—guided carefully by Omani rangers.',
         },
       ],
       recap: [
@@ -257,15 +257,15 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Watch an elderly village water-keeper (*Areef*) read shadow lengths off a desert **stone sundial post**—or count stars overhead at night!—deciding precisely when to slide open *falaj* palm-frond gates onto each orchard!",
+          text: "Watch an elderly village water-keeper (*Areef*) read shadow lengths off a desert stone sundial post—or count stars overhead at night!—deciding precisely when to slide open *falaj* palm-frond gates onto each orchard!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Smell fresh lemon-pine green **Hojari frankincense** wafting smoothly inside Muscat's historic **Mutrah Souq**—a scent linking Roman ships and modern Omani homes seamlessly!",
+          text: "Smell fresh lemon-pine green Hojari frankincense wafting smoothly inside Muscat's historic Mutrah Souq—a scent linking Roman ships and modern Omani homes seamlessly!",
         },
         recap: {
           expression: 'proud',
-          text: "Shukran! All 11 new Asian dossiers AND 23 new African dossiers are now complete—**110 / 195 nations** stamped ready in VexiQuest!",
+          text: "Shukran! All 11 new Asian dossiers AND 23 new African dossiers are now complete—110 / 195 nations stamped ready in VexiQuest!",
         },
       },
     },
