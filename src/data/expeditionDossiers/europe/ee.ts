@@ -10,7 +10,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Northernmost of the three Baltic states, Estonia sits along the Gulf of Finland and Baltic Sea, bordering Latvia to the south and Russia to the east, just across the water from Finland.',
     nationalHighlight:
-      'Estonia won back its freedom through the peaceful **Singing Revolution (1988–1991)** and later became the first nation on Earth to offer nationwide **online voting** and **e-Residency**.',
+      'Estonia won back its freedom through the peaceful **Singing Revolution (1988–1991)** and later became the first nation on Earth to offer nationwide online voting and e-Residency.',
     krisA1: {
       expression: 'friendly',
       text: 'Tere! Welcome to Estonia. That crisp sky-blue, black, and white tricolour began back in 1881 as a university student fraternity banner in Tartu before becoming the national flag in 1918.',
@@ -27,7 +27,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Originally unfurled in **1881** by the Estonian Students’ Society (*Eesti Üliõpilaste Selts*) at Tartu University and adopted as the state flag on **21 November 1918** (restored **7 August 1990**), Estonia’s **7:11** tricolour evokes northern winter landscapes.',
+        'Originally unfurled in 1881 by the Estonian Students’ Society (*Eesti Üliõpilaste Selts*) at Tartu University and adopted as the state flag on 21 November 1918 (restored 7 August 1990), Estonia’s 7:11 tricolour evokes northern winter landscapes.',
       adoptedDate: '21 November 1918 (restored 7 August 1990; 1881 student origin)',
       designerOrOrigin: 'Estonian Students’ Society at Tartu University (1881)',
       overview:
@@ -111,28 +111,28 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Speaking a **Finno-Ugric** language closely related to Finnish rather than Slavic or Baltic tongues, Estonians weathered German crusaders, Swedish and Russian empires, **1918** independence, WWII occupations, and a joyful **1991** rebirth.',
+        'Speaking a Finno-Ugric language closely related to Finnish rather than Slavic or Baltic tongues, Estonians weathered German crusaders, Swedish and Russian empires, 1918 independence, WWII occupations, and a joyful 1991 rebirth.',
       ancientRoots:
-        'Finno-Ugric peoples settled along the Baltic coast thousands of years ago; by the 13th century, German Livonian knights and Danish kings built stone fortresses, turning **Tallinn** (*Reval*) into a wealthy **Hanseatic League** port.',
+        'Finno-Ugric peoples settled along the Baltic coast thousands of years ago; by the 13th century, German Livonian knights and Danish kings built stone fortresses, turning Tallinn (*Reval*) into a wealthy Hanseatic League port.',
       milestones: [
         {
           period: '1918–1940',
           title: 'First Republic & Tartu Peace Treaty',
           summary:
-            'Estonia declared independence on **24 February 1918** and defended it in the War of Independence, enjoying two decades of parliamentary democracy until Soviet and Nazi occupations during WWII.',
+            'Estonia declared independence on 24 February 1918 and defended it in the War of Independence, enjoying two decades of parliamentary democracy until Soviet and Nazi occupations during WWII.',
           keyFigure: 'Konstantin Päts & Johan Laidoner',
         },
         {
           period: '1988–1991',
           title: 'The Singing Revolution & Baltic Way',
           summary:
-            'Hundreds of thousands gathered at Tallinn’s Song Festival Grounds to sing banned patriotic hymns, joining two million Balts in the **1989 Baltic Way** human chain before restoring full independence on **20 August 1991**.',
+            'Hundreds of thousands gathered at Tallinn’s Song Festival Grounds to sing banned patriotic hymns, joining two million Balts in the 1989 Baltic Way human chain before restoring full independence on 20 August 1991.',
         },
         {
           period: '2004–Present',
           title: 'EU, NATO & Global Digital Governance Pioneer',
           summary:
-            'Joining both **NATO** and the **European Union** in **2004** (and adopting the euro in 2011), Estonia built **X-Road** digital infrastructure, paperless cabinet meetings, and nationwide e-services.',
+            'Joining both NATO and the European Union in 2004 (and adopting the euro in 2011), Estonia built **X-Road** digital infrastructure, paperless cabinet meetings, and nationwide e-services.',
         },
       ],
       modernNation:
@@ -167,11 +167,11 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Flat, lush, and deeply forested, Estonia sits on the low **East European Plain** fringed by **2,222 Baltic islands**, ancient raised peat bogs, and **Lake Peipus** along the eastern frontier.',
+        'Flat, lush, and deeply forested, Estonia sits on the low East European Plain fringed by 2,222 Baltic islands, ancient raised peat bogs, and Lake Peipus along the eastern frontier.',
       landscapeOverview:
-        'Glacial moraines gently ripple across southern Estonia, peaking at **Suur Munamägi ("Big Egg Mountain", 318 m)**—the highest point in all three Baltic states. Over **50%** of the country is woodland, while western **Saaremaa** and **Hiiumaa** islands preserve juniper pastures and meteorite craters.',
+        'Glacial moraines gently ripple across southern Estonia, peaking at Suur Munamägi ("Big Egg Mountain", 318 m)—the highest point in all three Baltic states. Over 50% of the country is woodland, while western Saaremaa and Hiiumaa islands preserve juniper pastures and meteorite craters.',
       climateAndEcosystems:
-        'Cool maritime-continental seasons bring long bright "white nights" in June and snowy winters; raised peat bogs in **Soomaa National Park** flood naturally each spring, turning forest roads into canoe waterways.',
+        'Cool maritime-continental seasons bring long bright "white nights" in June and snowy winters; raised peat bogs in Soomaa National Park flood naturally each spring, turning forest roads into canoe waterways.',
       features: [
         {
           name: 'Soomaa National Park ("Fifth Season")',
@@ -217,7 +217,7 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'happy',
-          text: 'During winter cold snaps, shallow Baltic straits freeze thick enough that Estonians can even drive across official marked **ice roads** to islands!',
+          text: 'During winter cold snaps, shallow Baltic straits freeze thick enough that Estonians can even drive across official marked ice roads to islands!',
         },
         landmarks: {
           expression: 'proud',
@@ -237,19 +237,19 @@ export const ESTONIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Global Pioneer of E-Governance, Online Voting & E-Residency',
           detail:
-            'In **2005**, Estonia became the **first country in the world** to hold legally binding nationwide **internet elections**. Roughly 99% of public services—from registering a company to signing prescriptions—run securely online via cryptographic **digital ID**.',
+            'In 2005, Estonia became the first country in the world to hold legally binding nationwide internet elections. Roughly 99% of public services—from registering a company to signing prescriptions—run securely online via cryptographic digital ID.',
         },
         {
           category: 'Architecture',
           title: 'Tallinn’s Historic Centre Is One of Northern Europe’s Best-Preserved Medieval Cities',
           detail:
-            'Protected by UNESCO, Tallinn’s **Old Town** preserves nearly two kilometres of 14th-century limestone walls, 20 conical-roofed defence towers, and Northern Europe’s **oldest continuously operating pharmacy** (*Raeapteek*, open since **1422**).',
+            'Protected by UNESCO, Tallinn’s Old Town preserves nearly two kilometres of 14th-century limestone walls, 20 conical-roofed defence towers, and Northern Europe’s oldest continuously operating pharmacy (*Raeapteek*, open since 1422).',
         },
         {
           category: 'Tradition',
           title: '*Kiiking*: The Estonian Sport of Swinging Full 360° Loops',
           detail:
-            'Invented in Estonia in the **1990s**, **kiiking** (from *kiik*, meaning "swing") straps athletes onto rigid steel-shaft swings up to seven metres long, pumping their legs until they whirl **completely over the top bar** in full 360-degree circles!',
+            'Invented in Estonia in the 1990s, kiiking (from *kiik*, meaning "swing") straps athletes onto rigid steel-shaft swings up to seven metres long, pumping their legs until they whirl completely over the top bar in full 360-degree circles!',
         },
       ],
       recap: [
