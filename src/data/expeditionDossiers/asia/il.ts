@@ -27,9 +27,9 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted officially on 28 October 1948, five months after statehood, Israel’s 8:11 flag displays two horizontal blue stripes and a central six-pointed Star of David (*Magen David*) on a white field.',
+        'Adopted officially on 28 October 1948, five months after statehood, Israel’s 8:11 flag displays two horizontal blue stripes and a central six-pointed Star of David (Magen David) on a white field.',
       adoptedDate: '28 October 1948 (earlier 1897 Zionist Congress banner design)',
-      designerOrOrigin: 'Inspired by the traditional Jewish *tallit* prayer shawl; earliest version attributed to David Wolffsohn (1891–1897)',
+      designerOrOrigin: 'Inspired by the traditional Jewish tallit prayer shawl; earliest version attributed to David Wolffsohn (1891–1897)',
       overview:
         'A white rectangular banner in exact 8:11 proportion crossed near top and bottom by two horizontal deep-blue stripes (each 5/32 of height) enclosing an outlined blue six-pointed Star of David at centre.',
       symbolsAndColors: [
@@ -38,17 +38,17 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Main background and horizontal border bands',
           officialMeaning:
-            'Recalls the white linen or wool fabric of the traditional Jewish tallit (*prayer shawl*), symbolising purity and peace.',
+            'Recalls the white linen or wool fabric of the traditional Jewish tallit (prayer shawl), symbolising purity and peace.',
         },
         {
           name: 'Two Deep Blue Stripes',
           hex: '#0038B8',
           proportionNote: 'Two horizontal bands near upper and lower edges',
           officialMeaning:
-            'Inspired by the tekhelet (deep sky-blue) stripes woven across a *tallit* prayer shawl.',
+            'Inspired by the tekhelet (deep sky-blue) stripes woven across a tallit prayer shawl.',
         },
         {
-          name: 'Outlined Star of David (*Magen David*)',
+          name: 'Outlined Star of David (Magen David)',
           hex: '#0038B8',
           proportionNote: 'Centred hexagram formed by two interlocking equilateral triangles',
           officialMeaning:
@@ -68,14 +68,14 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
           era: '1948–Present',
           title: 'Official National Flag of Israel',
           summary:
-            'Adopted by Israel’s Provisional Council of State on 28 October 1948 in 8:11 proportions, keeping the stark blue-and-white *tallit* motif.',
+            'Adopted by Israel’s Provisional Council of State on 28 October 1948 in 8:11 proportions, keeping the stark blue-and-white tallit motif.',
           colors: ['#FFFFFF', '#0038B8'],
           layout: 'emblem',
         },
       ],
       recap: [
-        'Israel’s 8:11 flag adapts the stripes of a traditional Jewish *tallit* prayer shawl.',
-        'Deep blue (#0038B8) and white frame the central six-pointed Star of David (*Magen David*).',
+        'Israel’s 8:11 flag adapts the stripes of a traditional Jewish tallit prayer shawl.',
+        'Deep blue (#0038B8) and white frame the central six-pointed Star of David (Magen David).',
         'Adopted officially on 28 October 1948 from the 1897 Zionist Congress banner.',
       ],
       krisCommentary: {
@@ -89,11 +89,11 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'friendly',
-          text: "In biblical times, the prized blue dye tekhelet came from a tiny Mediterranean sea snail (*Hexaplex trunculus*), giving ancient ceremonial threads their vivid cobalt shade.",
+          text: "In biblical times, the prized blue dye tekhelet came from a tiny Mediterranean sea snail (Hexaplex trunculus), giving ancient ceremonial threads their vivid cobalt shade.",
         },
         evolution: {
           expression: 'surprised',
-          text: "Before picking the *tallit* design in 1897, Theodor Herzl originally sketched a white flag with seven golden stars representing a seven-hour workday—before delegates chose Wolffsohn's blue-and-white shawl concept instead.",
+          text: "Before picking the tallit design in 1897, Theodor Herzl originally sketched a white flag with seven golden stars representing a seven-hour workday—before delegates chose Wolffsohn's blue-and-white shawl concept instead.",
         },
         recap: {
           expression: 'determined',
@@ -111,13 +111,13 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
           period: '1880s–1947',
           title: 'Modern Zionism, British Mandate & UN Partition Plan',
           summary:
-            'Seeking refuge from European persecution, waves of Jewish immigration built agricultural *kibbutzim* and Tel Aviv (1909) during late Ottoman and British Mandate rule, sparking tensions with local Arab Palestinians that led to the 1947 UN Partition Plan.',
+            'Seeking refuge from European persecution, waves of Jewish immigration built agricultural kibbutzim and Tel Aviv (1909) during late Ottoman and British Mandate rule, sparking tensions with local Arab Palestinians that led to the 1947 UN Partition Plan.',
         },
         {
           period: '1948',
           title: 'Declaration of Independence & War',
           summary:
-            'On 14 May 1948, David Ben-Gurion proclaimed the State of Israel, followed immediately by the 1948 Arab–Israeli War—creating sovereign Israel alongside massive displacement of Palestinian Arabs (*Nakba*) and regional armistice lines.',
+            'On 14 May 1948, David Ben-Gurion proclaimed the State of Israel, followed immediately by the 1948 Arab–Israeli War—creating sovereign Israel alongside massive displacement of Palestinian Arabs (Nakba) and regional armistice lines.',
           keyFigure: 'David Ben-Gurion',
         },
         {
@@ -145,7 +145,7 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: "The year 1948 carries two deeply felt histories side by side: celebrated by Israelis as independence, and mourned by Palestinians as the *Nakba* ('catastrophe') of displacement.",
+          text: "The year 1948 carries two deeply felt histories side by side: celebrated by Israelis as independence, and mourned by Palestinians as the Nakba ('catastrophe') of displacement.",
         },
         modern: {
           expression: 'happy',
@@ -176,7 +176,7 @@ export const ISRAEL_DOSSIER: CountryExpeditionDossier = {
           name: 'Makhtesh Ramon (Negev Crater)',
           category: 'Desert',
           coords: [34.8122, 30.6019],
-          metric: '40 km long erosion *makhtesh* geological amphitheatre',
+          metric: '40 km long erosion makhtesh geological amphitheatre',
           summary: 'Unique desert erosion basin exposing rainbow sandstone, ammonite fossils, and Nubian ibex.',
         },
         {
