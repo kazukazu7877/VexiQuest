@@ -52,7 +52,7 @@ export const BELIZE_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred circle with 50-leaf wreath and shield',
           officialMeaning:
-            'Features a mahogany tree (historic timber backbone), logging tools (paddle, squaring axe, beating axe, two-man saw), a sailing ship, Mestizo and Afro-Belizean woodcutters, and the Latin motto *Sub Umbra Floreo* ("Under the Shade I Flourish").',
+            'Features a mahogany tree (historic timber backbone), logging tools (paddle, squaring axe, beating axe, two-man saw), a sailing ship, Mestizo and Afro-Belizean woodcutters, and the Latin motto Sub Umbra Floreo ("Under the Shade I Flourish").',
         },
       ],
       emblemNote:
