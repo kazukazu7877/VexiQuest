@@ -59,11 +59,11 @@ export const BRUNEI_DOSSIER: CountryExpeditionDossier = {
           hex: '#CF1126',
           proportionNote: 'Centred crest spanning the diagonal divide',
           officialMeaning:
-            'Pairs a crescent (Islam) with the Jawi motto *"Always in service with God’s guidance"*, a royal parasol (*payung ubor-ubor*) for monarchy, four-feathered wings for justice, peace, prosperity, and tranquillity, and upturned hands pledging government welfare.',
+            'Pairs a crescent (Islam) with the Jawi motto "Always in service with God’s guidance", a royal parasol (payung ubor-ubor) for monarchy, four-feathered wings for justice, peace, prosperity, and tranquillity, and upturned hands pledging government welfare.',
         },
       ],
       emblemNote:
-        'Inside the red crescent reads an Arabic Jawi script motto translating to *"Always in service with God’s guidance"*, while the ribbon below declares "Brunei Darussalam" ("Abode of Peace").',
+        'Inside the red crescent reads an Arabic Jawi script motto translating to "Always in service with God’s guidance", while the ribbon below declares "Brunei Darussalam" ("Abode of Peace").',
       evolution: [
         {
           era: '1906–1959',
@@ -90,7 +90,7 @@ export const BRUNEI_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Why do white and black slice diagonally instead of straight across? Those two slanted stripes honour Brunei's two historic prime ministers (*wazirs*) supporting the Sultan.",
+          text: "Why do white and black slice diagonally instead of straight across? Those two slanted stripes honour Brunei's two historic prime ministers (wazirs) supporting the Sultan.",
         },
         anatomy: {
           expression: 'explaining',
@@ -266,11 +266,11 @@ export const BRUNEI_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Think about going to school in Kampong Ayer—instead of yellow school buses, kids hop onto zippy wooden water-taxis (*perahu*) zipping cleanly beneath shaded stilt bridges.",
+          text: "Think about going to school in Kampong Ayer—instead of yellow school buses, kids hop onto zippy wooden water-taxis (perahu) zipping cleanly beneath shaded stilt bridges.",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And if you ever sample Bruneian food, look out for ambuyat—a glossy sticky dish made from interior sago palm starch, twirled gracefully with twin bamboo sticks called *chandas*.",
+          text: "And if you ever sample Bruneian food, look out for ambuyat—a glossy sticky dish made from interior sago palm starch, twirled gracefully with twin bamboo sticks called chandas.",
         },
         recap: {
           expression: 'proud',
