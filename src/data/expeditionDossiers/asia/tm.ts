@@ -82,7 +82,7 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Five distinct tribal carpet guls (*Teke, Yomut, Saryk, Chowdur, Ersari*) run along the red hoist band.',
+        'Five distinct tribal carpet guls (Teke, Yomut, Saryk, Chowdur, Ersari) run along the red hoist band.',
         'Crossed olive branches commemorate Turkmenistan’s 1995 UN-recognised permanent neutrality.',
         'Five white stars represent the nation’s five provinces alongside the waxing crescent.',
       ],
