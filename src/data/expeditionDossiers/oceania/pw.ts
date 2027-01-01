@@ -8,9 +8,9 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Rising at the far western edge of Micronesia through lush terraced volcanic slopes and hundreds of mushroom-shaped limestone Rock Islands, Palau pioneered both the world’s first shark sanctuary and the visitor Passport Pledge.',
     locationExplanation:
-      'Situated southeast of the Philippines and north of West Papua across western Micronesia, this ~340-island archipelago centres around large hilly Babeldaob Island, bustling Koror, and the emerald **Rock Islands Southern Lagoon**.',
+      'Situated southeast of the Philippines and north of West Papua across western Micronesia, this ~340-island archipelago centres around large hilly Babeldaob Island, bustling Koror, and the emerald Rock Islands Southern Lagoon.',
     nationalHighlight:
-      'Relocated in 2006 from bustling Koror to hilltop **Ngerulmud** (tiny population—the world’s least populated capital hub), Palau blends UNESCO marine lakes with deep Austronesian heritage.',
+      'Relocated in 2006 from bustling Koror to hilltop Ngerulmud (tiny population—the world’s least populated capital hub), Palau blends UNESCO marine lakes with deep Austronesian heritage.',
     krisA1: {
       expression: 'curious',
       text: "Alii! Welcome to Palau! Wait before guessing what that bright golden circle represents—unlike Japan's rising sun, Palau's off-centre gold disc is a shining FULL MOON!",
@@ -27,7 +27,7 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Selected by national competition from over a thousand designs by Palauan artist **Blau Skebong** and raised on 1 January 1981 when constitutional self-rule took effect, Palau’s clean sky-blue and golden-disc banner carries distinctly lunar symbolism.',
+        'Selected by national competition from over a thousand designs by Palauan artist Blau Skebong and raised on 1 January 1981 when constitutional self-rule took effect, Palau’s clean sky-blue and golden-disc banner carries distinctly lunar symbolism.',
       adoptedDate: '1 January 1981',
       designerOrOrigin: 'Designed by Blau Skebong (1979–1981 competition winner)',
       overview:
@@ -98,13 +98,13 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Archaeological earth terraces sculpted into Babeldaob’s hillsides more than two thousand years ago open Palau’s story—continuing throughYapese *Rai* quarrying expeditions, Japanese Mandate rule in Koror, fierce Peleliu combat, and independent conservation leadership.',
       ancientRoots:
-        'Early Austronesian voyagers arrived by around **1000 BCE**, raising extraordinary stepped hill-crown **earthwork terraces** across volcanic **Babeldaob** alongside elaborately painted timber **bai** clan meeting houses celebrating matrilineal ancestral deeds.',
+        'Early Austronesian voyagers arrived by around 1000 BCE, raising extraordinary stepped hill-crown earthwork terraces across volcanic Babeldaob alongside elaborately painted timber **bai** clan meeting houses celebrating matrilineal ancestral deeds.',
       milestones: [
         {
           period: '1885–1944',
           title: 'Spanish, German & Japanese Nan’yō Capital in Koror',
           summary:
-            'After short Spanish and German phases (selling the Carolines in 1899), Japan selected bustling Koror as headquarters for its entire League of Nations **South Seas Mandate** (1919–44), before the brutal September–November 1944 **Battle of Peleliu** scarred southern limestone ridges.',
+            'After short Spanish and German phases (selling the Carolines in 1899), Japan selected bustling Koror as headquarters for its entire League of Nations South Seas Mandate (1919–44), before the brutal September–November 1944 Battle of Peleliu scarred southern limestone ridges.',
         },
         {
           period: '1979–1994',
@@ -152,9 +152,9 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Blending hilly clay mountains on volcanic **Babeldaob** with sculpted emerald karst mushroom domes poking out of jewel-toned **Southern Lagoon** waters, Palau is visually unlike almost anywhere else on Earth.',
+        'Blending hilly clay mountains on volcanic Babeldaob with sculpted emerald karst mushroom domes poking out of jewel-toned Southern Lagoon waters, Palau is visually unlike almost anywhere else on Earth.',
       landscapeOverview:
-        'Volcanic **Babeldaob** (over 70% of national land area, crowning **Mount Ngerchelchuus at 242 m**) slopes down coastal bays toward urbanised **Koror Island**, linked southward by bridge arches toward **445 uninhabited undercut limestone Rock Islands (*Chelbacheb*)** sheltering saltwater **marine lakes** inside raised ancient coral reefs.',
+        'Volcanic Babeldaob (over 70% of national land area, crowning Mount Ngerchelchuus at 242 m) slopes down coastal bays toward urbanised Koror Island, linked southward by bridge arches toward 445 uninhabited undercut limestone Rock Islands (*Chelbacheb*) sheltering saltwater marine lakes inside raised ancient coral reefs.',
       climateAndEcosystems:
         'Warm maritime sunshine pairs with rich outer-reef drop-offs nourishing saltwater crocodiles, dugongs, sea turtles, giant clams, and vibrant coral walls.',
       features: [
@@ -205,7 +205,7 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: "On north Babeldaob near Ngarchelong, enigmatic volcanic stone faces at **Badrulchau** gaze silently out toward Pacific dawns!",
+          text: "On north Babeldaob near Ngarchelong, enigmatic volcanic stone faces at Badrulchau gaze silently out toward Pacific dawns!",
         },
         recap: {
           expression: 'proud',
@@ -233,7 +233,7 @@ export const PALAU_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Created the World’s First National Shark Sanctuary (2009)',
           detail:
-            'Proclaiming its entire ~600,000-km² exclusive economic zone off-limits to commercial shark fishing in 2009—and expanding a sweeping **Palau National Marine Sanctuary** protecting 80% of national waters from commercial fishing in 2015—Palau proved healthy living reefs earn far more through conservation than slaughter.',
+            'Proclaiming its entire ~600,000-km² exclusive economic zone off-limits to commercial shark fishing in 2009—and expanding a sweeping Palau National Marine Sanctuary protecting 80% of national waters from commercial fishing in 2015—Palau proved healthy living reefs earn far more through conservation than slaughter.',
         },
       ],
       recap: [
