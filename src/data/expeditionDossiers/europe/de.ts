@@ -10,7 +10,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Sharing borders with nine neighbours—Denmark, Poland, the Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands—no European Union state borders more countries.',
     nationalHighlight:
-      'From **Johannes Gutenberg’s** 1450s movable metal printing press in Mainz to over 2,100 surviving historic castles and the peaceful 1989 fall of the **Berlin Wall**, Germany shaped modern European culture and science.',
+      'From Johannes Gutenberg’s 1450s movable metal printing press in Mainz to over 2,100 surviving historic castles and the peaceful 1989 fall of the **Berlin Wall**, Germany shaped modern European culture and science.',
     krisA1: {
       expression: 'friendly',
       text: "Hallo! Welcome to Germany! Notice those crisp horizontal bands—black, red, and bright gold—which evolved cleanly from early nineteenth-century democratic student uniforms!",
@@ -27,7 +27,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Born among nineteenth-century reformers seeking a unified constitutional Germany, the **Black–Red–Gold** (*Schwarz-Rot-Gold*) banner was championed at the 1832 **Hambach Festival**, adopted by the 1848 Frankfurt Parliament and 1919 Weimar Republic, and restored under Article 22 of West Germany’s **1949 Basic Law** (and unified Germany in 1990).',
+        'Born among nineteenth-century reformers seeking a unified constitutional Germany, the Black–Red–Gold (*Schwarz-Rot-Gold*) banner was championed at the 1832 Hambach Festival, adopted by the 1848 Frankfurt Parliament and 1919 Weimar Republic, and restored under Article 22 of West Germany’s 1949 Basic Law (and unified Germany in 1990).',
       adoptedDate: '23 May 1949 (Weimar precedent 1919; Frankfurt 1848)',
       designerOrOrigin: 'Derived from 1813 Lützow Free Corps & 1832 Hambach democratic movement',
       overview:
@@ -52,7 +52,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFCC00',
           proportionNote: 'Lower horizontal third',
           officialMeaning:
-            'Honoured gilt brass uniform buttons and the golden shield of medieval unity—expressly named **Gold** in Germany’s constitution rather than plain yellow.',
+            'Honoured gilt brass uniform buttons and the golden shield of medieval unity—expressly named Gold in Germany’s constitution rather than plain yellow.',
         },
       ],
       evolution: [
@@ -105,26 +105,26 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Uniting scattered medieval duchies centuries after Gutenberg’s printing revolution, Germany’s modern history carries stark lessons—from nineteenth-century industrial unification and devastating twentieth-century world wars/the Holocaust to democratic rebirth and 1990 peaceful reunification.',
       ancientRoots:
-        'Germanic tribes checked Roman legions along the Rhine frontier before Charlemagne’s Frankish realm grew into the decentralized **Holy Roman Empire** of dozens of duchies and Free Imperial Cities—incubating **Gutenberg’s movable printing press** (~1450) and the 1517 **Reformation**.',
+        'Germanic tribes checked Roman legions along the Rhine frontier before Charlemagne’s Frankish realm grew into the decentralized Holy Roman Empire of dozens of duchies and Free Imperial Cities—incubating Gutenberg’s movable printing press (~1450) and the 1517 Reformation.',
       milestones: [
         {
           period: '1871 & 1919',
           title: 'German Empire Unification & Weimar Republic',
           summary:
-            'Prussian chancellor **Otto von Bismarck** forged a unified German Empire in **1871**, sparking swift science and engineering growth prior to World War I defeat (1918) and Europe’s fragile democratic **Weimar Republic** (1919–1933).',
+            'Prussian chancellor Otto von Bismarck forged a unified German Empire in 1871, sparking swift science and engineering growth prior to World War I defeat (1918) and Europe’s fragile democratic Weimar Republic (1919–1933).',
           keyFigure: 'Johannes Gutenberg, Otto von Bismarck & Willy Brandt',
         },
         {
           period: '1933–1945 & 1949',
           title: 'Nazi Dictatorship, Holocaust & Post-War Division',
           summary:
-            'Adolf Hitler’s totalitarian Nazi regime unleashed **World War II** and murdered six million Jews alongside millions of others in the **Holocaust**—leaving Germany defeated in 1945 and divided into democratic **West Germany** and Soviet-backed **East Germany** (walled off in Berlin in 1961).',
+            'Adolf Hitler’s totalitarian Nazi regime unleashed World War II and murdered six million Jews alongside millions of others in the Holocaust—leaving Germany defeated in 1945 and divided into democratic West Germany and Soviet-backed East Germany (walled off in Berlin in 1961).',
         },
         {
           period: '1989–1990 & Present',
           title: 'Fall of the Berlin Wall & Democratic Reunification',
           summary:
-            'After West German *Ostpolitik* under Chancellor **Willy Brandt** eased tensions and courageous East German Monday protesters marched peacefully in **1989**, citizens tore open the **Berlin Wall on 9 November 1989**—leading to joyful peaceful reunification on **3 October 1990** inside a united Europe.',
+            'After West German *Ostpolitik* under Chancellor Willy Brandt eased tensions and courageous East German Monday protesters marched peacefully in 1989, citizens tore open the Berlin Wall on 9 November 1989—leading to joyful peaceful reunification on 3 October 1990 inside a united Europe.',
         },
       ],
       modernNation:
@@ -161,7 +161,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Stepping south from flat sandy North and Baltic Sea marshes across forested low sandstone ranges down into jagged limestone Bavarian Alps, Germany spans surprisingly diverse terrain.',
       landscapeOverview:
-        'Broad glacial **North German Plains** drained by the **Elbe**, **Weser**, and **Oder** meet undulating central **Mittelgebirge** uplands (**Harz**, lush **Black Forest / Schwarzwald**)—sliced neatly by the storied **Rhine Gorge**—before rising southward across Bavaria’s plateau onto snow-topped **Zugspitze (2,962 m)** while feeding the **Danube** eastward toward the Black Sea.',
+        'Broad glacial North German Plains drained by the Elbe, Weser, and Oder meet undulating central Mittelgebirge uplands (Harz, lush Black Forest / Schwarzwald)—sliced neatly by the storied Rhine Gorge—before rising southward across Bavaria’s plateau onto snow-topped **Zugspitze (2,962 m)** while feeding the Danube eastward toward the Black Sea.',
       climateAndEcosystems:
         'Temperate Atlantic breezes soften western Rhine grape hills while crisp continental winters chill Bavarian alpine lakes and beech/spruce reserves.',
       features: [
@@ -205,7 +205,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'curious',
-          text: "Right between Mainz and Koblenz, the rushing **Rhine River** carves straight through rugged dark slate mountains—leaving forty medieval clifftop castles watching river barges slide beneath!",
+          text: "Right between Mainz and Koblenz, the rushing Rhine River carves straight through rugged dark slate mountains—leaving forty medieval clifftop castles watching river barges slide beneath!",
         },
         climate: {
           expression: 'happy',
@@ -213,7 +213,7 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'excited',
-          text: "In Bavaria's foothills near Füssen, fairy-tale limestone **Neuschwanstein Castle** perches like a theatrical stage backdrop facing emerald Alpine lakes.",
+          text: "In Bavaria's foothills near Füssen, fairy-tale limestone Neuschwanstein Castle perches like a theatrical stage backdrop facing emerald Alpine lakes.",
         },
         recap: {
           expression: 'proud',
@@ -229,13 +229,13 @@ export const GERMANY_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Gutenberg’s Movable Metal Printing Press Sparked the Information Age',
           detail:
-            'Around **1450** in Mainz, goldsmith **Johannes Gutenberg** fused oil-based ink, durable lead-tin-antimony alloys, and hand-cast modular letter punches onto winepress screws—dropping book production costs steeply and accelerating the European Renaissance and Scientific Revolution.',
+            'Around 1450 in Mainz, goldsmith Johannes Gutenberg fused oil-based ink, durable lead-tin-antimony alloys, and hand-cast modular letter punches onto winepress screws—dropping book production costs steeply and accelerating the European Renaissance and Scientific Revolution.',
         },
         {
           category: 'Food',
           title: 'Over 3,200 Registered Bread Varieties Recognized by UNESCO Craft',
           detail:
-            'German artisan baking tradition (*Deutsche Brotkultur*, UNESCO Intangible Heritage) sustains a dedicated German Bread Register listing over **3,200 distinct regional loaves** blending rye, spelt, sourdough, pumpkin seeds, and crusty dark grains.',
+            'German artisan baking tradition (*Deutsche Brotkultur*, UNESCO Intangible Heritage) sustains a dedicated German Bread Register listing over 3,200 distinct regional loaves blending rye, spelt, sourdough, pumpkin seeds, and crusty dark grains.',
         },
         {
           category: 'Architecture',
