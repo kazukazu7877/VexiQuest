@@ -10,7 +10,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Straddling Central, Eastern, and Southeastern Europe north of the lower Danube, Romania borders Ukraine, Moldova, Bulgaria, Serbia, and Hungary while opening southeastward onto the Black Sea coast.',
     nationalHighlight:
-      'From wild brown bears roaming ancient Carpathian valleys to vibrant blue-walled **Bucovina painted monasteries** and the 300-bird-species **Danube Delta**, Romania pairs dramatic mountains with monumental wetlands.',
+      'From wild brown bears roaming ancient Carpathian valleys to vibrant blue-walled Bucovina painted monasteries and the 300-bird-species **Danube Delta**, Romania pairs dramatic mountains with monumental wetlands.',
     krisA1: {
       expression: 'curious',
       text: "Bună! Welcome to Romania! Look at those upright cobalt-blue, golden-yellow, and vermilion bars—in December 1989 cheering citizens literally cut the old regime's crest straight out of the middle yellow bar, waving flags with round holes overhead!",
@@ -27,7 +27,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'United during **1848 Wallachian constitutional movements** and codified across **1861–1867** union of Moldavia and Wallachia, Romania’s vertical blue-yellow-red tricolour was dramatically reclaimed in **December 1989** when protesters clipped out the Communist emblem.',
+        'United during 1848 Wallachian constitutional movements and codified across 1861–1867 union of Moldavia and Wallachia, Romania’s vertical blue-yellow-red tricolour was dramatically reclaimed in December 1989 when protesters clipped out the Communist emblem.',
       adoptedDate: '27 December 1989 (original tricolour 1848 / 1861–1867)',
       designerOrOrigin: '1848–1867 Romanian Principalities union commission; restored 1989',
       overview:
@@ -38,21 +38,21 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#002B7F',
           proportionNote: 'Flagpole vertical third',
           officialMeaning:
-            'Historically tied to Moldavian heraldry and clear skies—traditional 1848/modern usage emphasizes **Liberty** (*Libertate*) and coastal waters.',
+            'Historically tied to Moldavian heraldry and clear skies—traditional 1848/modern usage emphasizes Liberty (*Libertate*) and coastal waters.',
         },
         {
           name: 'Chrome Yellow Stripe',
           hex: '#FCD116',
           proportionNote: 'Middle vertical third',
           officialMeaning:
-            'Reflects golden Wallachian plains and autumn grain harvests—paired in patriotic interpretation with **Justice** (*Dreptate*).',
+            'Reflects golden Wallachian plains and autumn grain harvests—paired in patriotic interpretation with Justice (*Dreptate*).',
         },
         {
           name: 'Vermilion Red Stripe',
           hex: '#CE1126',
           proportionNote: 'Outer fly vertical third',
           officialMeaning:
-            'Commemorates **Fraternity** (*Frăție*) alongside courage and civic devotion uniting historic provinces.',
+            'Commemorates Fraternity (*Frăție*) alongside courage and civic devotion uniting historic provinces.',
         },
       ],
       evolution: [
@@ -89,7 +89,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "No 20th-century revolution had a more visceral visual symbol than Romania's **1989 flag with a circular hole**: demonstrators took scissors directly to yellow stripes to erase dictatorship overnight!",
+          text: "No 20th-century revolution had a more visceral visual symbol than Romania's 1989 flag with a circular hole: demonstrators took scissors directly to yellow stripes to erase dictatorship overnight!",
         },
         anatomy: {
           expression: 'curious',
@@ -111,28 +111,28 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Shaped by proud ancient **Dacians** absorbed partially into Emperor Trajan’s Roman **Dacia** (leaving a lasting Romance language island), medieval **Moldavia**, **Wallachia**, and **Transylvania** forged modern **Romania** across 1859 and 1918 before enduring fascism, harsh Nicolae Ceaușescu rule, and 1989 democratic rebirth.',
+        'Shaped by proud ancient Dacians absorbed partially into Emperor Trajan’s Roman Dacia (leaving a lasting Romance language island), medieval Moldavia, Wallachia, and Transylvania forged modern Romania across 1859 and 1918 before enduring fascism, harsh Nicolae Ceaușescu rule, and 1989 democratic rebirth.',
       ancientRoots:
-        'Ancient **Geto-Dacians** under **Burebista** and **Decebalus** fortified terraced Carpathian sanctuary citadels (**Sarmizegetusa Regia**) before **Roman Emperor Trajan** conquered core provinces in **106 CE**—blending Latin colonists into Daco-Roman ancestors whose Latin speech remarkably endured for two millennia.',
+        'Ancient Geto-Dacians under Burebista and Decebalus fortified terraced Carpathian sanctuary citadels (Sarmizegetusa Regia) before Roman Emperor Trajan conquered core provinces in 106 CE—blending Latin colonists into Daco-Roman ancestors whose Latin speech remarkably endured for two millennia.',
       milestones: [
         {
           period: '1300s–1600s',
           title: 'Medieval Voivodeships: Mircea, Vlad III & Stephen the Great',
           summary:
-            'Principalities of **Wallachia**, **Moldavia** (famed for **Stephen the Great’s** painted churches and defences), and autonomous **Transylvania** navigated Ottoman, Hungarian, and Polish empires—briefly united in **1600** under Wallachian prince **Michael the Brave** (*Mihai Viteazul*).',
+            'Principalities of Wallachia, Moldavia (famed for Stephen the Great’s painted churches and defences), and autonomous Transylvania navigated Ottoman, Hungarian, and Polish empires—briefly united in 1600 under Wallachian prince Michael the Brave (*Mihai Viteazul*).',
           keyFigure: 'Stephen the Great & Alexandru Ioan Cuza',
         },
         {
           period: '1859, 1877 & 1918',
           title: 'Little Union, Independence & Greater Romania',
           summary:
-            'Electing **Alexandru Ioan Cuza** jointly in **1859** merged Moldavia and Wallachia before 1877–78 independence; after World War I sacrifices, **1 December 1918** Alba Iulia assemblies joined Transylvania, Bukovina, and Bessarabia into **Greater Romania**.',
+            'Electing Alexandru Ioan Cuza jointly in 1859 merged Moldavia and Wallachia before 1877–78 independence; after World War I sacrifices, 1 December 1918 Alba Iulia assemblies joined Transylvania, Bukovina, and Bessarabia into Greater Romania.',
         },
         {
           period: '1947–1989 & Present',
           title: 'Communist Era, 1989 Revolution & EU Democracy',
           summary:
-            'After painful WWII authoritarian/Holocaust tragedies and decades under dictator **Nicolae Ceaușescu’s** austerity regime, December 1989 uprisings in **Timișoara** and Bucharest restored multi-party democracy—leading into **NATO (2004)** and **EU (2007)** membership.',
+            'After painful WWII authoritarian/Holocaust tragedies and decades under dictator Nicolae Ceaușescu’s austerity regime, December 1989 uprisings in Timișoara and Bucharest restored multi-party democracy—leading into NATO (2004) and EU (2007) membership.',
         },
       ],
       modernNation:
@@ -145,15 +145,15 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Think about linguistic survival: surrounded completely by Hungarian, Ukrainian, Bulgarian, and Serbian neighbours, Romanians still speak a **Latin Romance language** directly descended from Roman soldiers and colonists in 106 CE!",
+          text: "Think about linguistic survival: surrounded completely by Hungarian, Ukrainian, Bulgarian, and Serbian neighbours, Romanians still speak a Latin Romance language directly descended from Roman soldiers and colonists in 106 CE!",
         },
         roots: {
           expression: 'curious',
-          text: "In medieval Wallachia, ruthless ruler **Vlad the Impaler (Vlad Țepeș)**—real historical inspiration behind later Bram Stoker *Dracula* folklore—is remembered inside Romania primarily as a fierce wartime defender of borders!",
+          text: "In medieval Wallachia, ruthless ruler Vlad the Impaler (Vlad Țepeș)—real historical inspiration behind later Bram Stoker *Dracula* folklore—is remembered inside Romania primarily as a fierce wartime defender of borders!",
         },
         timeline: {
           expression: 'explaining',
-          text: "Wait until you notice why Romanians mark National Day every **December 1st**: honoring the historic 1918 Alba Iulia Great Union assembly!",
+          text: "Wait until you notice why Romanians mark National Day every December 1st: honoring the historic 1918 Alba Iulia Great Union assembly!",
         },
         modern: {
           expression: 'happy',
@@ -167,11 +167,11 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Organized geographically like a concentric amphitheatre around the bowl-shaped **Transylvanian Plateau** enclosed by towering **Carpathian Mountains**, sweeping plains slope down outward to the vast **Danube Delta** wetland.',
+        'Organized geographically like a concentric amphitheatre around the bowl-shaped Transylvanian Plateau enclosed by towering Carpathian Mountains, sweeping plains slope down outward to the vast Danube Delta wetland.',
       landscapeOverview:
-        'The wooded arc of the **Eastern** and **Southern Carpathians (Transylvanian Alps)**—towering to **Moldoveanu Peak (2,544 m)** in the jagged **Făgăraș** range—shields rolling hilly **Transylvania** inside while draining outward across fertile **Moldavian** hills and flat **Wallachian** wheatlands toward the wide **Danube**, splitting near **Tulcea** into Europe’s second-largest marsh delta.',
+        'The wooded arc of the Eastern and Southern Carpathians (Transylvanian Alps)—towering to Moldoveanu Peak (2,544 m) in the jagged Făgăraș range—shields rolling hilly Transylvania inside while draining outward across fertile Moldavian hills and flat Wallachian wheatlands toward the wide Danube, splitting near Tulcea into Europe’s second-largest marsh delta.',
       climateAndEcosystems:
-        'Cold snowy mountain forests shelter Europe’s largest remaining healthy wild populations of **brown bears**, grey wolves, and lynx outside Russia, whereas warm Black Sea breezes bathe reedy floating islands inside the **Danube Delta**.',
+        'Cold snowy mountain forests shelter Europe’s largest remaining healthy wild populations of brown bears, grey wolves, and lynx outside Russia, whereas warm Black Sea breezes bathe reedy floating islands inside the Danube Delta.',
       features: [
         {
           name: 'Danube Delta Biosphere Reserve',
@@ -209,7 +209,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "No European river delta compares cleanly in wildness to **Romania's Danube Delta**: floating woven peat reed islands (*plaur*) actually drift seasonally across shallow lily ponds!",
+          text: "No European river delta compares cleanly in wildness to Romania's Danube Delta: floating woven peat reed islands (*plaur*) actually drift seasonally across shallow lily ponds!",
         },
         landscape: {
           expression: 'curious',
@@ -221,7 +221,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'excited',
-          text: "High above Făgăraș valleys coils the breathtaking 90-km **Transfăgărășan mountain highway**, climbing hairpin bends past glassy glacial **Lake Bâlea** at 2,034 metres!",
+          text: "High above Făgăraș valleys coils the breathtaking 90-km Transfăgărășan mountain highway, climbing hairpin bends past glassy glacial Lake Bâlea at 2,034 metres!",
         },
         recap: {
           expression: 'proud',
@@ -237,19 +237,19 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Bucovina’s 15th-Century Painted Monasteries Glow Outside in All Weather',
           detail:
-            'Built across northern Moldavia under Stephen the Great and successors, **UNESCO-listed churches like Voroneț and Sucevița** painted vivid narrative scenes directly across **outer exterior walls**—using crushed azure mineral pigment nicknamed **“Voroneț Blue”** that survived five hundred snowy winters unfaded!',
+            'Built across northern Moldavia under Stephen the Great and successors, UNESCO-listed churches like Voroneț and Sucevița painted vivid narrative scenes directly across outer exterior walls—using crushed azure mineral pigment nicknamed **“Voroneț Blue”** that survived five hundred snowy winters unfaded!',
         },
         {
           category: 'Culture',
           title: 'An Island of Romance Language Inside Eastern Europe',
           detail:
-            'Despite centuries surrounded by Hungarian, Bulgarian, Ukrainian, and Turkish speakers, modern **Romanian** preserves core Latin grammar (including definite articles attached to word ends like *om-ul*, “the man”) descended directly from Roman Dacia.',
+            'Despite centuries surrounded by Hungarian, Bulgarian, Ukrainian, and Turkish speakers, modern Romanian preserves core Latin grammar (including definite articles attached to word ends like *om-ul*, “the man”) descended directly from Roman Dacia.',
         },
         {
           category: 'Architecture',
           title: 'Bucharest’s Palace of the Parliament Is Earth’s Heaviest Building',
           detail:
-            'Ordered under Nicolae Ceaușescu in 1984 and finished post-revolution for Parliament and museums, the vast neoclassical **Palace of the Parliament** incorporates ~700,000 tonnes of steel/bronze, 1 million cubic metres of Romanian marble, and crystal chandeliers weighing roughly **4.1 million tonnes total**!',
+            'Ordered under Nicolae Ceaușescu in 1984 and finished post-revolution for Parliament and museums, the vast neoclassical Palace of the Parliament incorporates ~700,000 tonnes of steel/bronze, 1 million cubic metres of Romanian marble, and crystal chandeliers weighing roughly 4.1 million tonnes total!',
         },
       ],
       recap: [
@@ -268,7 +268,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And spot tiny rural cemeteries up in Maramureș like Săpânța's **Merry Cemetery**, where carved azure oak crosses celebrate neighbours' lives joyfully through gentle folk rhymes!",
+          text: "And spot tiny rural cemeteries up in Maramureș like Săpânța's Merry Cemetery, where carved azure oak crosses celebrate neighbours' lives joyfully through gentle folk rhymes!",
         },
         recap: {
           expression: 'proud',
