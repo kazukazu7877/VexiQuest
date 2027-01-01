@@ -8,9 +8,9 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Crossing sunlit plateaus, snow-capped Pyrenees valleys, and twin Mediterranean and Atlantic archipelagos, Spain weaves Roman aqueducts, Moorish Andalusian palaces, and Renaissance art into Europe’s second-most mountainous large country.',
     locationExplanation:
-      'Covering over four-fifths of the Iberian Peninsula between Portugal, France, Andorra, and coastal Gibraltar, the Kingdom of Spain spans both the Mediterranean **Balearic Islands** and Atlantic volcanic **Canary Islands**.',
+      'Covering over four-fifths of the Iberian Peninsula between Portugal, France, Andorra, and coastal Gibraltar, the Kingdom of Spain spans both the Mediterranean Balearic Islands and Atlantic volcanic Canary Islands.',
     nationalHighlight:
-      'Home to Europe’s only desert landscapes alongside misty Celtic green north coasts, **Spain** protects one of the highest totals of UNESCO World Heritage monuments anywhere on Earth.',
+      'Home to Europe’s only desert landscapes alongside misty Celtic green north coasts, Spain protects one of the highest totals of UNESCO World Heritage monuments anywhere on Earth.',
     krisA1: {
       expression: 'friendly',
       text: "¡Hola! Welcome to Spain! Notice that bright wide yellow stripe in the centre—twice as tall as either red bar—framing five historic medieval kingdoms inside the off-centre crest!",
@@ -27,7 +27,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Originated in **1785** when King Charles III ordered a vivid red-and-gold naval ensign to keep Spanish galleons distinguishable from white Bourbon flags at sea, the modern *Rojigualda* constitutional version took effect on **19 December 1981**.',
+        'Originated in 1785 when King Charles III ordered a vivid red-and-gold naval ensign to keep Spanish galleons distinguishable from white Bourbon flags at sea, the modern *Rojigualda* constitutional version took effect on 19 December 1981.',
       adoptedDate: '19 December 1981 (original Rojigualda 28 May 1785; national 1843)',
       designerOrOrigin: 'Selected by King Charles III from Antonio Valdés y Bazán’s naval designs (1785)',
       overview:
@@ -113,26 +113,26 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Paleolithic cave painters at Altamira open an astonishing timeline spanning Phoenician/Roman *Hispania*, centuries of glittering Islamic **Al-Andalus** science, 16th-century global empire, tragic 1930s civil conflict, and modern European democracy.',
       ancientRoots:
-        'Upper Paleolithic artists painted vivid red ochre bison deep inside northern **Altamira** caves ~36,000–14,000 years ago; later Iberians and Celtiberians mingled with Phoenician ports (*Gadir*/Cádiz) and Roman **Hispania**, raising towering granite aqueducts across **Segovia** and yielding emperors Trajan and Hadrian.',
+        'Upper Paleolithic artists painted vivid red ochre bison deep inside northern Altamira caves ~36,000–14,000 years ago; later Iberians and Celtiberians mingled with Phoenician ports (*Gadir*/Cádiz) and Roman Hispania, raising towering granite aqueducts across Segovia and yielding emperors Trajan and Hadrian.',
       milestones: [
         {
           period: '711–1492',
           title: 'Al-Andalus, Córdoba Golden Age & 1492 Turning Point',
           summary:
-            'Umayyad and Andalusi rule turned Córdoba, Seville, and Alhambra-crowned Granada into dazzling centres of algebra, medicine, irrigated citrus gardens, and translation—ending in 1492 as Catholic Monarchs **Isabella I** and **Ferdinand II** unified crowns, expelled Jews and later Muslims, and sponsored **Columbus’s** Atlantic voyage.',
+            'Umayyad and Andalusi rule turned Córdoba, Seville, and Alhambra-crowned Granada into dazzling centres of algebra, medicine, irrigated citrus gardens, and translation—ending in 1492 as Catholic Monarchs Isabella I and Ferdinand II unified crowns, expelled Jews and later Muslims, and sponsored Columbus’s Atlantic voyage.',
           keyFigure: 'Isabella I, Ferdinand II & Averroes (Ibn Rushd)',
         },
         {
           period: '1500s–1650s & 1812',
           title: 'Siglo de Oro Literature & 1812 Cádiz Constitution',
           summary:
-            'Global silver trade funded Miguel de Cervantes (*Don Quixote*, 1605) and Diego Velázquez amid devastating Habsburg wars; during Napoleonic resistance, reformers drafted Europe’s early liberal **1812 Constitution of Cádiz** (*La Pepa*).',
+            'Global silver trade funded Miguel de Cervantes (*Don Quixote*, 1605) and Diego Velázquez amid devastating Habsburg wars; during Napoleonic resistance, reformers drafted Europe’s early liberal 1812 Constitution of Cádiz (*La Pepa*).',
         },
         {
           period: '1936–1978 & Present',
           title: 'Civil War, Dictatorship & 1978 Constitutional Transition',
           summary:
-            'Following the bloody 1936–1939 Spanish Civil War and General Francisco Franco’s long dictatorship, Spain executed a celebrated peaceful **Transición** after 1975—ratifying its **1978 democratic Constitution** devolving broad autonomy across 17 regions before joining the EU in 1986.',
+            'Following the bloody 1936–1939 Spanish Civil War and General Francisco Franco’s long dictatorship, Spain executed a celebrated peaceful Transición after 1975—ratifying its **1978 democratic Constitution** devolving broad autonomy across 17 regions before joining the EU in 1986.',
         },
       ],
       modernNation:
@@ -169,9 +169,9 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Dominated centrally by an elevated mountain-rimmed tableland (*Meseta Central*), Spain packs green Atlantic Basque valleys, Europe’s sole semi-arid Tabernas badlands, and two dramatic island groups into one varied peninsula.',
       landscapeOverview:
-        'The central **Meseta** plateau rises ~600–800 m high crossed by rocky granite ridges near Madrid; north stand towering snowy **Pyrenees** (3,404 m Aneto) and rain-washed **Picos de Europa**; south climb **Sierra Nevada** ridges (**Mulhacén 3,479 m** mainland crest) overlooking Mediterranean coves—outmatched nationally only by active volcanic **Teide (3,715 m)** towering atop Atlantic **Tenerife**.',
+        'The central Meseta plateau rises ~600–800 m high crossed by rocky granite ridges near Madrid; north stand towering snowy Pyrenees (3,404 m Aneto) and rain-washed Picos de Europa; south climb Sierra Nevada ridges (Mulhacén 3,479 m mainland crest) overlooking Mediterranean coves—outmatched nationally only by active volcanic Teide (3,715 m) towering atop Atlantic Tenerife.',
       climateAndEcosystems:
-        'Northern “Green Spain” matches lush coastal rain valleys while central plains bake dry in July and turn crisp in winter; Mediterranean coastlines shelter flamingos around the **Ebro Delta** and endangered **Iberian lynx** across Andalusian scrublands.',
+        'Northern “Green Spain” matches lush coastal rain valleys while central plains bake dry in July and turn crisp in winter; Mediterranean coastlines shelter flamingos around the Ebro Delta and endangered Iberian lynx across Andalusian scrublands.',
       features: [
         {
           name: 'Mount Teide Volcano (Tenerife, Canaries)',
@@ -237,19 +237,19 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: '*Silbo Gomero* Whistles Clear Spanish Sentences 3+ Kilometres',
           detail:
-            'In steep misty volcanic ravines of Canary Island **La Gomera**, residents perfected a UNESCO-protected whistled register (*Silbo Gomero*) translating every Spanish syllable cleanly into pitched whistles heard effortlessly across deep canyons up to 5 km apart—still taught compulsorily in local schools!',
+            'In steep misty volcanic ravines of Canary Island La Gomera, residents perfected a UNESCO-protected whistled register (*Silbo Gomero*) translating every Spanish syllable cleanly into pitched whistles heard effortlessly across deep canyons up to 5 km apart—still taught compulsorily in local schools!',
         },
         {
           category: 'Architecture',
           title: 'Barcelona’s *Sagrada Família* Has Risen for Over 140 Years',
           detail:
-            'Begun in **1882** and reshaped fundamentally by Catalan visionary **Antoni Gaudí** from 1883 using catenary nature curves without flat walls, his basilica has climbed past the lifetimes of four generations toward spire completion in the 2020s.',
+            'Begun in 1882 and reshaped fundamentally by Catalan visionary Antoni Gaudí from 1883 using catenary nature curves without flat walls, his basilica has climbed past the lifetimes of four generations toward spire completion in the 2020s.',
         },
         {
           category: 'Nature',
           title: 'Saved the Endangered Iberian Lynx From Near Extinction',
           detail:
-            'With barely 100 wild cats left around 2002, coordinated captive breeding and rabbit-corridor restoration across Andalusia, Castilla–La Mancha, and Portugal lifted **Iberian lynx** populations back above 2,000 individuals by 2023–2024!',
+            'With barely 100 wild cats left around 2002, coordinated captive breeding and rabbit-corridor restoration across Andalusia, Castilla–La Mancha, and Portugal lifted Iberian lynx populations back above 2,000 individuals by 2023–2024!',
         },
       ],
       recap: [
