@@ -895,7 +895,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             hex: '#FFFFFF',
             proportionNote: 'Centered facing the fly along diagonal line',
             officialMeaning:
-              'White expresses inner purity of loyal thoughts and deeds across Bhutan’s people; the four-jewel clutches (*norbu*) signify wealth, security, and protection of the nation.',
+              'White expresses inner purity of loyal thoughts and deeds across Bhutan’s people; the four-jewel clutches (norbu) signify wealth, security, and protection of the nation.',
           },
         ],
         evolution: [
@@ -917,7 +917,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         recap: [
           'Upper yellow honours civil governance and the King; lower orange honours Buddhist monastic heritage.',
           'The white Thunder Dragon sits squarely across the diagonal seam between civic and spiritual realms.',
-          'Four clawed jewels (*norbu*) symbolise national security and prosperity.',
+          'Four clawed jewels (norbu) symbolise national security and prosperity.',
         ],
         krisCommentary: {
           intro: {
@@ -926,7 +926,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
           },
           anatomy: {
             expression: 'curious',
-            text: "Count each glossy round gem inside the dragon's four white claws—every claw cradles a white *norbu* wishing jewel!",
+            text: "Count each glossy round gem inside the dragon's four white claws—every claw cradles a white norbu wishing jewel!",
           },
           meanings: {
             expression: 'happy',
@@ -952,7 +952,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             period: '1616–1651',
             title: 'Unification by Zhabdrung Ngawang Namgyal',
             summary:
-              'Fleeing Tibetan rivalry, Zhabdrung Ngawang Namgyal unified warring western and central valleys, codified law, repelled external invasions, and built iconic white-washed *dzongs* (fortress-monasteries such as Punakha Dzong) under dual religious-civic governance.',
+              'Fleeing Tibetan rivalry, Zhabdrung Ngawang Namgyal unified warring western and central valleys, codified law, repelled external invasions, and built iconic white-washed dzongs (fortress-monasteries such as Punakha Dzong) under dual religious-civic governance.',
             keyFigure: 'Zhabdrung Ngawang Namgyal',
           },
           {
@@ -973,18 +973,18 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         modernNation:
           'Modern Bhutan balances careful eco-tourism, clean mountain hydropower, internet connectivity, and strict heritage architecture codes.',
         recap: [
-          'Zhabdrung Ngawang Namgyal united Bhutan and founded fortress-monasteries (*dzongs*) in the 17th century.',
+          'Zhabdrung Ngawang Namgyal united Bhutan and founded fortress-monasteries (dzongs) in the 17th century.',
           'December 17, 1907 launched the Wangchuck royal dynasty at Punakha.',
           'In 2008, Bhutan smoothly adopted its written Constitution and parliamentary elections.',
         ],
         krisCommentary: {
           intro: {
             expression: 'explaining',
-            text: "Wait until you see Punakha Dzong sitting right on an island fork between 'Father' and 'Mother' rivers—*dzongs* double simultaneously as town halls AND living monasteries!",
+            text: "Wait until you see Punakha Dzong sitting right on an island fork between 'Father' and 'Mother' rivers—dzongs double simultaneously as town halls AND living monasteries!",
           },
           roots: {
             expression: 'curious',
-            text: "Every single Dzongkhag (district) still uses those towering white-walled *dzongs* built centuries ago without iron nails—solely fitted timber and battered stone!",
+            text: "Every single Dzongkhag (district) still uses those towering white-walled dzongs built centuries ago without iron nails—solely fitted timber and battered stone!",
           },
           timeline: {
             expression: 'surprised',
@@ -1004,7 +1004,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Packing sheer altitudinal diversity inside a country barely 300 kilometres wide, Bhutan steps from subtropical jungle foothills to glacial peaks over 7,500 metres.',
         landscapeOverview:
-          'Southern Duars foothills climb abruptly north across parallel forested mountain spurs (*Black Mountains*) sliced vertically by deep glacial river gorges (Wang Chhu, Pho Chhu–Mo Chhu, Mangde Chhu) up onto Great Himalayan ice crests bordering Tibet.',
+          'Southern Duars foothills climb abruptly north across parallel forested mountain spurs (Black Mountains) sliced vertically by deep glacial river gorges (Wang Chhu, Pho Chhu–Mo Chhu, Mangde Chhu) up onto Great Himalayan ice crests bordering Tibet.',
         climateAndEcosystems:
           'Monsoon moisture nourishes steamy southern grasslands with golden langurs, temperate oak-rhododendron cloud forests (blazing pink each spring), high blue-pine valleys (Paro, Thimphu), and snow-leopard alpine ridges above 4,500 m.',
         features: [
