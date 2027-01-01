@@ -235,13 +235,13 @@ export const YEMEN_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Socotra’s Iconic Dragon-Blood Tree Bleeds Deep Crimson Sap',
           detail:
-            'Shaped like giant upturned umbrellas to trap misty sea fog cleanly above dry limestone plateaus, Socotra’s endemic dragon-blood trees (*Dracaena cinnabari*) exude deep crimson resin historically prized for varnish, medicine, and violin lacquer.',
+            'Shaped like giant upturned umbrellas to trap misty sea fog cleanly above dry limestone plateaus, Socotra’s endemic dragon-blood trees (Dracaena cinnabari) exude deep crimson resin historically prized for varnish, medicine, and violin lacquer.',
         },
         {
           category: 'Food',
           title: 'The Red Sea Port of *al-Makha* Inspired the Word "Mocha"',
           detail:
-            'From the 15th to 18th centuries, Yemen’s Red Sea port of al-Makha (Mocha) served as humanity’s leading hub shipping fragrant Yemeni highlands *Coffea arabica* beans—renowned for natural cocoa-like undertones that inspired modern "mocha" drinks.',
+            'From the 15th to 18th centuries, Yemen’s Red Sea port of al-Makha (Mocha) served as humanity’s leading hub shipping fragrant Yemeni highlands Coffea arabica beans—renowned for natural cocoa-like undertones that inspired modern "mocha" drinks.',
         },
       ],
       recap: [
