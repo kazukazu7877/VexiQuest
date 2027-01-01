@@ -52,7 +52,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFD900',
           proportionNote: 'Hoist stripe emblem stacking flame, sun, crescent, triangles, bars & *Arga-Bilig*',
           officialMeaning:
-            'Created in 1686 by scholar Zanabazar: the three-tongued flame embodies past, present, and future prosperity; sun and crescent invoke eternity; two triangles warn vigilance against foes; horizontal bars represent honesty and uprightness; central paired fishes (*Arga-Bilig*) embody vigilance (eyes never shut!) and harmony; vertical walls protect the state like fortifications.',
+            'Created in 1686 by scholar Zanabazar: the three-tongued flame embodies past, present, and future prosperity; sun and crescent invoke eternity; two triangles warn vigilance against foes; horizontal bars represent honesty and uprightness; central paired fishes (Arga-Bilig) embody vigilance (eyes never shut!) and harmony; vertical walls protect the state like fortifications.',
         },
       ],
       evolution: [
@@ -93,7 +93,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         anatomy: {
           expression: 'curious',
-          text: "Read the Soyombo top to bottom: three-tongued eternal fire -> golden sun + crescent moon -> sharp arrow triangle -> honesty bar -> twin unblinking fish (*since fish never close eyes!*) -> fortress walls!",
+          text: "Read the Soyombo top to bottom: three-tongued eternal fire -> golden sun + crescent moon -> sharp arrow triangle -> honesty bar -> twin unblinking fish (since fish never close eyes!) -> fortress walls!",
         },
         meanings: {
           expression: 'happy',
@@ -158,7 +158,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'surprised',
-          text: "Even Mongolia's postal service remains legendary—today traditional nomad families still pack felt *gers* onto trucks and camels following lush summer grass!",
+          text: "Even Mongolia's postal service remains legendary—today traditional nomad families still pack felt gers onto trucks and camels following lush summer grass!",
         },
         recap: {
           expression: 'determined',
@@ -242,13 +242,13 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Architecture',
-          title: 'The Circular Felt *Ger* Packs Onto One Truck Yet Withstands −40 °C Gales',
+          title: 'The Circular Felt Ger Packs Onto One Truck Yet Withstands −40 °C Gales',
           detail:
             'Built with collapsing willow-wood *khana* lattice walls, bright painted roof poles radiating from a central *toono* skylight wheel, and thick sheep-wool felt insulation, a family ger packs cleanly in ~60–90 minutes and deflects fierce circular steppe gales naturally.',
         },
         {
           category: 'Tradition',
-          title: 'Every July’s *Naadam* Festival Features "Three Games of Courage"',
+          title: 'Every July’s Naadam Festival Features "Three Games of Courage"',
           detail:
             'Uniting communities nationwide each July, Naadam (*Eriin Gurvan Naadam*) showcases Bökh traditional wrestling, horse racing (up to 15–30 km across open steppe ridden fearlessly by young child jockeys!), and composite-bow archery—now welcoming women archers and girls too.',
         },
@@ -269,7 +269,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Remember never to step across the wooden doorway threshold of a *ger*—step cleanly OVER it out of timeless nomadic hospitality respect!",
+          text: "Remember never to step across the wooden doorway threshold of a ger—step cleanly OVER it out of timeless nomadic hospitality respect!",
         },
         recap: {
           expression: 'proud',
@@ -280,7 +280,7 @@ export const MONGOLIA_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Eternal Blue Sky Soyombo, Gobi Flaming Cliffs dinosaurs, and *Khöömii* overtones—Mongolia is stamped in MY ATLAS!",
+    text: "Eternal Blue Sky Soyombo, Gobi Flaming Cliffs dinosaurs, and Khöömii overtones—Mongolia is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Orkhon Valley, Uvs Nuur Basin & Khöömii / Morin Khuur Heritage', publisher: 'UNESCO World Heritage Centre & ICH', url: 'https://whc.unesco.org/en/statesparties/mn', year: '2024' },
