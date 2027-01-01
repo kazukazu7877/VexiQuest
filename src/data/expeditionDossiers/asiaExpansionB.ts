@@ -103,7 +103,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Long before oil fields reshaped modern cities, Arabian oases linked frankincense trails, Nabataean stone cities, early Islamic civilisation, and three phases of Saudi statehood centered around Najd.',
         ancientRoots:
-          'Ancient camel caravans carried precious frankincense and myrrh north through western oasis hubs including Tayma, Dedan, and sandstone-carved **Hegra (AlUla)**—the southern sister metropolis of Jordan’s Petra.',
+          'Ancient camel caravans carried precious frankincense and myrrh north through western oasis hubs including Tayma, Dedan, and sandstone-carved Hegra (AlUla)—the southern sister metropolis of Jordan’s Petra.',
         milestones: [
           {
             period: '7th Century CE',
@@ -166,7 +166,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Far from uniformly flat sand, Saudi Arabia steps sharply inland off Red Sea mountains across rocky desert plateaus before dipping down to giant shifting southern sand seas.',
         landscapeOverview:
-          'A narrow western coastal strip (*Tihamah*) meets steep Hejaz and Asir mountains rising near `3,000 m` where seasonal cloud mists green terraced slopes; east of those peaks stretches the tilted rocky **Najd Plateau** around Riyadh, the eastern date-palm oases of **Al-Ahsa**, and the sweeping **Rub’ al Khali** (*Empty Quarter*) sand desert south.',
+          'A narrow western coastal strip (*Tihamah*) meets steep Hejaz and Asir mountains rising near `3,000 m` where seasonal cloud mists green terraced slopes; east of those peaks stretches the tilted rocky Najd Plateau around Riyadh, the eastern date-palm oases of Al-Ahsa, and the sweeping **Rub’ al Khali** (*Empty Quarter*) sand desert south.',
         climateAndEcosystems:
           'Mostly hot arid desert with extreme daytime-to-winter temperature swings inland, contrasting with crisp cloud-fed summer showers high in Asir and rich Red Sea coral reefs sustaining endangered dugongs and hawksbill turtles.',
         features: [
