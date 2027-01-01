@@ -10,7 +10,7 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Situated in Southeastern Europe on the eastern Balkan Peninsula, Bulgaria borders Romania, Serbia, North Macedonia, Greece, and Turkey, with a long eastern Black Sea shoreline.',
     nationalHighlight:
-      'It was in medieval **9th–10th century Bulgaria**—at the **Preslav** and **Ohrid** literary schools—that the **Cyrillic script** was developed and spread across the Slavic world.',
+      'It was in medieval 9th–10th century Bulgaria—at the Preslav and Ohrid literary schools—that the **Cyrillic script** was developed and spread across the Slavic world.',
     krisA1: {
       expression: 'friendly',
       text: 'Zdraveyte! Welcome to Bulgaria. Look at those three crisp horizontal stripes—white, emerald green, and crimson red—adopted right after liberation in 1879.',
@@ -27,7 +27,7 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted formally in the **Tarnovo Constitution of 16 April 1879** following liberation from Ottoman rule, Bulgaria’s 3:5 white-green-red tricolour adapts classic Pan-Slavic colours by replacing blue with emerald green.',
+        'Adopted formally in the Tarnovo Constitution of 16 April 1879 following liberation from Ottoman rule, Bulgaria’s 3:5 white-green-red tricolour adapts classic Pan-Slavic colours by replacing blue with emerald green.',
       adoptedDate: '16 April 1879 (restored without state emblem 27 November 1990)',
       designerOrOrigin: '1879 Tarnovo Constitution; inspired by 1861–1877 Bulgarian revolutionary banners',
       overview:
@@ -111,29 +111,29 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From ancient **Thracian** kingdoms and Europe’s oldest worked gold at Varna to the powerful **First and Second Bulgarian Empires**, five centuries of Ottoman rule, and EU integration, Bulgaria shaped Slavic literacy and Balkan statehood.',
+        'From ancient Thracian kingdoms and Europe’s oldest worked gold at Varna to the powerful First and Second Bulgarian Empires, five centuries of Ottoman rule, and EU integration, Bulgaria shaped Slavic literacy and Balkan statehood.',
       ancientRoots:
-        'Copper Age graves at **Varna** yielded the world’s oldest crafted gold artefacts (~4600–4200 BCE). Later, **Thracians** built painted tombs like Kazanlak before Roman provinces and Slavic-Bulgar tribes merged into the **First Bulgarian Empire** in **681 CE**.',
+        'Copper Age graves at Varna yielded the world’s oldest crafted gold artefacts (~4600–4200 BCE). Later, Thracians built painted tombs like Kazanlak before Roman provinces and Slavic-Bulgar tribes merged into the First Bulgarian Empire in 681 CE.',
       milestones: [
         {
           period: '864–1018',
           title: 'Christianization & Birth of the Cyrillic Script',
           summary:
-            'Under **Boris I** and **Simeon the Great**, disciples of Saints Cyril and Methodius at **Preslav** and **Ohrid** developed the **Cyrillic alphabet**, making Bulgaria the literary centre of the Slavic world.',
+            'Under Boris I and Simeon the Great, disciples of Saints Cyril and Methodius at Preslav and Ohrid developed the Cyrillic alphabet, making Bulgaria the literary centre of the Slavic world.',
           keyFigure: 'Tsar Simeon the Great & Saint Clement of Ohrid',
         },
         {
           period: '1878 & 1908',
           title: 'Liberation & Full Independence',
           summary:
-            'Following the 1876 April Uprising and the Russo-Turkish War (1877–1878), Bulgaria regained autonomy in **1878** and proclaimed full independence as a kingdom in **1908**.',
+            'Following the 1876 April Uprising and the Russo-Turkish War (1877–1878), Bulgaria regained autonomy in 1878 and proclaimed full independence as a kingdom in 1908.',
           keyFigure: 'Vasil Levski (revolutionary hero)',
         },
         {
           period: '1989–Present',
           title: 'Democratic Transition, NATO & EU Membership',
           summary:
-            'Ending 45 years of communist rule in **1989**, Bulgaria transitioned to a parliamentary democracy, joining **NATO** in 2004 and the **European Union** in 2007.',
+            'Ending 45 years of communist rule in 1989, Bulgaria transitioned to a parliamentary democracy, joining NATO in 2004 and the European Union in 2007.',
         },
       ],
       modernNation:
@@ -168,11 +168,11 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Crossed east-to-west by the **Balkan Mountains (Stara Planina)** that give the entire peninsula its name, Bulgaria steps down from the **Danubian Plain** in the north to alpine **Rila** and **Pirin** peaks and the **Black Sea** coast.',
+        'Crossed east-to-west by the Balkan Mountains (Stara Planina) that give the entire peninsula its name, Bulgaria steps down from the Danubian Plain in the north to alpine Rila and Pirin peaks and the Black Sea coast.',
       landscapeOverview:
-        'South of the Balkan range lie the fertile **Upper Thracian Plain** and the **Rose Valley** around Kazanlak. Further southwest, rugged granite ranges rise to **Musala (2,925 m)**—the highest summit in the entire Balkans—studded with **Seven Rila Lakes**.',
+        'South of the Balkan range lie the fertile Upper Thracian Plain and the **Rose Valley** around Kazanlak. Further southwest, rugged granite ranges rise to Musala (2,925 m)—the highest summit in the entire Balkans—studded with Seven Rila Lakes.',
       climateAndEcosystems:
-        'Continental winters and warm summers inland shift to milder maritime weather along the Black Sea; dense beech, oak, and coniferous forests shelter brown bears, wolves, and over 400 bird species along the **Via Pontica** flyway.',
+        'Continental winters and warm summers inland shift to milder maritime weather along the Black Sea; dense beech, oak, and coniferous forests shelter brown bears, wolves, and over 400 bird species along the Via Pontica flyway.',
       features: [
         {
           name: 'Mount Musala & Seven Rila Lakes',
@@ -238,19 +238,19 @@ export const BULGARIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'The Rose Valley Produces Much of the World’s Rose Otto',
           detail:
-            'Around **Kazanlak** and Karlovo, farmers hand-pick delicate *Rosa damascena* blossoms at dawn every May and June. It takes roughly **3,500 kilograms of petals** to steam-distill a single kilogram of pure Bulgarian **rose oil**, prized by luxury perfumers worldwide.',
+            'Around Kazanlak and Karlovo, farmers hand-pick delicate *Rosa damascena* blossoms at dawn every May and June. It takes roughly 3,500 kilograms of petals to steam-distill a single kilogram of pure Bulgarian rose oil, prized by luxury perfumers worldwide.',
         },
         {
           category: 'Food',
           title: 'Yogurt’s Signature Bacterium Is Named *Lactobacillus bulgaricus*',
           detail:
-            'In **1905**, Bulgarian physician **Stamen Grigorov** identified the specific lactic-acid bacterium—*Lactobacillus delbrueckii subsp. bulgaricus*—that gives traditional Bulgarian *kiselo mlyako* yogurt its tangy taste and probiotic health benefits.',
+            'In 1905, Bulgarian physician Stamen Grigorov identified the specific lactic-acid bacterium—*Lactobacillus delbrueckii subsp. bulgaricus*—that gives traditional Bulgarian *kiselo mlyako* yogurt its tangy taste and probiotic health benefits.',
         },
         {
           category: 'Culture',
           title: 'Bulgarian Cyrillic & the *Kukeri* Mask Tradition',
           detail:
-            'Bulgaria celebrates **24 May** as a national holiday honouring the Cyrillic script and Slavic literature, while winter villages host **Kukeri** festivals where masked dancers jingle giant copper waist-bells to chase away evil spirits.',
+            'Bulgaria celebrates 24 May as a national holiday honouring the Cyrillic script and Slavic literature, while winter villages host Kukeri festivals where masked dancers jingle giant copper waist-bells to chase away evil spirits.',
         },
       ],
       recap: [
