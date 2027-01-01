@@ -229,7 +229,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'proud',
-          text: 'Time for Chapter 04—let’s unpack Albania’s *besa* code of honour, UNESCO stone towns, and those famous concrete bunkers.',
+          text: 'Time for Chapter 04—let’s unpack Albania’s besa code of honour, UNESCO stone towns, and those famous concrete bunkers.',
         },
       },
     },
@@ -239,9 +239,9 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Tradition',
-          title: 'The *Besa* Code of Sacred Honour & Hospitality',
+          title: 'The Besa Code of Sacred Honour & Hospitality',
           detail:
-            'In traditional Albanian culture, *besa* means a sacred "word of honour" to protect a guest at all costs. During World War II, Albanian families sheltered nearly every Jewish resident and refugee in the country—making Albania one of the very few European nations to end the war with a larger Jewish population than before.',
+            'In traditional Albanian culture, besa means a sacred "word of honour" to protect a guest at all costs. During World War II, Albanian families sheltered nearly every Jewish resident and refugee in the country—making Albania one of the very few European nations to end the war with a larger Jewish population than before.',
         },
         {
           category: 'Architecture',
@@ -257,7 +257,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'The traditional *besa* code of hospitality inspired Albanians to shelter refugees during WWII.',
+        'The traditional besa code of hospitality inspired Albanians to shelter refugees during WWII.',
         'More than 173,000 Cold War concrete bunkers still dot fields and coastlines, some now museums.',
         'Berat and Gjirokastër preserve rare Balkan-Ottoman stone architecture under UNESCO protection.',
       ],
@@ -268,7 +268,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'proud',
-          text: 'Remember *besa*: in Albanian tradition, a guest’s safety is sacred—a moral code that saved thousands of lives during the darkest years of the 1940s.',
+          text: 'Remember besa: in Albanian tradition, a guest’s safety is sacred—a moral code that saved thousands of lives during the darkest years of the 1940s.',
         },
         discoveriesB: {
           expression: 'curious',
@@ -283,7 +283,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: 'Skanderbeg’s eagle, Valbona peaks, and the *besa* tradition—Albania is stamped in MY ATLAS!',
+    text: 'Skanderbeg’s eagle, Valbona peaks, and the besa tradition—Albania is stamped in MY ATLAS!',
   },
   sources: [
     { title: 'Historic Centres of Berat and Gjirokastra & Ancient Butrint', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org', year: '2024' },
