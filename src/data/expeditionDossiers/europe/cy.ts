@@ -45,7 +45,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
           hex: '#D57800',
           proportionNote: 'Centred map outline of Cyprus',
           officialMeaning:
-            'Honours the copper ore (*cuprum*) mined on Cyprus since the Bronze Age, which likely gave the island its name.',
+            'Honours the copper ore (cuprum) mined on Cyprus since the Bronze Age, which likely gave the island its name.',
         },
         {
           name: 'Green Olive Branches',
@@ -226,7 +226,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'proud',
-          text: 'Time for Chapter 04—how Cyprus gave copper its name, painted mountain churches, and world-famous *halloumi* cheese!',
+          text: 'Time for Chapter 04—how Cyprus gave copper its name, painted mountain churches, and world-famous halloumi cheese!',
         },
       },
     },
@@ -236,13 +236,13 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Geography',
-          title: 'Cyprus Gave the Metal Copper (*Cuprum*) Its Name',
+          title: 'Cyprus Gave the Metal Copper (Cuprum) Its Name',
           detail:
-            'Ancient Romans called the prized red metal mined on Cyprus *aes Cyprium* ("metal of Cyprus"), which shortened to cuprum—giving us the English word copper and its chemical symbol Cu.',
+            'Ancient Romans called the prized red metal mined on Cyprus aes Cyprium ("metal of Cyprus"), which shortened to cuprum—giving us the English word copper and its chemical symbol Cu.',
         },
         {
           category: 'Food',
-          title: '*Halloumi* (*Hellim*) Has EU Protected Status as Cyprus’s Signature Cheese',
+          title: 'Halloumi (*Hellim*) Has EU Protected Status as Cyprus’s Signature Cheese',
           detail:
             'Crafted traditionally from sheep and goat milk (often folded with dried mint), halloumi has such a high melting point that slices can be grilled golden-brown over charcoal without turning runny.',
         },
@@ -254,8 +254,8 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Roman *aes Cyprium* ("metal of Cyprus") became *cuprum*, giving copper its name and Cu symbol.',
-        'Cyprus’s traditional *halloumi* cheese grills golden without melting.',
+        'Roman aes Cyprium ("metal of Cyprus") became cuprum, giving copper its name and Cu symbol.',
+        'Cyprus’s traditional halloumi cheese grills golden without melting.',
         'Ten UNESCO-listed Troodos churches preserve vivid Byzantine frescoes under snow-proof timber roofs.',
       ],
       krisCommentary: {
@@ -265,7 +265,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'happy',
-          text: 'And *halloumi*! That squeaky, salty, grilled Cypriot cheese is so treasured at home that it earned official EU Protected Designation of Origin status in 2021.',
+          text: 'And halloumi! That squeaky, salty, grilled Cypriot cheese is so treasured at home that it earned official EU Protected Designation of Origin status in 2021.',
         },
         discoveriesB: {
           expression: 'curious',
@@ -280,7 +280,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: 'Copper-island flag, Troodos peaks, and grilled *halloumi*—Cyprus is stamped in MY ATLAS!',
+    text: 'Copper-island flag, Troodos peaks, and grilled halloumi—Cyprus is stamped in MY ATLAS!',
   },
   sources: [
     { title: 'Painted Churches in the Troodos Region, Choirokoitia & Paphos', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org', year: '2024' },
