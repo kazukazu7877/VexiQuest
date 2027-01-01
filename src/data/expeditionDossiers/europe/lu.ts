@@ -103,7 +103,7 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'explaining',
-          text: 'Many Luxembourgers also love flying the *Roude Léiw*—the red lion over ten blue-and-white stripes—on boats and at sporting events.',
+          text: 'Many Luxembourgers also love flying the Roude Léiw—the red lion over ten blue-and-white stripes—on boats and at sporting events.',
         },
         recap: {
           expression: 'determined',
