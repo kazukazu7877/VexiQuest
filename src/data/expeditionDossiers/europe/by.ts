@@ -13,7 +13,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
       'Its red-and-green flag is the only national banner in Europe featuring a traditional woven *rushnyk* folk-embroidery pattern along the hoist.',
     krisA1: {
       expression: 'friendly',
-      text: 'Pryvitannie! Welcome to Belarus. Notice that intricate geometric border on the left side of the flag—it comes straight from traditional Belarusian woven linen towels called *rushnyks*.',
+      text: 'Pryvitannie! Welcome to Belarus. Notice that intricate geometric border on the left side of the flag—it comes straight from traditional Belarusian woven linen towels called rushnyks.',
     },
     krisA2: {
       expression: 'explaining',
@@ -27,9 +27,9 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted following a 1995 referendum (and slightly refined in 2012), Belarus’s 1:2 flag adapts the 1951 Byelorussian SSR design without Soviet hammer-and-sickle symbols, placing a red-on-white traditional *rushnyk* ornament at the hoist.',
+        'Adopted following a 1995 referendum (and slightly refined in 2012), Belarus’s 1:2 flag adapts the 1951 Byelorussian SSR design without Soviet hammer-and-sickle symbols, placing a red-on-white traditional rushnyk ornament at the hoist.',
       adoptedDate: '7 June 1995 (ornament refined 10 February 2012)',
-      designerOrOrigin: 'Based on 1951 Mikalai Husieu design incorporating Matrona Markevich’s 1917 *rushnyk* pattern',
+      designerOrOrigin: 'Based on 1951 Mikalai Husieu design incorporating Matrona Markevich’s 1917 rushnyk pattern',
       overview:
         'Two horizontal stripes (`1:2` ratio)—red occupying the upper two-thirds and green the lower one-third—flanked at the hoist by a vertical white band (`1/9` width) displaying a traditional red Belarusian geometric ornament.',
       symbolsAndColors: [
@@ -48,7 +48,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
             'Represents Belarus’s vast forests, spring rebirth, and fertile plains.',
         },
         {
-          name: 'Hoist *Rushnyk* Ornament',
+          name: 'Hoist Rushnyk Ornament',
           hex: '#FFFFFF',
           proportionNote: 'Vertical white hoist band (1/9 width) with red motif',
           officialMeaning:
@@ -70,7 +70,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
           era: '1951–1991',
           title: 'Byelorussian SSR Flag',
           summary:
-            'Introduced the red-over-green horizontal layout and vertical *rushnyk* ornament, topped with a gold hammer, sickle, and star.',
+            'Introduced the red-over-green horizontal layout and vertical rushnyk ornament, topped with a gold hammer, sickle, and star.',
           colors: ['#C8313E', '#4AA657', '#FFFFFF'],
           layout: 'horizontal',
         },
@@ -78,14 +78,14 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
           era: '1995–Present',
           title: 'Republic of Belarus Flag',
           summary:
-            'Removed Soviet emblems after the 1995 referendum while retaining the red-green stripes and 1917 woven *rushnyk* pattern.',
+            'Removed Soviet emblems after the 1995 referendum while retaining the red-green stripes and 1917 woven rushnyk pattern.',
           colors: ['#C8313E', '#4AA657', '#FFFFFF'],
           layout: 'horizontal',
         },
       ],
       recap: [
         'Uses a 2:1 red-over-green horizontal split in 1:2 proportions.',
-        'Features a traditional red-on-white *rushnyk* embroidery motif along the hoist.',
+        'Features a traditional red-on-white rushnyk embroidery motif along the hoist.',
         'Replaced the 1991–1995 white-red-white tricolour following a 1995 referendum.',
       ],
       krisCommentary: {
@@ -223,11 +223,11 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'proud',
-          text: 'Watching a wild *zubr*—the massive European bison—step out from ancient Belovezhskaya oaks feels like stepping back ten thousand years.',
+          text: 'Watching a wild zubr—the massive European bison—step out from ancient Belovezhskaya oaks feels like stepping back ten thousand years.',
         },
         recap: {
           expression: 'determined',
-          text: 'Time for Chapter 04—castles of Mir and Nesvizh, towering *zubr* bison, and hearty potato *draniki*.',
+          text: 'Time for Chapter 04—castles of Mir and Nesvizh, towering zubr bison, and hearty potato *draniki*.',
         },
       },
     },
@@ -237,7 +237,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Nature',
-          title: 'The European Bison (*Zubr*) Was Saved from Extinction Here',
+          title: 'The European Bison (Zubr) Was Saved from Extinction Here',
           detail:
             'By 1927, wild European bison—Europe’s heaviest land animal, weighing up to 900 kg—had been hunted completely to extinction in the wild. Careful breeding from zoo survivors restored thriving free-roaming herds in Belovezhskaya Pushcha.',
         },
@@ -249,15 +249,15 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Food',
-          title: 'Land of *Draniki* & More Than 300 Potato Dishes',
+          title: 'Land of Draniki & More Than 300 Potato Dishes',
           detail:
             'Cool, sandy soils made potatoes a beloved staple since the 19th century—especially golden crispy grated-potato pancakes called draniki, served hot with sour cream or mushroom sauce.',
         },
       ],
       recap: [
-        'Wild European bison (*zubr*) were successfully reintroduced into Belovezhskaya Pushcha.',
+        'Wild European bison (zubr) were successfully reintroduced into Belovezhskaya Pushcha.',
         'Mir and Nesvizh castles hold UNESCO status for their brick-Gothic and Renaissance architecture.',
-        'Belarusian cuisine celebrates potatoes in hundreds of forms, led by crispy *draniki*.',
+        'Belarusian cuisine celebrates potatoes in hundreds of forms, led by crispy draniki.',
       ],
       krisCommentary: {
         intro: {
@@ -270,7 +270,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: 'And if you ever get hungry after touring castles, a plate of sizzling *draniki* with sour cream is pure Belarusian comfort food.',
+          text: 'And if you ever get hungry after touring castles, a plate of sizzling draniki with sour cream is pure Belarusian comfort food.',
         },
         recap: {
           expression: 'proud',
@@ -281,7 +281,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: 'Woven *rushnyk* flag, Belovezhskaya bison, and Mir Castle—Belarus is stamped in MY ATLAS!',
+    text: 'Woven rushnyk flag, Belovezhskaya bison, and Mir Castle—Belarus is stamped in MY ATLAS!',
   },
   sources: [
     { title: 'Mir Castle Complex, Nesvizh & Belovezhskaya Pushcha', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org', year: '2024' },
