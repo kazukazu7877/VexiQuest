@@ -27,7 +27,7 @@ export const PAPUA_NEW_GUINEA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Winner of a nationwide 1971 design drive while Papua New Guinea prepared for self-rule, the current diagonal red-and-black banner was created by 15-year-old Gulf Province student **Susan Karike Huhume** and kept unaltered at full independence on 16 September 1975.',
+        'Winner of a nationwide 1971 design drive while Papua New Guinea prepared for self-rule, the current diagonal red-and-black banner was created by 15-year-old Gulf Province student Susan Karike Huhume and kept unaltered at full independence on 16 September 1975.',
       adoptedDate: '1 July 1971 (retained at independence on 16 September 1975)',
       designerOrOrigin: 'Designed by 15-year-old student Susan Karike Huhume (1971)',
       overview:
@@ -105,7 +105,7 @@ export const PAPUA_NEW_GUINEA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Archaeology in New Guinea uncovers ancient human settlement alongside independent agricultural origins older than bronze—prior to late colonial partition, gruelling World War II highland campaigns, and peaceful 1975 union.',
       ancientRoots:
-        'Human foragers crossed low Ice Age straits into **Sahul (New Guinea–Australia)** at least **45,000–50,000 years ago**; amazingly, isolated Highland farmers around Wahgi Valley independently engineered drained swamp ditches at **Kuk (UNESCO)** ~7,000–9,000 years ago cultivating taro, yams, and early banana varieties centuries before contact elsewhere.',
+        'Human foragers crossed low Ice Age straits into Sahul (New Guinea–Australia) at least 45,000–50,000 years ago; amazingly, isolated Highland farmers around Wahgi Valley independently engineered drained swamp ditches at **Kuk (UNESCO)** ~7,000–9,000 years ago cultivating taro, yams, and early banana varieties centuries before contact elsewhere.',
       milestones: [
         {
           period: '1884–1921',
@@ -117,13 +117,13 @@ export const PAPUA_NEW_GUINEA_DOSSIER: CountryExpeditionDossier = {
           period: '1942–1945',
           title: 'Kokoda Track & Pacific War',
           summary:
-            'During fierce 1942 jungle fighting along narrow **Kokoda** mountain ridges and Milne Bay, local Papuan and New Guinean stretcher-bearers (“Fuzzy Wuzzy Angels”) helped Australian troops halt overland invasion toward Port Moresby.',
+            'During fierce 1942 jungle fighting along narrow Kokoda mountain ridges and Milne Bay, local Papuan and New Guinean stretcher-bearers (“Fuzzy Wuzzy Angels”) helped Australian troops halt overland invasion toward Port Moresby.',
         },
         {
           period: '16 September 1975–Present',
           title: 'Grand Chief Michael Somare & Parliamentary Democracy',
           summary:
-            'Avoiding violent anticolonial warfare, founding Prime Minister **Michael Somare** united hundreds of diverse communities peacefully into independent Papua New Guinea in 1975—weathering regional Bougainville conflict (1988–1998 peace accord) while upholding multi-party elections.',
+            'Avoiding violent anticolonial warfare, founding Prime Minister Michael Somare united hundreds of diverse communities peacefully into independent Papua New Guinea in 1975—weathering regional Bougainville conflict (1988–1998 peace accord) while upholding multi-party elections.',
           keyFigure: 'Grand Chief Sir Michael Somare',
         },
       ],
@@ -161,7 +161,7 @@ export const PAPUA_NEW_GUINEA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Vast, steep, and wildly biodiverse, Papua New Guinea packs Oceania’s tallest national summit, gigantic meandering lowland river floodplains, and smoking Bismarck volcanic rings inside rugged tropical wilderness.',
       landscapeOverview:
-        'The soaring **Central Cordillera / Bismarck Range** arches right across the mainland—culminating in granitic **Mount Wilhelm (4,509 m)** where frost even dusts tropical summits—sloping north into sinuous loops of the **Sepik River** and south across gigantic flooded **Fly River** deltas, while islands like **New Britain** ring active Rabaul calderas.',
+        'The soaring Central Cordillera / Bismarck Range arches right across the mainland—culminating in granitic Mount Wilhelm (4,509 m) where frost even dusts tropical summits—sloping north into sinuous loops of the Sepik River and south across gigantic flooded Fly River deltas, while islands like New Britain ring active Rabaul calderas.',
       climateAndEcosystems:
         'Lush lowland monsoon jungles housing tree kangaroos and cassowaries ascend smoothly into misty moss-draped mountain cloud forests and crisp highland alpine tussock meadows.',
       features: [
@@ -229,13 +229,13 @@ export const PAPUA_NEW_GUINEA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Over 840 Living Languages — Most Linguistically Diverse Nation on Earth',
           detail:
-            'Because steep ridges separated neighbouring valleys for thousands of years, citizens speak roughly 840 distinct languages (over 10–12% of ALL surviving languages worldwide!). Widely shared English-based creole **Tok Pisin** and **Hiri Motu** join **English** as everyday nationwide bridge tongues.',
+            'Because steep ridges separated neighbouring valleys for thousands of years, citizens speak roughly 840 distinct languages (over 10–12% of ALL surviving languages worldwide!). Widely shared English-based creole Tok Pisin and Hiri Motu join English as everyday nationwide bridge tongues.',
         },
         {
           category: 'Nature',
           title: 'Bird-of-Paradise Kingdom (Nearly Every Species Lives in New Guinea)',
           detail:
-            'Protected from placental carnivores by ancient island isolation, roughly 38+ spectacular bird-of-paradise (*Paradisaeidae*) species evolved iridescent emerald breast shields and ribbon tail plumes here—showcased each August at Highland **Mount Hagen** and **Goroka** cultural festivals.',
+            'Protected from placental carnivores by ancient island isolation, roughly 38+ spectacular bird-of-paradise (*Paradisaeidae*) species evolved iridescent emerald breast shields and ribbon tail plumes here—showcased each August at Highland Mount Hagen and Goroka cultural festivals.',
         },
         {
           category: 'Innovation',
