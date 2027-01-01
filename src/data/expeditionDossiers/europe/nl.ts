@@ -57,7 +57,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
       evolution: [
         {
           era: '1572–1650s',
-          title: 'The *Prinsenvlag* (Orange–White–Blue)',
+          title: 'The Prinsenvlag (Orange–White–Blue)',
           summary:
             'Rebels rallying behind Prince William I of Orange during the Eighty Years’ War flew orange, white, and blue stripes inspiring both South Africa’s pre-1994 colours and New York City’s modern civic banner.',
           colors: ['#FF8200', '#FFFFFF', '#21468B'],
@@ -73,7 +73,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Traces back to Europe’s pioneering 1570s tricolour (*Prinsenvlag*) during Dutch independence wars.',
+        'Traces back to Europe’s pioneering 1570s tricolour (Prinsenvlag) during Dutch independence wars.',
         'Red gradually superseded fading orange dye at sea during the 1600s and was fixed by 1937 decree.',
         'Luxembourg uses notably lighter sky-blue and wider 3:5 proportions compared to Dutch cobalt 2:3.',
       ],
@@ -226,7 +226,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Geography',
-          title: 'Built an Entire New Twelfth Province (*Flevoland*) Out of Seabed',
+          title: 'Built an Entire New Twelfth Province (Flevoland) Out of Seabed',
           detail:
             'Following closure of the Afsluitdijk dam in 1932, Dutch engineers enclosed giant underwater sand regions, drained out water via colossal pump stations, and turned ~970 km² of fish seabed (Flevopolder — world’s largest artificial island!) into official 12th province Flevoland in 1986.',
         },
