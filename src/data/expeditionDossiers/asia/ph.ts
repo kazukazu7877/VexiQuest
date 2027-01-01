@@ -8,16 +8,16 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Arcing across **7,641 lush tropical islands** along the Pacific Ring of Fire between the South China Sea and the deep Philippine Trench, the Philippines blends vibrant Austronesian roots, Spanish-era stone towns, and emerald Cordilleran mountain terraces.',
     locationExplanation:
-      'Anchored in insular South-Eastern Asia north of Indonesia and east of Vietnam, the archipelago groups clearly into three major geographic zones: northern **Luzon**, central **Visayas**, and southern **Mindanao**.',
+      'Anchored in insular South-Eastern Asia north of Indonesia and east of Vietnam, the archipelago groups clearly into three major geographic zones: northern Luzon, central Visayas, and southern Mindanao.',
     nationalHighlight:
-      'The **only national flag on Earth designed to be flipped upside down specifically during declared war**, **2,000-year-old Ifugao rice terraces**, and the famous **Taal crater-lake-island-crater** define the Philippines.',
+      'The only national flag on Earth designed to be flipped upside down specifically during declared war, 2,000-year-old Ifugao rice terraces, and the famous Taal crater-lake-island-crater define the Philippines.',
     krisA1: {
       expression: 'friendly',
-      text: "Mabuhay! Welcome to the Philippines! Remember one golden rule checking this blue-over-red triangle flag: **BLUE ON TOP** strictly means peace—while flipping **RED ON TOP** officially signals a state of war!",
+      text: "Mabuhay! Welcome to the Philippines! Remember one golden rule checking this blue-over-red triangle flag: BLUE ON TOP strictly means peace—while flipping RED ON TOP officially signals a state of war!",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Look closely across all 7,641 islands grouped into **Luzon, Visayas, and Mindanao**—represented cleanly by those three golden stars tucked inside the white triangle!",
+      text: "Look closely across all 7,641 islands grouped into Luzon, Visayas, and Mindanao—represented cleanly by those three golden stars tucked inside the white triangle!",
     },
     krisA3: {
       expression: 'curious',
@@ -27,7 +27,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Conceived by revolutionary leader **Emilio Aguinaldo** and hand-stitched in Hong Kong by **Marcela Mariño de Agoncillo** ahead of its **12 June 1898** proclamation in Kawit, the Philippine flag holds a unique constitutional protocol swapping top blue and red stripes during wartime.',
+        'Conceived by revolutionary leader Emilio Aguinaldo and hand-stitched in Hong Kong by Marcela Mariño de Agoncillo ahead of its 12 June 1898 proclamation in Kawit, the Philippine flag holds a unique constitutional protocol swapping top blue and red stripes during wartime.',
       adoptedDate: '12 June 1898 (reaffirmed 1946; official shades defined 1998 Flag & Heraldic Code)',
       designerOrOrigin: 'Conceived by Gen. Emilio Aguinaldo; sewn by Marcela Agoncillo, Lorenza Agoncillo & Delfina Herbosa de Natividad (1898)',
       overview:
@@ -52,7 +52,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
           hex: '#FCD116',
           proportionNote: 'Sun centred inside white triangle surrounded by corner stars',
           officialMeaning:
-            'The **eight primary sun rays** commemorate the **first eight provinces** placed under Spanish martial law upon the 1896 revolution (Manila, Cavite, Bulacan, Pampanga, Nueva Ecija, Tarlac, Laguna, Batangas); **three corner stars** honour **Luzon**, **Visayas** (historically Panay), and **Mindanao**.',
+            'The eight primary sun rays commemorate the first eight provinces placed under Spanish martial law upon the 1896 revolution (Manila, Cavite, Bulacan, Pampanga, Nueva Ecija, Tarlac, Laguna, Batangas); three corner stars honour Luzon, Visayas (historically Panay), and Mindanao.',
         },
       ],
       evolution: [
@@ -60,7 +60,7 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
           era: '1892–1897',
           title: 'Katipunan Revolutionary Crimson Banners',
           summary:
-            'Led by **Andrés Bonifacio**, secret independence society *Katipunan* flew crimson-red banners carrying white **"K"** scripts and early radiant suns.',
+            'Led by Andrés Bonifacio, secret independence society *Katipunan* flew crimson-red banners carrying white "K" scripts and early radiant suns.',
           colors: ['#CE1126', '#FFFFFF'],
           layout: 'solid',
         },
@@ -81,15 +81,15 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "No other national flag carries a built-in wartime distress signal quite like the Philippines! Always check **royal blue at top**: even hanging vertically down a wall, blue sits cleanly on the viewer's left during peace!",
+          text: "No other national flag carries a built-in wartime distress signal quite like the Philippines! Always check royal blue at top: even hanging vertically down a wall, blue sits cleanly on the viewer's left during peace!",
         },
         anatomy: {
           expression: 'curious',
-          text: "Count each golden sun-ray bundle: **eight thick multi-tipped rays** ringing around the centre sun, commemorating eight brave Tagalog provinces rising back in 1896!",
+          text: "Count each golden sun-ray bundle: eight thick multi-tipped rays ringing around the centre sun, commemorating eight brave Tagalog provinces rising back in 1896!",
         },
         meanings: {
           expression: 'happy',
-          text: "Remember the three corner stars too: **Luzon** (top), **Visayas/Panay** (lower left), and **Mindanao** (lower fly)!",
+          text: "Remember the three corner stars too: Luzon (top), Visayas/Panay (lower left), and Mindanao (lower fly)!",
         },
         evolution: {
           expression: 'explaining',
@@ -103,33 +103,33 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Settled over millennia by ocean-navigating Austronesian **barangay** sailboat kingdoms, unified broadly under three centuries of Spanish Pacific trade (**1565–1898**), shaped by **José Rizal’s** writings and **1898** revolution, governed under U.S. administration until **1946**, and rallied in the **1986 EDSA People Power Revolution**.',
+        'Settled over millennia by ocean-navigating Austronesian barangay sailboat kingdoms, unified broadly under three centuries of Spanish Pacific trade (1565–1898), shaped by José Rizal’s writings and 1898 revolution, governed under U.S. administration until 1946, and rallied in the 1986 EDSA People Power Revolution.',
       ancientRoots:
-        'Excavated **4th–13th century *Balangay* plank-built boats** at **Butuan**, ornate golden jewellery, and maritime **Laguna Copperplate Inscription (900 CE)** prove vibrant Tagalog, Visayan, and Mindanao (**Sulu & Maguindanao**) trade ties with Srivijaya and China centuries before Magellan’s 1521 landing.',
+        'Excavated 4th–13th century *Balangay* plank-built boats at Butuan, ornate golden jewellery, and maritime Laguna Copperplate Inscription (900 CE) prove vibrant Tagalog, Visayan, and Mindanao (Sulu & Maguindanao) trade ties with Srivijaya and China centuries before Magellan’s 1521 landing.',
       milestones: [
         {
           period: '1565–1898',
           title: 'Manila Galleon Crossroads & Philippine Revolution',
           summary:
-            'After **Lapulapu** repelled Ferdinand Magellan at Mactan (1521), **Miguel López de Legazpi** anchored **Manila (1571)**, launching 250-year **Manila–Acapulco Galleons** linking Asian silk/porcelain across the Pacific to Mexico before **José Rizal**, **Andrés Bonifacio**, and **Emilio Aguinaldo** forged Asia’s **First Republic (1898–1899)**.',
+            'After Lapulapu repelled Ferdinand Magellan at Mactan (1521), Miguel López de Legazpi anchored Manila (1571), launching 250-year Manila–Acapulco Galleons linking Asian silk/porcelain across the Pacific to Mexico before José Rizal, Andrés Bonifacio, and Emilio Aguinaldo forged Asia’s First Republic (1898–1899).',
           keyFigure: 'Lapulapu, José Rizal & Andrés Bonifacio',
         },
         {
           period: '1899–1946',
           title: 'U.S. Period, WWII Resistance & Independence',
           summary:
-            'Following the Philippine–American War and brutal 1941–1945 WWII invasion (leaving Manila heavily scarred alongside brave Bataan resistance), the United States formally recognised Philippine independence on **4 July 1946** (honouring **12 June 1898** today as Independence Day).',
+            'Following the Philippine–American War and brutal 1941–1945 WWII invasion (leaving Manila heavily scarred alongside brave Bataan resistance), the United States formally recognised Philippine independence on 4 July 1946 (honouring 12 June 1898 today as Independence Day).',
         },
         {
           period: '1986–Present',
           title: 'Peaceful EDSA People Power & Island Growth',
           summary:
-            'In **February 1986**, millions gathered peacefully wearing yellow along Manila’s **EDSA Avenue**, ending Ferdinand Marcos’s dictatorship without civil war and installing **Corazon Aquino**; today’s service, creative, and electronics economy spans seven-thousand islands.',
+            'In February 1986, millions gathered peacefully wearing yellow along Manila’s EDSA Avenue, ending Ferdinand Marcos’s dictatorship without civil war and installing Corazon Aquino; today’s service, creative, and electronics economy spans seven-thousand islands.',
           keyFigure: 'Corazon Aquino',
         },
       ],
       modernNation:
-        'Powered by vibrant **BPO technology services**, maritime sailors (supplying ~25%+ of global merchant marine officers!), rice-and-coconut agriculture, and global Filipino remittances, the Philippines links East Asia directly with the Pacific.',
+        'Powered by vibrant BPO technology services, maritime sailors (supplying ~25%+ of global merchant marine officers!), rice-and-coconut agriculture, and global Filipino remittances, the Philippines links East Asia directly with the Pacific.',
       recap: [
         'Ancient *balangay* sailboats and the 900 CE Laguna Copperplate reflect deep pre-Spanish maritime states.',
         '250-year Manila–Acapulco Galleon trade connected East Asia directly across the Pacific to the Americas.',
@@ -138,19 +138,19 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Why did Spanish-Asian history weave **Philippines and Mexico** together? From 1565 to 1815, huge timber **Manila Galleons** crossed the empty Pacific yearly carrying Chinese porcelain and Mindanao spices from Manila to **Acapulco**—returning laden with Mexican silver pesos!",
+          text: "Why did Spanish-Asian history weave Philippines and Mexico together? From 1565 to 1815, huge timber Manila Galleons crossed the empty Pacific yearly carrying Chinese porcelain and Mindanao spices from Manila to Acapulco—returning laden with Mexican silver pesos!",
         },
         roots: {
           expression: 'curious',
-          text: "Even local village units today keep the exact name **Barangay**—coming straight from ancient Austronesian wooden plank boats (**balangay**) carrying whole kinship clans ashore!",
+          text: "Even local village units today keep the exact name Barangay—coming straight from ancient Austronesian wooden plank boats (balangay) carrying whole kinship clans ashore!",
         },
         timeline: {
           expression: 'surprised',
-          text: "Novelist-doctor **José Rizal** spoke over **twenty languages** and wrote *Noli Me Tángere* peacefully sparking national consciousness—making his 1896 execution inside Manila's Luneta Park ignite total revolution!",
+          text: "Novelist-doctor José Rizal spoke over twenty languages and wrote *Noli Me Tángere* peacefully sparking national consciousness—making his 1896 execution inside Manila's Luneta Park ignite total revolution!",
         },
         modern: {
           expression: 'happy',
-          text: "In February **1986**, citizens calmly handed flowers to tank crews along **EDSA highway**—becoming a global model for nonviolent democratic restoration!",
+          text: "In February 1986, citizens calmly handed flowers to tank crews along EDSA highway—becoming a global model for nonviolent democratic restoration!",
         },
         recap: {
           expression: 'determined',
@@ -160,11 +160,11 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Sculpted violently where the **Philippine Sea tectonic plate** plunges into the **10.5-kilometre-deep Philippine Trench**, the **7,641-island** archipelago mixes volcanic cones, limestone chocolate domes, subterranean rivers, and vibrant coral triangle reefs.',
+        'Sculpted violently where the Philippine Sea tectonic plate plunges into the 10.5-kilometre-deep Philippine Trench, the 7,641-island archipelago mixes volcanic cones, limestone chocolate domes, subterranean rivers, and vibrant coral triangle reefs.',
       landscapeOverview:
-        'Mountainous northern **Luzon** holds mist-hung **Cordillera Central** terraced rice valleys, **Mount Pulag**, symmetrical active volcano **Mount Mayon**, and nested **Taal Crater Lake**; central **Visayas** clusters coral reef passages around Bohol’s cone-shaped **Chocolate Hills**, while lush southern **Mindanao** culminates atop **Mount Apo (2,954 m)**.',
+        'Mountainous northern Luzon holds mist-hung Cordillera Central terraced rice valleys, Mount Pulag, symmetrical active volcano Mount Mayon, and nested Taal Crater Lake; central Visayas clusters coral reef passages around Bohol’s cone-shaped Chocolate Hills, while lush southern Mindanao culminates atop Mount Apo (2,954 m).',
       climateAndEcosystems:
-        'Sitting dead-centre inside the **Coral Triangle**—hosting Earth’s highest marine reef diversity—warm seas nurse **thresher sharks**, sea turtles, and **whale sharks** near Donsol while tropical forests shelter endangered **Philippine eagles** (*Pithecophaga jefferyi*) and tiny nocturnal **tarsiers**.',
+        'Sitting dead-centre inside the **Coral Triangle**—hosting Earth’s highest marine reef diversity—warm seas nurse thresher sharks, sea turtles, and whale sharks near Donsol while tropical forests shelter endangered Philippine eagles (*Pithecophaga jefferyi*) and tiny nocturnal tarsiers.',
       features: [
         {
           name: 'Rice Terraces of the Philippine Cordilleras',
@@ -202,19 +202,19 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Wait until you count the archipelago again: modern mapping added hundreds of tiny rocky islets lifting the Philippines from classic '7,107' cleanly up to **7,641 official islands**!",
+          text: "Wait until you count the archipelago again: modern mapping added hundreds of tiny rocky islets lifting the Philippines from classic '7,107' cleanly up to 7,641 official islands!",
         },
         landscape: {
           expression: 'surprised',
-          text: "Glide inside **Puerto Princesa Underground River** on Palawan Island in quiet paddle boats—massive stalactite cathedrals rise overhead while freshwater subterranean currents empty directly out into salty blue ocean!",
+          text: "Glide inside Puerto Princesa Underground River on Palawan Island in quiet paddle boats—massive stalactite cathedrals rise overhead while freshwater subterranean currents empty directly out into salty blue ocean!",
         },
         climate: {
           expression: 'curious',
-          text: "Watch **Baguio** up in Luzon highlands vs lowland Manila—driving uphill clears tropical humidity cleanly into cool pine-scented mountain clouds!",
+          text: "Watch Baguio up in Luzon highlands vs lowland Manila—driving uphill clears tropical humidity cleanly into cool pine-scented mountain clouds!",
         },
         landmarks: {
           expression: 'happy',
-          text: "Out in **Albay**, **Mount Mayon** sweeps upward in near-geometrical cone symmetry—famous worldwide alongside Bohol's **1,268 grass-covered limestone Chocolate Hills**!",
+          text: "Out in Albay, Mount Mayon sweeps upward in near-geometrical cone symmetry—famous worldwide alongside Bohol's 1,268 grass-covered limestone Chocolate Hills!",
         },
         recap: {
           expression: 'determined',
@@ -230,19 +230,19 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Taal Volcano Features a Tiny Lake Inside a Volcano Island Inside a Caldera Lake',
           detail:
-            'Barely 60 km south of Manila, **Taal Lake** sits inside a giant prehistoric caldera; rising from its middle is **Volcano Island**, whose main crater holds serene **Crater Lake**—with rocky pinnacle **Vulcan Point** peeking cleanly out inside that nested crater water!',
+            'Barely 60 km south of Manila, Taal Lake sits inside a giant prehistoric caldera; rising from its middle is Volcano Island, whose main crater holds serene Crater Lake—with rocky pinnacle Vulcan Point peeking cleanly out inside that nested crater water!',
         },
         {
           category: 'Nature',
           title: 'The Philippines Forms the Apex of Earth’s Marine Biodiversity ("Coral Triangle")',
           detail:
-            'Surrounded by warm currents around **Tubbataha Reefs** (UNESCO) and **Verde Island Passage**, scientists record **over 500 coral species and 2,000+ reef fish species**—making Philippine waters one of the richest marine ecosystems per square kilometre on Earth.',
+            'Surrounded by warm currents around Tubbataha Reefs (UNESCO) and Verde Island Passage, scientists record over 500 coral species and 2,000+ reef fish species—making Philippine waters one of the richest marine ecosystems per square kilometre on Earth.',
         },
         {
           category: 'Culture',
           title: 'Hand-Crafted Colorful *Jeepneys* & *Tarsiers* Became Beloved National Icons',
           detail:
-            'Following WWII, Filipino mechanics ingeniously stretched surplus US military Jeeps into dazzling chrome-and-painted **Jeepney** community buses—while lush Bohol preserves the saucer-eyed **Philippine tarsier**, one of the world’s tiniest primates fitting neatly inside a palm.',
+            'Following WWII, Filipino mechanics ingeniously stretched surplus US military Jeeps into dazzling chrome-and-painted Jeepney community buses—while lush Bohol preserves the saucer-eyed Philippine tarsier, one of the world’s tiniest primates fitting neatly inside a palm.',
         },
       ],
       recap: [
@@ -257,11 +257,11 @@ export const PHILIPPINES_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Keep track carefully around **Taal**: an islet (Vulcan Point) inside Crater Lake, atop Volcano Island, floating inside Taal Caldera Lake, sitting cleanly on **Luzon Island**—mind-bending geography!",
+          text: "Keep track carefully around Taal: an islet (Vulcan Point) inside Crater Lake, atop Volcano Island, floating inside Taal Caldera Lake, sitting cleanly on Luzon Island—mind-bending geography!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Spot a tiny fuzzy **Philippine tarsier** clinging quietly to Bohol bamboo—its big unblinking eyes actually measure heavier individually than its own little brain!",
+          text: "Spot a tiny fuzzy Philippine tarsier clinging quietly to Bohol bamboo—its big unblinking eyes actually measure heavier individually than its own little brain!",
         },
         recap: {
           expression: 'proud',
