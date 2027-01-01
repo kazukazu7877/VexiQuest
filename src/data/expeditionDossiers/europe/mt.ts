@@ -257,7 +257,7 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'The Ħal Saflieni Hypogeum is a multi-storey prehistoric temple carved downward into solid rock.',
         'Maltese is the EU’s only official Semitic language and uses a modified Latin alphabet.',
-        'Traditional *luzzu* boats display protective eyes painted on their bows.',
+        'Traditional luzzu boats display protective eyes painted on their bows.',
       ],
       krisCommentary: {
         intro: {
