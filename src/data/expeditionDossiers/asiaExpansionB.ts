@@ -386,7 +386,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Spanning ancient Bronze Age city planning, Gandhara Buddhist synthesis, Mughal garden architecture, and twentieth-century state formation, Pakistan’s story closely shadows the Indus Valley.',
         ancientRoots:
-          'Around 2600–1900 BCE, **Mohenjo-daro** and **Harappa** thrived along the Indus river system with grid streets, standardised weights, communal Great Baths, and covered brick street drains unmatched in contemporary Bronze Age Eurasia.',
+          'Around 2600–1900 BCE, **Mohenjo-daro** and Harappa thrived along the Indus river system with grid streets, standardised weights, communal Great Baths, and covered brick street drains unmatched in contemporary Bronze Age Eurasia.',
         milestones: [
           {
             period: 'c. 300 BCE–500 CE',
