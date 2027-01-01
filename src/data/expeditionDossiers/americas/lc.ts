@@ -230,7 +230,7 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
     },
     didYouKnow: {
       intro:
-        'Unrivalled Nobel Prize talent for its size, a road straight into a volcanic caldera, and the endangered *Jacquot* parrot spotlight Saint Lucia.',
+        'Unrivalled Nobel Prize talent for its size, a road straight into a volcanic caldera, and the endangered Jacquot parrot spotlight Saint Lucia.',
       items: [
         {
           category: 'Culture',
@@ -246,7 +246,7 @@ export const SAINT_LUCIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Nature',
-          title: 'Saving the Saint Lucia Amazon Parrot (*Jacquot*)',
+          title: 'Saving the Saint Lucia Amazon Parrot (Jacquot)',
           detail:
             'Reduced to fewer than 100 birds in the 1970s, the endemic Saint Lucia amazon (*Amazona versicolor*) rebounded to over 1,500 birds thanks to community rainforest protection and education.',
         },
