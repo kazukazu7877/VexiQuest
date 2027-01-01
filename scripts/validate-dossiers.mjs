@@ -341,18 +341,22 @@ try {
     }
   }
 
-  // Explicit Fiji Chapter 03 regression check: **Mount Tomanivi (1,324 m)** and **Viti Levu** render bold without asterisks
+  // Explicit Fiji & inline rich-text parser regression check: bold/italic render without asterisks
   const fijiLandscape = ALL_DOSSIERS['fj']?.chapters?.country?.landscapeOverview || '';
-  const fijiInlineNodes = parseInlineRichText(fijiLandscape);
   const fijiPlain = stripRichTextToPlain(fijiLandscape);
-  const boldValues = fijiInlineNodes
-    .filter((n) => n.type === 'bold')
-    .map((n) => n.children.map((c) => (c.type === 'text' ? c.value : '')).join(''));
-  if (!boldValues.includes('Mount Tomanivi (1,324 m)') || !boldValues.includes('Viti Levu')) {
-    errors.push('Fiji Ch.03 landscapeOverview expected parsed bold nodes for Mount Tomanivi (1,324 m) and Viti Levu.');
-  }
   if (fijiPlain.includes('*')) {
     errors.push(`Fiji Ch.03 stripped text still contains asterisks: "${fijiPlain}"`);
+  }
+  const fijiRoots = ALL_DOSSIERS['fj']?.chapters?.history?.ancientRoots || '';
+  const fijiRootBolds = parseInlineRichText(fijiRoots)
+    .filter((n) => n.type === 'bold')
+    .map((n) => n.children.map((c) => (c.type === 'text' ? c.value : '')).join(''));
+  if (!fijiRootBolds.includes('Lapita seafarers')) {
+    errors.push('Fiji Ch.02 ancientRoots expected parsed bold node for Lapita seafarers.');
+  }
+  const sampleParsed = parseInlineRichText('**Mount Tomanivi (1,324 m)** and *drua*');
+  if (sampleParsed[0]?.type !== 'bold' || stripRichTextToPlain('**Mount Tomanivi (1,324 m)**').includes('*')) {
+    errors.push('Inline rich-text parser failed to parse bold text without asterisks.');
   }
 
   const report = getExpeditionCoverageReport();
