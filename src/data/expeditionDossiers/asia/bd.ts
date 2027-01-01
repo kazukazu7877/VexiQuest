@@ -104,7 +104,7 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
           period: '1947–1952',
           title: 'East Bengal & the Historic 1952 Bengali Language Movement',
           summary:
-            'Joined to distant West Pakistan after 1947 Partition as "East Pakistan," Dhaka students protested courageously on 21 February 1952 (*Ekushey February*) demanding Bangla receive equal state-language status—sparking cultural pride later honoured worldwide by UNESCO.',
+            'Joined to distant West Pakistan after 1947 Partition as "East Pakistan," Dhaka students protested courageously on 21 February 1952 (Ekushey February) demanding Bangla receive equal state-language status—sparking cultural pride later honoured worldwide by UNESCO.',
           keyFigure: 'Language Martyrs & Bangabandhu Sheikh Mujibur Rahman',
         },
         {
@@ -229,18 +229,18 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Farmers Build Centuries-Old *Dhap* Floating Gardens Over Floodwaters',
           detail:
-            'In southern flood-prone Pirojpur and Gopalganj, rural farmers weave thick mats of invasive water hyacinth (*kachuripana*) into buoyant compost rafts (*dhap*)—sowing okra, gourds, and spinach right on top of deep monsoon floodwaters and earning FAO Globally Important Agricultural Heritage recognition!',
+            'In southern flood-prone Pirojpur and Gopalganj, rural farmers weave thick mats of invasive water hyacinth (*kachuripana*) into buoyant compost rafts (dhap)—sowing okra, gourds, and spinach right on top of deep monsoon floodwaters and earning FAO Globally Important Agricultural Heritage recognition!',
         },
         {
           category: 'Culture',
-          title: 'Dhaka’s Hand-Painted *Rickshaws* & Rickshaw Art Are UNESCO Intangible Heritage',
+          title: 'Dhaka’s Hand-Painted Rickshaws & Rickshaw Art Are UNESCO Intangible Heritage',
           detail:
             'Added to UNESCO’s Intangible Cultural Heritage list in 2023, Dhaka’s vibrant human-powered cycle rickshaws transform everyday city streets into rolling folk-art galleries painted brightly with Bengal tigers, mosques, flowers, and cinema motifs.',
         },
       ],
       recap: [
         'Every 21 February, humanity honours UNESCO International Mother Language Day rooted in Dhaka’s 1952 movement.',
-        'Buoyant water-hyacinth floating gardens (*dhap*) grow crisp vegetables cleanly atop seasonal floodwaters.',
+        'Buoyant water-hyacinth floating gardens (dhap) grow crisp vegetables cleanly atop seasonal floodwaters.',
         'Dhaka’s vibrant hand-painted rickshaws joined UNESCO’s Intangible Cultural Heritage list in 2023.',
       ],
       krisCommentary: {
@@ -250,11 +250,11 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Think how brilliant *dhap* floating vegetable beds are during climate floods—even when fields turn three metres deep underwater, floating hyacinth farms rise seamlessly with the water keeping food harvests thriving!",
+          text: "Think how brilliant dhap floating vegetable beds are during climate floods—even when fields turn three metres deep underwater, floating hyacinth farms rise seamlessly with the water keeping food harvests thriving!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Also glance at world cricket or Dhaka streets—Bangladesh's jamdani muslin weavers (*UNESCO 2013*) hand-weave gossamer cotton threads straight onto wooden looms by pure count-and-memory!",
+          text: "Also glance at world cricket or Dhaka streets—Bangladesh's jamdani muslin weavers (UNESCO 2013) hand-weave gossamer cotton threads straight onto wooden looms by pure count-and-memory!",
         },
         recap: {
           expression: 'proud',
