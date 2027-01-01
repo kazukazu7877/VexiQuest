@@ -27,11 +27,11 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Standardised in its current proportions in 2011 (rooted in 1862 and 1797 civic colours), San Marino’s 3:4 horizontal bicolour places snowy white over bright sky-blue, centred on the republic’s crowned three-tower coat of arms and motto *LIBERTAS*.',
+        'Standardised in its current proportions in 2011 (rooted in 1862 and 1797 civic colours), San Marino’s 3:4 horizontal bicolour places snowy white over bright sky-blue, centred on the republic’s crowned three-tower coat of arms and motto LIBERTAS.',
       adoptedDate: '22 July 2011 (modern law; bicolour in use since 1862)',
       designerOrOrigin: 'Traditional Sammarinese civic white-and-blue with Mount Titano arms',
       overview:
-        'Two equal horizontal bands—white above sky-blue—in a compact 3:4 ratio. At the centre sits a shield displaying three green peaks topped by three silver towers (Guaita, Cesta, and Montale) with ostrich plumes, framed by oak and laurel branches beneath a closed crown and a scroll reading *LIBERTAS*.',
+        'Two equal horizontal bands—white above sky-blue—in a compact 3:4 ratio. At the centre sits a shield displaying three green peaks topped by three silver towers (Guaita, Cesta, and Montale) with ostrich plumes, framed by oak and laurel branches beneath a closed crown and a scroll reading LIBERTAS.',
       symbolsAndColors: [
         {
           name: 'White Top Band',
@@ -78,7 +78,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'White stands for peace and Mount Titano’s snows; sky-blue represents liberty and clear skies.',
-        'The centred coat of arms depicts Mount Titano’s three real towers and the motto *LIBERTAS*.',
+        'The centred coat of arms depicts Mount Titano’s three real towers and the motto LIBERTAS.',
         'San Marino uses a distinctive compact 3:4 ratio standardised by law in 2011.',
       ],
       krisCommentary: {
@@ -92,7 +92,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: 'The single word on the white ribbon underneath says it all: *LIBERTAS*—Latin for freedom.',
+          text: 'The single word on the white ribbon underneath says it all: LIBERTAS—Latin for freedom.',
         },
         evolution: {
           expression: 'explaining',
@@ -112,7 +112,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
       milestones: [
         {
           period: '1600',
-          title: 'Statutes of San Marino (*Leges Statutae*)',
+          title: 'Statutes of San Marino (Leges Statutae)',
           summary:
             'Building on medieval statutes, San Marino enacted its 1600 written constitution—still forming the core of the world’s oldest continuously functioning constitutional republic.',
         },
@@ -134,7 +134,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
         'Today San Marino is a peaceful constitutional republic thriving on tourism, banking, ceramics, postage stamps, and light manufacturing.',
       recap: [
         'Traditional founding in 301 CE makes San Marino the world’s oldest surviving sovereign republic.',
-        'Its 1600 *Leges Statutae* rank among the world’s earliest written constitutional frameworks still in force.',
+        'Its 1600 Leges Statutae rank among the world’s earliest written constitutional frameworks still in force.',
         'San Marino declined Napoleon’s offer of extra land and sheltered Garibaldi in 1849.',
       ],
       krisCommentary: {
@@ -164,7 +164,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Covering just 61.2 km², San Marino is dominated by the dramatic limestone spine of Mount Titano (739 m), dropping down to terraced olive hills and the Ausa and Marano streams.',
       landscapeOverview:
-        'Rising abruptly from surrounding Apennine foothills, Mount Titano forms an elongated crag facing east toward the Adriatic Sea. Along its narrow crest stand the Three Towers—Guaita, Cesta, and Montale—linked by a cliffside stone walkway above nine administrative municipalities (*castelli*).',
+        'Rising abruptly from surrounding Apennine foothills, Mount Titano forms an elongated crag facing east toward the Adriatic Sea. Along its narrow crest stand the Three Towers—Guaita, Cesta, and Montale—linked by a cliffside stone walkway above nine administrative municipalities (castelli).',
       climateAndEcosystems:
         'A humid subtropical-to-Mediterranean highland climate brings warm, breezy summers and occasional winter snowfall on Mount Titano, nurturing chestnut woods, wild herbs, and kestrels nesting in cliff crevices.',
       features: [
@@ -194,12 +194,12 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
         { name: 'City of San Marino', role: 'Mountaintop UNESCO Capital', coords: [12.4578, 43.9424] },
         { name: 'Serravalle', role: 'Largest Municipality & Northern Valley Hub', coords: [12.4817, 43.9689] },
         { name: 'Borgo Maggiore', role: 'Historic Market Town Below the Cliffs', coords: [12.4472, 43.9419] },
-        { name: 'Domagnano', role: 'Central Hillside *Castello*', coords: [12.4675, 43.9497] },
+        { name: 'Domagnano', role: 'Central Hillside Castello', coords: [12.4675, 43.9497] },
       ],
       recap: [
         'San Marino covers 61.2 km² completely enclaved inside north-central Italy.',
         'Mount Titano (739 m) dominates the country, topped by the UNESCO-listed Three Towers.',
-        'Nine historic *castelli* (municipalities) govern towns from valley floor to summit.',
+        'Nine historic castelli (municipalities) govern towns from valley floor to summit.',
       ],
       krisCommentary: {
         intro: {
@@ -216,7 +216,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: 'Guaita Tower dates back to the 11th century—walking the stone *Passo delle Streghe* path between Guaita and Cesta feels like stepping into a medieval postcard.',
+          text: 'Guaita Tower dates back to the 11th century—walking the stone Passo delle Streghe path between Guaita and Cesta feels like stepping into a medieval postcard.',
         },
         recap: {
           expression: 'proud',
@@ -232,7 +232,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Two Captains Regent Rotate Every Six Months',
           detail:
-            'Every 1 April and 1 October since 1243, San Marino’s parliament elects two Captains Regent (*Capitani Reggenti*) who serve jointly for just six months—a Roman-inspired safeguard against concentrated power.',
+            'Every 1 April and 1 October since 1243, San Marino’s parliament elects two Captains Regent (Capitani Reggenti) who serve jointly for just six months—a Roman-inspired safeguard against concentrated power.',
         },
         {
           category: 'Culture',
