@@ -117,7 +117,7 @@ export const KIRIBATI_DOSSIER: CountryExpeditionDossier = {
           period: '1892–1916',
           title: 'British Protectorate & Banaba Phosphate Mining',
           summary:
-            'Britain proclaimed a protectorate over the Gilbert and Ellice Islands in 1892 and later Annexed mineral-rich **Banaba (Ocean Island)**—whose extensive open-pit phosphate extraction stripped most surface farmland and forced Banabans to resettle on Rabi Island in Fiji after 1945.',
+            'Britain proclaimed a protectorate over the Gilbert and Ellice Islands in 1892 and later Annexed mineral-rich Banaba (Ocean Island)—whose extensive open-pit phosphate extraction stripped most surface farmland and forced Banabans to resettle on Rabi Island in Fiji after 1945.',
         },
         {
           period: 'November 1943',
@@ -129,7 +129,7 @@ export const KIRIBATI_DOSSIER: CountryExpeditionDossier = {
           period: '12 July 1979 & 1995',
           title: 'Independence & the Line Islands Date-Line Shift',
           summary:
-            'After Ellice Islands separated cleanly as Tuvalu (1975–78), **Ieremia Tabai** became independent Kiribati’s founding President in July 1979; on 1 January 1995 Kiribati moved the International Date Line eastward around its Phoenix and Line territories so all 33 islands share the same business calendar day.',
+            'After Ellice Islands separated cleanly as Tuvalu (1975–78), Ieremia Tabai became independent Kiribati’s founding President in July 1979; on 1 January 1995 Kiribati moved the International Date Line eastward around its Phoenix and Line territories so all 33 islands share the same business calendar day.',
           keyFigure: 'Ieremia Tabai',
         },
       ],
@@ -167,9 +167,9 @@ export const KIRIBATI_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Spanning the distance of a continent solely via sandbanks and ring reefs atop submerged sea mounts, Kiribati holds minimal dry land (~811 km²) inside one of the world’s largest maritime zones.',
       landscapeOverview:
-        'Divided into the western **Gilbert Islands** (16 atolls centred at **Tarawa**), isolated 81-metre raised limestone peak **Banaba**, central uninhabited reef sanctuaries in the **Phoenix Group**, and eastern **Line Islands** including massive **Kiritimati (Christmas Island)** (~388 km², nearly half the country’s land area!).',
+        'Divided into the western Gilbert Islands (16 atolls centred at Tarawa), isolated 81-metre raised limestone peak Banaba, central uninhabited reef sanctuaries in the Phoenix Group, and eastern Line Islands including massive Kiritimati (Christmas Island) (~388 km², nearly half the country’s land area!).',
       climateAndEcosystems:
-        'Equatorial ocean trade breezes hold temperatures steady near 28–31 °C all year; thin fresh rainfall lenses float delicately atop salty coral limestone rock beneath coastal *pandanus*, breadfruit, and coconut groves.',
+        'Equatorial ocean trade breezes hold temperatures steady near 28–31 °C all year; thin fresh rainfall lenses float delicately atop salty coral limestone rock beneath coastal pandanus, breadfruit, and coconut groves.',
       features: [
         {
           name: 'Kiritimati (Christmas Island)',
@@ -234,13 +234,13 @@ export const KIRIBATI_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Sole Country Spanning All Four Geographic Hemispheres',
           detail:
-            'Because the **Equator (0° latitude)** slices between North and South atolls while the **180° meridian** separates eastern Line Islands (in West longitude) from western Gilbert Islands (in East longitude), Kiribati spans North, South, East, and West hemispheres simultaneously.',
+            'Because the Equator (0° latitude) slices between North and South atolls while the 180° meridian separates eastern Line Islands (in West longitude) from western Gilbert Islands (in East longitude), Kiribati spans North, South, East, and West hemispheres simultaneously.',
         },
         {
           category: 'Innovation',
           title: 'UTC+14 — First New Year Sunrise at Millennium Island',
           detail:
-            'After shifting eastern Kiritimati and Caroline Atoll across the International Date Line into `UTC+14` in 1995, uninhabited **Caroline Atoll (renamed Millennium Island)** became the first point on Earth to welcome 1 January 2000.',
+            'After shifting eastern Kiritimati and Caroline Atoll across the International Date Line into `UTC+14` in 1995, uninhabited Caroline Atoll (renamed Millennium Island) became the first point on Earth to welcome 1 January 2000.',
         },
         {
           category: 'Tradition',
