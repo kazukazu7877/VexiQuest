@@ -6,14 +6,14 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Jewel of the medieval **Silk Road** where dazzling turquoise tile domes soar above desert caravan oases of **Samarkand**, **Bukhara**, and **Khiva**, Uzbekistan sits uniquely **doubly landlocked** at the heart of Central Asia.',
+      'Jewel of the medieval Silk Road where dazzling turquoise tile domes soar above desert caravan oases of **Samarkand**, Bukhara, and Khiva, Uzbekistan sits uniquely **doubly landlocked** at the heart of Central Asia.',
     locationExplanation:
-      'Stretching cleanly from the dry Aral depression eastward into the fertile **Fergana Valley** in Central Asia, Uzbekistan borders Kazakhstan to the north, Kyrgyzstan and Tajikistan to the east, Afghanistan briefly south, and Turkmenistan southwest.',
+      'Stretching cleanly from the dry Aral depression eastward into the fertile Fergana Valley in Central Asia, Uzbekistan borders Kazakhstan to the north, Kyrgyzstan and Tajikistan to the east, Afghanistan briefly south, and Turkmenistan southwest.',
     nationalHighlight:
-      'One of **only two doubly landlocked countries on Earth** (alongside tiny Liechtenstein!), **Ulugh Beg’s 1420s giant Samarkand observatory**, and UNESCO **silk *ikat*** weaving highlight Uzbekistan.',
+      'One of only two doubly landlocked countries on Earth (alongside tiny Liechtenstein!), Ulugh Beg’s 1420s giant Samarkand observatory, and UNESCO silk *ikat* weaving highlight Uzbekistan.',
     krisA1: {
       expression: 'friendly',
-      text: "Assalomu alaykum! Welcome to Uzbekistan! Look closely at the tidy white stars stacked cleanly in the blue stripe—**three on top, four middle, five bottom** making twelve stars right beside the crisp lunar crescent!",
+      text: "Assalomu alaykum! Welcome to Uzbekistan! Look closely at the tidy white stars stacked cleanly in the blue stripe—three on top, four middle, five bottom making twelve stars right beside the crisp lunar crescent!",
     },
     krisA2: {
       expression: 'explaining',
@@ -27,7 +27,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **18 November 1991** shortly after sovereign independence from the Soviet Union, Uzbekistan’s azure-white-green stripes separated by slim crimson borders feature a crescent moon and **twelve stars** arranged strictly in rows of 3, 4, and 5.',
+        'Adopted on 18 November 1991 shortly after sovereign independence from the Soviet Union, Uzbekistan’s azure-white-green stripes separated by slim crimson borders feature a crescent moon and twelve stars arranged strictly in rows of 3, 4, and 5.',
       adoptedDate: '18 November 1991',
       designerOrOrigin: 'Approved by the Supreme Council of the Republic of Uzbekistan (November 1991)',
       overview:
@@ -38,7 +38,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#1EB53A',
           proportionNote: 'Top horizontal third azure (#0099B5)',
           officialMeaning:
-            'Symbolises the clear Eternal Sky and pure life-giving mountain waters—tracing back historically to **Amir Temur (Tamerlane)**’s sky-blue banners.',
+            'Symbolises the clear Eternal Sky and pure life-giving mountain waters—tracing back historically to Amir Temur (Tamerlane)’s sky-blue banners.',
         },
         {
           name: 'White Band & Red Dividers',
@@ -52,7 +52,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#0099B5',
           proportionNote: 'Bottom green stripe (#1EB53A) · 12 stars + crescent in top hoist blue',
           officialMeaning:
-            'Green celebrates fertile oasis renewal and spring *Navruz*; the crescent honours reborn statehood and Muslim heritage; **12 stars** represent Uzbekistan’s 12 historical-spiritual months/provinces (*viloyats*) and cosmic perfection (*3+4+5*).',
+            'Green celebrates fertile oasis renewal and spring *Navruz*; the crescent honours reborn statehood and Muslim heritage; 12 stars represent Uzbekistan’s 12 historical-spiritual months/provinces (*viloyats*) and cosmic perfection (*3+4+5*).',
         },
       ],
       evolution: [
@@ -81,15 +81,15 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Count those tiny white stars inside Uzbekistan's upper-left sky stripe: **three + four + five = TWELVE**! Forming a neat stair-stepped triangle pointing toward the fly!",
+          text: "Count those tiny white stars inside Uzbekistan's upper-left sky stripe: three + four + five = TWELVE! Forming a neat stair-stepped triangle pointing toward the fly!",
         },
         anatomy: {
           expression: 'explaining',
-          text: "Spot the crisp crimson trim lines too: watch **Sierra Leone** (plain blue-white-green), **Lesotho** (hat), **Sudan** vs **Uzbekistan** (azure on top + red thin lines + 12 stars + crescent!).",
+          text: "Spot the crisp crimson trim lines too: watch Sierra Leone (plain blue-white-green), Lesotho (hat), Sudan vs Uzbekistan (azure on top + red thin lines + 12 stars + crescent!).",
         },
         meanings: {
           expression: 'happy',
-          text: "That vibrant turquoise-azure top bar matches the exact gleaming cobalt-turquoise majolica tiles shining off Samarkand's medieval **Registan** domes!",
+          text: "That vibrant turquoise-azure top bar matches the exact gleaming cobalt-turquoise majolica tiles shining off Samarkand's medieval Registan domes!",
         },
         evolution: {
           expression: 'explaining',
@@ -103,32 +103,32 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Crossed for 2,500+ years by Silk Road traders in **Sogdiana**, Islamic Golden Age polymaths (**Al-Khwarizmi, Avicenna, Al-Biruni**), **Amir Temur’s** glowing 14th–15th century **Samarkand Renaissance**, Russian Tsarist and Soviet **Uzbek SSR**, and peaceful **1991** independence.',
+        'Crossed for 2,500+ years by Silk Road traders in Sogdiana, Islamic Golden Age polymaths (Al-Khwarizmi, Avicenna, Al-Biruni), Amir Temur’s glowing 14th–15th century Samarkand Renaissance, Russian Tsarist and Soviet Uzbek SSR, and peaceful 1991 independence.',
       ancientRoots:
-        'Sogdian oasis cities **Samarkand** (*Afrasiab*) and **Bukhara** thrived bridging Han–Tang China with Persia and Rome; following Islamic Golden Age brilliance—where **Al-Khwarizmi** coined *"algebra"* and **Avicenna (Ibn Sina)** wrote medieval medicine’s canon—Central Asia blazed brilliantly under Timur.',
+        'Sogdian oasis cities Samarkand (*Afrasiab*) and Bukhara thrived bridging Han–Tang China with Persia and Rome; following Islamic Golden Age brilliance—where Al-Khwarizmi coined *"algebra"* and Avicenna (Ibn Sina) wrote medieval medicine’s canon—Central Asia blazed brilliantly under Timur.',
       milestones: [
         {
           period: '1370–1507',
           title: 'The Timurid Renaissance & King-Astronomer Ulugh Beg',
           summary:
-            'From imperial **Samarkand**, **Amir Temur** gathered artisans raising soaring turquoise tile madrasas (**Registan**), while grandson **Ulugh Beg** built a colossal 40-metre subterranean stone **astronomical sextant (1420s)** charting 992 fixed stars cleanly by naked eye.',
+            'From imperial Samarkand, Amir Temur gathered artisans raising soaring turquoise tile madrasas (Registan), while grandson Ulugh Beg built a colossal 40-metre subterranean stone astronomical sextant (1420s) charting 992 fixed stars cleanly by naked eye.',
           keyFigure: 'Amir Temur & Ulugh Beg',
         },
         {
           period: '1865–1991',
           title: 'Khanates of Khiva & Bukhara → Russian & Soviet Era',
           summary:
-            'Following rival Silk Road khanates of **Bukhara, Khiva, and Kokand**, Tsarist Russia conquered Tashkent (**1865**) before Moscow drew Central Asian republic borders in **1924**, expanding vast Amu Darya cotton canals that accidentally drained the **Aral Sea**.',
+            'Following rival Silk Road khanates of Bukhara, Khiva, and Kokand, Tsarist Russia conquered Tashkent (1865) before Moscow drew Central Asian republic borders in 1924, expanding vast Amu Darya cotton canals that accidentally drained the Aral Sea.',
         },
         {
           period: '1991–Present',
           title: 'Sovereign Republic, *Afrosiyob* Rail & Heritage Opening',
           summary:
-            'Proclaiming independence on **1 September 1991**, modern Uzbekistan opened visa-free heritage routes, built **Central Asia’s first high-speed *Afrosiyob* electric bullet train** linking Tashkent–Samarkand–Bukhara, and boosted solar, copper/gold, and textile exports.',
+            'Proclaiming independence on 1 September 1991, modern Uzbekistan opened visa-free heritage routes, built Central Asia’s first high-speed *Afrosiyob* electric bullet train linking Tashkent–Samarkand–Bukhara, and boosted solar, copper/gold, and textile exports.',
         },
       ],
       modernNation:
-        'Home to Central Asia’s largest population (**~36.4 million**), Uzbekistan leads world cotton-to-garment textile value, gold/uranium mining, silk handicrafts, and flourishing historical Silk Road tourism.',
+        'Home to Central Asia’s largest population (~36.4 million), Uzbekistan leads world cotton-to-garment textile value, gold/uranium mining, silk handicrafts, and flourishing historical Silk Road tourism.',
       recap: [
         'Medieval Central Asian polymaths including Al-Khwarizmi (algebra) and Ibn Sina (medicine) shaped global science.',
         'Timurid Samarkand and astronomer-king Ulugh Beg spearheaded 15th-century oasis science and turquoise architecture.',
@@ -137,19 +137,19 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Think about words you use in math class every single day: **'Algorithm'** and **'Algebra'** both trace cleanly back to medieval scholar **Muhammad ibn Musa al-Khwarizmi** born around **Khiva / Khwarazm** inside today's Uzbekistan!",
+          text: "Think about words you use in math class every single day: 'Algorithm' and 'Algebra' both trace cleanly back to medieval scholar Muhammad ibn Musa al-Khwarizmi born around Khiva / Khwarazm inside today's Uzbekistan!",
         },
         roots: {
           expression: 'curious',
-          text: "Wait until you walk underground inside **Ulugh Beg's Samarkand Observatory**: a giant curved marble track cut straight into bedrock measured sun and star heights so crisply his calculation of Earth's year erred by barely **58 seconds**!",
+          text: "Wait until you walk underground inside Ulugh Beg's Samarkand Observatory: a giant curved marble track cut straight into bedrock measured sun and star heights so crisply his calculation of Earth's year erred by barely 58 seconds!",
         },
         timeline: {
           expression: 'explaining',
-          text: "Sadly during Soviet cotton drives starting in the 1960s, diverting twin Amu Darya and Syr Darya rivers nearly dried up the once-vast **Aral Sea**—leaving rusted fishing hulls resting cleanly atop **Moynaq** desert sand today.",
+          text: "Sadly during Soviet cotton drives starting in the 1960s, diverting twin Amu Darya and Syr Darya rivers nearly dried up the once-vast Aral Sea—leaving rusted fishing hulls resting cleanly atop Moynaq desert sand today.",
         },
         modern: {
           expression: 'happy',
-          text: "Hop aboard Tashkent's sleek turquoise **Afrosiyob high-speed train** and travel from bustling capital boulevards straight to ancient Samarkand in two smooth hours!",
+          text: "Hop aboard Tashkent's sleek turquoise Afrosiyob high-speed train and travel from bustling capital boulevards straight to ancient Samarkand in two smooth hours!",
         },
         recap: {
           expression: 'determined',
@@ -159,11 +159,11 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'One of Earth’s only two **doubly landlocked** nations, Uzbekistan stretches across sweeping red **Kyzylkum Desert** basins fed by two twin mountain-fed river arteries (**Amu Darya** and **Syr Darya**) climbing east into lush **Fergana Valley** orchards and snowy **Tian Shan / Gissar** passes.',
+        'One of Earth’s only two doubly landlocked nations, Uzbekistan stretches across sweeping red Kyzylkum Desert basins fed by two twin mountain-fed river arteries (Amu Darya and Syr Darya) climbing east into lush Fergana Valley orchards and snowy Tian Shan / Gissar passes.',
       landscapeOverview:
-        'Western desert flats of **Ustyurt Plateau** and shrinking **Aral Sea** salt basins transition southeast across wide ochre **Kyzylkum ("Red Sands")**, threaded by emerald irrigated oasis valleys around **Khiva**, **Bukhara**, **Samarkand**, and **Tashkent**; far east, rugged **Gissar Mountains** soar up to **Khazret Sultan (4,643 m)** cradling densely farmed **Fergana Valley**.',
+        'Western desert flats of Ustyurt Plateau and shrinking Aral Sea salt basins transition southeast across wide ochre Kyzylkum ("Red Sands"), threaded by emerald irrigated oasis valleys around Khiva, Bukhara, Samarkand, and Tashkent; far east, rugged Gissar Mountains soar up to Khazret Sultan (4,643 m) cradling densely farmed Fergana Valley.',
       climateAndEcosystems:
-        'Starkly continental skies deliver scorching dry +40 °C desert summers beside crisp snowy mountain winters—supporting wild **Bukhara deer** along river tugai woods, **saiga antelopes** on Ustyurt steppe, and migratory desert cranes.',
+        'Starkly continental skies deliver scorching dry +40 °C desert summers beside crisp snowy mountain winters—supporting wild Bukhara deer along river tugai woods, saiga antelopes on Ustyurt steppe, and migratory desert cranes.',
       features: [
         {
           name: 'Samarkand — Registan Square & Ulugh Beg Observatory',
@@ -201,11 +201,11 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look at Uzbekistan's unusual geography trick again: **Uzbekistan AND Liechtenstein** are the **ONLY TWO doubly landlocked countries** on the entire planet! To dip a toe in an open sea from Tashkent, you MUST cross **two international borders**!",
+          text: "Look at Uzbekistan's unusual geography trick again: Uzbekistan AND Liechtenstein are the ONLY TWO doubly landlocked countries on the entire planet! To dip a toe in an open sea from Tashkent, you MUST cross two international borders!",
         },
         landscape: {
           expression: 'surprised',
-          text: "Walk inside Khiva's walled earthen inner town **Itchan Kala**—barely a dozen blocks square yet packed cleanly with tall glazed blue **Kalta Minor minaret**, carved wooden columns, and sunny desert breezes!",
+          text: "Walk inside Khiva's walled earthen inner town Itchan Kala—barely a dozen blocks square yet packed cleanly with tall glazed blue Kalta Minor minaret, carved wooden columns, and sunny desert breezes!",
         },
         climate: {
           expression: 'curious',
@@ -213,7 +213,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: "Down in Tashkent, climb down subway stairs: **Tashkent Metro** stations double as glowing mosaic art palaces honoring cosmonauts and Silk Road poets!",
+          text: "Down in Tashkent, climb down subway stairs: Tashkent Metro stations double as glowing mosaic art palaces honoring cosmonauts and Silk Road poets!",
         },
         recap: {
           expression: 'determined',
@@ -229,19 +229,19 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Uzbekistan and Liechtenstein Are the World’s Only Doubly Landlocked Countries',
           detail:
-            'Crossing out of Uzbekistan puts you exclusively inside five neighbouring states—**Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, or Turkmenistan**—every one of which is ALSO landlocked! Reaching open ocean requires crossing **at least two sovereign borders** (shared on Earth only with European microstate **Liechtenstein**).',
+            'Crossing out of Uzbekistan puts you exclusively inside five neighbouring states—Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, or Turkmenistan—every one of which is ALSO landlocked! Reaching open ocean requires crossing at least two sovereign borders (shared on Earth only with European microstate Liechtenstein).',
         },
         {
           category: 'Innovation',
           title: 'Ulugh Beg’s 1437 Samarkand Star Catalogue Held Top Accuracy for Over a Century',
           detail:
-            'Inside his towering Samarkand observatory, mathematician-king **Ulugh Beg** compiled the **Zij-i-Sultani** cataloguing **992 exact star positions** cleanly by naked-eye marble arc—calculating Earth’s tropical solar year length to within **under one minute** back in **1437**!',
+            'Inside his towering Samarkand observatory, mathematician-king Ulugh Beg compiled the Zij-i-Sultani cataloguing 992 exact star positions cleanly by naked-eye marble arc—calculating Earth’s tropical solar year length to within under one minute back in 1437!',
         },
         {
           category: 'Culture',
           title: 'Margilan Artisans Weave Blurred *"Cloud-Bound"* Silk Ikat (*Atlas & Adras*)',
           detail:
-            'Recognised by UNESCO in **2017**, craftsmen in Fergana’s **Margilan** hand-tie bundles of silk warp threads (*abrbandi*, literally **"binding the clouds"**) through natural indigo and pomegranate dyes before weaving dazzling rainbow wavy fabrics.',
+            'Recognised by UNESCO in 2017, craftsmen in Fergana’s Margilan hand-tie bundles of silk warp threads (*abrbandi*, literally "binding the clouds") through natural indigo and pomegranate dyes before weaving dazzling rainbow wavy fabrics.',
         },
       ],
       recap: [
@@ -256,11 +256,11 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Double-check any world atlas to stump friends: 'Which two sovereign countries require crossing TWO national borders to touch open ocean?' Answer: tiny **Liechtenstein** AND huge **Uzbekistan**!",
+          text: "Double-check any world atlas to stump friends: 'Which two sovereign countries require crossing TWO national borders to touch open ocean?' Answer: tiny Liechtenstein AND huge Uzbekistan!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And at celebratory weddings or Navruz, master chefs stir massive copper *kazan* cauldrons simmering fragrant **Palov (Plov)**—saffron rice, yellow carrots, chickpeas, and tender raisins declared UNESCO cultural heritage in 2016!",
+          text: "And at celebratory weddings or Navruz, master chefs stir massive copper *kazan* cauldrons simmering fragrant Palov (Plov)—saffron rice, yellow carrots, chickpeas, and tender raisins declared UNESCO cultural heritage in 2016!",
         },
         recap: {
           expression: 'proud',
