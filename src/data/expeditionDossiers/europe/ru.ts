@@ -249,7 +249,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Nature',
-          title: 'Baikal’s *Nerpa*: The World’s Only Exclusively Freshwater Seal',
+          title: 'Baikal’s Nerpa: The World’s Only Exclusively Freshwater Seal',
           detail:
             'Isolated deep inside Siberia thousands of kilometres from any ocean, Lake Baikal is home to the nerpa—the planet’s only seal species living solely in freshwater.',
         },
@@ -257,7 +257,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Cosmonaut Yuri Gagarin made the first human orbital spaceflight on 12 April 1961.',
         'The 9,289-km Trans-Siberian Railway links Moscow with Vladivostok on the Pacific.',
-        'Lake Baikal’s *nerpa* is Earth’s only exclusively freshwater seal species.',
+        'Lake Baikal’s nerpa is Earth’s only exclusively freshwater seal species.',
       ],
       krisCommentary: {
         intro: {
