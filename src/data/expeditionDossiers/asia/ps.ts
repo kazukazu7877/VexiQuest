@@ -138,7 +138,7 @@ export const PALESTINE_DOSSIER: CountryExpeditionDossier = {
         'With Ramallah functioning as the West Bank administrative centre while Palestinians seek East Jerusalem as their future capital, vibrant universities, agricultural cooperatives, and artisan guilds sustain cultural identity.',
       recap: [
         'Jericho (Tell es-Sultan) preserves Neolithic farming walls and towers dating back roughly 11,000 years.',
-        'The 1948 displacement (*Nakba*) and 1967 occupation reshaped Palestinian geography across the West Bank, East Jerusalem, and Gaza.',
+        'The 1948 displacement (Nakba) and 1967 occupation reshaped Palestinian geography across the West Bank, East Jerusalem, and Gaza.',
         'Administered domestically since the 1990s Oslo Accords, Palestine became a UN non-member observer state in 2012.',
       ],
       krisCommentary: {
@@ -261,8 +261,8 @@ export const PALESTINE_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Neolithic Tell es-Sultan in Jericho holds stone defensive architecture dating back over 10,000 years.',
-        'Traditional *Nabulsi* soap is still poured onto stone floors and stacked into hollow drying towers in Nablus.',
-        'UNESCO-listed *tatreez* needlework weaves regional botanical motifs and family heritage into every dress.',
+        'Traditional Nabulsi soap is still poured onto stone floors and stacked into hollow drying towers in Nablus.',
+        'UNESCO-listed tatreez needlework weaves regional botanical motifs and family heritage into every dress.',
       ],
       krisCommentary: {
         intro: {
@@ -291,6 +291,6 @@ export const PALESTINE_DOSSIER: CountryExpeditionDossier = {
   sources: [
     { title: 'Ancient Jericho/Tell es-Sultan, Battir & Nativity Heritage', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org/en/statesparties/ps', year: '2024' },
     { title: 'Palestine Geography & History', publisher: 'Encyclopaedia Britannica', url: 'https://www.britannica.com/place/Palestine', year: '2024' },
-    { title: 'Art of Embroidery in Palestine (*Tatreez*)', publisher: 'UNESCO Intangible Cultural Heritage', url: 'https://ich.unesco.org/en/RL/the-art-of-embroidery-in-palestine-practices-skills-knowledge-and-rituals-01722', year: '2021' },
+    { title: 'Art of Embroidery in Palestine (Tatreez)', publisher: 'UNESCO Intangible Cultural Heritage', url: 'https://ich.unesco.org/en/RL/the-art-of-embroidery-in-palestine-practices-skills-knowledge-and-rituals-01722', year: '2021' },
   ],
 };
