@@ -86,7 +86,7 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Combines French blue-red and Catalan-Spanish yellow-red in a 7:10 vertical tricolour.',
         'The centred coat of arms honours both the Bishop of Urgell and historic French counts of Foix.',
-        'Carries the Latin motto *Virtus Unita Fortior* ("United Virtue Is Stronger").',
+        'Carries the Latin motto Virtus Unita Fortior ("United Virtue Is Stronger").',
       ],
       krisCommentary: {
         intro: {
