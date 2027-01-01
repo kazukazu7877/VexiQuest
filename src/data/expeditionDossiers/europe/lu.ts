@@ -10,7 +10,7 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Landlocked in Western Europe between Belgium, France, and Germany, Luxembourg sits at the crossroads of Romance and Germanic Europe.',
     nationalHighlight:
-      'A crisp 3:5 horizontal tricolour with a distinctive **sky-blue** bottom band paired with Luxembourg City’s UNESCO **Bock casemates** and the world’s first nationwide **free public transport** system.',
+      'A crisp 3:5 horizontal tricolour with a distinctive **sky-blue** bottom band paired with Luxembourg City’s UNESCO Bock casemates and the world’s first nationwide free public transport system.',
     krisA1: {
       expression: 'friendly',
       text: "Moien! Welcome to Luxembourg. Look closely at that bottom stripe—it's a bright sky-blue rather than the deep navy you see on the Dutch flag.",
@@ -27,7 +27,7 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Luxembourg’s horizontal tricolour of red, white, and **sky-blue** (in a **3:5** ratio) traces its colours directly to the medieval coat of arms of the **House of Luxembourg**: a red lion rampant on a field of alternating white and blue stripes.',
+        'Luxembourg’s horizontal tricolour of red, white, and sky-blue (in a 3:5 ratio) traces its colours directly to the medieval coat of arms of the House of Luxembourg: a red lion rampant on a field of alternating white and blue stripes.',
       adoptedDate: '23 June 1972 (law standardising design; in use since 1845)',
       designerOrOrigin: 'Derived from the 13th-century House of Luxembourg heraldic arms',
       overview:
@@ -115,30 +115,30 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
       intro:
         'From a tenth-century clifftop castle called *Lucilinburhuc* to Europe’s most coveted fortress—and later a peaceful champion of European integration—Luxembourg’s history turns on geography and diplomacy.',
       ancientRoots:
-        'Celtic Treveri tribes and later Roman road-builders settled the **Alzette** and **Moselle** valleys before Count **Siegfried** acquired the rocky **Bock** promontory in **963 CE**, laying the foundation of Luxembourg City.',
+        'Celtic Treveri tribes and later Roman road-builders settled the Alzette and Moselle valleys before Count Siegfried acquired the rocky Bock promontory in 963 CE, laying the foundation of Luxembourg City.',
       milestones: [
         {
           period: '14th–18th Centuries',
           title: 'House of Luxembourg & the "Gibraltar of the North"',
           summary:
-            'The medieval House of Luxembourg produced four Holy Roman Emperors (starting with **Henry VII**). Later Spanish, French (**Vauban**), and Austrian engineers carved kilometres of rock-hewn casemates into the city cliffs.',
+            'The medieval House of Luxembourg produced four Holy Roman Emperors (starting with Henry VII). Later Spanish, French (Vauban), and Austrian engineers carved kilometres of rock-hewn casemates into the city cliffs.',
           keyFigure: 'Count Siegfried & Marshal Vauban',
         },
         {
           period: '1839 & 1867',
           title: 'Treaties of London & Sovereign Neutrality',
           summary:
-            'The **1839 Treaty of London** partitioned western territory to Belgium and confirmed an independent Grand Duchy; the **1867 Treaty of London** dismantled the outer fortress walls and guaranteed permanent neutrality.',
+            'The 1839 Treaty of London partitioned western territory to Belgium and confirmed an independent Grand Duchy; the 1867 Treaty of London dismantled the outer fortress walls and guaranteed permanent neutrality.',
         },
         {
           period: '1952 & 1985–Present',
           title: 'EU Founding Member & the Schengen Agreement',
           summary:
-            'One of six founding members of the European Coal and Steel Community (1952) and host to the **European Court of Justice**, Luxembourg also hosted the **1985 Schengen Agreement** creating Europe’s border-free travel zone.',
+            'One of six founding members of the European Coal and Steel Community (1952) and host to the European Court of Justice, Luxembourg also hosted the **1985 Schengen Agreement** creating Europe’s border-free travel zone.',
         },
       ],
       modernNation:
-        'Today the Grand Duchy is a constitutional monarchy and multilingual service economy (speaking **Luxembourgish**, French, and German) known for green finance, satellite communications, and European institutions.',
+        'Today the Grand Duchy is a constitutional monarchy and multilingual service economy (speaking Luxembourgish, French, and German) known for green finance, satellite communications, and European institutions.',
       recap: [
         'Founded around Count Siegfried’s 963 CE rock fortress, Luxembourg became known as the "Gibraltar of the North."',
         'The 1839 and 1867 Treaties of London secured its borders, sovereignty, and fortress dismantling.',
@@ -169,9 +169,9 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Despite covering just **2,586 km²**, Luxembourg splits neatly into two distinct landscapes: the forested **Oesling** highlands in the north and the fertile **Gutland** valleys and sandstone canyons in the south.',
+        'Despite covering just 2,586 km², Luxembourg splits neatly into two distinct landscapes: the forested Oesling highlands in the north and the fertile Gutland valleys and sandstone canyons in the south.',
       landscapeOverview:
-        'The northern **Oesling** forms part of the **Ardennes** massif, rising to **Kneiff (560 m)** across deep river gorges carved by the **Sûre** and **Our**. Southward, the **Gutland** opens into rolling farmland, the mossy sandstone labyrinths of **Mullerthal** ("Little Switzerland"), and the sunny **Moselle** wine valley on the German border.',
+        'The northern Oesling forms part of the Ardennes massif, rising to Kneiff (560 m) across deep river gorges carved by the Sûre and Our. Southward, the Gutland opens into rolling farmland, the mossy sandstone labyrinths of Mullerthal ("Little Switzerland"), and the sunny Moselle wine valley on the German border.',
       climateAndEcosystems:
         'A temperate maritime climate brings mild summers, crisp misty autumns, and ample rainfall that sustains dense beech-and-oak forests, wild boar, red deer, and river otters.',
       features: [
@@ -239,19 +239,19 @@ export const LUXEMBOURG_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'World’s First Country with Free Nationwide Public Transport',
           detail:
-            'On **29 February 2020**, Luxembourg abolished fares across all second-class trains, trams, and public buses nationwide—for residents and visitors alike—to cut road congestion and carbon emissions.',
+            'On 29 February 2020, Luxembourg abolished fares across all second-class trains, trams, and public buses nationwide—for residents and visitors alike—to cut road congestion and carbon emissions.',
         },
         {
           category: 'Tradition',
           title: 'The Hopping Procession of Echternach',
           detail:
-            'Every Whit Tuesday since the Middle Ages, thousands of pilgrims dance forward in rhythmic side-to-side hops through **Echternach** to honour Saint Willibrord, earning **UNESCO Intangible Cultural Heritage** status.',
+            'Every Whit Tuesday since the Middle Ages, thousands of pilgrims dance forward in rhythmic side-to-side hops through Echternach to honour Saint Willibrord, earning UNESCO Intangible Cultural Heritage status.',
         },
         {
           category: 'Culture',
           title: 'Three Official Languages in Everyday Schooling',
           detail:
-            'Children in Luxembourgish public schools typically begin learning in **Luxembourgish**, switch to **German** for early reading and writing, and add **French** by primary school, switching easily between all three.',
+            'Children in Luxembourgish public schools typically begin learning in Luxembourgish, switch to German for early reading and writing, and add French by primary school, switching easily between all three.',
         },
       ],
       recap: [
