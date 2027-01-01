@@ -10,7 +10,7 @@ export const NICARAGUA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Bordered by Honduras to the north and Costa Rica to the south, Nicaragua spans Pacific volcanic lowlands, cool central coffee highlands, and the lush Mosquito Coast along the Caribbean.',
     nationalHighlight:
-      'Home to **Lake Nicaragua (Cocibolca)**—Central America’s largest freshwater lake, dotted with twin-volcano Ometepe Island and inhabited by rare freshwater bull sharks—alongside a flag whose coat of arms carries one of the very few **rainbows** with a purple band on Earth.',
+      'Home to **Lake Nicaragua (Cocibolca)**—Central America’s largest freshwater lake, dotted with twin-volcano Ometepe Island and inhabited by rare freshwater bull sharks—alongside a flag whose coat of arms carries one of the very few rainbows with a purple band on Earth.',
     krisA1: {
       expression: 'friendly',
       text: "Hola, travellers! Welcome to Nicaragua. You can call me Mr. Kris, and if you zoom in on that crisp blue-and-white flag, you'll spot a tiny rainbow tucked inside a golden triangle.",
@@ -27,36 +27,36 @@ export const NICARAGUA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Inspired by the **1823 United Provinces of Central America** banner, Nicaragua’s blue-white-blue horizontal triband was adopted on **4 September 1908** and legally codified in **1971** with its detailed central coat of arms.',
+        'Inspired by the 1823 United Provinces of Central America banner, Nicaragua’s blue-white-blue horizontal triband was adopted on 4 September 1908 and legally codified in 1971 with its detailed central coat of arms.',
       adoptedDate: '4 September 1908 (codified 27 August 1971; 1823 Central American roots)',
       designerOrOrigin: 'United Provinces of Central America tradition (1823), refined by national decree in 1908',
       overview:
-        'Three equal horizontal stripes—cobalt blue, white, cobalt blue—in a **3:5** ratio, centring the national coat of arms: an equilateral triangle enclosing five green volcanoes rising between two oceans beneath a Phrygian cap and a seven-colour rainbow.',
+        'Three equal horizontal stripes—cobalt blue, white, cobalt blue—in a 3:5 ratio, centring the national coat of arms: an equilateral triangle enclosing five green volcanoes rising between two oceans beneath a Phrygian cap and a seven-colour rainbow.',
       symbolsAndColors: [
         {
           name: 'Cobalt Blue Stripes',
           hex: '#0067C6',
           proportionNote: 'Top and bottom horizontal thirds',
           officialMeaning:
-            'Represents the **Pacific Ocean** and the **Caribbean Sea** flanking Nicaragua, as well as justice and loyalty.',
+            'Represents the Pacific Ocean and the Caribbean Sea flanking Nicaragua, as well as justice and loyalty.',
         },
         {
           name: 'Central White Stripe',
           hex: '#FFFFFF',
           proportionNote: 'Middle horizontal third',
           officialMeaning:
-            'Stands for the **land** bridging both oceans, together with peace, integrity, and national purity.',
+            'Stands for the land bridging both oceans, together with peace, integrity, and national purity.',
         },
         {
           name: 'Rainbow Violet Band (Coat of Arms)',
           hex: '#7B2CBF',
           proportionNote: 'Inner arc of the central rainbow',
           officialMeaning:
-            'The rainbow symbolises **peace and future hope**; because its spectrum explicitly includes violet/purple, Nicaragua’s flag is one of the rarest national flags on Earth to feature purple.',
+            'The rainbow symbolises peace and future hope; because its spectrum explicitly includes violet/purple, Nicaragua’s flag is one of the rarest national flags on Earth to feature purple.',
         },
       ],
       emblemNote:
-        'The golden-bordered **equilateral triangle** signifies equality; **five volcanoes** honour the five original Central American federation states; the red **Phrygian cap** represents liberty.',
+        'The golden-bordered equilateral triangle signifies equality; five volcanoes honour the five original Central American federation states; the red Phrygian cap represents liberty.',
       evolution: [
         {
           era: '1823–1854',
@@ -113,29 +113,29 @@ export const NICARAGUA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From ancient lakeside settlements preserved beneath volcanic ash to Spanish colonial cities, **1821** independence, and 20th-century struggles, Nicaragua’s story is closely bound to its volcanoes and strategic waterways.',
+        'From ancient lakeside settlements preserved beneath volcanic ash to Spanish colonial cities, 1821 independence, and 20th-century struggles, Nicaragua’s story is closely bound to its volcanoes and strategic waterways.',
       ancientRoots:
-        'Indigenous **Chorotega**, **Nicarao**, and **Miskito** communities farmed maize, cacao, and cotton across the fertile volcanic plains and Caribbean rivers long before European arrival; the 2,100-year-old **Footprints of Acahualinca** in Managua preserve early inhabitants walking toward Lake Managua.',
+        'Indigenous Chorotega, Nicarao, and Miskito communities farmed maize, cacao, and cotton across the fertile volcanic plains and Caribbean rivers long before European arrival; the 2,100-year-old Footprints of Acahualinca in Managua preserve early inhabitants walking toward Lake Managua.',
       milestones: [
         {
           period: '1524–1821',
           title: 'Spanish Colonisation, León Viejo & Granada',
           summary:
-            'Spanish conquistadors founded **León Viejo** and **Granada** in **1524**. After a 1610 eruption of Momotombo volcano damaged León Viejo, citizens relocated the city—leaving its original ruins buried until 1967.',
+            'Spanish conquistadors founded León Viejo and Granada in 1524. After a 1610 eruption of Momotombo volcano damaged León Viejo, citizens relocated the city—leaving its original ruins buried until 1967.',
           keyFigure: 'Francisco Hernández de Córdoba',
         },
         {
           period: '1821–1916',
           title: 'Independence & Rubén Darío’s Literary Revolution',
           summary:
-            'Nicaragua gained independence from Spain in **1821** and became a sovereign republic in **1838**. Later, León-born poet **Rubén Darío** reshaped Spanish-language literature worldwide through *Modernismo*.',
+            'Nicaragua gained independence from Spain in 1821 and became a sovereign republic in 1838. Later, León-born poet Rubén Darío reshaped Spanish-language literature worldwide through *Modernismo*.',
           keyFigure: 'Rubén Darío',
         },
         {
           period: '1927–1990',
           title: 'Sandino, the 1979 Revolution & Democratic Transition',
           summary:
-            'General **Augusto César Sandino** led resistance against U.S. intervention (1927–1933). Following decades of Somoza family rule, the **1979 Sandinista Revolution** reshaped the state before multi-party elections in **1990**.',
+            'General Augusto César Sandino led resistance against U.S. intervention (1927–1933). Following decades of Somoza family rule, the 1979 Sandinista Revolution reshaped the state before multi-party elections in 1990.',
           keyFigure: 'Augusto César Sandino & Violeta Barrios de Chamorro',
         },
       ],
@@ -171,9 +171,9 @@ export const NICARAGUA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Nicaragua’s geography divides cleanly into three distinct worlds: the **Pacific volcanic corridor**, the cool **central highlands**, and the sweeping **Caribbean lowlands**.',
+        'Nicaragua’s geography divides cleanly into three distinct worlds: the Pacific volcanic corridor, the cool central highlands, and the sweeping Caribbean lowlands.',
       landscapeOverview:
-        'Along the western **Maribios** and volcanic chain, cones such as **Concepción**, **Momotombo**, and **Masaya** overlook the vast **Nicaraguan Depression**, which holds **Lake Managua (Xolotlán)** and **Lake Nicaragua (Cocibolca)** draining to the Caribbean via the **San Juan River**. Eastward, rugged pine and cloud-forest mountains slope into the vast **Mosquito Coast** wetlands and the **Corn Islands**.',
+        'Along the western Maribios and volcanic chain, cones such as Concepción, Momotombo, and Masaya overlook the vast Nicaraguan Depression, which holds Lake Managua (Xolotlán) and Lake Nicaragua (Cocibolca) draining to the Caribbean via the San Juan River. Eastward, rugged pine and cloud-forest mountains slope into the vast Mosquito Coast wetlands and the Corn Islands.',
       climateAndEcosystems:
         'Tropical warmth prevails year-round, with a distinct dry season (*verano*) along the Pacific from December to April and heavy rain feeding the **Bosawás Biosphere Reserve**—the largest rainforest north of the Amazon.',
       features: [
@@ -248,19 +248,19 @@ export const NICARAGUA_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Freshwater Bull Sharks Swim in Lake Nicaragua',
           detail:
-            'Although Lake Nicaragua (*Cocibolca*) is completely fresh water, **bull sharks** (*Carcharhinus leucas*) migrate upstream from the Caribbean Sea through the **San Juan River**—adapting their kidneys to thrive far inland.',
+            'Although Lake Nicaragua (*Cocibolca*) is completely fresh water, bull sharks (*Carcharhinus leucas*) migrate upstream from the Caribbean Sea through the San Juan River—adapting their kidneys to thrive far inland.',
         },
         {
           category: 'Geography',
           title: 'Volcano Boarding Down Black Basalt Ash on Cerro Negro',
           detail:
-            'Born only in **1850**, **Cerro Negro** near León is Central America’s youngest volcano; adventurers hike its steep charcoal-black cone and slide down on wooden boards at speeds topping 60 km/h.',
+            'Born only in 1850, Cerro Negro near León is Central America’s youngest volcano; adventurers hike its steep charcoal-black cone and slide down on wooden boards at speeds topping 60 km/h.',
         },
         {
           category: 'Architecture',
           title: 'León Cathedral’s Whitewashed Rooftop Domes',
           detail:
-            'Built between 1747 and 1814, the **Cathedral of León** is Central America’s largest cathedral and a UNESCO World Heritage site—famous for its undulating whitewashed roof domes designed to withstand earthquakes and for housing **Rubén Darío’s** tomb.',
+            'Built between 1747 and 1814, the Cathedral of León is Central America’s largest cathedral and a UNESCO World Heritage site—famous for its undulating whitewashed roof domes designed to withstand earthquakes and for housing Rubén Darío’s tomb.',
         },
       ],
       recap: [
