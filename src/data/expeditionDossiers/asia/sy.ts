@@ -169,7 +169,7 @@ export const SYRIA_DOSSIER: CountryExpeditionDossier = {
       landscapeOverview:
         'The Coastal Range (Jabal al-Nusayriyah) and Anti-Lebanon Mountains—culminating at snow-dusted Mount Hermon (2,814 m)—trap Mediterranean moisture along the west, while the Euphrates (al-Furat) carves a bright green agricultural ribbon across broad eastern steppes.',
       climateAndEcosystems:
-        'Mild Mediterranean coastal winters turn swiftly inland into crisp semi-arid plateau grasslands (*badiya*) supporting olive groves, pistachio orchards around Aleppo, migratory storks, and fragile desert wildlife.',
+        'Mild Mediterranean coastal winters turn swiftly inland into crisp semi-arid plateau grasslands (badiya) supporting olive groves, pistachio orchards around Aleppo, migratory storks, and fragile desert wildlife.',
       features: [
         {
           name: 'Euphrates River Valley',
@@ -190,7 +190,7 @@ export const SYRIA_DOSSIER: CountryExpeditionDossier = {
           category: 'River',
           coords: [36.755, 35.134],
           metric: 'Ancient northward-flowing river famed for giant wooden waterwheels',
-          summary: 'Fertile western valley feeding vegetable gardens, orchards, and historic creaking wooden *noria* wheels.',
+          summary: 'Fertile western valley feeding vegetable gardens, orchards, and historic creaking wooden noria wheels.',
         },
         {
           name: 'Krak des Chevaliers',
@@ -204,7 +204,7 @@ export const SYRIA_DOSSIER: CountryExpeditionDossier = {
         { name: 'Damascus', role: 'Barada Oasis Capital & One of Earth’s Oldest Cities', coords: [36.2765, 33.5138] },
         { name: 'Aleppo', role: 'Historic Northern Citadel & Silk Road Trade Metropolis', coords: [37.1343, 36.2021] },
         { name: 'Homs', role: 'Central Orontes Crossroads City', coords: [36.7163, 34.7324] },
-        { name: 'Hama', role: 'Orontes River City of Giant Wooden *Norias*', coords: [36.755, 35.1318] },
+        { name: 'Hama', role: 'Orontes River City of Giant Wooden Norias', coords: [36.755, 35.1318] },
         { name: 'Latakia', role: 'Principal Mediterranean Seaport', coords: [35.7877, 35.5236] },
       ],
       recap: [
@@ -247,21 +247,21 @@ export const SYRIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Architecture',
-          title: 'Hama’s Giant Wooden *Noria* Waterwheels Hum Without a Drop of Fuel',
+          title: 'Hama’s Giant Wooden Noria Waterwheels Hum Without a Drop of Fuel',
           detail:
-            'Rising up to 21 metres tall along the Orontes River, Hama’s wooden *norias* use river current alone to push paddles, scoop water inside wooden buckets, and tip it smoothly into elevated stone aqueducts 20 metres overhead—creaking musically like wooden cellos.',
+            'Rising up to 21 metres tall along the Orontes River, Hama’s wooden norias use river current alone to push paddles, scoop water inside wooden buckets, and tip it smoothly into elevated stone aqueducts 20 metres overhead—creaking musically like wooden cellos.',
         },
         {
           category: 'Culture',
-          title: 'Damascus Steel & *Damask* Silk Gave English Two Everyday Words',
+          title: 'Damascus Steel & Damask Silk Gave English Two Everyday Words',
           detail:
-            'Though master smiths forged wavy ultra-strong Damascus blades using imported South Indian *wootz* steel ingots, medieval Damascus markets became so famous for patterned silk and fine metalware that damask cloth still carries the city’s name!',
+            'Though master smiths forged wavy ultra-strong Damascus blades using imported South Indian wootz steel ingots, medieval Damascus markets became so famous for patterned silk and fine metalware that damask cloth still carries the city’s name!',
         },
       ],
       recap: [
         '14th-century BCE Ugarit yielded both an early 30-letter alphabet and Hurrian Hymn No. 6, Earth’s oldest written song.',
-        'Hama’s 21-metre wooden *noria* wheels lift Orontes river water onto high aqueducts using pure river current.',
-        'Patterned *damask* fabric takes its name directly from Damascus’s medieval silk workshops.',
+        'Hama’s 21-metre wooden noria wheels lift Orontes river water onto high aqueducts using pure river current.',
+        'Patterned damask fabric takes its name directly from Damascus’s medieval silk workshops.',
       ],
       krisCommentary: {
         intro: {
@@ -274,7 +274,7 @@ export const SYRIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "In Hama, locals even nicknamed each giant wooden waterwheel—like *Al-Muhammadiyya* (21 m across!), turning smoothly since the 14th century!",
+          text: "In Hama, locals even nicknamed each giant wooden waterwheel—like Al-Muhammadiyya (21 m across!), turning smoothly since the 14th century!",
         },
         recap: {
           expression: 'proud',
