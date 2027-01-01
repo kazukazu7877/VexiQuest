@@ -45,14 +45,14 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FF0000',
           proportionNote: 'Edge-to-edge symmetric cross (width 1/5 height)',
           officialMeaning:
-            'Honours St George (*Giorgi*), Georgia’s revered patron saint, symbolising courage, justice, love, and spiritual strength.',
+            'Honours St George (Giorgi), Georgia’s revered patron saint, symbolising courage, justice, love, and spiritual strength.',
         },
         {
-          name: 'Four Crimson *Bolnisi* Crosses',
+          name: 'Four Crimson Bolnisi Crosses',
           hex: '#FF0000',
           proportionNote: 'Centred in all four corner quarters',
           officialMeaning:
-            'Modelled directly after 5th-century stone carvings at Bolnisi Sioni church, uniting classical Christian Five-Cross heritage with historic Georgian royal statehood (*Bagrationi* Golden Age).',
+            'Modelled directly after 5th-century stone carvings at Bolnisi Sioni church, uniting classical Christian Five-Cross heritage with historic Georgian royal statehood (Bagrationi Golden Age).',
         },
       ],
       evolution: [
@@ -68,7 +68,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
           era: '1918–1921 & 1990–2004',
           title: 'Wine-Dark Maroon Flag With Black–White Canton',
           summary:
-            'During the brief 1918–1921 Democratic Republic and the first 13 years after 1991 Soviet collapse, Georgia flew deep cornelian-red (*shindisperi*) boxed by black-and-white stripes in the upper hoist.',
+            'During the brief 1918–1921 Democratic Republic and the first 13 years after 1991 Soviet collapse, Georgia flew deep cornelian-red (shindisperi) boxed by black-and-white stripes in the upper hoist.',
           colors: ['#800020', '#000000', '#FFFFFF'],
           layout: 'canton',
         },
@@ -89,7 +89,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Do NOT mix up England's St George cross with Georgia! Both paint a bold crimson cross on snowy white—yet Georgia adds four curved *Bolnisi* crosses neatly inside every white corner!",
+          text: "Do NOT mix up England's St George cross with Georgia! Both paint a bold crimson cross on snowy white—yet Georgia adds four curved Bolnisi crosses neatly inside every white corner!",
         },
         anatomy: {
           expression: 'curious',
@@ -97,7 +97,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Remember too how Georgians call themselves Sakartvelo—while international names derive either from Persian/Greek *Georgia* (*Gurjistan*) or patron St George!",
+          text: "Remember too how Georgians call themselves Sakartvelo—while international names derive either from Persian/Greek Georgia (Gurjistan) or patron St George!",
         },
         evolution: {
           expression: 'surprised',
@@ -111,7 +111,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Steeped in ancient Bronze Age Colchis (celebrated in Greek *Argonauts* myth) and Iberia—converting early to Christianity around 337 CE and blooming during King David IV & Queen Tamar’s 11th–13th century Golden Age—Georgia safeguarded its distinct language across Ottoman/Persian invasions, Russian/Soviet incorporation, and 1991 independence.',
+        'Steeped in ancient Bronze Age Colchis (celebrated in Greek Argonauts myth) and Iberia—converting early to Christianity around 337 CE and blooming during King David IV & Queen Tamar’s 11th–13th century Golden Age—Georgia safeguarded its distinct language across Ottoman/Persian invasions, Russian/Soviet incorporation, and 1991 independence.',
       ancientRoots:
         'Dating back over 1.8 million years at early hominid site Dmanisi (oldest confirmed hominid skulls outside Africa!) and flourishing in Classical Colchis and Kartli/Iberia, Georgians crafted distinct curvilinear Asomtavruli, Nuskhuri, and graceful Mkhedruli alphabets now recognised by UNESCO.',
       milestones: [
@@ -119,7 +119,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
           period: '1089–1213',
           title: 'Medieval Golden Age of King David IV & Queen Tamar',
           summary:
-            'Reclaiming Tbilisi in 1122 and founding Gelati Monastery Academy, David IV "the Builder" and great ruler Queen Tamar ushered peace, religious tolerance, and Shota Rustaveli’s masterpiece epic *The Knight in the Panther’s Skin*.',
+            'Reclaiming Tbilisi in 1122 and founding Gelati Monastery Academy, David IV "the Builder" and great ruler Queen Tamar ushered peace, religious tolerance, and Shota Rustaveli’s masterpiece epic The Knight in the Panther’s Skin.',
           keyFigure: 'King David IV & Queen Tamar',
         },
         {
@@ -153,7 +153,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'happy',
-          text: "Queen Tamar (ruled 1184–1213) was so respected as a sovereign monarch that Georgians still honour her as *Mepe*—meaning King/Sovereign—in poetry and frescoes!",
+          text: "Queen Tamar (ruled 1184–1213) was so respected as a sovereign monarch that Georgians still honour her as Mepe—meaning King/Sovereign—in poetry and frescoes!",
         },
         modern: {
           expression: 'explaining',
@@ -177,7 +177,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
           name: 'Mount Shkhara & Upper Svaneti Towers',
           category: 'Mountain',
           coords: [43.112, 43.001],
-          metric: '5,193 m (highest peak in Georgia) · UNESCO medieval stone *koshki*',
+          metric: '5,193 m (highest peak in Georgia) · UNESCO medieval stone koshki',
           summary: 'Towering ice wall overlooking isolated alpine valleys bristling with 9th–13th century family watchtowers.',
         },
         {
@@ -221,7 +221,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: "Right below central Tbilisi's painted wooden balconies bubble naturally steaming sulfur springs (*Abanotubani*)—which actually gave Tbilisi its name (*'tbili'* = warm)!",
+          text: "Right below central Tbilisi's painted wooden balconies bubble naturally steaming sulfur springs (Abanotubani)—which actually gave Tbilisi its name ('tbili' = warm)!",
         },
         recap: {
           expression: 'determined',
@@ -247,7 +247,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Tradition',
-          title: 'Traditional Georgian *Supra* Feasts & Polyphonic Singing Hold UNESCO Honour',
+          title: 'Traditional Georgian Supra Feasts & Polyphonic Singing Hold UNESCO Honour',
           detail:
             'Anchored by a poetic toastmaster (Tamada) guiding multi-course hospitality with cheese-filled Khachapuri bread and Khinkali dumplings, ancient three-part vocal Georgian Polyphonic Singing even rides aboard NASA’s Voyager Golden Record into interstellar space!',
         },
@@ -255,7 +255,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         '6000 BCE clay Qvevri residues confirm Georgia as Earth’s earliest known continuous wine-producing region.',
         'Western Caucasus Arabika karst contains Earth’s two deepest explored caves: Veryovkina and Krubera (>2,190 m deep).',
-        'Georgian polyphonic song *Chakrulo* was sent outward into deep space aboard NASA’s Voyager Golden Record.',
+        'Georgian polyphonic song Chakrulo was sent outward into deep space aboard NASA’s Voyager Golden Record.',
       ],
       krisCommentary: {
         intro: {
@@ -264,7 +264,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Pause a second over NASA's 1977 Voyager Golden Record playlist: alongside Bach, Beethoven, and Chuck Berry sits Georgian traditional choir song *Chakrulo*—floating clear past our solar system!",
+          text: "Pause a second over NASA's 1977 Voyager Golden Record playlist: alongside Bach, Beethoven, and Chuck Berry sits Georgian traditional choir song Chakrulo—floating clear past our solar system!",
         },
         discoveriesB: {
           expression: 'happy',
@@ -279,7 +279,7 @@ export const GEORGIA_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Svaneti stone towers, 8,000-year *Qvevri* wine history, and Voyager polyphony—Georgia is stamped in MY ATLAS!",
+    text: "Svaneti stone towers, 8,000-year Qvevri wine history, and Voyager polyphony—Georgia is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Upper Svaneti, Gelati Monastery, Colchic Rainforests, Alphabets & Qvevri', publisher: 'UNESCO World Heritage & ICH', url: 'https://whc.unesco.org/en/statesparties/ge', year: '2024' },
