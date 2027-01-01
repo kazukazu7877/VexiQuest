@@ -56,7 +56,7 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Although the 1866 decree specified *azul turquesa*, darker navy blue became common over decades until January 2022, when the Honduran government officially restored bright turquoise-blue across state flags.',
+        'Although the 1866 decree specified azul turquesa, darker navy blue became common over decades until January 2022, when the Honduran government officially restored bright turquoise-blue across state flags.',
       evolution: [
         {
           era: '1823–1838',
@@ -78,7 +78,7 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
           era: '2022–Present',
           title: 'Restored Turquoise-Blue Flag of Honduras',
           summary:
-            'Official 2022 standardisation restored bright turquoise-blue (*azul turquesa*) stripes and five stars matching the 1949/1866 legal description.',
+            'Official 2022 standardisation restored bright turquoise-blue (azul turquesa) stripes and five stars matching the 1949/1866 legal description.',
           colors: ['#00BCE4', '#FFFFFF'],
           layout: 'horizontal',
         },
@@ -148,7 +148,7 @@ export const HONDURAS_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Even Honduras's currency—the *lempira*—pays daily tribute to the indigenous Lenca leader who defended the western mountains in the 1530s!",
+          text: "Even Honduras's currency—the lempira—pays daily tribute to the indigenous Lenca leader who defended the western mountains in the 1530s!",
         },
         roots: {
           expression: 'curious',
