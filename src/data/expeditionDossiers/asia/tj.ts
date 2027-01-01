@@ -104,7 +104,7 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Wait—did you catch that wordplay?! Tajikistan literally connects to *toj* ('crown')—so putting a bright golden crown at the flag's heart matches the country's very name!",
+          text: "Wait—did you catch that wordplay?! Tajikistan literally connects to toj ('crown')—so putting a bright golden crown at the flag's heart matches the country's very name!",
         },
         evolution: {
           expression: 'surprised',
@@ -271,13 +271,13 @@ export const TAJIKISTAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Communal *Oshi Palav* Rice Pilaf Joined UNESCO’s Heritage List',
           detail:
-            'Known affectionately as the "King of Meals" (*Oshi Palav*), Tajikistan’s rich spiced rice, yellow-carrot, onion, and tender lamb dish cooked in iron *qazan* cauldrons brings extended neighbourhoods together—earning UNESCO Intangible Cultural Heritage recognition in 2016.',
+            'Known affectionately as the "King of Meals" (Oshi Palav), Tajikistan’s rich spiced rice, yellow-carrot, onion, and tender lamb dish cooked in iron *qazan* cauldrons brings extended neighbourhoods together—earning UNESCO Intangible Cultural Heritage recognition in 2016.',
         },
       ],
       recap: [
         'Dushanbe takes its name directly from the Tajik word for Monday—honouring its historic weekly bazaar.',
         'Lake Sarez formed in 1911 when an earthquake landslide sealed a deep Pamir canyon.',
-        'UNESCO-listed *Oshi Palav* (*plov*) unites communities around steaming cast-iron cauldrons.',
+        'UNESCO-listed Oshi Palav (*plov*) unites communities around steaming cast-iron cauldrons.',
       ],
       krisCommentary: {
         intro: {
