@@ -10,7 +10,7 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Landlocked across 468 square kilometres of steep Pyrenean valleys, Andorra borders only France to the north and Spain to the south.',
     nationalHighlight:
-      'Governed since **1278** by a unique **Co-Principality** shared between the Bishop of Urgell in Catalonia and the President of France, Andorra is the only sovereign nation whose sole official language is **Catalan**.',
+      'Governed since 1278 by a unique **Co-Principality** shared between the Bishop of Urgell in Catalonia and the President of France, Andorra is the only sovereign nation whose sole official language is Catalan.',
     krisA1: {
       expression: 'friendly',
       text: 'Bon dia! Welcome to Andorra. Look at that blue, yellow, and red tricolour—it blends colours from both neighbours, France and Spain, around a centuries-old mountain coat of arms.',
@@ -27,7 +27,7 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted in **1866** and formally standardized in **1993** upon Andorra’s modern constitution, the 7:10 vertical tricolour pairs French blue and red with Spanish-Catalan yellow and red, centred with the national coat of arms.',
+        'Adopted in 1866 and formally standardized in 1993 upon Andorra’s modern constitution, the 7:10 vertical tricolour pairs French blue and red with Spanish-Catalan yellow and red, centred with the national coat of arms.',
       adoptedDate: '1866 (standardized 1993 constitutional law)',
       designerOrOrigin: 'Traditional 19th-century Pyrenean tricolour; coat of arms finalized 1993',
       overview:
@@ -113,28 +113,28 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Legend credits **Charlemagne** with granting Andorra’s mountain folk a charter for resisting Moorish forces, while documented history begins with the **1278 Paréage**—a peace treaty that created Europe’s most enduring co-principality.',
+        'Legend credits Charlemagne with granting Andorra’s mountain folk a charter for resisting Moorish forces, while documented history begins with the **1278 Paréage**—a peace treaty that created Europe’s most enduring co-principality.',
       ancientRoots:
-        'Pre-Roman **Andosini** mountain tribes inhabited the Valira river valleys long before Roman roads skirted the Pyrenees; by the 9th century, Frankish rulers placed the valleys under the protection of the Bishops of Urgell.',
+        'Pre-Roman Andosini mountain tribes inhabited the Valira river valleys long before Roman roads skirted the Pyrenees; by the 9th century, Frankish rulers placed the valleys under the protection of the Bishops of Urgell.',
       milestones: [
         {
           period: '1278',
           title: 'The Paréage Co-Principality Treaty',
           summary:
-            'After decades of dispute, the **Bishop of Urgell** and the French **Count of Foix** signed the *Paréage*, agreeing to share sovereignty jointly—a role later inherited by the **President of France**.',
+            'After decades of dispute, the Bishop of Urgell and the French Count of Foix signed the *Paréage*, agreeing to share sovereignty jointly—a role later inherited by the President of France.',
           keyFigure: 'Pere d’Urtx (Bishop of Urgell) & Roger-Bernard III of Foix',
         },
         {
           period: '1419',
           title: 'Creation of the Consell de la Terra',
           summary:
-            'Andorran parishes established the *Consell de la Terra* (forerunner of today’s **Consell General**), one of Europe’s oldest continuously functioning parliamentary bodies.',
+            'Andorran parishes established the *Consell de la Terra* (forerunner of today’s Consell General), one of Europe’s oldest continuously functioning parliamentary bodies.',
         },
         {
           period: '1993–Present',
           title: 'First Written Constitution & UN Membership',
           summary:
-            'In **1993**, Andorrans approved their first democratic constitution, establishing parliamentary sovereignty while keeping the two Co-Princes as ceremonial heads of state and joining the **United Nations**.',
+            'In 1993, Andorrans approved their first democratic constitution, establishing parliamentary sovereignty while keeping the two Co-Princes as ceremonial heads of state and joining the United Nations.',
         },
       ],
       modernNation:
@@ -169,9 +169,9 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Carved by Ice Age glaciers into a steep Y-shaped network of valleys along the **Gran Valira** river, Andorra sits entirely within the high **Pyrenees** with an average elevation near **1,996 metres**.',
+        'Carved by Ice Age glaciers into a steep Y-shaped network of valleys along the Gran Valira river, Andorra sits entirely within the high Pyrenees with an average elevation near 1,996 metres.',
       landscapeOverview:
-        'Granite and schist ridges tower above **2,500 metres**, culminating at **Coma Pedrosa (2,942 m)** in the northwest. In the southeast, the **Vall del Madriu-Perafita-Claror** preserves untouched glacial cirques, stone shepherd huts (*bordes*), and historic iron-forging trails.',
+        'Granite and schist ridges tower above 2,500 metres, culminating at Coma Pedrosa (2,942 m) in the northwest. In the southeast, the Vall del Madriu-Perafita-Claror preserves untouched glacial cirques, stone shepherd huts (*bordes*), and historic iron-forging trails.',
       climateAndEcosystems:
         'An alpine-Mediterranean mountain climate brings crisp, snowy winters ideal for skiing and sunny, cool summers supporting pine forests, Pyrenean chamois (*isards*), and golden eagles.',
       features: [
@@ -239,19 +239,19 @@ export const ANDORRA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'The Only Sovereign Nation with Catalan as Sole Official Language',
           detail:
-            'While Catalan is widely spoken across Catalonia, Valencia, and the Balearic Islands in Spain, **Andorra** is the only independent state in the world where **Catalan** serves as the sole official national language.',
+            'While Catalan is widely spoken across Catalonia, Valencia, and the Balearic Islands in Spain, Andorra is the only independent state in the world where Catalan serves as the sole official national language.',
         },
         {
           category: 'Architecture',
           title: 'Pre-Romanesque & Romanesque Stone Churches Everywhere',
           detail:
-            'More than **40** medieval stone churches and chapels—such as **Sant Joan de Caselles** and **Santa Coloma** with its rare cylindrical bell tower—dot Andorra’s parishes, built with local slate and granite between the 9th and 12th centuries.',
+            'More than 40 medieval stone churches and chapels—such as Sant Joan de Caselles and Santa Coloma with its rare cylindrical bell tower—dot Andorra’s parishes, built with local slate and granite between the 9th and 12th centuries.',
         },
         {
           category: 'Geography',
           title: 'No Airport, No Railway, Yet Millions of Visitors',
           detail:
-            'Andorra has **no commercial airport** and **no train stations** inside its borders; travellers arrive by mountain highway from Barcelona or Toulouse to enjoy duty-free shopping and over 300 kilometres of ski pistes.',
+            'Andorra has no commercial airport and no train stations inside its borders; travellers arrive by mountain highway from Barcelona or Toulouse to enjoy duty-free shopping and over 300 kilometres of ski pistes.',
         },
       ],
       recap: [
