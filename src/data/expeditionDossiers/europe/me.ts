@@ -10,7 +10,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Set on the Balkan Peninsula along the Adriatic Sea, Montenegro borders Croatia, Bosnia and Herzegovina, Serbia, Kosovo, and Albania.',
     nationalHighlight:
-      'A 1:2 gold-bordered crimson banner bearing a **golden double-headed eagle**, alongside the UNESCO **Bay of Kotor** and the **1,300-metre Tara River Canyon**.',
+      'A 1:2 gold-bordered crimson banner bearing a golden double-headed eagle, alongside the UNESCO Bay of Kotor and the 1,300-metre Tara River Canyon.',
     krisA1: {
       expression: 'friendly',
       text: 'Zdravo! Welcome to Montenegro—literally "Black Mountain." Look at that striking crimson flag trimmed in gold with a proud double-headed eagle.',
@@ -27,7 +27,7 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **13 July 2004** (two years before Montenegro’s 2006 independence restoration), the national flag displays a **gold-bordered crimson field** charged with the royal **golden double-headed eagle** of the Petrović-Njegoš dynasty.',
+        'Adopted on 13 July 2004 (two years before Montenegro’s 2006 independence restoration), the national flag displays a gold-bordered crimson field charged with the royal golden double-headed eagle of the Petrović-Njegoš dynasty.',
       adoptedDate: '13 July 2004 (retained upon 2006 independence)',
       designerOrOrigin: 'Modernised from the 19th-century Kingdom of Montenegro royal standard',
       overview:
@@ -52,11 +52,11 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
           hex: '#1C5B9E',
           proportionNote: 'Chest escutcheon on the eagle',
           officialMeaning:
-            'Honours the historic coat of arms of **Cetinje** and the Petrović-Njegoš rulers, with the golden lion symbolising episcopal authority.',
+            'Honours the historic coat of arms of Cetinje and the Petrović-Njegoš rulers, with the golden lion symbolising episcopal authority.',
         },
       ],
       emblemNote:
-        'Historically, Montenegrin flags often featured red-blue-white Pan-Slavic stripes; the 2004 design revived the **crimson-and-gold** royal war banner (*Alaj-barjak*).',
+        'Historically, Montenegrin flags often featured red-blue-white Pan-Slavic stripes; the 2004 design revived the crimson-and-gold royal war banner (*Alaj-barjak*).',
       evolution: [
         {
           era: '1852–1918',
@@ -113,28 +113,28 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Protected by steep Dinaric limestone ridges, Montenegro preserved fierce mountain autonomy from medieval **Duklja** and **Zeta** through centuries of **Petrović-Njegoš** rule, **1878** recognition, Yugoslav federation, and **2006** independence.',
+        'Protected by steep Dinaric limestone ridges, Montenegro preserved fierce mountain autonomy from medieval Duklja and Zeta through centuries of **Petrović-Njegoš** rule, 1878 recognition, Yugoslav federation, and 2006 independence.',
       ancientRoots:
-        'Illyrian tribes and Roman province **Praevalitana** preceded Slavic settlement in medieval **Duklja** and **Zeta**. Venetian merchants later named the forested massif **Montenegro** (*Crna Gora*—"Black Mountain").',
+        'Illyrian tribes and Roman province Praevalitana preceded Slavic settlement in medieval Duklja and Zeta. Venetian merchants later named the forested massif Montenegro (*Crna Gora*—"Black Mountain").',
       milestones: [
         {
           period: '1697–1878',
           title: 'Prince-Bishops (*Vladikas*) & Congress of Berlin Sovereignty',
           summary:
-            'Ruled by hereditary **Petrović-Njegoš** prince-bishops in mountain capital **Cetinje**—including poet-ruler **Petar II Petrović-Njegoš**—Montenegro won formal international recognition at the **1878 Congress of Berlin**.',
+            'Ruled by hereditary Petrović-Njegoš prince-bishops in mountain capital Cetinje—including poet-ruler Petar II Petrović-Njegoš—Montenegro won formal international recognition at the 1878 Congress of Berlin.',
           keyFigure: 'Petar II Petrović-Njegoš',
         },
         {
           period: '1918–1992',
           title: 'Kingdom into Yugoslavia',
           summary:
-            'Becoming a kingdom in 1910, Montenegro merged into the **Kingdom of Serbs, Croats and Slovenes** in 1918 and later formed the smallest of **Socialist Yugoslavia’s** six republics.',
+            'Becoming a kingdom in 1910, Montenegro merged into the Kingdom of Serbs, Croats and Slovenes in 1918 and later formed the smallest of Socialist Yugoslavia’s six republics.',
         },
         {
           period: '21 May / 3 June 2006–Present',
           title: 'Restored Sovereign Independence',
           summary:
-            'Following a peaceful **May 2006 referendum** (55.5% in favour), Montenegro restored full independence on **3 June 2006**, joined **NATO in 2017**, and uses the euro unilaterally while pursuing EU membership.',
+            'Following a peaceful May 2006 referendum (55.5% in favour), Montenegro restored full independence on 3 June 2006, joined NATO in 2017, and uses the euro unilaterally while pursuing EU membership.',
         },
       ],
       modernNation:
@@ -169,9 +169,9 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Montenegro packs an astonishing range of relief into **13,812 km²**: a sunlit Adriatic coast indented by the **Bay of Kotor**, high limestone **Dinaric Alps**, and **Lake Skadar** on the Albanian border.',
+        'Montenegro packs an astonishing range of relief into 13,812 km²: a sunlit Adriatic coast indented by the Bay of Kotor, high limestone Dinaric Alps, and Lake Skadar on the Albanian border.',
       landscapeOverview:
-        'Along the coast, Venetian-walled ports hug the winding **Bay of Kotor** (*Boka Kotorska*)—a submerged river canyon (ria) framed by **Mount Lovćen**. Inland, karst plateaus rise toward **Durmitor National Park**, reaching **2,523 m** at **Zla Kolata** (Prokletije range) and **2,522 m** at **Bobotov Kuk**, split by the **Tara River Canyon**.',
+        'Along the coast, Venetian-walled ports hug the winding Bay of Kotor (*Boka Kotorska*)—a submerged river canyon (ria) framed by Mount Lovćen. Inland, karst plateaus rise toward Durmitor National Park, reaching 2,523 m at Zla Kolata (Prokletije range) and 2,522 m at Bobotov Kuk, split by the **Tara River Canyon**.',
       climateAndEcosystems:
         'Mediterranean summers warm olive and citrus groves along the coast, while snowy alpine winters blanket spruce forests, glacial "mountain eyes" lakes, brown bears, and Dalmatian pelicans on Lake Skadar.',
       features: [
@@ -239,19 +239,19 @@ export const MONTENEGRO_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Stara Maslina: Over 2,000 Years Old and Still Bearing Olives',
           detail:
-            'Growing near **Bar** on the southern coast, the ancient olive tree **Stara Maslina** is estimated at **over 2,000 years old**—making it one of the oldest living trees in Europe, and it still produces olives.',
+            'Growing near Bar on the southern coast, the ancient olive tree Stara Maslina is estimated at over 2,000 years old—making it one of the oldest living trees in Europe, and it still produces olives.',
         },
         {
           category: 'Innovation',
           title: 'Cetinje’s 1494 Oktoih: First Cyrillic Printed Book in Southeastern Europe',
           detail:
-            'Just decades after Gutenberg, **Đurađ Crnojević** set up a printing press at **Cetinje** and printed the *Oktoih* (*Octoechos*) in **1494**, the earliest state-sponsored Cyrillic book in Southeastern Europe.',
+            'Just decades after Gutenberg, Đurađ Crnojević set up a printing press at Cetinje and printed the *Oktoih* (*Octoechos*) in 1494, the earliest state-sponsored Cyrillic book in Southeastern Europe.',
         },
         {
           category: 'Geography',
           title: 'The "Ecological State" Written into the Constitution',
           detail:
-            'In **1991**, Montenegro declared itself an **Ecological State**—an aspiration later written into its **2007 constitution** alongside protection for primeval forests like **Biogradska Gora**.',
+            'In 1991, Montenegro declared itself an Ecological State—an aspiration later written into its 2007 constitution alongside protection for primeval forests like Biogradska Gora.',
         },
       ],
       recap: [
