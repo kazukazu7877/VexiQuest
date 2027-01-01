@@ -10,7 +10,7 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Landlocked between Romania to the west and Ukraine to the north, east, and south, Moldova sits on the fertile borderlands of Southeastern and Eastern Europe.',
     nationalHighlight:
-      'A 1:2 blue, yellow, and red vertical tricolour centred on the **Moldavian eagle-and-aurochs coat of arms**, alongside the world’s largest underground wine cellar collection at **Mileștii Mici**.',
+      'A 1:2 blue, yellow, and red vertical tricolour centred on the Moldavian eagle-and-aurochs coat of arms, alongside the world’s largest underground wine cellar collection at **Mileștii Mici**.',
     krisA1: {
       expression: 'friendly',
       text: 'Bună ziua! Welcome to Moldova. Look closely at the centre of that blue-yellow-red banner—an eagle holding an olive branch, sceptre, and a shield with an aurochs head.',
@@ -27,7 +27,7 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **27 April 1990** during Moldova’s sovereignty movement, the national flag pairs a **1:2** vertical tricolour of blue, yellow, and red—reflecting shared cultural roots with Romania—with Moldova’s historic **coat of arms** centred on the yellow band.',
+        'Adopted on 27 April 1990 during Moldova’s sovereignty movement, the national flag pairs a 1:2 vertical tricolour of blue, yellow, and red—reflecting shared cultural roots with Romania—with Moldova’s historic coat of arms centred on the yellow band.',
       adoptedDate: '27 April 1990 (emblem standardised 2010)',
       designerOrOrigin: 'Gheorghe Vrabie (coat of arms) on historic Moldavian-Romanian tricolour',
       overview:
@@ -113,28 +113,28 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Shaped by **Dacian-Roman** roots, the medieval **Principality of Moldavia**, centuries of Russian and Romanian border shifts, and Soviet republic status, modern Moldova reclaimed independence in **1991**.',
+        'Shaped by Dacian-Roman roots, the medieval Principality of Moldavia, centuries of Russian and Romanian border shifts, and Soviet republic status, modern Moldova reclaimed independence in 1991.',
       ancientRoots:
-        'Ancient **Geto-Dacians** farmed the Prut–Dniester hills before Roman influence left a Romance-rooted language. By the **1350s**, the **Principality of Moldavia** emerged across both sides of the Prut River.',
+        'Ancient Geto-Dacians farmed the Prut–Dniester hills before Roman influence left a Romance-rooted language. By the 1350s, the Principality of Moldavia emerged across both sides of the Prut River.',
       milestones: [
         {
           period: '1457–1504',
           title: 'Reign of Stephen the Great (*Ștefan cel Mare*)',
           summary:
-            'Prince **Stephen the Great** defended Moldavia against Ottoman, Hungarian, and Polish armies for 47 years, founding dozens of stone monasteries and becoming Moldova’s most celebrated national hero.',
+            'Prince Stephen the Great defended Moldavia against Ottoman, Hungarian, and Polish armies for 47 years, founding dozens of stone monasteries and becoming Moldova’s most celebrated national hero.',
           keyFigure: 'Stephen the Great (Ștefan cel Mare)',
         },
         {
           period: '1812, 1918 & 1940',
           title: 'Bessarabia, Union with Romania & Soviet Era',
           summary:
-            'In **1812** the eastern half (Bessarabia) was annexed by the Russian Empire; it united with Romania in **1918**, then was incorporated into the **Soviet Union** in 1940/1944 as the Moldavian SSR.',
+            'In 1812 the eastern half (Bessarabia) was annexed by the Russian Empire; it united with Romania in 1918, then was incorporated into the Soviet Union in 1940/1944 as the Moldavian SSR.',
         },
         {
           period: '27 August 1991–Present',
           title: 'Independent Republic of Moldova',
           summary:
-            'Moldova declared independence on **27 August 1991** as the USSR dissolved, navigating constitutional neutrality, European integration talks (EU candidate status in 2022), and an unresolved status dispute over breakaway **Transnistria** east of the Dniester.',
+            'Moldova declared independence on 27 August 1991 as the USSR dissolved, navigating constitutional neutrality, European integration talks (EU candidate status in 2022), and an unresolved status dispute over breakaway Transnistria east of the Dniester.',
         },
       ],
       modernNation:
@@ -155,7 +155,7 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: 'Walk into almost any Moldovan town square and you will spot a bronze statue of **Ștefan cel Mare**, who ruled for 47 years.',
+          text: 'Walk into almost any Moldovan town square and you will spot a bronze statue of Ștefan cel Mare, who ruled for 47 years.',
         },
         modern: {
           expression: 'happy',
@@ -169,9 +169,9 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Gently rolling hills of rich **chernozem** (black soil) stretch between the **Prut** and **Dniester** (*Nistru*) rivers, broken by limestone ridges, beech-oak **Codrii** woods, and dramatic river bends.',
+        'Gently rolling hills of rich chernozem (black soil) stretch between the Prut and Dniester (*Nistru*) rivers, broken by limestone ridges, beech-oak Codrii woods, and dramatic river bends.',
       landscapeOverview:
-        'Without high alpine peaks, Moldova’s terrain rises in broad wooded ridges peaking at **Bălănești Hill (430 m)** in the **Codrii** central uplands. Deeply incised valleys along the **Răut** and **Dniester** expose pale limestone cliffs studded with caves, while southern steppes flatten toward the Danube delta.',
+        'Without high alpine peaks, Moldova’s terrain rises in broad wooded ridges peaking at Bălănești Hill (430 m) in the Codrii central uplands. Deeply incised valleys along the Răut and Dniester expose pale limestone cliffs studded with caves, while southern steppes flatten toward the Danube delta.',
       climateAndEcosystems:
         'A temperate continental climate brings warm, sunny summers ideal for vineyards and orchards, crisp winters, and oak-hornbeam-beech forests sheltering badgers, roe deer, and white storks.',
       features: [
@@ -239,19 +239,19 @@ export const MOLDOVA_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Mileștii Mici Holds the World’s Largest Wine Collection',
           detail:
-            'Carved out of abandoned limestone mines near Chișinău, **Mileștii Mici** stretches across roughly **200 kilometres** of underground galleries (around 55 km in active use) and holds **Guinness World Record** status for the largest wine collection—over 1.5 million bottles.',
+            'Carved out of abandoned limestone mines near Chișinău, Mileștii Mici stretches across roughly 200 kilometres of underground galleries (around 55 km in active use) and holds Guinness World Record status for the largest wine collection—over 1.5 million bottles.',
         },
         {
           category: 'Culture',
           title: 'The White Stork Carrying Grapes',
           detail:
-            'According to Moldovan legend, white storks brought bunches of grapes in their beaks to sustain besieged defenders at **Soroca Fortress**—making the grape-bearing stork a beloved emblem of hospitality and winemaking.',
+            'According to Moldovan legend, white storks brought bunches of grapes in their beaks to sustain besieged defenders at Soroca Fortress—making the grape-bearing stork a beloved emblem of hospitality and winemaking.',
         },
         {
           category: 'Architecture',
           title: 'Cricova’s Underground Streets Named After Grape Varieties',
           detail:
-            'Like Mileștii Mici, the neighbouring **Cricova** cellar forms a full subterranean town where delivery vans drive down wide limestone avenues named *Cabernet*, *Chardonnay*, and *Fetească*.',
+            'Like Mileștii Mici, the neighbouring Cricova cellar forms a full subterranean town where delivery vans drive down wide limestone avenues named *Cabernet*, *Chardonnay*, and *Fetească*.',
         },
       ],
       recap: [
