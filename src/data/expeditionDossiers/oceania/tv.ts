@@ -8,7 +8,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Composed of nine narrow reef islands and ring coral atolls barely four to five metres above the central Pacific horizon, Tuvalu is the world’s fourth-smallest nation—pairing cherished communal *falekaupule* traditions with `.tv` digital global reach.',
     locationExplanation:
-      'Strung gently northwest to southeast across western Polynesia between Kiribati and Fiji roughly halfway from Hawaii to Australia, Tuvalu spans just **26 square kilometres** of sandy coral terrain led by **Funafuti Atoll**.',
+      'Strung gently northwest to southeast across western Polynesia between Kiribati and Fiji roughly halfway from Hawaii to Australia, Tuvalu spans just 26 square kilometres of sandy coral terrain led by Funafuti Atoll.',
     nationalHighlight:
       'Literally meaning "Eight Standing Together" for its eight historically inhabited communities, Tuvalu combines digital-nation preservation diplomacy with coastal villages where the international runway doubles as a neighborhood evening park.',
     krisA1: {
@@ -27,7 +27,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed by Tuvaluan artist **Vione Natano** for independence on **1 October 1978**, Tuvalu’s bright azure-blue banner maps all nine islands across its fly half—and famously inspired intense citizen loyalty that brought the flag back cleanly in 1997 after a brief replacement.',
+        'Designed by Tuvaluan artist Vione Natano for independence on 1 October 1978, Tuvalu’s bright azure-blue banner maps all nine islands across its fly half—and famously inspired intense citizen loyalty that brought the flag back cleanly in 1997 after a brief replacement.',
       adoptedDate: '1 October 1978 (restored permanently 11 April 1997)',
       designerOrOrigin: 'Designed by Vione Natano (1978)',
       overview:
@@ -104,7 +104,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled smoothly by Polynesian voyagers sailing north from Samoa and Tonga millennia ago, Tuvalu’s modern birth stands as one of history’s cleanest examples of peaceful colonial self-determination by ballot.',
       ancientRoots:
-        'Linguistic evidence shows ancestors sailed northward out of **Samoa** (alongside Tongan contact and Micronesian **Nui** influence) roughly **2,000–3,000 years ago**, organizing self-reliant island *falekaupule* (traditional elders’ assemblies) across eight populated islands—literally inspiring the name **Tuvalu** (“Eight Standing Together”).',
+        'Linguistic evidence shows ancestors sailed northward out of Samoa (alongside Tongan contact and Micronesian Nui influence) roughly 2,000–3,000 years ago, organizing self-reliant island *falekaupule* (traditional elders’ assemblies) across eight populated islands—literally inspiring the name Tuvalu (“Eight Standing Together”).',
       milestones: [
         {
           period: '1892–1916',
@@ -116,7 +116,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
           period: '1974–1978',
           title: 'Peaceful 92% Referendum & Independence (1 October 1978)',
           summary:
-            'Fearing cultural overshadowing inside a larger Gilbertese majority, Ellice leaders led by **Sir Toaripi Lauti** secured a UN-observed 1974 separation referendum—over **92%** voted cleanly to chart an independent future as **Tuvalu** on **1 October 1978**.',
+            'Fearing cultural overshadowing inside a larger Gilbertese majority, Ellice leaders led by Sir Toaripi Lauti secured a UN-observed 1974 separation referendum—over 92% voted cleanly to chart an independent future as Tuvalu on 1 October 1978.',
           keyFigure: 'Sir Toaripi Lauti',
         },
         {
@@ -140,7 +140,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Even tiny southern island **Niulakita** wasn't regularly settled until people sailed down from Niutao in 1949—adding a ninth island home alongside the historic eight standing together!",
+          text: "Even tiny southern island Niulakita wasn't regularly settled until people sailed down from Niutao in 1949—adding a ninth island home alongside the historic eight standing together!",
         },
         timeline: {
           expression: 'happy',
@@ -160,7 +160,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Only Vatican City, Monaco, and Nauru contain less land than Tuvalu—nine slender sandy coral formations hovering less than five metres above restless central Pacific swells.',
       landscapeOverview:
-        'Spread across three raised coral reef islands (**Nanumanga**, **Niutao**, **Niulakita** rising max **4.6 metres**) and six classic ring atolls encircling central lagoons (**Nanumea**, **Nui**, **Vaitupu**, **Nukufetau**, **Funafuti**, **Nukulaelae**), Tuvalu spans 26 km² of narrow coconut groves and sand ridges with zero rivers or streams.',
+        'Spread across three raised coral reef islands (Nanumanga, Niutao, Niulakita rising max 4.6 metres) and six classic ring atolls encircling central lagoons (Nanumea, Nui, Vaitupu, Nukufetau, Funafuti, Nukulaelae), Tuvalu spans 26 km² of narrow coconut groves and sand ridges with zero rivers or streams.',
       climateAndEcosystems:
         'Warm tropical rainfall collects exclusively atop rooftop cisterns and shallow coral *pulaka* (giant swamp taro) pits dug deep inside atolls, while outer reefs nourish green sea turtles and colourful giant clams.',
       features: [
@@ -206,7 +206,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'curious',
-          text: "Islanders traditionally dug deep community **pulaka** trenches down near brackish ground water—enriching coral rubble carefully with leaves so giant taro roots grew even through dry seasons!",
+          text: "Islanders traditionally dug deep community pulaka trenches down near brackish ground water—enriching coral rubble carefully with leaves so giant taro roots grew even through dry seasons!",
         },
         landmarks: {
           expression: 'happy',
@@ -226,7 +226,7 @@ export const TUVALU_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Licensing Its `.tv` Domain Generates Crucial National Income',
           detail:
-            'Every sovereign state receives a two-letter country-code internet suffix—and Tuvalu’s assigned **`.tv`** matched global television and streaming brands perfectly! Lease royalties have financed village schools, street paving, scholarships, and UN membership fees.',
+            'Every sovereign state receives a two-letter country-code internet suffix—and Tuvalu’s assigned `.tv` matched global television and streaming brands perfectly! Lease royalties have financed village schools, street paving, scholarships, and UN membership fees.',
         },
         {
           category: 'Culture',
