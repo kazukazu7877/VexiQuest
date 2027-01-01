@@ -31,7 +31,7 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
       adoptedDate: '17 May 1912 (originally inspired by 1823 Central American Federation)',
       designerOrOrigin: 'Rafael Barraza Rodríguez (1912 coat of arms; 1823 triband)',
       overview:
-        'Three equal horizontal stripes of cobalt blue, white, and cobalt blue, with the golden-rayed coat of arms centred on the white stripe (five volcanoes between two oceans, a Phrygian cap, rainbow, and *15 de septiembre de 1821*).',
+        'Three equal horizontal stripes of cobalt blue, white, and cobalt blue, with the golden-rayed coat of arms centred on the white stripe (five volcanoes between two oceans, a Phrygian cap, rainbow, and 15 de septiembre de 1821).',
       symbolsAndColors: [
         {
           name: 'Cobalt Blue Outer Stripes',
@@ -52,7 +52,7 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
           hex: '#FCD116',
           proportionNote: 'Centred triangle emblem with laurel wreath and flags',
           officialMeaning:
-            'Five green volcanoes rising from blue seas represent the five original Central American Federation states; a red Phrygian cap on a golden staff marks liberty; golden rays and *"15 de septiembre de 1821"* commemorate independence; a rainbow symbolises peace.',
+            'Five green volcanoes rising from blue seas represent the five original Central American Federation states; a red Phrygian cap on a golden staff marks liberty; golden rays and "15 de septiembre de 1821" commemorate independence; a rainbow symbolises peace.',
         },
       ],
       emblemNote:
@@ -147,11 +147,11 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Even today, Salvadorans affectionately call their homeland *Cuzcatlán*—honouring the Pipil name meaning 'Land of Precious Jewels.'",
+          text: "Even today, Salvadorans affectionately call their homeland Cuzcatlán—honouring the Pipil name meaning 'Land of Precious Jewels.'",
         },
         roots: {
           expression: 'curious',
-          text: "Before coffee took over the hills, El Salvador was famous across Europe for *añil*—deep blue natural indigo dye harvested from tropical plants!",
+          text: "Before coffee took over the hills, El Salvador was famous across Europe for añil—deep blue natural indigo dye harvested from tropical plants!",
         },
         timeline: {
           expression: 'explaining',
@@ -238,13 +238,13 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Joya de Cerén Is the "Pompeii of the Americas"',
           detail:
-            'Around 600 CE, a sudden eruption of Loma Caldera buried Joya de Cerén under protective volcanic ash—preserving ordinary Maya adobe homes, sweatbaths (*temazcal*), stored beans, and maize furrows with zero royal palaces, earning UNESCO World Heritage status.',
+            'Around 600 CE, a sudden eruption of Loma Caldera buried Joya de Cerén under protective volcanic ash—preserving ordinary Maya adobe homes, sweatbaths (temazcal), stored beans, and maize furrows with zero royal palaces, earning UNESCO World Heritage status.',
         },
         {
           category: 'Food',
           title: 'Pupusas Are the National Dish—Even With Their Own Holiday',
           detail:
-            'Thick handmade corn-masa (or rice-flour) griddled cakes stuffed with *quesillo* cheese, refried beans, *chicharrón*, or *loroco* flower buds, pupusas are served with tangy *curtido* cabbage slaw and celebrated every second Sunday of November on National Pupusa Day.',
+            'Thick handmade corn-masa (or rice-flour) griddled cakes stuffed with quesillo cheese, refried beans, chicharrón, or loroco flower buds, pupusas are served with tangy *curtido* cabbage slaw and celebrated every second Sunday of November on National Pupusa Day.',
         },
         {
           category: 'Geography',
