@@ -27,7 +27,7 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted provisionally on 22 January 2008, Iraq’s 2:3 Pan-Arab tricolour pairs horizontal red, white, and black bands with the green Kufic inscription *"Allahu Akbar"* ("God is Great") centred on white.',
+        'Adopted provisionally on 22 January 2008, Iraq’s 2:3 Pan-Arab tricolour pairs horizontal red, white, and black bands with the green Kufic inscription "Allahu Akbar" ("God is Great") centred on white.',
       adoptedDate: '22 January 2008 (evolving from Iraq’s 1963 Pan-Arab tricolour)',
       designerOrOrigin: '2008 Iraqi Parliament revision removing the three stars from the 1963–2004 Arab Liberation tricolour',
       overview:
@@ -55,11 +55,11 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
             'Recalls the Abbasid Caliphate’s historic black banners flown from medieval Baghdad and triumph over past oppression.',
         },
         {
-          name: 'Green Kufic *Takbir* Inscription',
+          name: 'Green Kufic Takbir Inscription',
           hex: '#007A3D',
           proportionNote: 'Centred horizontally on the white band',
           officialMeaning:
-            'Reads *"Allahu Akbar"* ("God is Great") styled in geometric Kufic script—honouring both Islamic faith and the heritage of Kufa, Iraq, where Kufic calligraphy was born.',
+            'Reads "Allahu Akbar" ("God is Great") styled in geometric Kufic script—honouring both Islamic faith and the heritage of Kufa, Iraq, where Kufic calligraphy was born.',
         },
       ],
       evolution: [
@@ -75,7 +75,7 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
           era: '1963–2004',
           title: 'Three-Star Arab Liberation Tricolour',
           summary:
-            'Adopted in 1963 with red, white, and black horizontal stripes and three green stars (originally envisioning union with Egypt and Syria), with handwritten *Takbir* text added in 1991.',
+            'Adopted in 1963 with red, white, and black horizontal stripes and three green stars (originally envisioning union with Egypt and Syria), with handwritten Takbir text added in 1991.',
           colors: ['#CE1126', '#FFFFFF', '#000000', '#007A3D'],
           layout: 'horizontal',
         },
@@ -90,7 +90,7 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Iraq’s 2:3 flag uses Pan-Arab red, white, and black horizontal stripes.',
-        'The central green Kufic script reads *"Allahu Akbar"* and honours Kufa’s calligraphy legacy.',
+        'The central green Kufic script reads "Allahu Akbar" and honours Kufa’s calligraphy legacy.',
         'Adopted in January 2008 after removing the earlier three green stars.',
       ],
       krisCommentary: {
@@ -126,7 +126,7 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
           period: '762–1258 CE',
           title: 'Round City of Baghdad & House of Wisdom',
           summary:
-            'Founded by Caliph al-Mansur in 762 CE, circular Baghdad blossomed into Eurasia’s greatest centre of scholarship at Bayt al-Hikma (*House of Wisdom*), where polymaths like al-Khwarizmi (algebra) and Ibn al-Haytham (optics) translated and expanded world science.',
+            'Founded by Caliph al-Mansur in 762 CE, circular Baghdad blossomed into Eurasia’s greatest centre of scholarship at Bayt al-Hikma (House of Wisdom), where polymaths like al-Khwarizmi (algebra) and Ibn al-Haytham (optics) translated and expanded world science.',
           keyFigure: 'Muhammad ibn Musa al-Khwarizmi',
         },
         {
@@ -250,7 +250,7 @@ export const IRAQ_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Marsh Arabs Weave Giant *Mudhif* Guest Halls Entirely from Reeds',
           detail:
-            'Using techniques depicted on 5,000-year-old Sumerian seals, southern Marsh Arab builders lash tall bundles of lakeside *qasab* reeds into soaring parabolic arches called mudhifs—cool, resilient community halls built without a single nail.',
+            'Using techniques depicted on 5,000-year-old Sumerian seals, southern Marsh Arab builders lash tall bundles of lakeside qasab reeds into soaring parabolic arches called mudhifs—cool, resilient community halls built without a single nail.',
         },
         {
           category: 'Culture',
