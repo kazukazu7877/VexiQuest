@@ -8,9 +8,9 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Set inside a diamond-shaped mountain rim at the geographic heart of Central Europe, the Czech Republic guards the 1410 Prague Astronomical Clock, fairytale Gothic spires, and a peaceful 1989 Velvet Revolution.',
     locationExplanation:
-      'Landlocked between Germany, Poland, Slovakia, and Austria across historic **Bohemia**, **Moravia**, and **Czech Silesia**, its waters astonishingly divide toward three separate European seas: North, Baltic, and Black.',
+      'Landlocked between Germany, Poland, Slovakia, and Austria across historic Bohemia, Moravia, and Czech Silesia, its waters astonishingly divide toward three separate European seas: North, Baltic, and Black.',
     nationalHighlight:
-      'In **1920** Czech writers even coined the global word **"robot,"** while chemists in Prague spun Earth’s first hydrogel **soft contact lenses** in 1961 right before civic unity won the peaceful 1989 Velvet Revolution.',
+      'In 1920 Czech writers even coined the global word "robot," while chemists in Prague spun Earth’s first hydrogel soft contact lenses in 1961 right before civic unity won the peaceful 1989 Velvet Revolution.',
     krisA1: {
       expression: 'friendly',
       text: "Ahoj! Welcome to the Czech Republic! Look closely at the left side of this 2:3 white-and-red banner: a deep royal-blue triangle wedges cleanly between white and crimson so it never confuses with Poland's flag!",
@@ -27,7 +27,7 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **30 March 1920** from drafts by archivist **Jaroslav Kursa** to distinguish newly founded Czechoslovakia from neighbouring Poland’s white-over-red flag, the royal-blue wedge banner was retained smoothly by the Czech Republic in 1993.',
+        'Adopted on 30 March 1920 from drafts by archivist Jaroslav Kursa to distinguish newly founded Czechoslovakia from neighbouring Poland’s white-over-red flag, the royal-blue wedge banner was retained smoothly by the Czech Republic in 1993.',
       adoptedDate: '30 March 1920 (retained by Czech Republic 1 January 1993)',
       designerOrOrigin: 'Archivist Jaroslav Kursa (Czechoslovak Flag Commission, 1919–1920)',
       overview:
@@ -96,28 +96,28 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Anchored by ninth-century Great Moravia and golden **Kingdom of Bohemia** centuries under Charles IV, Czech lands later moved through Habsburg rule, **Czechoslovakia’s** interwar democratic oasis, Nazi occupation and Cold War suppression, and Václav Havel’s peaceful 1989 **Velvet Revolution**.',
+        'Anchored by ninth-century Great Moravia and golden Kingdom of Bohemia centuries under Charles IV, Czech lands later moved through Habsburg rule, Czechoslovakia’s interwar democratic oasis, Nazi occupation and Cold War suppression, and Václav Havel’s peaceful 1989 **Velvet Revolution**.',
       ancientRoots:
-        'Slavic **Great Moravia** welcomed saints Cyril and Methodius (~863 CE) introducing early Slavic literacy before **Přemyslid dukes** built Prague Castle; under King and Holy Roman Emperor **Charles IV**, Prague saw **Charles University (1348)**—Central Europe’s earliest university—and stone **Charles Bridge**, later followed by religious reformer **Jan Hus**.',
+        'Slavic Great Moravia welcomed saints Cyril and Methodius (~863 CE) introducing early Slavic literacy before Přemyslid dukes built Prague Castle; under King and Holy Roman Emperor Charles IV, Prague saw Charles University (1348)—Central Europe’s earliest university—and stone Charles Bridge, later followed by religious reformer Jan Hus.',
       milestones: [
         {
           period: '1918–1938',
           title: 'First Czechoslovak Republic Under Tomáš G. Masaryk',
           summary:
-            'Built atop Bohemia’s industrial workshops following Austria-Hungary’s 1918 breakup, philosopher-statesman **Tomáš Garrigue Masaryk** nurtured one of interwar Central Europe’s rare thriving multi-party democracies until the 1938 Munich Pact betrayed its borders to Nazi Germany.',
+            'Built atop Bohemia’s industrial workshops following Austria-Hungary’s 1918 breakup, philosopher-statesman Tomáš Garrigue Masaryk nurtured one of interwar Central Europe’s rare thriving multi-party democracies until the 1938 Munich Pact betrayed its borders to Nazi Germany.',
           keyFigure: 'Emperor Charles IV & Tomáš Garrigue Masaryk',
         },
         {
           period: '1948 & 1968',
           title: 'Communist Era & Prague Spring',
           summary:
-            'Falling under Soviet-backed Communist rule in 1948, hopeful 1968 reforms led by Alexander Dubček (“socialism with a human face”) drew devastating **Warsaw Pact tank invasion in August 1968** crushing civic freedoms for two more decades.',
+            'Falling under Soviet-backed Communist rule in 1948, hopeful 1968 reforms led by Alexander Dubček (“socialism with a human face”) drew devastating Warsaw Pact tank invasion in August 1968 crushing civic freedoms for two more decades.',
         },
         {
           period: '1989–1993 & Present',
           title: 'The Velvet Revolution & Peaceful EU Democracy',
           summary:
-            'Sparked by November 1989 student rallies where citizens jingled house keys in Wenceslas Square, playwright dissident **Václav Havel** led the bloodless **Velvet Revolution**—followed smoothly by 1993’s **Velvet Divorce**, NATO entry (1999), and EU integration (2004).',
+            'Sparked by November 1989 student rallies where citizens jingled house keys in Wenceslas Square, playwright dissident Václav Havel led the bloodless Velvet Revolution—followed smoothly by 1993’s Velvet Divorce, NATO entry (1999), and EU integration (2004).',
           keyFigure: 'Václav Havel',
         },
       ],
@@ -131,7 +131,7 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Walk across **Charles Bridge** in Prague over the winding Vltava River and realize Emperor Charles IV ordered its foundation stones laid at 5:31 AM on July 9, 1357—choosing the palindrome date-time `1-3-5-7-9-7-5-3-1`!",
+          text: "Walk across Charles Bridge in Prague over the winding Vltava River and realize Emperor Charles IV ordered its foundation stones laid at 5:31 AM on July 9, 1357—choosing the palindrome date-time `1-3-5-7-9-7-5-3-1`!",
         },
         roots: {
           expression: 'curious',
@@ -153,11 +153,11 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Shaped geographically across two historic core basins—highland-rimmed **Bohemia** west and rolling karst-pitted **Moravia** east—the Czech Republic functions as Europe’s natural “roof” watershed dividing three distinct oceanic seas.',
+        'Shaped geographically across two historic core basins—highland-rimmed Bohemia west and rolling karst-pitted Moravia east—the Czech Republic functions as Europe’s natural “roof” watershed dividing three distinct oceanic seas.',
       landscapeOverview:
-        'Forested border massifs—**Bohemian Forest (Šumava)**, **Ore Mountains**, and granite **Krkonoše (Giant Mountains)** crowning **Sněžka (1,603 m)**—enclose gentle rolling **Bohemia** drained by the winding **Vltava** and **Elbe (Labe)** north toward Germany; across eastern **Moravia**, limestone **Moravian Karst** caves flank rivers descending toward the **Danube**.',
+        'Forested border massifs—Bohemian Forest (Šumava), Ore Mountains, and granite Krkonoše (Giant Mountains) crowning Sněžka (1,603 m)—enclose gentle rolling Bohemia drained by the winding Vltava and Elbe (Labe) north toward Germany; across eastern Moravia, limestone Moravian Karst caves flank rivers descending toward the Danube.',
       climateAndEcosystems:
-        'Temperate four-season weather brings crisp snowy Giant Mountain winters, wildflower meadows, sandstone rock pillars in **Bohemian Switzerland**, and rich fishpond networks built ingeniously across South Bohemia since medieval times.',
+        'Temperate four-season weather brings crisp snowy Giant Mountain winters, wildflower meadows, sandstone rock pillars in Bohemian Switzerland, and rich fishpond networks built ingeniously across South Bohemia since medieval times.',
       features: [
         {
           name: 'Krkonoše Massif & Sněžka Peak',
@@ -195,11 +195,11 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Stand right on the **Králický Sněžník** tripoint ridge in eastern Czechia—raindrops falling a stone's throw apart drain into THREE separate ocean basins: North Sea via Elbe, Baltic via Oder, or Black Sea via Morava–Danube!",
+          text: "Stand right on the Králický Sněžník tripoint ridge in eastern Czechia—raindrops falling a stone's throw apart drain into THREE separate ocean basins: North Sea via Elbe, Baltic via Oder, or Black Sea via Morava–Danube!",
         },
         landscape: {
           expression: 'explaining',
-          text: "Look north at Bohemian Switzerland: ancient ocean-floor sand solidified, cracked vertically, and weathered slowly into **Pravčická Brána**—a giant natural stone bridge spanning 26 metres across sheer cliffs!",
+          text: "Look north at Bohemian Switzerland: ancient ocean-floor sand solidified, cracked vertically, and weathered slowly into Pravčická Brána—a giant natural stone bridge spanning 26 metres across sheer cliffs!",
         },
         climate: {
           expression: 'curious',
@@ -207,7 +207,7 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'excited',
-          text: "Inside eastern Moravia's dark Punkva Caves, tiny wooden electric boats glide gently straight out beneath towering 138-metre sunlit walls inside **Macocha Gorge**!",
+          text: "Inside eastern Moravia's dark Punkva Caves, tiny wooden electric boats glide gently straight out beneath towering 138-metre sunlit walls inside Macocha Gorge!",
         },
         recap: {
           expression: 'proud',
@@ -223,19 +223,19 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Prague’s 1410 *Orloj* Is Earth’s Oldest Still-Operating Astronomical Clock',
           detail:
-            'Installed cleanly in **1410** by clockmaker **Mikuláš of Kadaň** and astronomer **Jan Šindel**, Old Town Square’s mechanical marvel simultaneously displays medieval Czech hours, Babylonian unequal hours, zodiac positions, and lunar phases—accompanied every hour by moving carved Apostles.',
+            'Installed cleanly in 1410 by clockmaker Mikuláš of Kadaň and astronomer Jan Šindel, Old Town Square’s mechanical marvel simultaneously displays medieval Czech hours, Babylonian unequal hours, zodiac positions, and lunar phases—accompanied every hour by moving carved Apostles.',
         },
         {
           category: 'Culture',
           title: 'Czech Playwright Karel Čapek Introduced the Word “Robot” (1920)',
           detail:
-            'Writing his visionary 1920 play ***R.U.R.*** (*Rossum’s Universal Robots*) about synthetic biological factory workers, author **Karel Čapek** adopted his painter brother **Josef Čapek’s** suggestion modifying old Czech *robota* (forced drudgery/corvée work)—giving world languages **robot**!',
+            'Writing his visionary 1920 play *R.U.R.* (*Rossum’s Universal Robots*) about synthetic biological factory workers, author Karel Čapek adopted his painter brother Josef Čapek’s suggestion modifying old Czech *robota* (forced drudgery/corvée work)—giving world languages **robot**!',
         },
         {
           category: 'Innovation',
           title: 'Chemist Otto Wichterle Spun the First Soft Contact Lenses With a Toy Set (1961)',
           detail:
-            'After officials halted state funding inside his Prague institute, brilliant macromolecular chemist **Otto Wichterle** rigged up a child’s **Merkur** metal construction kit and a bicycle dynamo on his kitchen table on Christmas 1961—spin-casting the world’s first comfortable hydrogel **soft contact lenses**!',
+            'After officials halted state funding inside his Prague institute, brilliant macromolecular chemist Otto Wichterle rigged up a child’s Merkur metal construction kit and a bicycle dynamo on his kitchen table on Christmas 1961—spin-casting the world’s first comfortable hydrogel soft contact lenses!',
         },
       ],
       recap: [
@@ -254,7 +254,7 @@ export const CZECH_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And whenever engineers say 'robot'—remember Karel and Josef Čapek writing *R.U.R.* back in Prague in 1920—plus **Prague Castle** ranking in Guinness records as the world's largest continuous historic castle precinct!",
+          text: "And whenever engineers say 'robot'—remember Karel and Josef Čapek writing *R.U.R.* back in Prague in 1920—plus Prague Castle ranking in Guinness records as the world's largest continuous historic castle precinct!",
         },
         recap: {
           expression: 'proud',
