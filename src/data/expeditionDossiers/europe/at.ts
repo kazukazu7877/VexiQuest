@@ -10,7 +10,7 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Landlocked at the heart of Central Europe bordering Germany, the Czech Republic, Slovakia, Hungary, Slovenia, Italy, Switzerland, and Liechtenstein, Austria’s Alps occupy nearly two-thirds of its territory.',
     nationalHighlight:
-      'One of Earth’s very oldest still-flown national flag designs—the red-white-red *Bindenschild* attested cleanly from **1230**—paired with Vienna’s famed UNESCO coffeehouses and the world’s earliest mountain Semmering railway.',
+      'One of Earth’s very oldest still-flown national flag designs—the red-white-red *Bindenschild* attested cleanly from 1230—paired with Vienna’s famed UNESCO coffeehouses and the world’s earliest mountain Semmering railway.',
     krisA1: {
       expression: 'friendly',
       text: "Grüß Gott! Welcome to Austria! Look closely at those three clean horizontal bars—crimson, snowy white, crimson—a medieval design attested back to the year 1230!",
@@ -27,7 +27,7 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Rooted in the Babenberg ducal *Bindenschild* shield attested reliably in **1230** under Duke Frederick II of Austria (and famed in medieval chronicler legend around **1191 Acre**), Austria’s horizontal red-white-red triband stands alongside Denmark’s *Dannebrog* as one of the world’s oldest continuous national flag patterns.',
+        'Rooted in the Babenberg ducal *Bindenschild* shield attested reliably in 1230 under Duke Frederick II of Austria (and famed in medieval chronicler legend around 1191 Acre), Austria’s horizontal red-white-red triband stands alongside Denmark’s *Dannebrog* as one of the world’s oldest continuous national flag patterns.',
       adoptedDate: '1 May 1945 (Republic 21 October 1919; Babenberg coat-of-arms documented 1230)',
       designerOrOrigin: 'Medieval Babenberg Babenberg-Habsburg Bindenschild banner (13th century)',
       overview:
@@ -106,13 +106,13 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Prehistoric Iron Age salt miners at Hallstatt inaugurate rich Austrian chapters passing through Roman Danube forts, six centuries of **Habsburg** European monarchy, classic Vienna symphonies, devastating 20th-century fractures, and sovereign post-1955 neutrality.',
       ancientRoots:
-        'Rich alpine rock-salt galleries around **Hallstatt** nourished Europe’s entire Early Iron Age **Hallstatt Culture** (~800–450 BCE) trading salt across the continent; centuries later Roman frontier garrisons founded **Vindobona (Vienna)** and Carnuntum along the Danube.',
+        'Rich alpine rock-salt galleries around Hallstatt nourished Europe’s entire Early Iron Age Hallstatt Culture (~800–450 BCE) trading salt across the continent; centuries later Roman frontier garrisons founded Vindobona (Vienna) and Carnuntum along the Danube.',
       milestones: [
         {
           period: '1278–1918',
           title: 'Habsburg Monarchy, Baroque Vienna & Austro-Hungarian Empire',
           summary:
-            'Following **Rudolf I’s** 1278 victory, the Habsburg dynasty expanded across Central Europe via diplomatic marriages—turning Vienna into a global classical music beacon of **Mozart**, **Beethoven**, **Haydn**, and **Schubert** before ruling multi-ethnic Austria-Hungary until its 1918 WWI collapse.',
+            'Following Rudolf I’s 1278 victory, the Habsburg dynasty expanded across Central Europe via diplomatic marriages—turning Vienna into a global classical music beacon of Mozart, Beethoven, Haydn, and Schubert before ruling multi-ethnic Austria-Hungary until its 1918 WWI collapse.',
           keyFigure: 'Wolfgang Amadeus Mozart & Empress Maria Theresa',
         },
         {
@@ -125,7 +125,7 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
           period: '1955 & 1995–Present',
           title: 'State Treaty Neutrality & European Union Hub',
           summary:
-            'Signing the **1955 Austrian State Treaty** restored full sovereignty grounded in perpetual constitutional neutrality—turning Vienna into the third UN headquarters city before joining the EU in 1995.',
+            'Signing the 1955 Austrian State Treaty restored full sovereignty grounded in perpetual constitutional neutrality—turning Vienna into the third UN headquarters city before joining the EU in 1995.',
         },
       ],
       modernNation:
@@ -146,11 +146,11 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: "Empress **Maria Theresa** in the 1700s reformed schooling across the empire—setting compulsory primary school attendance early on!",
+          text: "Empress Maria Theresa in the 1700s reformed schooling across the empire—setting compulsory primary school attendance early on!",
         },
         modern: {
           expression: 'happy',
-          text: "Since 1955 neutrality, Vienna's sleek modern **UNO-City** hosts nuclear safety inspectors (IAEA), UN industrial agencies, and peace summits.",
+          text: "Since 1955 neutrality, Vienna's sleek modern UNO-City hosts nuclear safety inspectors (IAEA), UN industrial agencies, and peace summits.",
         },
         recap: {
           expression: 'determined',
@@ -160,9 +160,9 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Defined vividly by the soaring east–west spine of the **Eastern Alps** meeting the fertile flat **Danube Basin** and shallow steppe lake **Neusiedler See** in the east, Austria compresses high alpine glaciers beside flat wine valleys.',
+        'Defined vividly by the soaring east–west spine of the Eastern Alps meeting the fertile flat Danube Basin and shallow steppe lake Neusiedler See in the east, Austria compresses high alpine glaciers beside flat wine valleys.',
       landscapeOverview:
-        'Western and central provinces rise steeply across crystalline **Central Eastern Alps**—crowned by **Grossglockner (3,798 m)** and sculpted **Hohe Tauern** ice walls—grading northward into rolling **Salzkammergut** glacial lakes and lush **Wachau Valley** river vineyards along the **Danube**, while eastern **Burgenland** widens into sunny Pannonian flats.',
+        'Western and central provinces rise steeply across crystalline Central Eastern Alps—crowned by **Grossglockner (3,798 m)** and sculpted Hohe Tauern ice walls—grading northward into rolling Salzkammergut glacial lakes and lush Wachau Valley river vineyards along the Danube, while eastern Burgenland widens into sunny Pannonian flats.',
       climateAndEcosystems:
         'Moist Alpine valleys nourish dense spruce forests, chamois goats, marmots, and roaring hydro cascades while eastern Pannonian lowlands turn warm and dry enough for sweet late-harvest vineyards and migratory storks.',
       features: [
@@ -230,13 +230,13 @@ export const AUSTRIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Tiergarten Schönbrunn (1752) Is the World’s Oldest Continuous Zoo',
           detail:
-            'Built in **1752** beside Schönbrunn Palace in Vienna originally as an imperial menagerie arranged radially around an octagonal pavilion, Tiergarten Schönbrunn remains the oldest continuously operating zoo anywhere on Earth—today leading modern panda and alpine-species conservation.',
+            'Built in 1752 beside Schönbrunn Palace in Vienna originally as an imperial menagerie arranged radially around an octagonal pavilion, Tiergarten Schönbrunn remains the oldest continuously operating zoo anywhere on Earth—today leading modern panda and alpine-species conservation.',
         },
         {
           category: 'Innovation',
           title: 'The 1854 Semmering Railway Pioneered True High-Mountain Steam Rail',
           detail:
-            'Engineered across 41 kilometres of rugged Styrian–Lower Austrian Alps by **Carl von Ghega** between 1848 and **1854**, sweeping two-tier stone viaduct arches and tunnels proved locomotives could climb steep mountain grades—earning UNESCO recognition.',
+            'Engineered across 41 kilometres of rugged Styrian–Lower Austrian Alps by Carl von Ghega between 1848 and 1854, sweeping two-tier stone viaduct arches and tunnels proved locomotives could climb steep mountain grades—earning UNESCO recognition.',
         },
         {
           category: 'Tradition',
