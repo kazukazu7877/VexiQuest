@@ -6,11 +6,11 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Occupying the eastern two-thirds of mountainous **Hispaniola** in the Greater Antilles, the Dominican Republic pairs the oldest permanent European-founded city in the Americas with the Caribbean’s tallest peak and deepest salt lake.',
+      'Occupying the eastern two-thirds of mountainous Hispaniola in the Greater Antilles, the Dominican Republic pairs the oldest permanent European-founded city in the Americas with the Caribbean’s tallest peak and deepest salt lake.',
     locationExplanation:
       'Bordered by Haiti to the west and surrounded by the Atlantic Ocean to the north and the Caribbean Sea to the south, the Dominican Republic bridges Greater Antillean peaks, fertile Cibao valleys, and palm-fringed Punta Cana shores.',
     nationalHighlight:
-      'Home to the **only national flag featuring an open Bible**, **Colonial City of Santo Domingo** (UNESCO, 1496), **Pico Duarte** (3,098 m—highest in the Caribbean), and **Lake Enriquillo** (−45 m—lowest point in the Caribbean).',
+      'Home to the only national flag featuring an open Bible, Colonial City of Santo Domingo (UNESCO, 1496), Pico Duarte (3,098 m—highest in the Caribbean), and **Lake Enriquillo** (−45 m—lowest point in the Caribbean).',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to the Dominican Republic! Look at that crisp white cross dividing alternating blue and red quarters—and zoom into the centre shield to spot an open Bible!",
@@ -27,7 +27,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Conceived in **1844** by independence leader **Juan Pablo Duarte** and sewn by **Concepción Bona** and **María Trinidad Sánchez**, the 2:3 Dominican flag modified Haiti’s blue-and-red banner with a bold white cross of faith and sacrifice.',
+        'Conceived in 1844 by independence leader Juan Pablo Duarte and sewn by Concepción Bona and María Trinidad Sánchez, the 2:3 Dominican flag modified Haiti’s blue-and-red banner with a bold white cross of faith and sacrifice.',
       adoptedDate: '6 November 1844 (first flown 27 February 1844)',
       designerOrOrigin: 'Juan Pablo Duarte (sewn by Concepción Bona & María Trinidad Sánchez)',
       overview:
@@ -56,7 +56,7 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'At the centre of the white cross sits the **Coat of Arms** displaying a golden cross, six draped flags, a **white-and-gold open Bible** (traditionally opened to John 8:32, *"The truth shall make you free"*), and ribbons reading *Dios, Patria, Libertad* and *República Dominicana*.',
+        'At the centre of the white cross sits the Coat of Arms displaying a golden cross, six draped flags, a white-and-gold open Bible (traditionally opened to John 8:32, *"The truth shall make you free"*), and ribbons reading *Dios, Patria, Libertad* and *República Dominicana*.',
       evolution: [
         {
           era: '1822–1844',
@@ -113,28 +113,28 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Known originally to the **Taíno** as **Quisqueya** ("Mother of All Lands"), the Dominican Republic witnessed the earliest European colonial city in the Americas (**1496**), **1844** independence, and modern democratic growth.',
+        'Known originally to the Taíno as Quisqueya ("Mother of All Lands"), the Dominican Republic witnessed the earliest European colonial city in the Americas (1496), 1844 independence, and modern democratic growth.',
       ancientRoots:
-        'Indigenous **Taíno** Arawak societies thrived across Hispaniola in five major *cacicazgos* (chiefdoms), cultivating cassava and maize and crafting stone *zemí* sculptures centuries before **1492**.',
+        'Indigenous Taíno Arawak societies thrived across Hispaniola in five major *cacicazgos* (chiefdoms), cultivating cassava and maize and crafting stone *zemí* sculptures centuries before 1492.',
       milestones: [
         {
           period: '1496–1509',
           title: 'Founding of Santo Domingo & First Colonial Institutions',
           summary:
-            'Founded by **Bartholomew Columbus** in **1496** (and rebuilt on the Ozama River’s west bank in 1502), **Santo Domingo** became the oldest permanent European settlement in the Americas—housing the New World’s first cathedral, hospital, and university.',
+            'Founded by Bartholomew Columbus in 1496 (and rebuilt on the Ozama River’s west bank in 1502), Santo Domingo became the oldest permanent European settlement in the Americas—housing the New World’s first cathedral, hospital, and university.',
         },
         {
           period: '1844 & 1865',
           title: 'La Trinitaria Independence & Restoration War',
           summary:
-            'Led by **Juan Pablo Duarte**, **Matías Ramón Mella**, and **Francisco del Rosario Sánchez**, Dominicans declared independence on **27 February 1844**—and later fought the **1863–1865 Restoration War** to expel brief Spanish re-annexation.',
+            'Led by Juan Pablo Duarte, Matías Ramón Mella, and Francisco del Rosario Sánchez, Dominicans declared independence on 27 February 1844—and later fought the 1863–1865 Restoration War to expel brief Spanish re-annexation.',
           keyFigure: 'Juan Pablo Duarte',
         },
         {
           period: '1930–1961 & Present',
           title: 'Trujillo Dictatorship & Democratic Era',
           summary:
-            'After surviving the brutal 31-year dictatorship of **Rafael Trujillo** (assassinated 1961, preceded by the heroic **Mirabal Sisters**), the country consolidated multiparty democracy and grew into one of the Caribbean’s largest economies.',
+            'After surviving the brutal 31-year dictatorship of Rafael Trujillo (assassinated 1961, preceded by the heroic Mirabal Sisters), the country consolidated multiparty democracy and grew into one of the Caribbean’s largest economies.',
           keyFigure: 'Las Hermanas Mirabal (Mirabal Sisters)',
         },
       ],
@@ -170,11 +170,11 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Four parallel mountain ranges slice northwest–southeast across the Dominican Republic—creating dramatic extremes from **alpine pine forests** down to **below-sea-level desert lakes**.',
+        'Four parallel mountain ranges slice northwest–southeast across the Dominican Republic—creating dramatic extremes from alpine pine forests down to below-sea-level desert lakes.',
       landscapeOverview:
-        'The mighty **Cordillera Central** rises to **Pico Duarte (3,098 m)**—the highest mountain in all the Caribbean—flanked to the north by the lush agricultural **Cibao Valley** and to the southwest by the arid **Enriquillo Basin**, where hypersaline **Lake Enriquillo** sits **45 metres below sea level**.',
+        'The mighty Cordillera Central rises to **Pico Duarte (3,098 m)**—the highest mountain in all the Caribbean—flanked to the north by the lush agricultural Cibao Valley and to the southwest by the arid Enriquillo Basin, where hypersaline Lake Enriquillo sits 45 metres below sea level.',
       climateAndEcosystems:
-        'Trade winds drop heavy rain on northern and eastern slopes while southern valleys turn semi-arid; **Samaná Bay** hosts breeding **humpback whales** each winter, and Lake Enriquillo shelters American crocodiles and rhinoceros iguanas.',
+        'Trade winds drop heavy rain on northern and eastern slopes while southern valleys turn semi-arid; Samaná Bay hosts breeding humpback whales each winter, and Lake Enriquillo shelters American crocodiles and rhinoceros iguanas.',
       features: [
         {
           name: 'Pico Duarte (Cordillera Central)',
@@ -239,19 +239,19 @@ export const DOMINICAN_REPUBLIC_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Larimar Is a Ocean-Blue Gemstone Found Nowhere Else on Earth',
           detail:
-            'Mined exclusively in the volcanic mountains of **Barahona** in the southwestern Dominican Republic, **larimar** is a rare blue variety of pectolite coloured by trace copper—named by jeweller Miguel Méndez after his daughter **Larissa** and the Spanish word for sea (*mar*).',
+            'Mined exclusively in the volcanic mountains of Barahona in the southwestern Dominican Republic, larimar is a rare blue variety of pectolite coloured by trace copper—named by jeweller Miguel Méndez after his daughter Larissa and the Spanish word for sea (*mar*).',
         },
         {
           category: 'Nature',
           title: 'Dominican Amber Preserves Ancient Insects in Crystal Clarity',
           detail:
-            'Formed 15–40 million years ago from the resin of extinct *Hymenaea protera* trees, **Dominican amber** (especially rare blue amber) is prized by palaeontologists for preserving prehistoric bees, lizards, and flowers in extraordinary detail.',
+            'Formed 15–40 million years ago from the resin of extinct *Hymenaea protera* trees, Dominican amber (especially rare blue amber) is prized by palaeontologists for preserving prehistoric bees, lizards, and flowers in extraordinary detail.',
         },
         {
           category: 'Culture',
           title: 'Merengue & Bachata Hold UNESCO Intangible Heritage Status',
           detail:
-            'Born in the Dominican countryside with accordion, *tambora* double-headed drum, and *güira* metal scraper, **merengue** (inscribed 2016) and guitar-driven **bachata** (2019) are celebrated globally as UNESCO cultural treasures.',
+            'Born in the Dominican countryside with accordion, *tambora* double-headed drum, and *güira* metal scraper, merengue (inscribed 2016) and guitar-driven bachata (2019) are celebrated globally as UNESCO cultural treasures.',
         },
       ],
       recap: [
