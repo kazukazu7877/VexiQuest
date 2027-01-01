@@ -59,7 +59,7 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
           hex: '#9461C9',
           proportionNote: 'Endemic imperial amazon perched on a twig',
           officialMeaning:
-            'Dominica’s national bird (*Amazona imperialis*), found nowhere else on Earth, symbolising flight toward high ideals—giving the flag its rare purple colour.',
+            'Dominica’s national bird (Amazona imperialis), found nowhere else on Earth, symbolising flight toward high ideals—giving the flag its rare purple colour.',
         },
       ],
       emblemNote:
