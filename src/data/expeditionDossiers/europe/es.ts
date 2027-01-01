@@ -31,10 +31,10 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
       adoptedDate: '19 December 1981 (original Rojigualda 28 May 1785; national 1843)',
       designerOrOrigin: 'Selected by King Charles III from Antonio Valdés y Bazán’s naval designs (1785)',
       overview:
-        'A 2:3 horizontal triband (`1:2:1` red, double-width golden yellow, red—known as a *Spanish fess*) carrying the national coat of arms positioned one-third of the length from the hoist.',
+        'A 2:3 horizontal triband (`1:2:1` red, double-width golden yellow, red—known as a Spanish fess) carrying the national coat of arms positioned one-third of the length from the hoist.',
       symbolsAndColors: [
         {
-          name: 'Double-Width Yellow & Outer Red Bands (*Rojigualda*)',
+          name: 'Double-Width Yellow & Outer Red Bands (Rojigualda)',
           hex: '#F1BF00',
           proportionNote: '2/4 central yellow flanked by 1/4 red bands (#AA151B)',
           officialMeaning:
@@ -52,13 +52,13 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
           hex: '#0039A6',
           proportionNote: 'Crowned silver columns flanking shield',
           officialMeaning:
-            'Represent Gibraltar and Ceuta flanking the Mediterranean gateway, wrapped with Charles V’s motto *Plus Ultra* (“Further Beyond”), transforming the ancient Mediterranean boundary into Atlantic exploration.',
+            'Represent Gibraltar and Ceuta flanking the Mediterranean gateway, wrapped with Charles V’s motto Plus Ultra (“Further Beyond”), transforming the ancient Mediterranean boundary into Atlantic exploration.',
         },
       ],
       evolution: [
         {
           era: '1785–1931',
-          title: 'Charles III *Rojigualda* Royal & National Flag',
+          title: 'Charles III Rojigualda Royal & National Flag',
           summary:
             'Created in 1785 specifically for the navy because Bourbon white flags blended identically with French, Neapolitan, and English vessels in smoke of battle.',
           colors: ['#AA151B', '#F1BF00'],
@@ -93,7 +93,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
         },
         anatomy: {
           expression: 'curious',
-          text: "Look closely at the motto wrapping those two silver columns beside Spain's shield: '*Plus Ultra*' ('Further Beyond') replaced ancient warning scrolls saying 'Nothing Further Beyond' once ships crossed the Atlantic!",
+          text: "Look closely at the motto wrapping those two silver columns beside Spain's shield: 'Plus Ultra' ('Further Beyond') replaced ancient warning scrolls saying 'Nothing Further Beyond' once ships crossed the Atlantic!",
         },
         meanings: {
           expression: 'happy',
@@ -139,7 +139,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
         'Today Spain anchors high-speed rail networks, renewable wind and solar power grids, aerospace/automotive engineering, world-renowned olive oil, and vibrant diverse regional languages (Spanish, Catalan, Basque, Galician).',
       recap: [
         'Medieval Islamic Al-Andalus and Roman Hispania left priceless libraries, bridges, and Alhambra palaces.',
-        'The 1492 union launched vast overseas empire alongside literary triumphs like Cervantes’s *Don Quixote*.',
+        'The 1492 union launched vast overseas empire alongside literary triumphs like Cervantes’s Don Quixote.',
         'Spain’s 1978 Constitution restored democracy and autonomy to 17 diverse regional communities.',
       ],
       krisCommentary: {
@@ -153,7 +153,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: "In 1605 Miguel de Cervantes published *Don Quixote* right in Madrid—widely hailed as the first modern European novel.",
+          text: "In 1605 Miguel de Cervantes published Don Quixote right in Madrid—widely hailed as the first modern European novel.",
         },
         modern: {
           expression: 'happy',
@@ -237,7 +237,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: '*Silbo Gomero* Whistles Clear Spanish Sentences 3+ Kilometres',
           detail:
-            'In steep misty volcanic ravines of Canary Island La Gomera, residents perfected a UNESCO-protected whistled register (*Silbo Gomero*) translating every Spanish syllable cleanly into pitched whistles heard effortlessly across deep canyons up to 5 km apart—still taught compulsorily in local schools!',
+            'In steep misty volcanic ravines of Canary Island La Gomera, residents perfected a UNESCO-protected whistled register (Silbo Gomero) translating every Spanish syllable cleanly into pitched whistles heard effortlessly across deep canyons up to 5 km apart—still taught compulsorily in local schools!',
         },
         {
           category: 'Architecture',
@@ -253,7 +253,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        '*Silbo Gomero* on La Gomera whistles complete Spanish words miles across steep ravines (UNESCO).',
+        'Silbo Gomero on La Gomera whistles complete Spanish words miles across steep ravines (UNESCO).',
         'Antoni Gaudí’s towering Sagrada Família basilica has been built continually since 1882.',
         'Conservation corridors helped Iberian lynx recover from under 100 individuals to 2,000+.',
       ],
@@ -264,7 +264,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Linguists proved *Silbo Gomero* isn't a handful of coded signals—it actually encodes ALL Spanish vowels and consonants clearly via whistle pitch shifts heard three kilometres away!",
+          text: "Linguists proved Silbo Gomero isn't a handful of coded signals—it actually encodes ALL Spanish vowels and consonants clearly via whistle pitch shifts heard three kilometres away!",
         },
         discoveriesB: {
           expression: 'happy',
@@ -279,7 +279,7 @@ export const SPAIN_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Rojigualda *Plus Ultra*, volcanic Mount Teide, and *Silbo Gomero* whistles—Spain is stamped in MY ATLAS!",
+    text: "Rojigualda Plus Ultra, volcanic Mount Teide, and Silbo Gomero whistles—Spain is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Constitución Española & Ley 39/1981 sobre la Bandera Nacional', publisher: 'Agencia Estatal Boletín Oficial del Estado (BOE)', url: 'https://www.boe.es', year: '2024' },
