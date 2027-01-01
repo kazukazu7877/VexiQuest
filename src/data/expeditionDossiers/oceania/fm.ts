@@ -8,7 +8,7 @@ export const MICRONESIA_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Spanning 2,900 kilometres across the western Pacific Caroline Islands through 607 volcanic peaks and coral atolls, the Federated States of Micronesia connects four distinct island states from stone-money Yap to basalt-built Nan Madol on Pohnpei.',
     locationExplanation:
-      'Stretching east to west just north of Papua New Guinea and south of Guam, Micronesia unites four sovereign federated states: **Yap**, **Chuuk**, **Pohnpei** (seat of Palikir capital), and **Kosrae**.',
+      'Stretching east to west just north of Papua New Guinea and south of Guam, Micronesia unites four sovereign federated states: Yap, Chuuk, Pohnpei (seat of Palikir capital), and Kosrae.',
     nationalHighlight:
       'From basalt-log megalithic canals off Pohnpei’s shore to carved limestone *Rai* currency discs in Yap, Micronesia preserves monumental ancient Pacific engineering.',
     krisA1: {
@@ -45,7 +45,7 @@ export const MICRONESIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Oriented outward in compass symmetry',
           officialMeaning:
-            'Represent the four united constituent states of the federation—**Yap**, **Chuuk**, **Pohnpei**, and **Kosrae**—joined harmoniously in peace.',
+            'Represent the four united constituent states of the federation—Yap, Chuuk, Pohnpei, and Kosrae—joined harmoniously in peace.',
         },
       ],
       evolution: [
@@ -98,19 +98,19 @@ export const MICRONESIA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Micronesian history bridges daring long-distance Caroline canoe navigation and the basalt-built *Saudeleur* capital at Nan Madol with sequential Spanish, German, Japanese, and US rule leading to 1986 independence.',
       ancientRoots:
-        'Settled across two to four millennia by Austronesian voyagers sailing northward from eastern Melanesia and maritime Southeast Asia, island societies built remarkable chiefdoms—most famously the **Saudeleur Dynasty** on Pohnpei (c. 1100–1628 CE), whose builders stacked prismatic volcanic rock pillars to construct the intertidal canal metropolis **Nan Madol** alongside Lelu stone compounds on Kosrae.',
+        'Settled across two to four millennia by Austronesian voyagers sailing northward from eastern Melanesia and maritime Southeast Asia, island societies built remarkable chiefdoms—most famously the Saudeleur Dynasty on Pohnpei (c. 1100–1628 CE), whose builders stacked prismatic volcanic rock pillars to construct the intertidal canal metropolis **Nan Madol** alongside Lelu stone compounds on Kosrae.',
       milestones: [
         {
           period: '1885–1945',
           title: 'Spanish, German & Japanese Mandate Rule (Truk Lagoon)',
           summary:
-            'After late-19th-century Spanish claims were sold to Germany (1899), Japan seized the Carolines in 1914 and fortified deep **Chuuk (Truk) Lagoon** as a massive Pacific fleet base before Allied carrier raids (*Operation Hailstone*, February 1944) sank dozens of vessels across its seafloor.',
+            'After late-19th-century Spanish claims were sold to Germany (1899), Japan seized the Carolines in 1914 and fortified deep Chuuk (Truk) Lagoon as a massive Pacific fleet base before Allied carrier raids (Operation Hailstone, February 1944) sank dozens of vessels across its seafloor.',
         },
         {
           period: '1947–1979',
           title: 'UN Trust Territory & Constitutional Self-Government',
           summary:
-            'Placed under US-administered UN Trust oversight after World War II, Yap, Chuuk, Pohnpei, and Kosrae drafted and ratified the Constitution of the Federated States of Micronesia (1978–79) led by founding President **Tosiwo Nakayama**.',
+            'Placed under US-administered UN Trust oversight after World War II, Yap, Chuuk, Pohnpei, and Kosrae drafted and ratified the Constitution of the Federated States of Micronesia (1978–79) led by founding President Tosiwo Nakayama.',
           keyFigure: 'Tosiwo Nakayama',
         },
         {
@@ -154,7 +154,7 @@ export const MICRONESIA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Unlike low-atoll neighbours to the east and south, Micronesia pairs steep cloud-wreathed basalt mountain peaks wrapped in mangroves with sprawling turquoise lagoons and outer coral islets.',
       landscapeOverview:
-        'Its 607 islands fall clearly into mountainous **volcanic high islands**—led by lush central **Pohnpei** crowning **Mount Nanlaud (782 m)**, **Kosrae**, **Chuuk’s submerged caldera peaks**, and terraced **Yap**—surrounded by dozens of outer low coral atolls spreading across 2,900 kilometres.',
+        'Its 607 islands fall clearly into mountainous volcanic high islands—led by lush central Pohnpei crowning Mount Nanlaud (782 m), Kosrae, Chuuk’s submerged caldera peaks, and terraced Yap—surrounded by dozens of outer low coral atolls spreading across 2,900 kilometres.',
       climateAndEcosystems:
         'Moisture-heavy Pacific trade winds collide straight against Pohnpei and Kosrae volcanic ridges—unleashing torrential mountain rains nourishing waterfalls, tree ferns, mangroves, and vibrant lagoon coral ecosystems.',
       features: [
