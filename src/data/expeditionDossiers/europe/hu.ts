@@ -105,13 +105,13 @@ export const HUNGARY_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled in 895 CE by Magyar tribes led by Árpád inside the Carpathian Basin, Hungary became a Christian kingdom in 1000 CE, later co-anchored the Austro-Hungarian Empire, and rebuilt after twentieth-century wars into an EU member state.',
       ancientRoots:
-        'Roman legions fortified the Danube frontier (*Aquincum* at modern Budapest) centuries before Magyar horsemen crossed the Carpathian passes in 895 CE, establishing a lasting Central European state under King Stephen I (St Stephen) in 1000 CE.',
+        'Roman legions fortified the Danube frontier (Aquincum at modern Budapest) centuries before Magyar horsemen crossed the Carpathian passes in 895 CE, establishing a lasting Central European state under King Stephen I (St Stephen) in 1000 CE.',
       milestones: [
         {
           period: '1526–1867',
           title: 'Ottoman Era, Habsburg Rule & 1867 Compromise',
           summary:
-            'After the 1526 Battle of Mohács divided medieval Hungary among Ottoman and Habsburg spheres, the 1867 Austro-Hungarian Compromise (*Ausgleich*) elevated Hungary as an equal partner in the Dual Monarchy—sparking Budapest’s golden age of bridges, metro rails, and neo-Gothic Parliament.',
+            'After the 1526 Battle of Mohács divided medieval Hungary among Ottoman and Habsburg spheres, the 1867 Austro-Hungarian Compromise (Ausgleich) elevated Hungary as an equal partner in the Dual Monarchy—sparking Budapest’s golden age of bridges, metro rails, and neo-Gothic Parliament.',
           keyFigure: 'Lajos Kossuth & Ferenc Deák',
         },
         {
@@ -159,7 +159,7 @@ export const HUNGARY_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Framed gently by low northern hills and rolling Transdanubian vineyards to the west and the vast flat Great Hungarian Plain (*Alföld*) to the east, Hungary sits in a warm sheltered basin watered by the Danube and Tisza rivers.',
+        'Framed gently by low northern hills and rolling Transdanubian vineyards to the west and the vast flat Great Hungarian Plain (Alföld) to the east, Hungary sits in a warm sheltered basin watered by the Danube and Tisza rivers.',
       landscapeOverview:
         'Two-thirds of Hungary lies below 200 metres elevation across alluvial plains and UNESCO Hortobágy National Park grasslands, while northern volcanic Mátra hills reach Kékes (1,014 m) and Lake Balaton stretches 77 kilometres across western Transdanubia as Central Europe’s largest freshwater lake.',
       climateAndEcosystems:
@@ -229,7 +229,7 @@ export const HUNGARY_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Ernő Rubik Invented the Rubik’s Cube in Budapest in 1974',
           detail:
-            'Architecture professor Ernő Rubik built his original wooden Magic Cube (*Bűvös kocka*) in 1974 simply to help students visualise 3D spatial movement—turning it into the world’s best-selling puzzle toy with hundreds of millions sold.',
+            'Architecture professor Ernő Rubik built his original wooden Magic Cube (Bűvös kocka) in 1974 simply to help students visualise 3D spatial movement—turning it into the world’s best-selling puzzle toy with hundreds of millions sold.',
         },
         {
           category: 'Innovation',
