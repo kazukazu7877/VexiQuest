@@ -6,14 +6,14 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Anchored barely **137 kilometres north of the Equator** where East Asian sea lanes squeeze cleanly through the Strait of Malacca, island city-state Singapore weaves gleaming vertical green skyscrapers with century-old UNESCO **Botanic Gardens** and bustling hawker food halls.',
+      'Anchored barely 137 kilometres north of the Equator where East Asian sea lanes squeeze cleanly through the Strait of Malacca, island city-state Singapore weaves gleaming vertical green skyscrapers with century-old UNESCO Botanic Gardens and bustling hawker food halls.',
     locationExplanation:
-      'Resting just off the southern tip of the Malay Peninsula across the narrow **Johor Strait** in South-Eastern Asia, Singapore overlooks Indonesia’s Riau Islands southward across the busy **Singapore Strait**.',
+      'Resting just off the southern tip of the Malay Peninsula across the narrow Johor Strait in South-Eastern Asia, Singapore overlooks Indonesia’s Riau Islands southward across the busy Singapore Strait.',
     nationalHighlight:
-      'Africa–Asia trade bridge since medieval **Temasek**, UNESCO-honoured **Hawker Culture**, **NEWater** closed-loop water recycling, and dramatic **Gardens by the Bay** Supertrees define **734 km²** Singapore.',
+      'Africa–Asia trade bridge since medieval Temasek, UNESCO-honoured Hawker Culture, NEWater closed-loop water recycling, and dramatic **Gardens by the Bay** Supertrees define 734 km² Singapore.',
     krisA1: {
       expression: 'friendly',
-      text: "Welcome to Singapore! Spot that neat white crescent embracing five crisp stars inside scarlet red over snowy white—every star stands for a core civic ideal: **democracy, peace, progress, justice, and equality**!",
+      text: "Welcome to Singapore! Spot that neat white crescent embracing five crisp stars inside scarlet red over snowy white—every star stands for a core civic ideal: democracy, peace, progress, justice, and equality!",
     },
     krisA2: {
       expression: 'explaining',
@@ -27,7 +27,7 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed under Deputy Prime Minister **Dr Toh Chin Chye** and hoisted on **3 December 1959** upon internal self-government—and retained unchanged when Singapore became an independent republic on **9 August 1965**—the red-over-white banner encodes core multiracial civic ideals.',
+        'Designed under Deputy Prime Minister Dr Toh Chin Chye and hoisted on 3 December 1959 upon internal self-government—and retained unchanged when Singapore became an independent republic on 9 August 1965—the red-over-white banner encodes core multiracial civic ideals.',
       adoptedDate: '3 December 1959 (reaffirmed at 9 August 1965 independence)',
       designerOrOrigin: 'Cabinet Committee chaired by Deputy PM Dr Toh Chin Chye (1959)',
       overview:
@@ -52,7 +52,7 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Upper-hoist red field corner',
           officialMeaning:
-            'The **waxing crescent moon** portrays a young nation on the ascendant; the **five stars** symbolise Singapore’s guiding national ideals: **democracy, peace, progress, justice, and equality**.',
+            'The waxing crescent moon portrays a young nation on the ascendant; the five stars symbolise Singapore’s guiding national ideals: democracy, peace, progress, justice, and equality.',
         },
       ],
       evolution: [
@@ -81,19 +81,19 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look how sharply Dr Toh Chin Chye's committee balanced **1959 multi-community unity**: red and white felt deeply meaningful across both Chinese and Malay traditions—while the crescent + five stars bridged regional cultures harmoniously!",
+          text: "Look how sharply Dr Toh Chin Chye's committee balanced 1959 multi-community unity: red and white felt deeply meaningful across both Chinese and Malay traditions—while the crescent + five stars bridged regional cultures harmoniously!",
         },
         anatomy: {
           expression: 'curious',
-          text: "Never mix up horizontal red-over-white flags: Indonesia and Monaco leave pure empty bars, **Poland/Greenland** arrange differently, while **Singapore** anchors that crisp lunar crescent + pentagon star circle top-left!",
+          text: "Never mix up horizontal red-over-white flags: Indonesia and Monaco leave pure empty bars, Poland/Greenland arrange differently, while Singapore anchors that crisp lunar crescent + pentagon star circle top-left!",
         },
         meanings: {
           expression: 'happy',
-          text: "Every **9 August (National Day)**, spectators watch giant flags carried beneath Chinook helicopters gliding past Marina Bay skyline!",
+          text: "Every 9 August (National Day), spectators watch giant flags carried beneath Chinook helicopters gliding past Marina Bay skyline!",
         },
         evolution: {
           expression: 'explaining',
-          text: "Look closely—every single National Day uses the exact original **3 December 1959** geometry approved back when Singapore still flew the banner for self-government!",
+          text: "Look closely—every single National Day uses the exact original 3 December 1959 geometry approved back when Singapore still flew the banner for self-government!",
         },
         recap: {
           expression: 'determined',
@@ -103,33 +103,33 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Known early in 14th-century chronicles as sea-port **Temasek** before Srivijaya prince **Sang Nila Utama** christened it **Singapura** ("Lion City"), the island evolved from **1819** British free port and **1942–1945** wartime hardship into independent **1965** republic under **Lee Kuan Yew**.',
+        'Known early in 14th-century chronicles as sea-port Temasek before Srivijaya prince Sang Nila Utama christened it Singapura ("Lion City"), the island evolved from 1819 British free port and 1942–1945 wartime hardship into independent 1965 republic under Lee Kuan Yew.',
       ancientRoots:
-        'Excavations on **Fort Canning Hill** (*Bukit Larangan*) unearthed 14th-century Javanese gold ornaments, Chinese celadon ceramics, and the carved **Singapore Stone** inscription proving Temasek thrived long before **Sir Stamford Raffles** inked an 1819 British trading-post treaty.',
+        'Excavations on Fort Canning Hill (*Bukit Larangan*) unearthed 14th-century Javanese gold ornaments, Chinese celadon ceramics, and the carved Singapore Stone inscription proving Temasek thrived long before Sir Stamford Raffles inked an 1819 British trading-post treaty.',
       milestones: [
         {
           period: '1819–1945',
           title: 'Free Port Crossroads & WWII Fall of Singapore',
           summary:
-            'Attracting settlers from southern China, Malaya, Tamil South India, and Arabia, Raffles’ duty-free port boomed rapidly before Japanese forces occupied **Syonan-to (1942–1945)** during WWII—shattering illusions of permanent colonial protection.',
+            'Attracting settlers from southern China, Malaya, Tamil South India, and Arabia, Raffles’ duty-free port boomed rapidly before Japanese forces occupied Syonan-to (1942–1945) during WWII—shattering illusions of permanent colonial protection.',
           keyFigure: 'Sang Nila Utama & Sir Stamford Raffles',
         },
         {
           period: '1959–1965',
           title: 'Self-Government, Brief Malaysia Merger & Independence Day',
           summary:
-            'Electing **Lee Kuan Yew’s** PAP in 1959 and uniting briefly into **Malaysia** in September 1963, deep economic and political friction led to peaceful separation on **9 August 1965**—suddenly leaving a small resource-scarce port on its own.',
+            'Electing Lee Kuan Yew’s PAP in 1959 and uniting briefly into Malaysia in September 1963, deep economic and political friction led to peaceful separation on 9 August 1965—suddenly leaving a small resource-scarce port on its own.',
           keyFigure: 'Lee Kuan Yew & Yusof Ishak',
         },
         {
           period: '1965–Present',
           title: '"Third World to First" Port, Housing & Tech Miracle',
           summary:
-            'Building clean HDB public housing estates (housing ~80% of residents), bilingual English + Mother Tongue schools, universal savings (**CPF**), and electronics/biotech ports transformed Singapore into one of Earth’s wealthiest maritime hubs.',
+            'Building clean HDB public housing estates (housing ~80% of residents), bilingual English + Mother Tongue schools, universal savings (CPF), and electronics/biotech ports transformed Singapore into one of Earth’s wealthiest maritime hubs.',
         },
       ],
       modernNation:
-        'World’s top container transshipment port (**PSA Tuas / Pasir Panjang**), Asian green-finance center, semiconductor hub, and **Airport Changi**, guided by four official languages (**English, Malay, Mandarin, Tamil**).',
+        'World’s top container transshipment port (PSA Tuas / Pasir Panjang), Asian green-finance center, semiconductor hub, and Airport Changi, guided by four official languages (English, Malay, Mandarin, Tamil).',
       recap: [
         '14th-century port Temasek predated 1819 British settlement under Stamford Raffles by five centuries.',
         'Following peaceful separation from Malaysia on 9 August 1965, Lee Kuan Yew led rapid industrial modernisation.',
@@ -138,19 +138,19 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Why is **Malay** still Singapore's national language (*Majulah Singapura* anthem!) alongside English, Mandarin, and Tamil? Honouring indigenous Malay heritage at the strait's historic heart!",
+          text: "Why is Malay still Singapore's national language (*Majulah Singapura* anthem!) alongside English, Mandarin, and Tamil? Honouring indigenous Malay heritage at the strait's historic heart!",
         },
         roots: {
           expression: 'curious',
-          text: "Legend tells **Sang Nila Utama** spotted a strange orange-and-black lion-like creature atop Fort Canning shoreline around 1299—naming the island **Singa-pura** ('Lion City' in Sanskrit)!",
+          text: "Legend tells Sang Nila Utama spotted a strange orange-and-black lion-like creature atop Fort Canning shoreline around 1299—naming the island Singa-pura ('Lion City' in Sanskrit)!",
         },
         timeline: {
           expression: 'surprised',
-          text: "When Singapore woke up independent cleanly on **9 August 1965**, pundits wondered how a tiny marsh-and-harbour island without oil, mines, or big farmland could survive—turning **human education and location** into global magic!",
+          text: "When Singapore woke up independent cleanly on 9 August 1965, pundits wondered how a tiny marsh-and-harbour island without oil, mines, or big farmland could survive—turning human education and location into global magic!",
         },
         modern: {
           expression: 'happy',
-          text: "Today roughly **four out of five Singaporean families** live inside airy landscaped **HDB apartments** mixing multicultural neighbours cleanly under one roof!",
+          text: "Today roughly four out of five Singaporean families live inside airy landscaped HDB apartments mixing multicultural neighbours cleanly under one roof!",
         },
         recap: {
           expression: 'determined',
@@ -160,11 +160,11 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Stretching merely **~50 km east-to-west by ~27 km north-to-south** across low gently undulating granite hills, reclaimed Marina shorelines, and **63 surrounding offshore islands** (like **Pulau Ubin** and **Sentosa**), Singapore packs remarkable nature into dense urban space.',
+        'Stretching merely ~50 km east-to-west by ~27 km north-to-south across low gently undulating granite hills, reclaimed Marina shorelines, and 63 surrounding offshore islands (like Pulau Ubin and Sentosa), Singapore packs remarkable nature into dense urban space.',
       landscapeOverview:
-        'Low coastal flats expanded **~25% by engineering land reclamation** surround Singapore’s central granite core crowning gently at **Bukit Timah Hill (163.6 m)** alongside four emerald central catchment reservoirs (**MacRitchie**, **Upper & Lower Peirce**, **Upper Seletar**) and muddy northwest mangrove mudflats at **Sungei Buloh**.',
+        'Low coastal flats expanded ~25% by engineering land reclamation surround Singapore’s central granite core crowning gently at Bukit Timah Hill (163.6 m) alongside four emerald central catchment reservoirs (MacRitchie, Upper & Lower Peirce, Upper Seletar) and muddy northwest mangrove mudflats at Sungei Buloh.',
       climateAndEcosystems:
-        'Sitting just **1.35° north of the Equator**, Singapore experiences warm sunny thunderstorms year-round (~25–32 °C) nourishing primary tropical dipterocarp trees inside **Bukit Timah Nature Reserve**—home surprisingly to shy **Sunda pangolins**, colugos, and smooth-coated Marina otters!',
+        'Sitting just 1.35° north of the Equator, Singapore experiences warm sunny thunderstorms year-round (~25–32 °C) nourishing primary tropical dipterocarp trees inside Bukit Timah Nature Reserve—home surprisingly to shy Sunda pangolins, colugos, and smooth-coated Marina otters!',
       features: [
         {
           name: 'Singapore Botanic Gardens',
@@ -202,19 +202,19 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Few cities worldwide guard a **virgin primeval rainforest** right beside bustling expressways—inside **Bukit Timah & MacRitchie**, giant 50-metre dipterocarp trees tower higher than ten-storey flats!",
+          text: "Few cities worldwide guard a virgin primeval rainforest right beside bustling expressways—inside Bukit Timah & MacRitchie, giant 50-metre dipterocarp trees tower higher than ten-storey flats!",
         },
         landscape: {
           expression: 'curious',
-          text: "Spot **Marina Barrage**: engineers literally stretched a sleek concrete dam straight across the harbour mouth turning salty city river mouths into Singapore's central sparkling **freshwater reservoir**!",
+          text: "Spot Marina Barrage: engineers literally stretched a sleek concrete dam straight across the harbour mouth turning salty city river mouths into Singapore's central sparkling freshwater reservoir!",
         },
         climate: {
           expression: 'explaining',
-          text: "Sitting merely **1.35° north of 0° Equator** means twilight never drags out—sunset hits reliably right around 7:00 PM practically all twelve months!",
+          text: "Sitting merely 1.35° north of 0° Equator means twilight never drags out—sunset hits reliably right around 7:00 PM practically all twelve months!",
         },
         landmarks: {
           expression: 'happy',
-          text: "Keep eyes peeled along Kallang canals and Marina walkways—playful **wild smooth-coated otter families** famously fish right past skyscrapers!",
+          text: "Keep eyes peeled along Kallang canals and Marina walkways—playful wild smooth-coated otter families famously fish right past skyscrapers!",
         },
         recap: {
           expression: 'determined',
@@ -230,19 +230,19 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Singapore’s Street *Hawker Culture* Joined UNESCO Intangible Heritage in 2020',
           detail:
-            'Honouring thousands of affordable open-air **hawker centres** (*Maxwell, Tiong Bahru, Lau Pa Sat*) serving Malay *nasi lemak*, Hainanese chicken rice, Tamil *roti prata*, and spicy *laksa* cleanly side by side, UNESCO inscribed **Singapore Hawker Culture** in **2020** as community dining rooms.',
+            'Honouring thousands of affordable open-air hawker centres (*Maxwell, Tiong Bahru, Lau Pa Sat*) serving Malay *nasi lemak*, Hainanese chicken rice, Tamil *roti prata*, and spicy *laksa* cleanly side by side, UNESCO inscribed Singapore Hawker Culture in 2020 as community dining rooms.',
         },
         {
           category: 'Innovation',
           title: 'Singapore Engineered "Four National Taps" Including *NEWater* Ultra-Pure Recycling',
           detail:
-            'Lacking natural lakes or deep aquifers, Singapore collects rainfall from two-thirds of land area into reservoirs, desalinates seawater, and treats used municipal water cleanly via **microfiltration, reverse osmosis, and UV light** into ultra-pure **NEWater** safe for microchip fabs and drinking.',
+            'Lacking natural lakes or deep aquifers, Singapore collects rainfall from two-thirds of land area into reservoirs, desalinates seawater, and treats used municipal water cleanly via microfiltration, reverse osmosis, and UV light into ultra-pure NEWater safe for microchip fabs and drinking.',
         },
         {
           category: 'Architecture',
           title: 'Changi Airport Houses the World’s Tallest Indoor Waterfall Inside a Rainforest Dome',
           detail:
-            'Rising **40 metres (7 storeys) high** at the heart of Moshe Safdie’s glass torus **Jewel Changi**, the **Rain Vortex** recirculates tropical thunderstorm rain cascading down past terraced indoor ferns right inside an active international airport!',
+            'Rising 40 metres (7 storeys) high at the heart of Moshe Safdie’s glass torus Jewel Changi, the Rain Vortex recirculates tropical thunderstorm rain cascading down past terraced indoor ferns right inside an active international airport!',
         },
       ],
       recap: [
@@ -257,11 +257,11 @@ export const SINGAPORE_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'happy',
-          text: "Ever heard of reserving a Hawker table cleanly with a packet of **tissues** (*chope*!)? That friendly unspoken Singapore street rule lets diners go queue safely for sizzling *char kway teow*!",
+          text: "Ever heard of reserving a Hawker table cleanly with a packet of tissues (*chope*!)? That friendly unspoken Singapore street rule lets diners go queue safely for sizzling *char kway teow*!",
         },
         discoveriesB: {
           expression: 'surprised',
-          text: "Even tiny **Singapore Botanic Gardens** hosts a living **National Orchid Garden** naming colourful new hybrid blooms after visiting heads of state and Nelson Mandela!",
+          text: "Even tiny Singapore Botanic Gardens hosts a living National Orchid Garden naming colourful new hybrid blooms after visiting heads of state and Nelson Mandela!",
         },
         recap: {
           expression: 'proud',
