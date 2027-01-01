@@ -10,7 +10,7 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Positioned in the western Atlantic Ocean north of Cuba and Hispaniola and east of Florida, the Bahamian archipelago sits atop massive underwater carbonate banks rather than volcanic peaks.',
     nationalHighlight:
-      'Home to **Dean’s Blue Hole** (202 m deep), the Lucayan Taíno heritage of **1492 Guanahani/San Salvador**, pink-sand **Harbour Island**, and Nassau’s exuberant **Junkanoo** street parades.',
+      'Home to **Dean’s Blue Hole** (202 m deep), the Lucayan Taíno heritage of 1492 Guanahani/San Salvador, pink-sand Harbour Island, and Nassau’s exuberant **Junkanoo** street parades.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to The Bahamas! Look at those bright aquamarine stripes sandwiching warm gold with a sharp black triangle at the hoist—adopted at independence in July 1973.",
@@ -27,7 +27,7 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **10 July 1973**—the exact day The Bahamas became an independent Commonwealth realm—the 1:2 Bahamian flag pairs luminous sea-and-sun stripes with a black hoist triangle representing national unity.',
+        'Adopted on 10 July 1973—the exact day The Bahamas became an independent Commonwealth realm—the 1:2 Bahamian flag pairs luminous sea-and-sun stripes with a black hoist triangle representing national unity.',
       adoptedDate: '10 July 1973',
       designerOrOrigin: 'Dr. Hervis Bain Jr. (composite national competition design)',
       overview:
@@ -111,28 +111,28 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Shaped by **Lucayan Taíno** seafarers, Christopher Columbus’s **1492** Atlantic landfall, maritime privateering, African-descended emancipation, and peaceful **1973** independence, The Bahamas bridges Atlantic and Caribbean history.',
+        'Shaped by Lucayan Taíno seafarers, Christopher Columbus’s 1492 Atlantic landfall, maritime privateering, African-descended emancipation, and peaceful 1973 independence, The Bahamas bridges Atlantic and Caribbean history.',
       ancientRoots:
-        'Beginning around 600–800 CE, **Lucayan** (Arawak/Taíno) navigators settled the islands, fishing conch and reef fish and naming the shallow waters *Baja Mar* ("shallow sea" in later Spanish adaptation) and **Guanahani** (San Salvador).',
+        'Beginning around 600–800 CE, Lucayan (Arawak/Taíno) navigators settled the islands, fishing conch and reef fish and naming the shallow waters *Baja Mar* ("shallow sea" in later Spanish adaptation) and Guanahani (San Salvador).',
       milestones: [
         {
           period: '1492–1718',
           title: 'Guanahani Landfall & Era of Nassau Privateers',
           summary:
-            'On **12 October 1492**, Columbus made first Americas landfall on **Guanahani** (modern San Salvador); tragic enslavement devastated the Lucayan population, and by the early 1700s Nassau briefly became a notorious pirate republic before Britain restored royal control in **1718**.',
+            'On 12 October 1492, Columbus made first Americas landfall on Guanahani (modern San Salvador); tragic enslavement devastated the Lucayan population, and by the early 1700s Nassau briefly became a notorious pirate republic before Britain restored royal control in 1718.',
           keyFigure: 'Woodes Rogers (Royal Governor, 1718)',
         },
         {
           period: '1783–1838',
           title: 'Loyalist Planters & Abolition of Slavery',
           summary:
-            'After the American Revolution, British Loyalists and enslaved Africans arrived—doubling the population—until Britain’s **1834** Emancipation Act (full freedom in **1838**) reshaped island communities.',
+            'After the American Revolution, British Loyalists and enslaved Africans arrived—doubling the population—until Britain’s 1834 Emancipation Act (full freedom in 1838) reshaped island communities.',
         },
         {
           period: '1967–1973 & Present',
           title: 'Majority Rule & Independence',
           summary:
-            'Following Majority Rule in **1967** under **Sir Lynden Pindling**, The Bahamas achieved full independence on **10 July 1973** as a sovereign Commonwealth realm.',
+            'Following Majority Rule in 1967 under Sir Lynden Pindling, The Bahamas achieved full independence on 10 July 1973 as a sovereign Commonwealth realm.',
           keyFigure: 'Sir Lynden Pindling',
         },
       ],
@@ -168,9 +168,9 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Unlike mountainous volcanic islands farther south, The Bahamas consists entirely of **low-lying coral limestone** platforms rising gently above vast shallow carbonate sandbars.',
+        'Unlike mountainous volcanic islands farther south, The Bahamas consists entirely of low-lying coral limestone platforms rising gently above vast shallow carbonate sandbars.',
       landscapeOverview:
-        'Over **700 islands** (roughly 30 inhabited) and **2,400 cays** arc northwest–southeast across the Great and Little Bahama Banks. The highest natural point—**Mount Alvernia** on Cat Island—reaches just **63 metres**, while underwater sinkholes called **blue holes** plunge hundreds of metres straight down.',
+        'Over 700 islands (roughly 30 inhabited) and 2,400 cays arc northwest–southeast across the Great and Little Bahama Banks. The highest natural point—Mount Alvernia on Cat Island—reaches just 63 metres, while underwater sinkholes called blue holes plunge hundreds of metres straight down.',
       climateAndEcosystems:
         'Warm Gulf Stream currents sustain vibrant coral reefs, mangrove nurseries, wild Bahamian iguanas, and Great Inagua’s massive flocks of West Indian flamingos.',
       features: [
@@ -237,19 +237,19 @@ export const BAHAMAS_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Junkanoo’s Thunderous Boxing Day & New Year’s Parades',
           detail:
-            'Every **26 December** and **1 January** before dawn, Nassau’s Bay Street erupts with **Junkanoo**—elaborate hand-pasted crepe-paper costumes, goatskin *goombay* drums, brass horns, and cowbells rooted in West African and enslaved-era holiday traditions.',
+            'Every 26 December and 1 January before dawn, Nassau’s Bay Street erupts with Junkanoo—elaborate hand-pasted crepe-paper costumes, goatskin *goombay* drums, brass horns, and cowbells rooted in West African and enslaved-era holiday traditions.',
         },
         {
           category: 'Geography',
           title: 'Dean’s Blue Hole Plunges 202 Metres Beneath a Calm Cove',
           detail:
-            'Formed during Ice Age low sea levels when rainwater dissolved limestone caverns, **Dean’s Blue Hole** on Long Island drops **202 metres**—making it one of the deepest known marine blue holes on Earth.',
+            'Formed during Ice Age low sea levels when rainwater dissolved limestone caverns, Dean’s Blue Hole on Long Island drops 202 metres—making it one of the deepest known marine blue holes on Earth.',
         },
         {
           category: 'Nature',
           title: 'Why Harbour Island’s Sand Glows Pink',
           detail:
-            'Tiny single-celled marine organisms called **Foraminifera** grow bright pink-red shells on nearby coral reefs; after they die, wave action grinds and mixes them into Harbour Island’s white coral sand.',
+            'Tiny single-celled marine organisms called Foraminifera grow bright pink-red shells on nearby coral reefs; after they die, wave action grinds and mixes them into Harbour Island’s white coral sand.',
         },
       ],
       recap: [
