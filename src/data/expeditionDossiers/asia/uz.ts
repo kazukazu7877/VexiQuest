@@ -45,14 +45,14 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Middle white stripe edged top and bottom by slim red bars (#CE1126)',
           officialMeaning:
-            'White stands for peace, moral purity, and *"white gold"* (Uzbekistan’s historic cotton harvests); two thin red veins represent the vital life-force pulsing through every living creature.',
+            'White stands for peace, moral purity, and "white gold" (Uzbekistan’s historic cotton harvests); two thin red veins represent the vital life-force pulsing through every living creature.',
         },
         {
           name: 'Emerald Green Band & 12 Stars',
           hex: '#0099B5',
           proportionNote: 'Bottom green stripe (#1EB53A) · 12 stars + crescent in top hoist blue',
           officialMeaning:
-            'Green celebrates fertile oasis renewal and spring *Navruz*; the crescent honours reborn statehood and Muslim heritage; 12 stars represent Uzbekistan’s 12 historical-spiritual months/provinces (*viloyats*) and cosmic perfection (*3+4+5*).',
+            'Green celebrates fertile oasis renewal and spring *Navruz*; the crescent honours reborn statehood and Muslim heritage; 12 stars represent Uzbekistan’s 12 historical-spiritual months/provinces (*viloyats*) and cosmic perfection (3+4+5).',
         },
       ],
       evolution: [
@@ -105,7 +105,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Crossed for 2,500+ years by Silk Road traders in Sogdiana, Islamic Golden Age polymaths (Al-Khwarizmi, Avicenna, Al-Biruni), Amir Temur’s glowing 14th–15th century Samarkand Renaissance, Russian Tsarist and Soviet Uzbek SSR, and peaceful 1991 independence.',
       ancientRoots:
-        'Sogdian oasis cities Samarkand (*Afrasiab*) and Bukhara thrived bridging Han–Tang China with Persia and Rome; following Islamic Golden Age brilliance—where Al-Khwarizmi coined *"algebra"* and Avicenna (Ibn Sina) wrote medieval medicine’s canon—Central Asia blazed brilliantly under Timur.',
+        'Sogdian oasis cities Samarkand (*Afrasiab*) and Bukhara thrived bridging Han–Tang China with Persia and Rome; following Islamic Golden Age brilliance—where Al-Khwarizmi coined "algebra" and Avicenna (Ibn Sina) wrote medieval medicine’s canon—Central Asia blazed brilliantly under Timur.',
       milestones: [
         {
           period: '1370–1507',
@@ -124,7 +124,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           period: '1991–Present',
           title: 'Sovereign Republic, *Afrosiyob* Rail & Heritage Opening',
           summary:
-            'Proclaiming independence on 1 September 1991, modern Uzbekistan opened visa-free heritage routes, built Central Asia’s first high-speed *Afrosiyob* electric bullet train linking Tashkent–Samarkand–Bukhara, and boosted solar, copper/gold, and textile exports.',
+            'Proclaiming independence on 1 September 1991, modern Uzbekistan opened visa-free heritage routes, built Central Asia’s first high-speed Afrosiyob electric bullet train linking Tashkent–Samarkand–Bukhara, and boosted solar, copper/gold, and textile exports.',
         },
       ],
       modernNation:
@@ -177,7 +177,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Landmark',
           coords: [60.36, 41.378],
           metric: 'UNESCO brick fortress oasis towns along Amu Darya',
-          summary: 'Intact mud-walled minaret skyscapes and Silk Road trading *caravanserais*.',
+          summary: 'Intact mud-walled minaret skyscapes and Silk Road trading caravanserais.',
         },
         {
           name: 'Khazret Sultan (Gissar Range) & Kyzylkum Plains',
@@ -217,7 +217,7 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'determined',
-          text: "Discover Uzbekistan's double-landlocked trivia, Fergana cloud-pattern *Ikat* silk weaving, and towering *osh* festival cauldrons in Chapter 04!",
+          text: "Discover Uzbekistan's double-landlocked trivia, Fergana cloud-pattern Ikat silk weaving, and towering *osh* festival cauldrons in Chapter 04!",
         },
       },
     },
@@ -239,15 +239,15 @@ export const UZBEKISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Culture',
-          title: 'Margilan Artisans Weave Blurred *"Cloud-Bound"* Silk Ikat (*Atlas & Adras*)',
+          title: 'Margilan Artisans Weave Blurred "Cloud-Bound" Silk Ikat (*Atlas & Adras*)',
           detail:
-            'Recognised by UNESCO in 2017, craftsmen in Fergana’s Margilan hand-tie bundles of silk warp threads (*abrbandi*, literally "binding the clouds") through natural indigo and pomegranate dyes before weaving dazzling rainbow wavy fabrics.',
+            'Recognised by UNESCO in 2017, craftsmen in Fergana’s Margilan hand-tie bundles of silk warp threads (abrbandi, literally "binding the clouds") through natural indigo and pomegranate dyes before weaving dazzling rainbow wavy fabrics.',
         },
       ],
       recap: [
         'Uzbekistan is one of only two doubly landlocked countries on Earth (alongside Liechtenstein).',
         'Timurid astronomer-king Ulugh Beg measured Earth’s solar year accurately within 58 seconds back in 1437.',
-        'Margilan’s vibrant *abrbandi* silk-weaving craft holds UNESCO Intangible Cultural Heritage status.',
+        'Margilan’s vibrant abrbandi silk-weaving craft holds UNESCO Intangible Cultural Heritage status.',
       ],
       krisCommentary: {
         intro: {
