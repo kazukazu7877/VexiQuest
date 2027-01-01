@@ -196,7 +196,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look how flat and easy-travelling northern and central Poland sit along the Vistula—actually inspiring the country's very name from Slavic *Pole* meaning 'open field'!",
+          text: "Look how flat and easy-travelling northern and central Poland sit along the Vistula—actually inspiring the country's very name from Slavic Pole meaning 'open field'!",
         },
         landscape: {
           expression: 'curious',
@@ -228,7 +228,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Nature',
-          title: 'Saved the European Bison (*Żubr*) From Complete Wild Extinction',
+          title: 'Saved the European Bison (Żubr) From Complete Wild Extinction',
           detail:
             'After World War I poaching killed the very last wild Białowieża European bison in 1919, naturalists carefully bred just ~12 surviving zoo individuals inside Poland—restoring wild breeding herds back past thousands across Białowieża and Carpathian valleys today!',
         },
@@ -255,7 +255,7 @@ export const POLAND_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And whenever wild heavy *żubr* bison stride calmly across snowy Białowieża morning mist, remember how close Europe came to losing them permanently back in 1919!",
+          text: "And whenever wild heavy żubr bison stride calmly across snowy Białowieża morning mist, remember how close Europe came to losing them permanently back in 1919!",
         },
         recap: {
           expression: 'proud',
