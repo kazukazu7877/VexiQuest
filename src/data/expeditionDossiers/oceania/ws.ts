@@ -8,7 +8,7 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Anchored by emerald volcanic craters, forested lava cones, and open thatched *fale* villages across Polynesia, Samoa became the first Pacific Island state to regain independence in the twentieth century.',
     locationExplanation:
-      'Located centrally in Polynesia northeast of Fiji and east of the International Date Line (roughly halfway between Hawaii and New Zealand), the Independent State of Samoa centres on two lush volcanic islands—**Upolu** and larger **Savai’i**.',
+      'Located centrally in Polynesia northeast of Fiji and east of the International Date Line (roughly halfway between Hawaii and New Zealand), the Independent State of Samoa centres on two lush volcanic islands—Upolu and larger Savai’i.',
     nationalHighlight:
       'In December 2011 Samoa dramatically skipped an entire Friday across its calendar to realign clocks west of the International Date Line—and preserved *Fa’a Samoa* communal stewardship alongside ancestral *tatau* artistry.',
     krisA1: {
@@ -27,7 +27,7 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed jointly by royal chiefs **Tupua Tamasese Meaʻole** and **Malietoa Tanumafili II** during Samoa’s Trusteeship steps toward liberty, the five-star Southern Cross edition debuted on 24 February 1949 and flew unchanged on Independence Day, 1 January 1962.',
+        'Designed jointly by royal chiefs Tupua Tamasese Meaʻole and Malietoa Tanumafili II during Samoa’s Trusteeship steps toward liberty, the five-star Southern Cross edition debuted on 24 February 1949 and flew unchanged on Independence Day, 1 January 1962.',
       adoptedDate: '24 February 1949 (4-star base 26 May 1948; kept at independence 1 January 1962)',
       designerOrOrigin: 'Jointly crafted by Tupua Tamasese Meaʻole and Malietoa Tanumafili II',
       overview:
@@ -103,7 +103,7 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Recognized by archaeologists and oral traditions as a vital cradle of central Polynesian seafaring, Samoa endured nineteenth-century imperial rivalries and colonial partition before achieving peaceful Pacific-leading independence in 1962.',
       ancientRoots:
-        'By ~1000 BCE **Lapita potters** landed across Upolu’s submerged coastal bays (such as Mulifanua), seeding classic Ancestral **Polynesian** language, double-canoe engineering, and village chiefly council customs (*Fa’amatai*) before descendants radiated east across the Tahiti, Marquesas, Hawaii, and Aotearoa horizons.',
+        'By ~1000 BCE **Lapita potters** landed across Upolu’s submerged coastal bays (such as Mulifanua), seeding classic Ancestral Polynesian language, double-canoe engineering, and village chiefly council customs (*Fa’amatai*) before descendants radiated east across the Tahiti, Marquesas, Hawaii, and Aotearoa horizons.',
       milestones: [
         {
           period: '1899–1914',
@@ -115,14 +115,14 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
           period: '1926–1936',
           title: 'The Peaceful *Mau* Independence Movement',
           summary:
-            'Under the slogan *Samoa mo Samoa* (“Samoa for Samoans”), the grassroots **Mau** campaign organized strikes, boycotts, and dignified marches led by **Tupua Tamasese Lealofi III**—enduring tragedy when colonial police fired on peaceful marchers in Apia on 28 December 1929 (“Black Saturday”).',
+            'Under the slogan *Samoa mo Samoa* (“Samoa for Samoans”), the grassroots **Mau** campaign organized strikes, boycotts, and dignified marches led by Tupua Tamasese Lealofi III—enduring tragedy when colonial police fired on peaceful marchers in Apia on 28 December 1929 (“Black Saturday”).',
           keyFigure: 'Tupua Tamasese Lealofi III',
         },
         {
           period: '1 January 1962–Present',
           title: 'First Independent Pacific Island Nation',
           summary:
-            'Following sustained UN Trusteeship diplomacy, founding Prime Minister **Fiame Mataʻafa Faumuina Mulinuʻu II** guided Western Samoa to independence on **1 January 1962** (later led in 2021 by his daughter, Samoa’s first female Prime Minister Fiame Naomi Mataʻafa).',
+            'Following sustained UN Trusteeship diplomacy, founding Prime Minister Fiame Mataʻafa Faumuina Mulinuʻu II guided Western Samoa to independence on 1 January 1962 (later led in 2021 by his daughter, Samoa’s first female Prime Minister Fiame Naomi Mataʻafa).',
           keyFigure: 'Fiame Mataʻafa Faumuina Mulinuʻu II',
         },
       ],
@@ -160,9 +160,9 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Rising along an active volcanic chain across blue Polynesian seas, Samoa combines broad basalt shield cones, cascading jungle waterfalls, coastal coral lagoons, and dramatic blowholes.',
       landscapeOverview:
-        'Two principal volcanic islands dominate: sparsely populated, rugged **Savai’i** climbs symmetrically to cloud-draped **Mount Silisili (1,858 m)** bordered by blackened 1905–1911 Matavanu basalt flows, while denser **Upolu** rises across jagged central ridges overlooking Apia’s natural bay, terraced valleys, and volcanic sinkholes.',
+        'Two principal volcanic islands dominate: sparsely populated, rugged Savai’i climbs symmetrically to cloud-draped Mount Silisili (1,858 m) bordered by blackened 1905–1911 Matavanu basalt flows, while denser Upolu rises across jagged central ridges overlooking Apia’s natural bay, terraced valleys, and volcanic sinkholes.',
       climateAndEcosystems:
-        'Southeast trade winds nourish humid tropical rainforests housing endemic tooth-billed pigeons (*manumea*) and flying foxes, ringed by vivid lagoon coral reefs and thundering southern **Alofaaga Blowholes**.',
+        'Southeast trade winds nourish humid tropical rainforests housing endemic tooth-billed pigeons (*manumea*) and flying foxes, ringed by vivid lagoon coral reefs and thundering southern Alofaaga Blowholes.',
       features: [
         {
           name: 'Mount Silisili (Savai’i Highland Massif)',
@@ -239,7 +239,7 @@ export const SAMOA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Robert Louis Stevenson (“Tusitala”) & *Fa’a Samoa*',
           detail:
-            'Author of *Treasure Island* and *Strange Case of Dr Jekyll and Mr Hyde*, Scottish writer Robert Louis Stevenson lived his final years outside Apia—honoured lovingly by Samoans as **Tusitala** (“Teller of Tales”) atop green Mount Vaea.',
+            'Author of *Treasure Island* and *Strange Case of Dr Jekyll and Mr Hyde*, Scottish writer Robert Louis Stevenson lived his final years outside Apia—honoured lovingly by Samoans as Tusitala (“Teller of Tales”) atop green Mount Vaea.',
         },
       ],
       recap: [
