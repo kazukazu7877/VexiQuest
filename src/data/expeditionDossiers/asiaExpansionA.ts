@@ -645,7 +645,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
           },
           anatomy: {
             expression: 'explaining',
-            text: "Notice how classical Javanese kitchens actually named this pairing *gula-kelapa*—brownish-red palm sugar paired with bright white coconut flesh!",
+            text: "Notice how classical Javanese kitchens actually named this pairing gula-kelapa—brownish-red palm sugar paired with bright white coconut flesh!",
           },
           meanings: {
             expression: 'happy',
@@ -716,7 +716,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
           },
           modern: {
             expression: 'happy',
-            text: "Modern Indonesia weaves hundreds of ethnic heritages together around *Bhinneka Tunggal Ika*—an Old Javanese phrase translating to 'Unity in Diversity'.",
+            text: "Modern Indonesia weaves hundreds of ethnic heritages together around Bhinneka Tunggal Ika—an Old Javanese phrase translating to 'Unity in Diversity'.",
           },
           recap: {
             expression: 'determined',
