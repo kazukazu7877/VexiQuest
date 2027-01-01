@@ -103,7 +103,7 @@ export const LAOS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Anchored in the illustrious 14th-century Kingdom of Lan Xang (*"Land of a Million Elephants"*), fractured later into Luang Prabang, Vientiane, and Champasak realms under Siamese influence before French protectorate consolidation (1893), 1953 sovereignty, devastating Vietnam War spillover, and 1975 republic.',
+        'Anchored in the illustrious 14th-century Kingdom of Lan Xang ("Land of a Million Elephants"), fractured later into Luang Prabang, Vientiane, and Champasak realms under Siamese influence before French protectorate consolidation (1893), 1953 sovereignty, devastating Vietnam War spillover, and 1975 republic.',
       ancientRoots:
         'Along Xiangkhouang plains, mysterious Iron Age jar-carving peoples raised massive sandstone funerary vessels ~500 BCE–500 CE before Tai–Lao prince Fa Ngum unified Mekong basins in 1353, inaugurating Lan Xang centred cleanly around serene temple capital Luang Prabang.',
       milestones: [
@@ -118,7 +118,7 @@ export const LAOS_DOSSIER: CountryExpeditionDossier = {
           period: '1953–1975',
           title: 'Independence, "Secret War" & Birth of Lao PDR',
           summary:
-            'Independent from France under the 1953–1954 Geneva Accords, peaceful Laos endured tragically heavy U.S. bombing along the eastern Ho Chi Minh Trail (1964–1973)—leaving millions of dangerous unexploded cluster munitions (*UXO*)—before Pathet Lao proclaimed the Lao People’s Democratic Republic on 2 December 1975.',
+            'Independent from France under the 1953–1954 Geneva Accords, peaceful Laos endured tragically heavy U.S. bombing along the eastern Ho Chi Minh Trail (1964–1973)—leaving millions of dangerous unexploded cluster munitions (UXO)—before Pathet Lao proclaimed the Lao People’s Democratic Republic on 2 December 1975.',
         },
         {
           period: '1986–Present',
@@ -233,7 +233,7 @@ export const LAOS_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Culture',
-          title: 'Every Dawn in Luang Prabang, Silent Alms Giving Honours Centred *Sticky Rice*',
+          title: 'Every Dawn in Luang Prabang, Silent Alms Giving Honours Centred Sticky Rice',
           detail:
             'Before sunrise along quiet Luang Prabang temple lanes, saffron-robed Buddhist monks walk barefoot in silent file collecting steamed khao niao (glutinous sticky rice)—rolled cleanly into warm bite-sized balls inside woven bamboo *tip khao* baskets that anchor Lao daily cuisine.',
         },
@@ -241,13 +241,13 @@ export const LAOS_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'The Bamboo Mouth-Organ *Khene* Holds UNESCO Intangible Cultural Heritage',
           detail:
-            'Crafted neatly from graduated bamboo pipes fitted with metal free-reeds (*Khene*, UNESCO 2017), skilled players breathe simultaneously inhaling AND exhaling to weave shimmering continuous polyphonic chords echoing gently through Mekong festivals (*Lam Vong*).',
+            'Crafted neatly from graduated bamboo pipes fitted with metal free-reeds (Khene, UNESCO 2017), skilled players breathe simultaneously inhaling AND exhaling to weave shimmering continuous polyphonic chords echoing gently through Mekong festivals (*Lam Vong*).',
         },
       ],
       recap: [
         'Over 2,100 Iron Age sandstone megaliths dot Xiangkhouang’s UNESCO Plain of Jars.',
         'Glutinous sticky rice (*khao niao*) served in woven bamboo baskets lies at the heart of Lao hospitality.',
-        'The continuous-breathing bamboo *khene* mouth-organ is inscribed by UNESCO.',
+        'The continuous-breathing bamboo khene mouth-organ is inscribed by UNESCO.',
       ],
       krisCommentary: {
         intro: {
