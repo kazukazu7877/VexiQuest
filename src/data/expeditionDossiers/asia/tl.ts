@@ -245,7 +245,7 @@ export const TIMOR_LESTE_DOSSIER: CountryExpeditionDossier = {
     },
     didYouKnow: {
       intro:
-        'Record-shattering coral reefs, UNESCO-listed *tais* handwoven textiles, and a national creation myth honouring crocodiles illuminate Timor-Leste.',
+        'Record-shattering coral reefs, UNESCO-listed tais handwoven textiles, and a national creation myth honouring crocodiles illuminate Timor-Leste.',
       items: [
         {
           category: 'Nature',
@@ -255,7 +255,7 @@ export const TIMOR_LESTE_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Culture',
-          title: 'Handwoven *Tais* Textiles Earned Urgent UNESCO Protection',
+          title: 'Handwoven Tais Textiles Earned Urgent UNESCO Protection',
           detail:
             'Woven mainly by women on backstrap looms using naturally dyed cotton, Timor-Leste’s striped tais cloth marks births, weddings, and sacred *uma lulik* totemic houses—inscribed on UNESCO’s Intangible Cultural Heritage List in 2021.',
         },
@@ -263,12 +263,12 @@ export const TIMOR_LESTE_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Legend Says Timor Island Was Formed by a Grateful Crocodile',
           detail:
-            'Traditional Timorese folklore tells of a kind boy who rescued a stranded baby crocodile (*Lafaek*); when the crocodile grew old, it transformed its scaly body into the mountainous island of Timor so the boy and his descendants could live safely forever.',
+            'Traditional Timorese folklore tells of a kind boy who rescued a stranded baby crocodile (Lafaek); when the crocodile grew old, it transformed its scaly body into the mountainous island of Timor so the boy and his descendants could live safely forever.',
         },
       ],
       recap: [
         'Atauro Island’s surrounding Coral Triangle reefs set global records for fish species density.',
-        'UNESCO-recognized *tais* cloth weaves regional geometric motifs on backstrap looms.',
+        'UNESCO-recognized tais cloth weaves regional geometric motifs on backstrap looms.',
         'Timor Island’s jagged mountain spine resembles—and is celebrated as—the legendary "Grandfather Crocodile."',
       ],
       krisCommentary: {
@@ -278,7 +278,7 @@ export const TIMOR_LESTE_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Look at the silhouette of Timor Island on a map from above—that bumpy spine and long tail actually look remarkably like a giant resting crocodile (*Lafaek*)!",
+          text: "Look at the silhouette of Timor Island on a map from above—that bumpy spine and long tail actually look remarkably like a giant resting crocodile (Lafaek)!",
         },
         discoveriesB: {
           expression: 'happy',
