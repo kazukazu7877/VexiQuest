@@ -6,11 +6,11 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Known across the Caribbean as the **Nature Island**, steep volcanic Dominica rises out of the Windward Islands in a tangle of cloud forests, roaring waterfalls, and steaming geothermal springs.',
+      'Known across the Caribbean as the Nature Island, steep volcanic Dominica rises out of the Windward Islands in a tangle of cloud forests, roaring waterfalls, and steaming geothermal springs.',
     locationExplanation:
       'Positioned between the French islands of Guadeloupe to the north and Martinique to the south, the Commonwealth of Dominica (not to be confused with the Dominican Republic) is a rugged volcanic peak-chain.',
     nationalHighlight:
-      'Famed for one of the **only national flags on Earth featuring purple** (on its **Sisserou parrot**), the **UNESCO Morne Trois Pitons National Park**, **Boiling Lake** (world’s second-largest hot spring), and the indigenous **Kalinago Territory**.',
+      'Famed for one of the only national flags on Earth featuring purple (on its **Sisserou parrot**), the UNESCO Morne Trois Pitons National Park, **Boiling Lake** (world’s second-largest hot spring), and the indigenous Kalinago Territory.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Dominica—the Nature Island! Look right at the centre of that green cross flag: the Sisserou parrot wears genuine purple feathers, making Dominica one of the rarest flags in the world!",
@@ -27,7 +27,7 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **3 November 1978**—Independence Day—and refined slightly in 1981, 1988, and 1990, Dominica’s 1:2 flag was designed by **Alwin Bully** and stands out globally for its vivid **purple-breasted Sisserou parrot**.',
+        'Adopted on 3 November 1978—Independence Day—and refined slightly in 1981, 1988, and 1990, Dominica’s 1:2 flag was designed by Alwin Bully and stands out globally for its vivid purple-breasted Sisserou parrot.',
       adoptedDate: '3 November 1978 (current parrot orientation 1990)',
       designerOrOrigin: 'Alwin Bully (Dominican playwright and artist)',
       overview:
@@ -45,7 +45,7 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FCD116',
           proportionNote: 'Three-stripe cross dividing the field',
           officialMeaning:
-            'The cross reflects Christian heritage; **yellow** honours sunshine and Kalinago people, **black** (#000000) honours African heritage and fertile volcanic soil, and **white** (#FFFFFF) honours clear rivers and purity.',
+            'The cross reflects Christian heritage; yellow honours sunshine and Kalinago people, black (#000000) honours African heritage and fertile volcanic soil, and white (#FFFFFF) honours clear rivers and purity.',
         },
         {
           name: 'Red Central Disc',
@@ -63,7 +63,7 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Alongside Nicaragua’s tiny rainbow, Dominica is famously one of **only two sovereign national flags** in the world containing the colour **purple**.',
+        'Alongside Nicaragua’s tiny rainbow, Dominica is famously one of only two sovereign national flags in the world containing the colour purple.',
       evolution: [
         {
           era: '1955–1965',
@@ -120,27 +120,27 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Protected for centuries by steep volcanic cliffs and fierce **Kalinago** resistance, Dominica changed hands between France and Britain before winning independence as a republic in **1978**.',
+        'Protected for centuries by steep volcanic cliffs and fierce Kalinago resistance, Dominica changed hands between France and Britain before winning independence as a republic in 1978.',
       ancientRoots:
-        'Known to **Kalinago** people as **Waitukubuli** ("Tall is her body"), Dominica became a stronghold of indigenous resistance after European arrival—so rugged that Spain never settled it and France and Britain declared it neutral for decades.',
+        'Known to Kalinago people as Waitukubuli ("Tall is her body"), Dominica became a stronghold of indigenous resistance after European arrival—so rugged that Spain never settled it and France and Britain declared it neutral for decades.',
       milestones: [
         {
           period: '1763–1838',
           title: 'British Colony, Maroons & Emancipation',
           summary:
-            'Ceded to Britain in **1763** (with brief French occupations), Dominica saw steep mountain communities of escaped enslaved people (**Maroons**) resist plantation rule until full emancipation in **1838**; a **Carib Reserve** (now **Kalinago Territory**) was established in **1903**.',
+            'Ceded to Britain in 1763 (with brief French occupations), Dominica saw steep mountain communities of escaped enslaved people (Maroons) resist plantation rule until full emancipation in 1838; a Carib Reserve (now Kalinago Territory) was established in 1903.',
         },
         {
           period: '1978',
           title: 'Independence as a Commonwealth Republic',
           summary:
-            'Unlike most British Caribbean islands that kept the monarch at independence, Dominica became a **parliamentary republic** directly on **3 November 1978** under Prime Minister **Patrick John**.',
+            'Unlike most British Caribbean islands that kept the monarch at independence, Dominica became a parliamentary republic directly on 3 November 1978 under Prime Minister Patrick John.',
         },
         {
           period: '1980–Present',
           title: 'Dame Eugenia Charles & Climate Resilience',
           summary:
-            'In **1980**, **Dame Mary Eugenia Charles** became the Caribbean’s first elected female Prime Minister; after Hurricane Maria struck in **2017**, Dominica pledged to become the world’s first climate-resilient nation.',
+            'In 1980, Dame Mary Eugenia Charles became the Caribbean’s first elected female Prime Minister; after Hurricane Maria struck in 2017, Dominica pledged to become the world’s first climate-resilient nation.',
           keyFigure: 'Dame Mary Eugenia Charles',
         },
       ],
@@ -176,11 +176,11 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Dominica is arguably the most mountainous, forested, and geothermally active island in the Lesser Antilles—sliced by **365 rivers** and crowned by **Morne Diablotins**.',
+        'Dominica is arguably the most mountainous, forested, and geothermally active island in the Lesser Antilles—sliced by 365 rivers and crowned by Morne Diablotins.',
       landscapeOverview:
-        'A spine of young volcanic peaks runs north–south, led by **Morne Diablotins (1,447 m)** and **Morne Trois Pitons (1,342 m)**. Sheer emerald ridges drop into black-sand coves, hot sulfur springs, and **Trafalgar Falls**.',
+        'A spine of young volcanic peaks runs north–south, led by Morne Diablotins (1,447 m) and Morne Trois Pitons (1,342 m). Sheer emerald ridges drop into black-sand coves, hot sulfur springs, and Trafalgar Falls.',
       climateAndEcosystems:
-        'Heavy tropical mountain rainfall feeds dense cloud forest—habitat for the endangered **Sisserou** and **Jaco** parrots—while deep offshore trenches host resident **sperm whales** year-round.',
+        'Heavy tropical mountain rainfall feeds dense cloud forest—habitat for the endangered Sisserou and Jaco parrots—while deep offshore trenches host resident sperm whales year-round.',
       features: [
         {
           name: 'Morne Trois Pitons National Park & Boiling Lake',
@@ -245,19 +245,19 @@ export const DOMINICA_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Boiling Lake Is the World’s Second-Largest Hot Spring Lake',
           detail:
-            'Tucked inside **Morne Trois Pitons National Park**, **Boiling Lake** is a flooded fumarole roughly **60 metres wide** whose grey-blue water bubbles near **82–92 °C** along its edges—second in size only to New Zealand’s Frying Pan Lake.',
+            'Tucked inside Morne Trois Pitons National Park, Boiling Lake is a flooded fumarole roughly 60 metres wide whose grey-blue water bubbles near 82–92 °C along its edges—second in size only to New Zealand’s Frying Pan Lake.',
         },
         {
           category: 'Geography',
           title: 'The 185-km Waitukubuli National Trail Crosses the Entire Island',
           detail:
-            'Opened as the Caribbean’s **first long-distance walking trail**, the **14-segment Waitukubuli National Trail** winds 185 kilometres from Scotts Head in the south through Kalinago villages and cloud forests to Cabrits National Park in the north.',
+            'Opened as the Caribbean’s first long-distance walking trail, the 14-segment Waitukubuli National Trail winds 185 kilometres from Scotts Head in the south through Kalinago villages and cloud forests to Cabrits National Park in the north.',
         },
         {
           category: 'Culture',
           title: 'One of Only Two National Flags with Purple',
           detail:
-            'Thanks to the **purple-breasted Sisserou parrot** at its heart, Dominica joins **Nicaragua** as one of only two sovereign countries on Earth whose national flag features purple.',
+            'Thanks to the purple-breasted Sisserou parrot at its heart, Dominica joins Nicaragua as one of only two sovereign countries on Earth whose national flag features purple.',
         },
       ],
       recap: [
