@@ -10,7 +10,7 @@ export const NAURU_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Isolated in the central Pacific southwest of Kiribati and northeast of the Solomon Islands (~42 kilometres south of the Equator), Nauru spans just 21 square kilometres framed by a single coastal ring road.',
     nationalHighlight:
-      'Rare among nations, Nauru has no official capital city—parliament and ministries stand in coastal **Yaren District**—and its century-long phosphate-mining story shaped one of the modern Pacific’s most dramatic economic booms and transformations.',
+      'Rare among nations, Nauru has no official capital city—parliament and ministries stand in coastal Yaren District—and its century-long phosphate-mining story shaped one of the modern Pacific’s most dramatic economic booms and transformations.',
     krisA1: {
       expression: 'curious',
       text: "Welcome to tiny Nauru! Look straight at the geography hidden inside this bold navy-and-gold banner: that crisp yellow horizontal line isn't decorative—it marks the EQUATOR right above a 12-pointed star!",
@@ -104,7 +104,7 @@ export const NAURU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled across three thousand years by twelve seafaring clans, Nauru’s modern trajectory turned abruptly around 1900 when geologists realised the entire rocky plateau consisted of ultra-high-grade phosphate ore.',
       ancientRoots:
-        'Austronesian Micronesian settlers reached Nauru by ~1000 BCE—organizing into **twelve distinct matrilineal tribes** sustained by reef fishing, pandanus harvests, and milkfish aquaculture raised inside sheltered inland **Buada Lagoon**.',
+        'Austronesian Micronesian settlers reached Nauru by ~1000 BCE—organizing into twelve distinct matrilineal tribes sustained by reef fishing, pandanus harvests, and milkfish aquaculture raised inside sheltered inland Buada Lagoon.',
       milestones: [
         {
           period: '1888–1945',
@@ -116,7 +116,7 @@ export const NAURU_DOSSIER: CountryExpeditionDossier = {
           period: '31 January 1968',
           title: 'Sovereignty & 1970s Phosphate Wealth Peak',
           summary:
-            'Negotiated under founding President **Hammer DeRoburt**, Nauru achieved independence on 31 January 1968 and purchased full control of the phosphate industry in 1970—briefly lifting per-capita income to among the highest levels in the world.',
+            'Negotiated under founding President Hammer DeRoburt, Nauru achieved independence on 31 January 1968 and purchased full control of the phosphate industry in 1970—briefly lifting per-capita income to among the highest levels in the world.',
           keyFigure: 'Hammer DeRoburt',
         },
         {
@@ -160,7 +160,7 @@ export const NAURU_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Built like a single raised limestone bowl framed by sandy palm-fringed beaches and a narrow coastal terrace, Nauru has no navigable rivers, no sister islands, and roughly 19 km of total shoreline.',
       landscapeOverview:
-        'Unlike low sunken lagoons, Nauru is a **makatea**—an uplifted coral limestone pedestal encircling a flat barren central plateau known locally as **Topside** pitted with tall jagged limestone pinnacles left between century-old phosphate excavations, peaking at **Command Ridge (71 m)** above verdant green **Buada Lagoon**.',
+        'Unlike low sunken lagoons, Nauru is a **makatea**—an uplifted coral limestone pedestal encircling a flat barren central plateau known locally as Topside pitted with tall jagged limestone pinnacles left between century-old phosphate excavations, peaking at Command Ridge (71 m) above verdant green Buada Lagoon.',
       climateAndEcosystems:
         'Tropical equatorial sun stays hot (~27–32 °C) year-round tempered by easterly breezes—though periodic *La Niña* shifts can bring severe multi-month dry spells making rooftop catchment and seawater desalination crucial.',
       features: [
@@ -233,13 +233,13 @@ export const NAURU_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'No Designated Official Capital City',
           detail:
-            'Constitutionally Nauru designates no formal capital city—leaving all fourteen administrative districts equal while Parliament House and ministries sit cleanly in southern **Yaren District** as the *de facto* seat.',
+            'Constitutionally Nauru designates no formal capital city—leaving all fourteen administrative districts equal while Parliament House and ministries sit cleanly in southern Yaren District as the *de facto* seat.',
         },
         {
           category: 'Tradition',
           title: 'Taming Frigatebirds (*Itibwer*) & Nauruan Language Uniqueness',
           detail:
-            'Traditional hunters caught wild black noddies and domesticated frigatebirds perched atop coastal wooden frames, while indigenous **Nauruan** stands as a distinct Micronesian language unrelated closely even to its closest Pacific neighbours.',
+            'Traditional hunters caught wild black noddies and domesticated frigatebirds perched atop coastal wooden frames, while indigenous Nauruan stands as a distinct Micronesian language unrelated closely even to its closest Pacific neighbours.',
         },
       ],
       recap: [
