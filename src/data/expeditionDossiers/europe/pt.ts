@@ -52,7 +52,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
           hex: '#003399',
           proportionNote: 'White shield dotted with five blue shields inside red border',
           officialMeaning:
-            'Connects modern republican Portugal to medieval origins under first King Afonso Henriques (the five blue *quinas* holding white *bezants*) encircled by seven golden castles symbolizing territorial consolidation.',
+            'Connects modern republican Portugal to medieval origins under first King Afonso Henriques (the five blue *quinas* holding white bezants) encircled by seven golden castles symbolizing territorial consolidation.',
         },
       ],
       evolution: [
@@ -76,7 +76,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Adopted after the 1910 Republic in an unusual 2:5 green to 3:5 crimson ratio.',
         'The golden armillary sphere pays tribute to Portugal’s global Age of Navigation.',
-        'Centred heraldic *quinas* shields carry medieval lineage back to founder Afonso Henriques.',
+        'Centred heraldic quinas shields carry medieval lineage back to founder Afonso Henriques.',
       ],
       krisCommentary: {
         intro: {
@@ -105,7 +105,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Emerging early along western Iberia in the 12th century, Portugal secured Europe’s oldest stable mainland frontier in 1297 before launching transatlantic and Indian Ocean maritime routes, rebuilding after Lisbon’s 1755 quake, and embracing peaceful democracy in 1974.',
       ancientRoots:
-        'Prehistoric megalith builders, Celtic-speaking Lusitanians, and Roman *Lusitania* towns preceded centuries of Islamic *al-Andalus* scholarship until Afonso Henriques secured recognition of the independent Kingdom of Portugal in 1143 (stabilized by the 1297 Treaty of Alcañices).',
+        'Prehistoric megalith builders, Celtic-speaking Lusitanians, and Roman Lusitania towns preceded centuries of Islamic *al-Andalus* scholarship until Afonso Henriques secured recognition of the independent Kingdom of Portugal in 1143 (stabilized by the 1297 Treaty of Alcañices).',
       milestones: [
         {
           period: '1415–1580',
@@ -141,7 +141,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Look how clever Marquis of Pombal's 1755 quake reconstruction was in Lisbon's Baixa district: soldiers even marched around giant wooden street models simulating tremors to design Portugal's first earthquake-resistant 'cage' (*gaiola*) frames!",
+          text: "Look how clever Marquis of Pombal's 1755 quake reconstruction was in Lisbon's Baixa district: soldiers even marched around giant wooden street models simulating tremors to design Portugal's first earthquake-resistant 'cage' (gaiola) frames!",
         },
         timeline: {
           expression: 'happy',
@@ -246,7 +246,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Portugal and the United Kingdom share the world’s oldest still-valid alliance from 1373/1386.',
-        'Alentejo *montado* oak forests supply roughly half Earth’s cork sustainably without cutting down trees.',
+        'Alentejo montado oak forests supply roughly half Earth’s cork sustainably without cutting down trees.',
         'A five-kilometre-deep offshore canyon focuses colossal ocean waves right at Nazaré beach.',
       ],
       krisCommentary: {
