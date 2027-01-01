@@ -6,11 +6,11 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Anchored across vast golden sands of the **Karakum Desert**, marble-clad capital boulevards, ancient Silk Road oasis ruins at **Merv**, and Caspian shores, Turkmenistan bridges Central Asia and ancient Persia.',
+      'Anchored across vast golden sands of the **Karakum Desert**, marble-clad capital boulevards, ancient Silk Road oasis ruins at Merv, and Caspian shores, Turkmenistan bridges Central Asia and ancient Persia.',
     locationExplanation:
-      'Bordered west by the landlocked **Caspian Sea**, Turkmenistan meets Kazakhstan and Uzbekistan across its northern steppe, and Iran and Afghanistan along rugged southern Kopet Dag ridges.',
+      'Bordered west by the landlocked Caspian Sea, Turkmenistan meets Kazakhstan and Uzbekistan across its northern steppe, and Iran and Afghanistan along rugged southern Kopet Dag ridges.',
     nationalHighlight:
-      'UNESCO Silk Road metropolises **Merv** and **Parthian Nisa**, golden **Akhal-Teke** horses, and Earth’s only national flag woven directly with **five traditional tribal carpet medallions** define Turkmenistan.',
+      'UNESCO Silk Road metropolises Merv and Parthian Nisa, golden **Akhal-Teke** horses, and Earth’s only national flag woven directly with five traditional tribal carpet medallions define Turkmenistan.',
     krisA1: {
       expression: 'friendly',
       text: "Salam! Welcome to Turkmenistan. Look closely at that deep crimson vertical band near the flagpole—five detailed woven carpet medallions run straight down the silk.",
@@ -27,7 +27,7 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted following independence (original version **19 February 1992**, refined in proportion and olive branches in **2001**), Turkmenistan flies one of the world’s most detailed national flags.',
+        'Adopted following independence (original version 19 February 1992, refined in proportion and olive branches in 2001), Turkmenistan flies one of the world’s most detailed national flags.',
       adoptedDate: '24 January 2001 (original post-Soviet independence design adopted 19 February 1992)',
       designerOrOrigin: 'Developed after independence combining national green with five historic Turkmen tribe carpet guls',
       overview:
@@ -111,33 +111,33 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Crossed by Alexander the Great, early **Parthian** kings, **Seljuk** Turks, and Mongol conquerors, Turkmenistan’s desert oases anchored some of Eurasia’s richest **Silk Road** trade cities before Russian conquest, Soviet statehood, and independence in **1991**.',
+        'Crossed by Alexander the Great, early Parthian kings, Seljuk Turks, and Mongol conquerors, Turkmenistan’s desert oases anchored some of Eurasia’s richest Silk Road trade cities before Russian conquest, Soviet statehood, and independence in 1991.',
       ancientRoots:
-        'Bronze Age **Margiana** (*Gonur Depe*, c. 2200–1700 BCE) engineered sophisticated mud-brick citadels and bronze seals along the Murghab delta long before ancient **Nisa** became an early royal capital of the **Parthian Empire** (3rd century BCE).',
+        'Bronze Age Margiana (*Gonur Depe*, c. 2200–1700 BCE) engineered sophisticated mud-brick citadels and bronze seals along the Murghab delta long before ancient Nisa became an early royal capital of the Parthian Empire (3rd century BCE).',
       milestones: [
         {
           period: '11th–13th Century',
           title: 'Great Seljuk Metropolis of Merv',
           summary:
-            'Under **Seljuk Sultan Sanjar**, irrigated **Merv** expanded with grand libraries, glazed tile domes, and Silk Road bazaars—ranked among the largest cities on Earth before Mongol invasions in **1221**.',
+            'Under Seljuk Sultan Sanjar, irrigated Merv expanded with grand libraries, glazed tile domes, and Silk Road bazaars—ranked among the largest cities on Earth before Mongol invasions in 1221.',
           keyFigure: 'Sultan Ahmad Sanjar',
         },
         {
           period: '1881–1991',
           title: 'Russian Empire Conquest & Soviet Republic',
           summary:
-            'Following resistance at **Geok Tepe** (**1881**), Tsarist Russia laid the Trans-Caspian Railway across the Karakum; later, Soviet planners constructed the massive **Karakum Canal** bringing Amu Darya water westward.',
+            'Following resistance at Geok Tepe (1881), Tsarist Russia laid the Trans-Caspian Railway across the Karakum; later, Soviet planners constructed the massive Karakum Canal bringing Amu Darya water westward.',
         },
         {
           period: '1991–Present',
           title: 'Independent Republic & Permanent Neutrality',
           summary:
-            'Declaring independence on **27 October 1991** and earning formal **UN General Assembly Permanent Neutrality** status in **December 1995**, Turkmenistan developed vast natural gas reserves across the **Galkynysh** field.',
+            'Declaring independence on 27 October 1991 and earning formal UN General Assembly Permanent Neutrality status in December 1995, Turkmenistan developed vast natural gas reserves across the Galkynysh field.',
           keyFigure: 'Saparmurat Niyazov (first president, 1991–2006)',
         },
       ],
       modernNation:
-        'Governed as an energy-exporting republic around gleaming white-marble **Ashgabat** and the expanded **Turkmenbashi** Caspian port, modern Turkmenistan leans heavily on natural gas exports, desert cotton oases, and Eurasian transit corridors.',
+        'Governed as an energy-exporting republic around gleaming white-marble Ashgabat and the expanded Turkmenbashi Caspian port, modern Turkmenistan leans heavily on natural gas exports, desert cotton oases, and Eurasian transit corridors.',
       recap: [
         'Bronze Age Gonur Depe and Parthian Nisa reveal over four millennia of oasis civilisation.',
         'Medieval Seljuk Merv thrived as one of the world’s premier Silk Road learning centres.',
@@ -146,15 +146,15 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Picture huge camel caravans resting inside walled clay **Merv** halfway between China's Xi'an and the Mediterranean Sea.",
+          text: "Picture huge camel caravans resting inside walled clay Merv halfway between China's Xi'an and the Mediterranean Sea.",
         },
         roots: {
           expression: 'curious',
-          text: "At ancient **Nisa** outside Ashgabat, archaeologists uncovered carved **ivory drinking horns (*rhytons*)** blending Greek myth figures with Iranian horsemen.",
+          text: "At ancient Nisa outside Ashgabat, archaeologists uncovered carved ivory drinking horns (*rhytons*) blending Greek myth figures with Iranian horsemen.",
         },
         timeline: {
           expression: 'surprised',
-          text: "Sultan Sanjar's great square brick **Mausoleum at Merv** still stands tall across open desert plain nearly nine hundred years later.",
+          text: "Sultan Sanjar's great square brick Mausoleum at Merv still stands tall across open desert plain nearly nine hundred years later.",
         },
         modern: {
           expression: 'explaining',
@@ -168,11 +168,11 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'More than **80% of Turkmenistan** lies inside the arid dunes and clay *takyr* flats of the **Karakum Desert**, bordered west by the **Caspian Sea** and south by earthquake-active **Kopet Dag** foothills.',
+        'More than 80% of Turkmenistan lies inside the arid dunes and clay *takyr* flats of the Karakum Desert, bordered west by the Caspian Sea and south by earthquake-active Kopet Dag foothills.',
       landscapeOverview:
-        'Moving southwest from the **Amu Darya** river valley across wind-carved **Karakum** ridges (`~350,000 km²`), land rises sharply along the **Kopet Dag** escarpment while **Koytendag (Kugitangtau)** in the far east climbs to **Aýrybaba (3,138 m)** and preserves over **1,500** fossilised Jurassic **dinosaur footprints**.',
+        'Moving southwest from the Amu Darya river valley across wind-carved Karakum ridges (`~350,000 km²`), land rises sharply along the Kopet Dag escarpment while Koytendag (Kugitangtau) in the far east climbs to Aýrybaba (3,138 m) and preserves over 1,500 fossilised Jurassic dinosaur footprints.',
       climateAndEcosystems:
-        'Dry continental extremes bring sizzling +45 °C desert summers and brisk winters; rare **Karakum saxaul** scrub, migratory Caspian waterfowl at **Garabogazköl** lagoon, and rugged mountain **Persian leopards** and **markhor** goats inhabit remote sanctuaries.',
+        'Dry continental extremes bring sizzling +45 °C desert summers and brisk winters; rare Karakum saxaul scrub, migratory Caspian waterfowl at Garabogazköl lagoon, and rugged mountain Persian leopards and markhor goats inhabit remote sanctuaries.',
       features: [
         {
           name: 'Karakum Desert & Darvaza Gas Crater',
@@ -214,15 +214,15 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'surprised',
-          text: "Wait until you walk across limestone slabs in eastern **Koytendag**—real **150-million-year-old dinosaur footprints** run right up tilted rock hillsides.",
+          text: "Wait until you walk across limestone slabs in eastern Koytendag—real 150-million-year-old dinosaur footprints run right up tilted rock hillsides.",
         },
         climate: {
           expression: 'curious',
-          text: "Look at northwestern **Garabogazköl**—water rushes continuously from the Caspian Sea through a narrow channel and evaporates rapidly under dry desert wind.",
+          text: "Look at northwestern Garabogazköl—water rushes continuously from the Caspian Sea through a narrow channel and evaporates rapidly under dry desert wind.",
         },
         landmarks: {
           expression: 'explaining',
-          text: "And at **Darvaza**, desert silence breaks into soft orange glow inside a crater roughly **70 metres wide**.",
+          text: "And at Darvaza, desert silence breaks into soft orange glow inside a crater roughly 70 metres wide.",
         },
         recap: {
           expression: 'determined',
@@ -238,19 +238,19 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Akhal-Teke Horses Often Have a Shimmering Golden Coat',
           detail:
-            'Bred across the Akhal oasis for millennia and placed right inside Turkmenistan’s national emblem, **Akhal-Teke** horses possess uniquely structured translucent hair shafts that bend light like silk, giving cream and palomino coats a gleaming **metallic gold sheen**.',
+            'Bred across the Akhal oasis for millennia and placed right inside Turkmenistan’s national emblem, Akhal-Teke horses possess uniquely structured translucent hair shafts that bend light like silk, giving cream and palomino coats a gleaming metallic gold sheen.',
         },
         {
           category: 'Architecture',
           title: 'Ashgabat Holds a Guinness Record for White Marble Buildings',
           detail:
-            'Rebuilt extensively after the devastating **1948 earthquake**, central Ashgabat entered the **2013 Guinness World Records** for the highest concentration of **white marble-clad buildings** anywhere on Earth—over **540 structures** sheathing avenues in bright stone.',
+            'Rebuilt extensively after the devastating 1948 earthquake, central Ashgabat entered the 2013 Guinness World Records for the highest concentration of white marble-clad buildings anywhere on Earth—over 540 structures sheathing avenues in bright stone.',
         },
         {
           category: 'Culture',
           title: 'Traditional Turkmen Carpet Making Is UNESCO Intangible Heritage',
           detail:
-            'Inscribed by **UNESCO in 2019**, hand-knotted **Turkmen carpets** use fine sheep’s wool dyed naturally with pomegranate rind, madder root, and walnut husks in geometric medallions so treasured they even grace the national flag.',
+            'Inscribed by UNESCO in 2019, hand-knotted Turkmen carpets use fine sheep’s wool dyed naturally with pomegranate rind, madder root, and walnut husks in geometric medallions so treasured they even grace the national flag.',
         },
       ],
       recap: [
@@ -265,11 +265,11 @@ export const TURKMENISTAN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'curious',
-          text: "Scientific optics confirmed it: the hollow core inside an **Akhal-Teke** hair acts like a microscopic prism bouncing sunlight into metallic shimmer.",
+          text: "Scientific optics confirmed it: the hollow core inside an Akhal-Teke hair acts like a microscopic prism bouncing sunlight into metallic shimmer.",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Every May, Turkmenistan actually celebrates **Carpet Day** honoring master weavers who tie hundreds of knots per square decimetre.",
+          text: "Every May, Turkmenistan actually celebrates Carpet Day honoring master weavers who tie hundreds of knots per square decimetre.",
         },
         recap: {
           expression: 'proud',
