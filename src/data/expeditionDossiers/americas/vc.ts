@@ -10,7 +10,7 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
     locationExplanation:
       'Stretching southward in the eastern Caribbean Windward Islands between Saint Lucia and Grenada, the nation links mountainous Saint Vincent with Bequia, Mustique, Canouan, Union Island, and the Tobago Cays.',
     nationalHighlight:
-      'Crowned by active **La Soufrière volcano (1,234 m)** and home to the **St. Vincent Botanical Gardens (1765)**—the oldest botanical garden in the Western Hemisphere—alongside its unmistakable "V-of-gems" flag.',
+      'Crowned by active **La Soufrière volcano (1,234 m)** and home to the St. Vincent Botanical Gardens (1765)—the oldest botanical garden in the Western Hemisphere—alongside its unmistakable "V-of-gems" flag.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Saint Vincent and the Grenadines! You can call me Mr. Kris. Look at those three green diamonds arranged in a 'V'—locals fondly call them 'The Gems' of the Antilles.",
@@ -27,31 +27,31 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
   chapters: {
     flag: {
       intro:
-        'Adopted on **21 October 1985** after a six-year transition from the 1979 independence design, the flag was created by Swiss graphic designer **Julien van der Wal** and celebrates the islands as **"The Gems of the Antilles"**.',
+        'Adopted on 21 October 1985 after a six-year transition from the 1979 independence design, the flag was created by Swiss graphic designer Julien van der Wal and celebrates the islands as "The Gems of the Antilles".',
       adoptedDate: '21 October 1985 (independence 27 October 1979)',
       designerOrOrigin: 'Julien van der Wal (1985)',
       overview:
-        'A **2:3** vertical triband of blue, double-wide yellow ("Canadian pale"), and green, centring **three green diamonds (lozenges)** arranged in a downward **V** for **Vincent**.',
+        'A 2:3 vertical triband of blue, double-wide yellow ("Canadian pale"), and green, centring three green diamonds (lozenges) arranged in a downward V for Vincent.',
       symbolsAndColors: [
         {
           name: 'Sky Blue Hoist Band',
           hex: '#0072C6',
           proportionNote: 'Left quarter width',
-          officialMeaning: 'Represents the tropical **sky** and the surrounding **Caribbean Sea**.',
+          officialMeaning: 'Represents the tropical sky and the surrounding Caribbean Sea.',
         },
         {
           name: 'Central Gold-Yellow Pale',
           hex: '#FCD116',
           proportionNote: 'Double-wide central half ("Canadian pale")',
           officialMeaning:
-            'Symbolises warm **sunshine**, the **golden sands** of the Grenadines, and the bright spirit of the people.',
+            'Symbolises warm sunshine, the golden sands of the Grenadines, and the bright spirit of the people.',
         },
         {
           name: 'Green Fly Band & Three Diamonds',
           hex: '#009E60',
           proportionNote: 'Right quarter width + three central lozenges',
           officialMeaning:
-            'Stands for the **lush vegetation** of Saint Vincent and the vitality of its people; the **three green diamonds** form a **V** for Vincent and honour the islands as the **"Gems of the Antilles"**.',
+            'Stands for the lush vegetation of Saint Vincent and the vitality of its people; the three green diamonds form a V for Vincent and honour the islands as the "Gems of the Antilles".',
         },
       ],
       evolution: [
@@ -102,28 +102,28 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
     },
     history: {
       intro:
-        'Named *Hairouna* ("Land of the Blessed") by Indigenous Caribs, Saint Vincent was one of the Caribbean’s fiercest bastions of Indigenous and **Garifuna** resistance before British colonial rule and peaceful independence in **1979**.',
+        'Named *Hairouna* ("Land of the Blessed") by Indigenous Caribs, Saint Vincent was one of the Caribbean’s fiercest bastions of Indigenous and Garifuna resistance before British colonial rule and peaceful independence in 1979.',
       ancientRoots:
-        '**Ciboney**, **Arawak**, and **Kalinago** seafarers settled *Hairouna* long before European contact. Later, enslaved Africans who survived shipwrecks and escaped plantations mingled with Kalinago communities to form the **Garifuna (Black Caribs)**.',
+        'Ciboney, Arawak, and Kalinago seafarers settled *Hairouna* long before European contact. Later, enslaved Africans who survived shipwrecks and escaped plantations mingled with Kalinago communities to form the Garifuna (Black Caribs).',
       milestones: [
         {
           period: '1763–1797',
           title: 'Garifuna Resistance & Paramount Chief Joseph Chatoyer',
           summary:
-            'Following Britain’s **1763** claim, **Paramount Chief Joseph Chatoyer** united Garifuna defenders in two wars to protect their lands. After Chatoyer fell in **1795**, British forces exiled thousands of Garifuna people to Central America in **1797**.',
+            'Following Britain’s 1763 claim, Paramount Chief Joseph Chatoyer united Garifuna defenders in two wars to protect their lands. After Chatoyer fell in 1795, British forces exiled thousands of Garifuna people to Central America in 1797.',
           keyFigure: 'Paramount Chief Joseph Chatoyer',
         },
         {
           period: '1834–1969',
           title: 'Emancipation, Arrowroot & Banana Era',
           summary:
-            'After **1834** emancipation, indentured labourers from India and Madeira joined Afro-Vincentian farmers growing arrowroot starch and bananas, paving the way for self-government in **1969**.',
+            'After 1834 emancipation, indentured labourers from India and Madeira joined Afro-Vincentian farmers growing arrowroot starch and bananas, paving the way for self-government in 1969.',
         },
         {
           period: '1979–Present',
           title: 'Independence & Volcanic Resilience',
           summary:
-            'Under **Milton Cato**, Saint Vincent and the Grenadines achieved independence on **27 October 1979**—just months after an eruption of La Soufrière (and weathered another major eruption in **2021**).',
+            'Under Milton Cato, Saint Vincent and the Grenadines achieved independence on 27 October 1979—just months after an eruption of La Soufrière (and weathered another major eruption in 2021).',
           keyFigure: 'Milton Cato',
         },
       ],
@@ -159,11 +159,11 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
     },
     country: {
       intro:
-        'Saint Vincent and the Grenadines pairs **one dramatic volcanic mainland** (344 km²) with **32 coral-rimmed Grenadine islands and cays** (45 km² combined).',
+        'Saint Vincent and the Grenadines pairs one dramatic volcanic mainland (344 km²) with 32 coral-rimmed Grenadine islands and cays (45 km² combined).',
       landscapeOverview:
-        'On **Saint Vincent**, steep rainforest ridges climb to active **La Soufrière (1,234 m)** in the north, feeding rushing waterfalls and black-sand volcanic beaches. Southward across the **Bequia Channel**, low-lying coral and volcanic **Grenadines**—including **Bequia**, **Mustique**, **Canouan**, **Union Island**, and the uninhabited **Tobago Cays**—offer calm white-sand bays and barrier reefs.',
+        'On Saint Vincent, steep rainforest ridges climb to active La Soufrière (1,234 m) in the north, feeding rushing waterfalls and black-sand volcanic beaches. Southward across the Bequia Channel, low-lying coral and volcanic Grenadines—including Bequia, Mustique, Canouan, Union Island, and the uninhabited **Tobago Cays**—offer calm white-sand bays and barrier reefs.',
       climateAndEcosystems:
-        'A warm tropical climate feeds dense mountain rainforests home to the endangered **St. Vincent parrot (*Amazona guildingii*)**, while the **Tobago Cays Marine Park** protects green sea turtles, eagle rays, and coral gardens.',
+        'A warm tropical climate feeds dense mountain rainforests home to the endangered St. Vincent parrot (*Amazona guildingii*), while the Tobago Cays Marine Park protects green sea turtles, eagle rays, and coral gardens.',
       features: [
         {
           name: 'La Soufrière Volcano',
@@ -228,19 +228,19 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
           category: 'Nature',
           title: 'Oldest Botanical Gardens in the Western Hemisphere (1765)',
           detail:
-            'Founded in **1765** in Kingstown, the **St. Vincent Botanical Gardens** is the oldest continuously operating botanical garden in the Americas—still growing a descendant of the **breadfruit tree** brought by **Captain William Bligh** in 1793.',
+            'Founded in 1765 in Kingstown, the St. Vincent Botanical Gardens is the oldest continuously operating botanical garden in the Americas—still growing a descendant of the breadfruit tree brought by Captain William Bligh in 1793.',
         },
         {
           category: 'Food',
           title: 'Global Pioneer in Natural Arrowroot Starch',
           detail:
-            'Saint Vincent’s rich volcanic soils made the island the world’s leading producer of **arrowroot** (*Maranta arundinacea*), an easily digestible natural starch used in fine baking and biscuits.',
+            'Saint Vincent’s rich volcanic soils made the island the world’s leading producer of arrowroot (*Maranta arundinacea*), an easily digestible natural starch used in fine baking and biscuits.',
         },
         {
           category: 'Culture',
           title: 'Bequia’s Living Wooden Boatbuilding Tradition',
           detail:
-            'On **Bequia**, master shipwrights still hand-craft colourful wooden double-ender sailboats using skills passed down for generations.',
+            'On Bequia, master shipwrights still hand-craft colourful wooden double-ender sailboats using skills passed down for generations.',
         },
       ],
       recap: [
