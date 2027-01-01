@@ -8,9 +8,9 @@ export const SAINT_KITTS_AND_NEVIS_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Rising as two lush emerald volcanic peaks out of the eastern Caribbean Sea, the Federation of Saint Kitts and Nevis pairs centuries-old stone fortresses with peaceful coral-fringed bays.',
     locationExplanation:
-      'Located in the northern Leeward Islands of the Lesser Antilles, Saint Kitts and Nevis are separated by a narrow 3-kilometre channel known as **The Narrows**.',
+      'Located in the northern Leeward Islands of the Lesser Antilles, Saint Kitts and Nevis are separated by a narrow 3-kilometre channel known as The Narrows.',
     nationalHighlight:
-      'At just **261 km²**, Saint Kitts and Nevis is the **smallest sovereign country in the Americas** by both area and population—yet it was Britain’s 1623 "Mother Colony of the West Indies" and preserves the towering UNESCO **Brimstone Hill Fortress**.',
+      'At just 261 km², Saint Kitts and Nevis is the smallest sovereign country in the Americas by both area and population—yet it was Britain’s 1623 "Mother Colony of the West Indies" and preserves the towering UNESCO **Brimstone Hill Fortress**.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Saint Kitts and Nevis! You can call me Mr. Kris. Look at that bold diagonal black band—it carries two bright white stars above two neighbouring volcanic islands.",
@@ -27,44 +27,44 @@ export const SAINT_KITTS_AND_NEVIS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Selected from a national design competition ahead of independence on **19 September 1983**, the flag of Saint Kitts and Nevis was created by local student **Edrice Lewis** (then 19 years old).',
+        'Selected from a national design competition ahead of independence on 19 September 1983, the flag of Saint Kitts and Nevis was created by local student Edrice Lewis (then 19 years old).',
       adoptedDate: '19 September 1983',
       designerOrOrigin: 'Edrice Lewis (winner of 1983 national competition)',
       overview:
-        'A **2:3** banner divided diagonally from lower hoist to upper fly by a black band edged in yellow, separating an upper-hoist green triangle from a lower-fly red triangle, with two white five-pointed stars set along the black band.',
+        'A 2:3 banner divided diagonally from lower hoist to upper fly by a black band edged in yellow, separating an upper-hoist green triangle from a lower-fly red triangle, with two white five-pointed stars set along the black band.',
       symbolsAndColors: [
         {
           name: 'Green Upper Triangle',
           hex: '#009E49',
           proportionNote: 'Upper-hoist diagonal half',
-          officialMeaning: 'Symbolises the **fertile volcanic land** and lush tropical agriculture of the islands.',
+          officialMeaning: 'Symbolises the fertile volcanic land and lush tropical agriculture of the islands.',
         },
         {
           name: 'Red Lower Triangle',
           hex: '#CE1126',
           proportionNote: 'Lower-fly diagonal half',
           officialMeaning:
-            'Honours the people’s **struggle from slavery through colonialism to independence**.',
+            'Honours the people’s struggle from slavery through colonialism to independence.',
         },
         {
           name: 'Black Diagonal Band & Yellow Fimbriation',
           hex: '#000000',
           proportionNote: 'Central rising diagonal band',
           officialMeaning:
-            'Black represents the islands’ **African heritage**; the yellow borders (`#FCD116`) signify **year-round sunshine**.',
+            'Black represents the islands’ African heritage; the yellow borders (`#FCD116`) signify year-round sunshine.',
         },
         {
           name: 'Yellow Edge Borders',
           hex: '#FCD116',
           proportionNote: 'Thin fimbriations flanking the black band',
-          officialMeaning: 'Represents bright Caribbean **sunshine** framing the nation’s heritage.',
+          officialMeaning: 'Represents bright Caribbean sunshine framing the nation’s heritage.',
         },
         {
           name: 'Two White Stars',
           hex: '#FFFFFF',
           proportionNote: 'Centred along the diagonal black band',
           officialMeaning:
-            'Officially represent **hope and liberty**, and are also popularly linked to the **two federated islands** of Saint Kitts and Nevis.',
+            'Officially represent hope and liberty, and are also popularly linked to the two federated islands of Saint Kitts and Nevis.',
         },
       ],
       evolution: [
@@ -123,34 +123,34 @@ export const SAINT_KITTS_AND_NEVIS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Named *Liamuiga* ("fertile land") and *Oualie* ("land of beautiful waters") by Indigenous Kalinago people, the twin islands became the earliest English and French Caribbean settlements in the 1620s before achieving **1983** independence.',
+        'Named *Liamuiga* ("fertile land") and *Oualie* ("land of beautiful waters") by Indigenous Kalinago people, the twin islands became the earliest English and French Caribbean settlements in the 1620s before achieving 1983 independence.',
       ancientRoots:
-        'Pre-Columbian **Saladoid** and **Kalinago (Carib)** peoples fished the reefs, farmed cassava, and carved rock petroglyphs—such as those still visible at Wingfield Estate—centuries before Christopher Columbus sighted the islands in **1493**.',
+        'Pre-Columbian Saladoid and Kalinago (Carib) peoples fished the reefs, farmed cassava, and carved rock petroglyphs—such as those still visible at Wingfield Estate—centuries before Christopher Columbus sighted the islands in 1493.',
       milestones: [
         {
           period: '1623–1783',
           title: '"Mother Colony" & Anglo-French Sugar Rivalry',
           summary:
-            'English settlers under **Thomas Warner** arrived in **1623** (followed closely by French colonists), making Saint Kitts the springboard for British and French Caribbean expansion. Enslaved African labourers powered vast sugar plantations while Britain and France fought repeatedly over the islands until the **1783 Treaty of Versailles**.',
+            'English settlers under Thomas Warner arrived in 1623 (followed closely by French colonists), making Saint Kitts the springboard for British and French Caribbean expansion. Enslaved African labourers powered vast sugar plantations while Britain and France fought repeatedly over the islands until the 1783 Treaty of Versailles.',
           keyFigure: 'Thomas Warner',
         },
         {
           period: '1834–1967',
           title: 'Emancipation, Labour Movement & Associated Statehood',
           summary:
-            'Following **1834** emancipation, sugar workers organised for voting and labour rights under **Robert Llewellyn Bradshaw**, leading to full internal self-government as an Associated State in **1967**.',
+            'Following 1834 emancipation, sugar workers organised for voting and labour rights under Robert Llewellyn Bradshaw, leading to full internal self-government as an Associated State in 1967.',
           keyFigure: 'Robert Llewellyn Bradshaw',
         },
         {
           period: '1983–Present',
           title: 'Twin-Island Federation Independence',
           summary:
-            'Under Prime Minister **Kennedy Simmonds**, Saint Kitts and Nevis became an independent Commonwealth realm on **19 September 1983**, with Nevis retaining its own island assembly.',
+            'Under Prime Minister Kennedy Simmonds, Saint Kitts and Nevis became an independent Commonwealth realm on 19 September 1983, with Nevis retaining its own island assembly.',
           keyFigure: 'Dr. Kennedy Simmonds',
         },
       ],
       modernNation:
-        'After closing its state sugar industry in **2005**, Saint Kitts and Nevis shifted smoothly into sustainable tourism, offshore financial services, and clean geothermal energy exploration.',
+        'After closing its state sugar industry in 2005, Saint Kitts and Nevis shifted smoothly into sustainable tourism, offshore financial services, and clean geothermal energy exploration.',
       recap: [
         'Kalinago peoples called Saint Kitts "Liamuiga" (fertile land) long before 1493.',
         'Settled in 1623, Saint Kitts served as Britain’s "Mother Colony of the West Indies".',
@@ -181,9 +181,9 @@ export const SAINT_KITTS_AND_NEVIS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Both Saint Kitts and Nevis are steep **volcanic islands** crowned by rainforest-clad peaks that slope down through former cane fields to golden and black-sand beaches.',
+        'Both Saint Kitts and Nevis are steep volcanic islands crowned by rainforest-clad peaks that slope down through former cane fields to golden and black-sand beaches.',
       landscapeOverview:
-        '**Saint Kitts** (168 km²) rises northwest to **Mount Liamuiga (1,156 m)**, whose cloud-ringed crater lake sits above emerald slopes, narrowing southward to the **Southeast Peninsula** salt ponds. Across the 3-km **Narrows**, circular **Nevis** (93 km²) centres on **Nevis Peak (985 m)**.',
+        'Saint Kitts (168 km²) rises northwest to **Mount Liamuiga (1,156 m)**, whose cloud-ringed crater lake sits above emerald slopes, narrowing southward to the Southeast Peninsula salt ponds. Across the 3-km Narrows, circular Nevis (93 km²) centres on Nevis Peak (985 m).',
       climateAndEcosystems:
         'Warm trade winds temper the tropical maritime climate year-round; upper volcanic slopes harbour elfin cloud forests, tree ferns, and introduced green vervet monkeys, while coastal reefs shelter sea turtles.',
       features: [
@@ -250,19 +250,19 @@ export const SAINT_KITTS_AND_NEVIS_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Smallest Sovereign State in the Americas',
           detail:
-            'Covering just **261 km²** (roughly 48,000 residents), Saint Kitts and Nevis is the smallest independent country in the Western Hemisphere in both land area and population.',
+            'Covering just 261 km² (roughly 48,000 residents), Saint Kitts and Nevis is the smallest independent country in the Western Hemisphere in both land area and population.',
         },
         {
           category: 'Innovation',
           title: 'The Last Scenic Sugar Railway in the Caribbean',
           detail:
-            'Built between **1912 and 1926** to haul sugar cane around Saint Kitts’ coastal ring, the 30-mile narrow-gauge **St. Kitts Scenic Railway** still carries passengers on double-decker observation cars past old stone windmills.',
+            'Built between 1912 and 1926 to haul sugar cane around Saint Kitts’ coastal ring, the 30-mile narrow-gauge St. Kitts Scenic Railway still carries passengers on double-decker observation cars past old stone windmills.',
         },
         {
           category: 'Culture',
           title: 'Birthplace of U.S. Founding Father Alexander Hamilton',
           detail:
-            'Before helping shape the United States Constitution and becoming the first U.S. Treasury Secretary, **Alexander Hamilton** was born in **Charlestown, Nevis** (c. 1755/1757), where his stone childhood home now houses the Museum of Nevis History.',
+            'Before helping shape the United States Constitution and becoming the first U.S. Treasury Secretary, Alexander Hamilton was born in Charlestown, Nevis (c. 1755/1757), where his stone childhood home now houses the Museum of Nevis History.',
         },
       ],
       recap: [
