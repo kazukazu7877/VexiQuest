@@ -10,7 +10,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Situated on the western Balkan Peninsula along the Strait of Otranto, Albania borders Montenegro, Kosovo, North Macedonia, and Greece while facing southern Italy across the sea.',
     nationalHighlight:
-      'Known locally as *Shqipëria*—"Land of the Eagles"—Albania flies a striking crimson banner bearing a black double-headed eagle traced to national hero **Skanderbeg** in **1443**.',
+      'Known locally as *Shqipëria*—"Land of the Eagles"—Albania flies a striking crimson banner bearing a black double-headed eagle traced to national hero **Skanderbeg** in 1443.',
     krisA1: {
       expression: 'friendly',
       text: 'Mirëdita! Welcome to Albania. That bold black double-headed eagle on crimson red goes all the way back to Skanderbeg raising his banner in Krujë in 1443.',
@@ -27,7 +27,7 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted officially on **7 April 1992** (building on the **28 November 1912** independence banner), Albania’s 5:7 flag revives the medieval Kastrioti family emblem raised by **Gjergj Kastrioti (Skanderbeg)** at Krujë Castle in **1443**.',
+        'Adopted officially on 7 April 1992 (building on the 28 November 1912 independence banner), Albania’s 5:7 flag revives the medieval Kastrioti family emblem raised by Gjergj Kastrioti (Skanderbeg) at Krujë Castle in 1443.',
       adoptedDate: '7 April 1992 (first national independence raising 28 November 1912)',
       designerOrOrigin: 'Medieval Kastrioti princely banner (1443); modern proportions codified 1992/2002',
       overview:
@@ -114,29 +114,29 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From ancient **Illyrian** tribes and Greco-Roman ports like Apollonia and Butrint to **Skanderbeg’s** 25-year stand against the Ottoman Empire and a dramatic 20th-century journey out of isolation, Albania has guarded a distinct Indo-European language and culture.',
+        'From ancient Illyrian tribes and Greco-Roman ports like Apollonia and Butrint to Skanderbeg’s 25-year stand against the Ottoman Empire and a dramatic 20th-century journey out of isolation, Albania has guarded a distinct Indo-European language and culture.',
       ancientRoots:
-        'Classical **Illyrians** inhabited the western Balkans from the Bronze Age onward, trading along the Adriatic before **Roman** conquest built the *Via Egnatia* highway linking Durrës eastward toward Constantinople.',
+        'Classical Illyrians inhabited the western Balkans from the Bronze Age onward, trading along the Adriatic before Roman conquest built the *Via Egnatia* highway linking Durrës eastward toward Constantinople.',
       milestones: [
         {
           period: '1443–1468',
           title: 'Skanderbeg & the League of Lezhë',
           summary:
-            'Uniting rival Albanian nobles at Lezhë in 1444, **Gjergj Kastrioti (Skanderbeg)** held off vastly larger Ottoman armies from mountain fortresses like Krujë for a quarter-century.',
+            'Uniting rival Albanian nobles at Lezhë in 1444, Gjergj Kastrioti (Skanderbeg) held off vastly larger Ottoman armies from mountain fortresses like Krujë for a quarter-century.',
           keyFigure: 'Gjergj Kastrioti (Skanderbeg)',
         },
         {
           period: '28 November 1912',
           title: 'Vlorë Proclamation of Independence',
           summary:
-            'After nearly 450 years of Ottoman rule, **Ismail Qemali** and delegates at Vlorë declared an independent Albanian state amid the First Balkan War.',
+            'After nearly 450 years of Ottoman rule, Ismail Qemali and delegates at Vlorë declared an independent Albanian state amid the First Balkan War.',
           keyFigure: 'Ismail Qemali',
         },
         {
           period: '1944–1991 & Present',
           title: 'Communist Isolation to Democratic Euro-Atlantic Integration',
           summary:
-            'Under **Enver Hoxha**, Albania became one of Europe’s most isolated states before democratic protests toppled one-party rule in 1991–1992; Albania joined NATO in 2009 and opened EU accession talks.',
+            'Under Enver Hoxha, Albania became one of Europe’s most isolated states before democratic protests toppled one-party rule in 1991–1992; Albania joined NATO in 2009 and opened EU accession talks.',
         },
       ],
       modernNation:
@@ -171,9 +171,9 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Roughly 70% mountainous, Albania packs dramatic limestone canyons, crystal glacial valleys, and two contrasting seas—the sandy **Adriatic** and cliff-lined **Ionian**—into a compact Balkan corridor.',
+        'Roughly 70% mountainous, Albania packs dramatic limestone canyons, crystal glacial valleys, and two contrasting seas—the sandy Adriatic and cliff-lined Ionian—into a compact Balkan corridor.',
       landscapeOverview:
-        'In the far north, the **Accursed Mountains (Prokletije)** rise to alpine ridges around **Valbona** and **Theth**, while **Mount Korab (2,764 m)** crowns the eastern border. Southward, the **Ceraunian Mountains** drop sheerly at **Llogara Pass** onto the sun-drenched **Albanian Riviera**.',
+        'In the far north, the Accursed Mountains (Prokletije) rise to alpine ridges around Valbona and Theth, while Mount Korab (2,764 m) crowns the eastern border. Southward, the Ceraunian Mountains drop sheerly at Llogara Pass onto the sun-drenched Albanian Riviera.',
       climateAndEcosystems:
         'Coastal plains enjoy hot, dry Mediterranean summers and mild winters, whereas inland highlands experience heavy winter snows nourishing beech forests, lynx habitats, and rushing rivers like the **Vjosa**—Europe’s first Wild River National Park.',
       features: [
@@ -247,13 +247,13 @@ export const ALBANIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Over 173,000 Concrete Bunkers Across the Countryside',
           detail:
-            'Fearing foreign invasion between the 1960s and 1980s, communist leader Enver Hoxha ordered roughly **173,371** mushroom-shaped concrete bunkers built along beaches, pastures, and mountain passes. Many have since been creatively painted or converted into cafés, art galleries, and Tirana’s **Bunk’Art** museums.',
+            'Fearing foreign invasion between the 1960s and 1980s, communist leader Enver Hoxha ordered roughly 173,371 mushroom-shaped concrete bunkers built along beaches, pastures, and mountain passes. Many have since been creatively painted or converted into cafés, art galleries, and Tirana’s Bunk’Art museums.',
         },
         {
           category: 'Culture',
           title: 'Berat & Gjirokastër: Living Ottoman Stone-Town Museums',
           detail:
-            'Both **Berat** ("Town of a Thousand Windows") and **Gjirokastër** ("City of Stone") hold joint UNESCO World Heritage status for their remarkably preserved 18th–19th-century fortified houses, steep cobbled alleys, and hilltop citadels. Mother Teresa’s parents also hailed from Albanian communities in the region.',
+            'Both Berat ("Town of a Thousand Windows") and Gjirokastër ("City of Stone") hold joint UNESCO World Heritage status for their remarkably preserved 18th–19th-century fortified houses, steep cobbled alleys, and hilltop citadels. Mother Teresa’s parents also hailed from Albanian communities in the region.',
         },
       ],
       recap: [
