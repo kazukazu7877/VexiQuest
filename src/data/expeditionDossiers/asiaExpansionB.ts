@@ -612,7 +612,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             hex: '#FEC50C',
             proportionNote: 'Centred sun + eagle + vertical hoist ornament strip',
             officialMeaning:
-              'The 32-ray sun represents wealth and energy, the steppe eagle symbolises freedom and elevated aspirations, and the *koshkar-muiz* hoist strip honours Kazakh nomadic decorative arts.',
+              'The 32-ray sun represents wealth and energy, the steppe eagle symbolises freedom and elevated aspirations, and the koshkar-muiz hoist strip honours Kazakh nomadic decorative arts.',
           },
         ],
         evolution: [
@@ -632,14 +632,14 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
           },
         ],
         recap: [
-          'The golden hoist strip displays Kazakhstan’s traditional *koshkar-muiz* ("ram’s horn") woven motif.',
+          'The golden hoist strip displays Kazakhstan’s traditional koshkar-muiz ("ram’s horn") woven motif.',
           'Sky-blue honours calm peace and open skies over the vast steppe.',
           'Its eagle flies beneath a 32-ray sun in clean 1:2 proportion.',
         ],
         krisCommentary: {
           intro: {
             expression: 'explaining',
-            text: "Notice how rich with nomadic craftsmanship this flag is—running up the left edge isn't generic lace, it's a traditional felt-rug *koshkar-muiz* horn pattern!",
+            text: "Notice how rich with nomadic craftsmanship this flag is—running up the left edge isn't generic lace, it's a traditional felt-rug koshkar-muiz horn pattern!",
           },
           anatomy: {
             expression: 'curious',
@@ -727,7 +727,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         landscapeOverview:
           'Western lowlands plunge 132 metres below sea level near the Caspian shoreline (Karagiye Depression) before broadening eastward across central **Kazakh Steppe** grasslands and the Kyzylkum desert; only along far eastern/southern borders do the Altai and Tian Shan mountains rise sharply over `7,000 m`.',
         climateAndEcosystems:
-          'Classic extreme continental climate: blistering dry 35°C+ summer afternoons across arid semi-deserts plunge into bitter -20°C Siberian-style winters across northern Astana—home to roving *saiga* antelopes across boundless *steppe* grasslands.',
+          'Classic extreme continental climate: blistering dry 35°C+ summer afternoons across arid semi-deserts plunge into bitter -20°C Siberian-style winters across northern Astana—home to roving *saiga* antelopes across boundless steppe grasslands.',
         features: [
           {
             name: 'Khan Tengri (Tian Shan)',
@@ -809,8 +809,8 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
           },
         ],
         recap: [
-          'Wild *Malus sieversii* trees outside Almaty seeded modern global apple orchards.',
-          'Both *Sputnik 1* (1957) and human orbital flight (1961) lifted off from Baikonur.',
+          'Wild Malus sieversii trees outside Almaty seeded modern global apple orchards.',
+          'Both Sputnik 1 (1957) and human orbital flight (1961) lifted off from Baikonur.',
           'Lake Balkhash naturally separates freshwater west from saline water east.',
         ],
         krisCommentary: {
