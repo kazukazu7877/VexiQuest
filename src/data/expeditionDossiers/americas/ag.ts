@@ -8,9 +8,9 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Set at the curving arc of the Lesser Antilles where the turquoise Caribbean Sea meets the Atlantic Ocean, Antigua and Barbuda pairs sun-washed coral coves with storied naval harbours and rare coastal wetlands.',
     locationExplanation:
-      'Positioned in the Leeward Islands of the eastern Caribbean between Montserrat, Saint Kitts and Nevis, and Guadeloupe, the twin-island nation comprises populous volcanic-and-limestone **Antigua**, low-lying **Barbuda** 40 km north, and uninhabited **Redonda**.',
+      'Positioned in the Leeward Islands of the eastern Caribbean between Montserrat, Saint Kitts and Nevis, and Guadeloupe, the twin-island nation comprises populous volcanic-and-limestone Antigua, low-lying Barbuda 40 km north, and uninhabited **Redonda**.',
     nationalHighlight:
-      'Famed for Antigua’s **365 beaches**, the 18th-century **Nelson’s Dockyard** UNESCO harbour, and Barbuda’s **Codrington Lagoon**—home to one of the Western Hemisphere’s largest magnificent frigatebird colonies.',
+      'Famed for Antigua’s 365 beaches, the 18th-century **Nelson’s Dockyard** UNESCO harbour, and Barbuda’s Codrington Lagoon—home to one of the Western Hemisphere’s largest magnificent frigatebird colonies.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Antigua and Barbuda! Notice that bold red framing an inverted V of black, blue, and white with a rising golden sun—designed by local art teacher Sir Reginald Samuel in 1967.",
@@ -27,7 +27,7 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **27 February 1967** ahead of associated statehood—and retained unchanged at full independence in **1981**—Antigua and Barbuda’s 2:3 banner was selected from over 600 entries in a national competition won by **Sir Reginald Samuel**.',
+        'Adopted on 27 February 1967 ahead of associated statehood—and retained unchanged at full independence in 1981—Antigua and Barbuda’s 2:3 banner was selected from over 600 entries in a national competition won by Sir Reginald Samuel.',
       adoptedDate: '27 February 1967 (retained at independence 1 November 1981)',
       designerOrOrigin: 'Sir Reginald Samuel (Antiguan artist and educator)',
       overview:
@@ -63,7 +63,7 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'The V-shape formed by the two red triangles is widely interpreted as standing for **Victory**—a clever geometric touch complementing the sun rising over sea and sand.',
+        'The V-shape formed by the two red triangles is widely interpreted as standing for Victory—a clever geometric touch complementing the sun rising over sea and sand.',
       evolution: [
         {
           era: '1871–1956',
@@ -120,29 +120,29 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From early **Siboney** and **Arawak (Taíno)** canoe voyagers to British sugar-plantation rule, historic **English Harbour**, and sovereign independence in **1981**, Antigua and Barbuda’s past reflects the wider sweep of the eastern Caribbean.',
+        'From early Siboney and Arawak (Taíno) canoe voyagers to British sugar-plantation rule, historic English Harbour, and sovereign independence in 1981, Antigua and Barbuda’s past reflects the wider sweep of the eastern Caribbean.',
       ancientRoots:
-        'Archaeological sites such as Jolly Beach show hunter-gatherer **Siboney** settlements dating back roughly 3,000–4,000 years, followed by **Arawak** agriculturalists who named Antigua **Wadadli** and Barbuda **Wa’omoni**.',
+        'Archaeological sites such as Jolly Beach show hunter-gatherer Siboney settlements dating back roughly 3,000–4,000 years, followed by Arawak agriculturalists who named Antigua Wadadli and Barbuda Wa’omoni.',
       milestones: [
         {
           period: '1632–1834',
           title: 'British Colonisation, Sugar Estates & Nelson’s Dockyard',
           summary:
-            'English settlers arrived from Saint Kitts in 1632, transforming Antigua into a sugar-cane colony worked by enslaved Africans—while **English Harbour** became Britain’s premier hurricane-safe Royal Navy dockyard in the Leeward Islands.',
+            'English settlers arrived from Saint Kitts in 1632, transforming Antigua into a sugar-cane colony worked by enslaved Africans—while English Harbour became Britain’s premier hurricane-safe Royal Navy dockyard in the Leeward Islands.',
           keyFigure: 'Admiral Horatio Nelson (stationed 1784–1787)',
         },
         {
           period: '1834–1967',
           title: 'Emancipation, Labour Organising & Associated Statehood',
           summary:
-            'Full emancipation in **1834** was followed by decades of struggle for land and voting rights led by figures like **Vere Cornwall Bird**, culminating in internal self-government as an Associated State in 1967.',
+            'Full emancipation in 1834 was followed by decades of struggle for land and voting rights led by figures like Vere Cornwall Bird, culminating in internal self-government as an Associated State in 1967.',
           keyFigure: 'Sir Vere Cornwall Bird',
         },
         {
           period: '1981–Present',
           title: 'Independent Twin-Island Commonwealth Realm',
           summary:
-            'Antigua and Barbuda achieved full independence on **1 November 1981**, pivoting from sugar monoculture toward tourism, financial services, and marine conservation.',
+            'Antigua and Barbuda achieved full independence on 1 November 1981, pivoting from sugar monoculture toward tourism, financial services, and marine conservation.',
         },
       ],
       modernNation:
@@ -177,9 +177,9 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Though close neighbours, **Antigua** and **Barbuda** look remarkably different: Antigua blends eroded volcanic hills in the southwest with rolling limestone plains, whereas Barbuda is a flat coral-limestone platform ringed by barrier reefs.',
+        'Though close neighbours, Antigua and Barbuda look remarkably different: Antigua blends eroded volcanic hills in the southwest with rolling limestone plains, whereas Barbuda is a flat coral-limestone platform ringed by barrier reefs.',
       landscapeOverview:
-        'Southwestern Antigua rises into lush volcanic ridges topped by **Mount Obama** (formerly Boggy Peak, **402 m**), while northern and eastern coasts fracture into countless horseshoe bays and offshore cays. Forty kilometres north, **Barbuda** barely tops 44 m and wraps around vast **Codrington Lagoon**.',
+        'Southwestern Antigua rises into lush volcanic ridges topped by Mount Obama (formerly Boggy Peak, 402 m), while northern and eastern coasts fracture into countless horseshoe bays and offshore cays. Forty kilometres north, Barbuda barely tops 44 m and wraps around vast Codrington Lagoon.',
       climateAndEcosystems:
         'A warm tropical maritime climate brings steady northeast trade winds, a drier winter season (December–April), and coral reefs sheltering sea turtles, mangroves, and nesting seabirds.',
       features: [
@@ -246,19 +246,19 @@ export const ANTIGUA_AND_BARBUDA_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'Barbuda’s Codrington Lagoon Hosts Thousands of Frigatebirds',
           detail:
-            'Accessible only by boat through mangrove channels, Barbuda’s **Frigate Bird Sanctuary** is one of the largest nesting colonies of magnificent frigatebirds (*Fregata magnificens*) in the Western Hemisphere—famous for males inflating bright red throat pouches during courtship.',
+            'Accessible only by boat through mangrove channels, Barbuda’s Frigate Bird Sanctuary is one of the largest nesting colonies of magnificent frigatebirds (*Fregata magnificens*) in the Western Hemisphere—famous for males inflating bright red throat pouches during courtship.',
         },
         {
           category: 'Architecture',
           title: 'Nelson’s Dockyard Is the World’s Only Continuously Working Georgian Naval Dockyard',
           detail:
-            'Inscribed as a **UNESCO World Heritage Site** in 2016, **Nelson’s Dockyard** at English Harbour still services yachts and tall ships inside 18th-century stone capstan houses, officers’ quarters, and sail lofts.',
+            'Inscribed as a UNESCO World Heritage Site in 2016, Nelson’s Dockyard at English Harbour still services yachts and tall ships inside 18th-century stone capstan houses, officers’ quarters, and sail lofts.',
         },
         {
           category: 'Geography',
           title: 'A Beach for Every Day of the Year—365 Beaches',
           detail:
-            'Antigua’s deeply scalloped coral coastline actually counts **365 beaches**—ranging from powdery white arcs at Dickenson Bay to secluded coves tucked beneath rocky headlands.',
+            'Antigua’s deeply scalloped coral coastline actually counts 365 beaches—ranging from powdery white arcs at Dickenson Bay to secluded coves tucked beneath rocky headlands.',
         },
       ],
       recap: [
