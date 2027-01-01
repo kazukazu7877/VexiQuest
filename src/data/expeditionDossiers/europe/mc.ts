@@ -10,7 +10,7 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'An independent city-state enclave on the Côte d’Azur bordered on three landward sides by France and facing the Mediterranean Sea to the south.',
     nationalHighlight:
-      'A compact **4:5** red-over-white horizontal bicolour drawn from **Grimaldi** heraldic lozenges, paired with the world’s **second-smallest** sovereign territory and the **Monaco Grand Prix**.',
+      'A compact **4:5** red-over-white horizontal bicolour drawn from Grimaldi heraldic lozenges, paired with the world’s second-smallest sovereign territory and the Monaco Grand Prix.',
     krisA1: {
       expression: 'friendly',
       text: 'Bonjour! Welcome to Monaco. Look at the shape of that red-over-white flag—it is almost square at 4:5, much more compact than Indonesia’s wide 2:3 banner.',
@@ -27,11 +27,11 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **4 April 1881** under Prince Charles III, Monaco’s horizontal red-over-white bicolour takes its colours from the red-and-white diamond **lozenges** of the ruling **House of Grimaldi**, who have governed Monaco since 1297.',
+        'Adopted on 4 April 1881 under Prince Charles III, Monaco’s horizontal red-over-white bicolour takes its colours from the red-and-white diamond lozenges of the ruling **House of Grimaldi**, who have governed Monaco since 1297.',
       adoptedDate: '4 April 1881',
       designerOrOrigin: 'Derived from House of Grimaldi heraldic lozenges (14th century)',
       overview:
-        'Two equal horizontal bands—crimson red on top and pure white below—in a distinctive compact **4:5** ratio (with 2:3 also occasionally flown at sea). The Princely State flag places the Grimaldi coat of arms on a white field.',
+        'Two equal horizontal bands—crimson red on top and pure white below—in a distinctive compact 4:5 ratio (with 2:3 also occasionally flown at sea). The Princely State flag places the Grimaldi coat of arms on a white field.',
       symbolsAndColors: [
         {
           name: 'Red Top Band',
@@ -49,7 +49,7 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Notice how **4:5** proportions (1.25 width-to-height) separate Monaco visually from **Indonesia’s** wider **2:3** (1.5) red-over-white flag.',
+        'Notice how 4:5 proportions (1.25 width-to-height) separate Monaco visually from Indonesia’s wider 2:3 (1.5) red-over-white flag.',
       evolution: [
         {
           era: '1339–1881',
@@ -98,28 +98,28 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Anchored on the limestone headland known as **Le Rocher** (The Rock), Monaco’s story is bound to one of Europe’s longest-reigning dynasties—the **House of Grimaldi**—and a clever transformation from quiet coastal port to global cultural and sporting stage.',
+        'Anchored on the limestone headland known as Le Rocher (The Rock), Monaco’s story is bound to one of Europe’s longest-reigning dynasties—the House of Grimaldi—and a clever transformation from quiet coastal port to global cultural and sporting stage.',
       ancientRoots:
-        'Ancient **Ligurians**, **Phoenicians**, and **Greeks** used Monaco’s sheltered cove (calling it *Monoikos*, linked to a temple of Hercules) before Roman legions built coastal roads linking Italy and Gaul.',
+        'Ancient Ligurians, Phoenicians, and Greeks used Monaco’s sheltered cove (calling it *Monoikos*, linked to a temple of Hercules) before Roman legions built coastal roads linking Italy and Gaul.',
       milestones: [
         {
           period: '1297',
           title: 'François Grimaldi Captures the Rock',
           summary:
-            'In **January 1297**, Genoese nobleman **François Grimaldi** (*Malizia*) disguised himself as a Franciscan monk to gain entry to the clifftop fortress, seizing it for his family—a feat still commemorated on Monaco’s coat of arms.',
+            'In January 1297, Genoese nobleman François Grimaldi (*Malizia*) disguised himself as a Franciscan monk to gain entry to the clifftop fortress, seizing it for his family—a feat still commemorated on Monaco’s coat of arms.',
           keyFigure: 'François Grimaldi',
         },
         {
           period: '1861–1911',
           title: 'Franco-Monegasque Treaty, Monte Carlo & Constitution',
           summary:
-            'The **1861 treaty** with France confirmed Monaco’s independence while ceding Menton and Roquebrune; **Charles III** soon opened **Monte Carlo**’s casino and rail link, and **Albert I** pioneered oceanography and granted the 1911 constitution.',
+            'The 1861 treaty with France confirmed Monaco’s independence while ceding Menton and Roquebrune; Charles III soon opened Monte Carlo’s casino and rail link, and Albert I pioneered oceanography and granted the 1911 constitution.',
         },
         {
           period: '1949–Present',
           title: 'Modern Constitutional Principality & Marine Leadership',
           summary:
-            'Under **Prince Rainier III** (who expanded land via sea reclamation and married Grace Kelly) and **Prince Albert II**, Monaco joined the **United Nations in 1993** and championed global ocean conservation.',
+            'Under Prince Rainier III (who expanded land via sea reclamation and married Grace Kelly) and Prince Albert II, Monaco joined the United Nations in 1993 and championed global ocean conservation.',
         },
       ],
       modernNation:
@@ -154,11 +154,11 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'At just **2.02 km²**, Monaco is the **world’s second-smallest** sovereign state (larger only than Vatican City), terraced steeply from the Mediterranean shore up toward the slopes of **Mont Agel**.',
+        'At just 2.02 km², Monaco is the world’s second-smallest sovereign state (larger only than Vatican City), terraced steeply from the Mediterranean shore up toward the slopes of Mont Agel.',
       landscapeOverview:
-        'Monaco’s narrow coastal strip rises rapidly up limestone hillsides to its highest point along the **Chemin des Révoires (161 m)** near the French border. Steep urban staircases, public lifts, and tunnels link **Monaco-Ville** (on Le Rocher), **La Condamine** around **Port Hercule**, glamorous **Monte Carlo**, and reclaimed **Fontvieille**.',
+        'Monaco’s narrow coastal strip rises rapidly up limestone hillsides to its highest point along the Chemin des Révoires (161 m) near the French border. Steep urban staircases, public lifts, and tunnels link Monaco-Ville (on Le Rocher), La Condamine around Port Hercule, glamorous Monte Carlo, and reclaimed Fontvieille.',
       climateAndEcosystems:
-        'Mild, sunny Mediterranean weather supports palms, bougainvillea, and exotic cliffside succulents, while offshore waters lie inside the **Pelagos Sanctuary** protecting Mediterranean whales, dolphins, and Posidonia seagrass meadows.',
+        'Mild, sunny Mediterranean weather supports palms, bougainvillea, and exotic cliffside succulents, while offshore waters lie inside the Pelagos Sanctuary protecting Mediterranean whales, dolphins, and Posidonia seagrass meadows.',
       features: [
         {
           name: 'Le Rocher (Rock of Monaco) & Prince’s Palace',
@@ -224,19 +224,19 @@ export const MONACO_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'The Monaco Grand Prix Street Circuit (Since 1929)',
           detail:
-            'Every May, ordinary city streets around **Port Hercule** and **Monte Carlo**—including the tight **Fairmont Hairpin** and harbour tunnel—transform into the tightest, most historic **Formula 1** circuit on the calendar.',
+            'Every May, ordinary city streets around Port Hercule and Monte Carlo—including the tight Fairmont Hairpin and harbour tunnel—transform into the tightest, most historic Formula 1 circuit on the calendar.',
         },
         {
           category: 'Nature',
           title: 'Oceanographic Museum Led for Decades by Jacques Cousteau',
           detail:
-            'Rising sheer from the sea cliff of Le Rocher since 1910, Monaco’s **Oceanographic Museum** was directed for over 30 years (1957–1988) by famed underwater explorer **Jacques-Yves Cousteau**.',
+            'Rising sheer from the sea cliff of Le Rocher since 1910, Monaco’s Oceanographic Museum was directed for over 30 years (1957–1988) by famed underwater explorer Jacques-Yves Cousteau.',
         },
         {
           category: 'Geography',
           title: 'World’s Highest Population Density',
           detail:
-            'With roughly **38,000–39,000 residents** packed into **2.02 km²**, Monaco has the highest population density of any sovereign country on Earth—nearly 19,000 people per square kilometre.',
+            'With roughly 38,000–39,000 residents packed into 2.02 km², Monaco has the highest population density of any sovereign country on Earth—nearly 19,000 people per square kilometre.',
         },
       ],
       recap: [
