@@ -31,7 +31,7 @@ export const LEBANON_DOSSIER: CountryExpeditionDossier = {
       adoptedDate: '7 December 1943 (first drawn by deputies on 11 November 1943)',
       designerOrOrigin: 'Drawn by Lebanese parliamentary deputies led by Saeb Salam, Henri Pharaon, and Maroun Kanaan in 1943',
       overview:
-        'Three horizontal stripes in 1:2:1 vertical ratio—red (1/4), white (1/2), and red (1/4)—in 2:3 overall proportion, centred with a green Cedar of Lebanon (*Cedrus libani*) touching neither red border (or nearly spanning the white band).',
+        'Three horizontal stripes in 1:2:1 vertical ratio—red (1/4), white (1/2), and red (1/4)—in 2:3 overall proportion, centred with a green Cedar of Lebanon (Cedrus libani) touching neither red border (or nearly spanning the white band).',
       symbolsAndColors: [
         {
           name: 'Top & Bottom Red Stripes',
@@ -48,7 +48,7 @@ export const LEBANON_DOSSIER: CountryExpeditionDossier = {
             'Symbolises peace and the glistening winter snows blanketing Mount Lebanon’s peaks.',
         },
         {
-          name: 'Green Cedar of Lebanon (*Cedrus libani*)',
+          name: 'Green Cedar of Lebanon (Cedrus libani)',
           hex: '#00A651',
           proportionNote: 'Centred in pure green inside the white stripe',
           officialMeaning:
@@ -170,7 +170,7 @@ export const LEBANON_DOSSIER: CountryExpeditionDossier = {
           name: 'Qadisha Valley & Forest of the Cedars of God',
           category: 'National Park',
           coords: [36.0486, 34.2439],
-          metric: 'UNESCO ~1,000-year-old *Cedrus libani* grove at ~2,000 m',
+          metric: 'UNESCO ~1,000-year-old Cedrus libani grove at ~2,000 m',
           summary: 'Sacred cliff-lined canyon sheltering hermit monasteries and ancient Lebanon cedars.',
         },
         {
@@ -196,7 +196,7 @@ export const LEBANON_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Lebanon climbs sharply from coastal beaches across Mount Lebanon (3,088 m) into the Beqaa Valley.',
-        'Qadisha Valley and the Cedars of God preserve ancient *Cedrus libani* groves.',
+        'Qadisha Valley and the Cedars of God preserve ancient Cedrus libani groves.',
         'Byblos, Tyre, Tripoli, and Beirut string classic Mediterranean ports along a short coastline.',
       ],
       krisCommentary: {
@@ -242,7 +242,7 @@ export const LEBANON_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Lebanese *Mezze* & *Man’oushe* Flatbread Hold Global Culinary Fame',
           detail:
-            'From warm thyme-and-sesame man’oushe breakfasts (inscribed by UNESCO in 2023) to shared mezze platters of creamy *hummus*, smoky *baba ghanoush*, crisp *tabbouleh*, and crunchy *falafel*, Lebanese hospitality centres on generous shared tables.',
+            'From warm thyme-and-sesame man’oushe breakfasts (inscribed by UNESCO in 2023) to shared mezze platters of creamy hummus, smoky baba ghanoush, crisp tabbouleh, and crunchy falafel, Lebanese hospitality centres on generous shared tables.',
         },
       ],
       recap: [
