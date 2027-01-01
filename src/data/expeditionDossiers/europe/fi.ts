@@ -27,7 +27,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted by the Parliament of independent Finland on **29 May 1918** from an artist design by **Eero Snellman** and **Bruno Tuukkanen** (inspired by 1860s writings of **Zachris Topelius** and coastal Nyländska Yacht Club flags), the *Siniristilippu* paints Finland’s lakes and snowfields directly onto Nordic Cross geometry.',
+        'Adopted by the Parliament of independent Finland on 29 May 1918 from an artist design by Eero Snellman and Bruno Tuukkanen (inspired by 1860s writings of Zachris Topelius and coastal Nyländska Yacht Club flags), the *Siniristilippu* paints Finland’s lakes and snowfields directly onto Nordic Cross geometry.',
       adoptedDate: '29 May 1918 (proportion adjusted slightly 1920/1978)',
       designerOrOrigin: 'Artists Eero Snellman & Bruno Tuukkanen (1918; inspired by Topelius 1862)',
       overview:
@@ -38,14 +38,14 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
           hex: '#002F6C',
           proportionNote: 'Off-centre horizontal & vertical cross (`3` units thick out of `11`)',
           officialMeaning:
-            'Directly symbolises Finland’s **thousands of sparkling blue lakes and northern skies**, arranged cleanly along traditional Nordic cross fellowship.',
+            'Directly symbolises Finland’s thousands of sparkling blue lakes and northern skies, arranged cleanly along traditional Nordic cross fellowship.',
         },
         {
           name: 'Snowy White Field',
           hex: '#FFFFFF',
           proportionNote: 'Clean white quarters flanking cross',
           officialMeaning:
-            'Represents clean **winter snow blankets** covering Finnish forests alongside civic peace and clarity.',
+            'Represents clean winter snow blankets covering Finnish forests alongside civic peace and clarity.',
         },
       ],
       evolution: [
@@ -96,22 +96,22 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Distinct linguistically from neighbouring Germanic and Slavic tongues via ancient **Finno-Ugric (Uralic)** roots, Finland evolved cleanly under centuries of Swedish constitutional law, autonomous Russian Grand Duchy governance (1809–1917), tough wartime defence, and late-20th-century innovation.',
+        'Distinct linguistically from neighbouring Germanic and Slavic tongues via ancient Finno-Ugric (Uralic) roots, Finland evolved cleanly under centuries of Swedish constitutional law, autonomous Russian Grand Duchy governance (1809–1917), tough wartime defence, and late-20th-century innovation.',
       ancientRoots:
-        'Speakers of early **Uralic Finnic** dialects settled around eastern Baltic pine forests millennia ago alongside northern **Sámi** reindeer herders—preserving rich oral trochaic rune poetry later woven by **Elias Lönnrot** into Finland’s iconic 1835 national epic ***Kalevala***.',
+        'Speakers of early Uralic Finnic dialects settled around eastern Baltic pine forests millennia ago alongside northern Sámi reindeer herders—preserving rich oral trochaic rune poetry later woven by Elias Lönnrot into Finland’s iconic 1835 national epic *Kalevala*.',
       milestones: [
         {
           period: '1150s–1809 & 1906',
           title: 'Swedish Realm, Russian Grand Duchy & 1906 Equal Suffrage',
           summary:
-            'Integral part of Sweden until ceded to Russia as the autonomous **Grand Duchy of Finland (1809)** preserving local Lutheran laws and currency, Finland broke European barriers in **1906** as the **first nation in Europe granting full equal voting AND election rights** to all women and men—electing 19 pioneering female MPs in 1907!',
+            'Integral part of Sweden until ceded to Russia as the autonomous Grand Duchy of Finland (1809) preserving local Lutheran laws and currency, Finland broke European barriers in 1906 as the first nation in Europe granting full equal voting AND election rights to all women and men—electing 19 pioneering female MPs in 1907!',
           keyFigure: 'Elias Lönnrot & Miina Sillanpää',
         },
         {
           period: '1917 & 1939–1944',
           title: 'Independence (6 Dec 1917) & Winter War Survival',
           summary:
-            'Declaring independence cleanly on **6 December 1917** following Russia’s revolutions (enduring a tragic brief 1918 Civil War), small ski-mobile Finnish forces led by **C.G.E. Mannerheim** stunned the world resisting huge Soviet forces across snowy Karelian forests in the **1939–40 Winter War**, preserving independence though ceding eastern Karelia in 1944.',
+            'Declaring independence cleanly on 6 December 1917 following Russia’s revolutions (enduring a tragic brief 1918 Civil War), small ski-mobile Finnish forces led by C.G.E. Mannerheim stunned the world resisting huge Soviet forces across snowy Karelian forests in the 1939–40 Winter War, preserving independence though ceding eastern Karelia in 1944.',
           keyFigure: 'C.G.E. Mannerheim & Jean Sibelius',
         },
         {
@@ -131,7 +131,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Think about Europe in **1906**: before even Britain, France, or the United States let women vote everywhere, Finland made EVERY adult citizen eligible both to vote AND win Parliament seats—putting 19 women directly in Parliament in 1907!",
+          text: "Think about Europe in 1906: before even Britain, France, or the United States let women vote everywhere, Finland made EVERY adult citizen eligible both to vote AND win Parliament seats—putting 19 women directly in Parliament in 1907!",
         },
         roots: {
           expression: 'curious',
@@ -155,9 +155,9 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Flattened smoothly by immense Ice Age continental ice sheets into gently undulating granite bedrock carpeted with pine, spruce, and silver birch forests, Finland holds more forest cover proportionally than any other European country.',
       landscapeOverview:
-        'Nearly **75% of mainland Finland stays forested**, split centrally across the dazzling **Finnish Lakeland** plateau dotted by interconnected waterways led by **Lake Saimaa (4,400 km²)**; gently rolling coastal **Ostrobothnia** plains rise northward onto treeless sub-Arctic fell tundra (*tunturi*) in **Lapland** peaking at **Halti (1,324 m)** near Norway.',
+        'Nearly 75% of mainland Finland stays forested, split centrally across the dazzling Finnish Lakeland plateau dotted by interconnected waterways led by **Lake Saimaa (4,400 km²)**; gently rolling coastal Ostrobothnia plains rise northward onto treeless sub-Arctic fell tundra (*tunturi*) in Lapland peaking at Halti (1,324 m) near Norway.',
       climateAndEcosystems:
-        'Biting crisp white winters transform lakes into frozen ski highways beneath shimmering Aurora skies, turning rapidly into luminous **Midnight Sun** summers north of the Arctic Circle where ospreys, brown bears, wolverines, and endangered **Saimaa ringed seals** thrive.',
+        'Biting crisp white winters transform lakes into frozen ski highways beneath shimmering Aurora skies, turning rapidly into luminous Midnight Sun summers north of the Arctic Circle where ospreys, brown bears, wolverines, and endangered Saimaa ringed seals thrive.',
       features: [
         {
           name: 'Lake Saimaa Labyrinth & Punkaharju Esker',
@@ -199,7 +199,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'surprised',
-          text: "Ever heard of an animal stranded cleanly by melting glaciers ten thousand years ago? As Finland's bedrock bounced slowly upward after Ice Age snow melted, sea inlets closed shut—turning salt-sea **Saimaa ringed seals** into peaceful freshwater lake residents!",
+          text: "Ever heard of an animal stranded cleanly by melting glaciers ten thousand years ago? As Finland's bedrock bounced slowly upward after Ice Age snow melted, sea inlets closed shut—turning salt-sea Saimaa ringed seals into peaceful freshwater lake residents!",
         },
         climate: {
           expression: 'curious',
@@ -207,7 +207,7 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'happy',
-          text: "Just fifteen minutes by ferry off central Helsinki sits star-shaped granite **Suomenlinna**, once dubbed the 'Gibraltar of the North'!",
+          text: "Just fifteen minutes by ferry off central Helsinki sits star-shaped granite Suomenlinna, once dubbed the 'Gibraltar of the North'!",
         },
         recap: {
           expression: 'proud',
@@ -223,19 +223,19 @@ export const FINLAND_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Over 3 Million Saunas — Roughly One for Every 1.7 Residents',
           detail:
-            'Inscribed onto UNESCO’s Intangible Heritage List in 2020, Finnish **sauna culture** counts over **3.3 million saunas**—from lakeside smoke-saunas (*savusauna*) to apartment buildings, parliament halls, and embassies—serving calmly as equals-only family spaces for quiet relaxation.',
+            'Inscribed onto UNESCO’s Intangible Heritage List in 2020, Finnish sauna culture counts over 3.3 million saunas—from lakeside smoke-saunas (*savusauna*) to apartment buildings, parliament halls, and embassies—serving calmly as equals-only family spaces for quiet relaxation.',
         },
         {
           category: 'Innovation',
           title: 'Linux Kernel & Text Messaging (SMS) Key Innovations',
           detail:
-            'Working inside a Helsinki University bedroom in **1991**, student **Linus Torvalds** created the **Linux** operating-system kernel—now powering cloud servers, Android phones, and supercomputers globally—alongside Finnish telecom engineer Matti Makkonen championing early SMS text messaging!',
+            'Working inside a Helsinki University bedroom in 1991, student Linus Torvalds created the Linux operating-system kernel—now powering cloud servers, Android phones, and supercomputers globally—alongside Finnish telecom engineer Matti Makkonen championing early SMS text messaging!',
         },
         {
           category: 'Nature',
           title: 'Endemic Saimaa Ringed Seal Lives Nowhere Else on Earth',
           detail:
-            'Landlocked ~9,500 years ago as post-glacial bedrock lifted Lake Saimaa above Baltic sea levels, fewer than ~500 rare freshwater **Saimaa ringed seals** (*Pusa hispida saimensis*) survive today—guarded carefully by winter snow-bank nest volunteers.',
+            'Landlocked ~9,500 years ago as post-glacial bedrock lifted Lake Saimaa above Baltic sea levels, fewer than ~500 rare freshwater Saimaa ringed seals (*Pusa hispida saimensis*) survive today—guarded carefully by winter snow-bank nest volunteers.',
         },
       ],
       recap: [
