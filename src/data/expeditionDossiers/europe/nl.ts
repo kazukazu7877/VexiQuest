@@ -8,9 +8,9 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Sculpted quite literally out of delta mudflats by centuries of windmills, dykes, and sea barriers, the Netherlands turns roughly one-quarter below-sea-level ground into Europe’s densest cycling and maritime crossroads.',
     locationExplanation:
-      'Bordering Germany and Belgium along the North Sea mouth of the great **Rhine**, **Meuse (Maas)**, and **Scheldt** rivers, the European Netherlands anchors the Kingdom alongside Caribbean constituent territories.',
+      'Bordering Germany and Belgium along the North Sea mouth of the great Rhine, Meuse (Maas), and Scheldt rivers, the European Netherlands anchors the Kingdom alongside Caribbean constituent territories.',
     nationalHighlight:
-      'Earth’s oldest continually adopted tricolour evolved here during the 16th-century Dutch Revolt—giving birth alongside it to medieval water democracy and modern **Flevoland** reclaimed cleanly out of seabed.',
+      'Earth’s oldest continually adopted tricolour evolved here during the 16th-century Dutch Revolt—giving birth alongside it to medieval water democracy and modern Flevoland reclaimed cleanly out of seabed.',
     krisA1: {
       expression: 'curious',
       text: "Hallo! Welcome to the Netherlands! Notice these bold horizontal red-white-blue bands—yet every Dutch football crowd glows head to toe in bright ORANGE! Wait until Chapter 01 explains why!",
@@ -27,7 +27,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Descending directly from William of Orange’s **1570s *Prinsenvlag***—one of Europe’s very first three-stripe horizontal tricolours—red gradually replaced orange across naval flags during the mid-17th century before **Queen Wilhelmina’s 1937 Royal Decree** confirmed red, white, and blue officially.',
+        'Descending directly from William of Orange’s 1570s *Prinsenvlag*—one of Europe’s very first three-stripe horizontal tricolours—red gradually replaced orange across naval flags during the mid-17th century before Queen Wilhelmina’s 1937 Royal Decree confirmed red, white, and blue officially.',
       adoptedDate: '19 February 1937 (royal codification; tricolour origins c. 1572–1660)',
       designerOrOrigin: 'Evolved from 16th-century Dutch Revolt Prince’s Flag (William of Orange)',
       overview:
@@ -59,7 +59,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
           era: '1572–1650s',
           title: 'The *Prinsenvlag* (Orange–White–Blue)',
           summary:
-            'Rebels rallying behind **Prince William I of Orange** during the Eighty Years’ War flew **orange, white, and blue** stripes inspiring both South Africa’s pre-1994 colours and New York City’s modern civic banner.',
+            'Rebels rallying behind Prince William I of Orange during the Eighty Years’ War flew orange, white, and blue stripes inspiring both South Africa’s pre-1994 colours and New York City’s modern civic banner.',
           colors: ['#FF8200', '#FFFFFF', '#21468B'],
           layout: 'horizontal',
         },
@@ -110,20 +110,20 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
           period: '1568–1648',
           title: 'Eighty Years’ War & Dutch Republic Independence',
           summary:
-            'Led initially by **William the Silent (of Orange)** against Habsburg Spanish taxation and religious persecution, seven northern provinces allied via the 1579 Union of Utrecht—winning full international recognition in the **1648 Peace of Westphalia**.',
+            'Led initially by William the Silent (of Orange) against Habsburg Spanish taxation and religious persecution, seven northern provinces allied via the 1579 Union of Utrecht—winning full international recognition in the 1648 Peace of Westphalia.',
           keyFigure: 'William of Orange & Hugo Grotius',
         },
         {
           period: '1600s',
           title: 'Dutch Golden Age Art, Law & Global Trade',
           summary:
-            'Amsterdam pioneered modern shares trading and central banking while **Rembrandt**, **Johannes Vermeer**, jurist **Hugo Grotius** (law of the sea), and lensmaker **Antonie van Leeuwenhoek** excelled—financed alongside brutal maritime spice monopoly and transatlantic colonial expansion via the VOC & WIC.',
+            'Amsterdam pioneered modern shares trading and central banking while Rembrandt, Johannes Vermeer, jurist Hugo Grotius (law of the sea), and lensmaker Antonie van Leeuwenhoek excelled—financed alongside brutal maritime spice monopoly and transatlantic colonial expansion via the VOC & WIC.',
         },
         {
           period: '1953 & 1957–Present',
           title: 'North Sea Flood, Delta Works & EU Founding',
           summary:
-            'Following tragic 1953 storm surges drowning nearly 2,000 coastal residents, engineers constructed towering movable sea-storm surge barriers (**Delta Works**), while the Netherlands co-founded the **1957 European Communities** and host world courts at **The Hague**.',
+            'Following tragic 1953 storm surges drowning nearly 2,000 coastal residents, engineers constructed towering movable sea-storm surge barriers (**Delta Works**), while the Netherlands co-founded the 1957 European Communities and host world courts at The Hague.',
         },
       ],
       modernNation:
@@ -148,7 +148,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'happy',
-          text: "And walking through The Hague today puts visitors right beside the **Peace Palace** hosting the UN's International Court of Justice!",
+          text: "And walking through The Hague today puts visitors right beside the Peace Palace hosting the UN's International Court of Justice!",
         },
         recap: {
           expression: 'excited',
@@ -160,9 +160,9 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Nowhere else in Europe did human engineering reshape coastal geography quite so profoundly: wide braided delta rivers, reclaimed below-sea-level fields (*polders*), and movable storm gates guard a densely populated country.',
       landscapeOverview:
-        'Roughly **26% of all Dutch territory sits below mean sea level** (and over half remains flood-prone without coastal dunes and reinforced earthen dykes!) behind natural North Sea sandy barriers and the 32-km **Afsluitdijk** converting former **Zuiderzee** salt sea into freshwater **Lake IJsselmeer**; southeastern **Limburg** hills climb gently toward peak **Vaalserberg (322.4 m)**.',
+        'Roughly 26% of all Dutch territory sits below mean sea level (and over half remains flood-prone without coastal dunes and reinforced earthen dykes!) behind natural North Sea sandy barriers and the 32-km Afsluitdijk converting former Zuiderzee salt sea into freshwater Lake IJsselmeer; southeastern Limburg hills climb gently toward peak Vaalserberg (322.4 m).',
       climateAndEcosystems:
-        'Mild damp North Sea winds turn vast pasturelands emerald while UNESCO tidal **Wadden Sea** sandbars nurture grey seals, migratory knots, and oysters along coastal northern barrier chains.',
+        'Mild damp North Sea winds turn vast pasturelands emerald while UNESCO tidal Wadden Sea sandbars nurture grey seals, migratory knots, and oysters along coastal northern barrier chains.',
       features: [
         {
           name: 'Delta Works (Maeslantkering & Oosterscheldekering)',
@@ -200,15 +200,15 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Next time planes descend into **Amsterdam Airport Schiphol**, look down cleanly outside your window—that busy international runway actually sits **four metres BELOW sea level** inside a centuries-old drained Haarlemmermeer lake bed!",
+          text: "Next time planes descend into Amsterdam Airport Schiphol, look down cleanly outside your window—that busy international runway actually sits four metres BELOW sea level inside a centuries-old drained Haarlemmermeer lake bed!",
         },
         landscape: {
           expression: 'explaining',
-          text: "And drive north across the 32-kilometre **Afsluitdijk** concrete wall completed in 1932: salt sea waves splash furiously on one side while calm freshwater birds glide cleanly inside Lake IJsselmeer on the other!",
+          text: "And drive north across the 32-kilometre Afsluitdijk concrete wall completed in 1932: salt sea waves splash furiously on one side while calm freshwater birds glide cleanly inside Lake IJsselmeer on the other!",
         },
         climate: {
           expression: 'curious',
-          text: "Down near Rotterdam, twin Eiffel-Tower-long floating storm gates (**Maeslantkering**) can swing shut automatically across the ship canal inside two hours whenever dangerous North Sea storms loom.",
+          text: "Down near Rotterdam, twin Eiffel-Tower-long floating storm gates (Maeslantkering) can swing shut automatically across the ship canal inside two hours whenever dangerous North Sea storms loom.",
         },
         landmarks: {
           expression: 'happy',
@@ -228,7 +228,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Built an Entire New Twelfth Province (*Flevoland*) Out of Seabed',
           detail:
-            'Following closure of the Afsluitdijk dam in 1932, Dutch engineers enclosed giant underwater sand regions, drained out water via colossal pump stations, and turned ~970 km² of fish seabed (**Flevopolder** — world’s largest artificial island!) into official 12th province **Flevoland** in **1986**.',
+            'Following closure of the Afsluitdijk dam in 1932, Dutch engineers enclosed giant underwater sand regions, drained out water via colossal pump stations, and turned ~970 km² of fish seabed (Flevopolder — world’s largest artificial island!) into official 12th province Flevoland in 1986.',
         },
         {
           category: 'Culture',
@@ -259,7 +259,7 @@ export const NETHERLANDS_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Meanwhile right outside Utrecht Central railway station lies the world's largest multi-storey bicycle garage—packing spaces for **over 12,500 commuting bikes** underground!",
+          text: "Meanwhile right outside Utrecht Central railway station lies the world's largest multi-storey bicycle garage—packing spaces for over 12,500 commuting bikes underground!",
         },
         recap: {
           expression: 'proud',
