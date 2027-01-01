@@ -6,11 +6,11 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Criss-crossed by **hundreds of shimmering rivers** converging into Earth’s single largest river delta before plunging through Royal Bengal Tiger mangroves along the Bay of Bengal, Bangladesh thrives on fertile monsoon energy and proud linguistic heritage.',
+      'Criss-crossed by hundreds of shimmering rivers converging into Earth’s single largest river delta before plunging through Royal Bengal Tiger mangroves along the Bay of Bengal, Bangladesh thrives on fertile monsoon energy and proud linguistic heritage.',
     locationExplanation:
-      'Set across the eastern **Bengal Delta** of Southern Asia, Bangladesh is surrounded across its north, west, and east by India, borders Myanmar briefly in the far southeast, and opens south to the **Bay of Bengal**.',
+      'Set across the eastern **Bengal Delta** of Southern Asia, Bangladesh is surrounded across its north, west, and east by India, borders Myanmar briefly in the far southeast, and opens south to the Bay of Bengal.',
     nationalHighlight:
-      'The **1952 Language Movement** (*Ekushey February*) that inspired UNESCO’s **International Mother Language Day**, the world’s largest mangrove forest (**Sundarbans**), and Earth’s longest unbroken natural sea beach (**Cox’s Bazar**) highlight Bangladesh.',
+      'The 1952 Language Movement (*Ekushey February*) that inspired UNESCO’s International Mother Language Day, the world’s largest mangrove forest (**Sundarbans**), and Earth’s longest unbroken natural sea beach (Cox’s Bazar) highlight Bangladesh.',
     krisA1: {
       expression: 'friendly',
       text: "Nomoshkar and assalamu alaikum! Welcome to Bangladesh! Look closely at the bright crimson circle sitting atop emerald green—why is it nudged slightly left toward the flagpole?!",
@@ -27,7 +27,7 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted officially on **17 January 1972** after independence—adapting the iconic 1971 **Swadhin Bangla** liberation banner designed originally by **Shiv Narayan Das** and finalized by artist **Quamrul Hassan**—Bangladesh pairs deep forest green with an optically centred crimson rising sun.',
+        'Adopted officially on 17 January 1972 after independence—adapting the iconic 1971 Swadhin Bangla liberation banner designed originally by Shiv Narayan Das and finalized by artist Quamrul Hassan—Bangladesh pairs deep forest green with an optically centred crimson rising sun.',
       adoptedDate: '17 January 1972 (wartime golden-map prototype hoisted March 1971)',
       designerOrOrigin: 'Initial 1971 design by student leader Shiv Narayan Das; modern pure-disc version refined by painter Quamrul Hassan',
       overview:
@@ -45,7 +45,7 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
           hex: '#F42A41',
           proportionNote: 'Large circle positioned cleanly 9/20ths from hoist (slightly off-centre)',
           officialMeaning:
-            'Honours the **rising sun of independence** after dark struggle and the **blood shed** by freedom fighters and language-movement martyrs.',
+            'Honours the rising sun of independence after dark struggle and the blood shed by freedom fighters and language-movement martyrs.',
         },
       ],
       evolution: [
@@ -74,11 +74,11 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Check that smart textile geometry trick! Notice Bangladesh's crimson sun sits shifted slightly **toward the flagpole (45% across width)**—same exact optical illusion used by **Palau** so wind billowing doesn't drag the circle off-edge!",
+          text: "Check that smart textile geometry trick! Notice Bangladesh's crimson sun sits shifted slightly toward the flagpole (45% across width)—same exact optical illusion used by Palau so wind billowing doesn't drag the circle off-edge!",
         },
         anatomy: {
           expression: 'explaining',
-          text: "Careful on flag quizzes comparing **Japan** vs **Bangladesh** vs **Palau**: exact circle-on-solid layouts, yet each swaps hues completely—white+red (Japan), sky-blue+gold (Palau), forest-green+crimson (Bangladesh)!",
+          text: "Careful on flag quizzes comparing Japan vs Bangladesh vs Palau: exact circle-on-solid layouts, yet each swaps hues completely—white+red (Japan), sky-blue+gold (Palau), forest-green+crimson (Bangladesh)!",
         },
         meanings: {
           expression: 'happy',
@@ -86,7 +86,7 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'surprised',
-          text: "During the **1971 Liberation War**, freedom fighters stitched a delicate **golden outline of Bangladesh** inside that red disc—dropped in 1972 purely so villagers could sew accurate banners effortlessly without printing stencils!",
+          text: "During the 1971 Liberation War, freedom fighters stitched a delicate golden outline of Bangladesh inside that red disc—dropped in 1972 purely so villagers could sew accurate banners effortlessly without printing stencils!",
         },
         recap: {
           expression: 'determined',
@@ -96,33 +96,33 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Rooted in thriving ancient Bengal kingdoms (**Wari-Bateshwar**, **Mahasthangarh**, and Buddhist **Pala Empire** monasteries like **Paharpur**), Bengal grew famous worldwide for ultra-fine **Dhaka muslin** textiles before **1947 Partition**, the **1952 Language Movement**, and the **1971 Liberation War** forged Bangladesh.',
+        'Rooted in thriving ancient Bengal kingdoms (Wari-Bateshwar, Mahasthangarh, and Buddhist Pala Empire monasteries like Paharpur), Bengal grew famous worldwide for ultra-fine Dhaka muslin textiles before 1947 Partition, the 1952 Language Movement, and the 1971 Liberation War forged Bangladesh.',
       ancientRoots:
-        'River-port cities along the Brahmaputra and Ganges traded glass beads, copper, and silver punch-marked coins over 2,400 years ago; later, **Pala rulers** erected vast baked-brick monastic universities (**Somapura Mahavihara**) before the **Bengal Sultanate** and Mughals turned **Dhaka** into South Asia’s silk-and-muslin workshop.',
+        'River-port cities along the Brahmaputra and Ganges traded glass beads, copper, and silver punch-marked coins over 2,400 years ago; later, Pala rulers erected vast baked-brick monastic universities (Somapura Mahavihara) before the Bengal Sultanate and Mughals turned Dhaka into South Asia’s silk-and-muslin workshop.',
       milestones: [
         {
           period: '1947–1952',
           title: 'East Bengal & the Historic 1952 Bengali Language Movement',
           summary:
-            'Joined to distant West Pakistan after 1947 Partition as "East Pakistan," Dhaka students protested courageously on **21 February 1952** (*Ekushey February*) demanding **Bangla** receive equal state-language status—sparking cultural pride later honoured worldwide by UNESCO.',
+            'Joined to distant West Pakistan after 1947 Partition as "East Pakistan," Dhaka students protested courageously on 21 February 1952 (*Ekushey February*) demanding Bangla receive equal state-language status—sparking cultural pride later honoured worldwide by UNESCO.',
           keyFigure: 'Language Martyrs & Bangabandhu Sheikh Mujibur Rahman',
         },
         {
           period: '1971',
           title: 'Nine-Month Liberation War & Independence',
           summary:
-            'Following swept 1970 election results denied, brutal military crackdowns ignited the **Bangladesh Liberation War** on **26 March 1971**; allied Mukti Bahini freedom fighters and Indian forces won full victory on **16 December 1971** (**Bijoy Dibosh**).',
+            'Following swept 1970 election results denied, brutal military crackdowns ignited the Bangladesh Liberation War on 26 March 1971; allied Mukti Bahini freedom fighters and Indian forces won full victory on 16 December 1971 (Bijoy Dibosh).',
           keyFigure: 'Sheikh Mujibur Rahman',
         },
         {
           period: '1972–Present',
           title: 'Famine Recovery, Cyclone Resilience & Garment Economy Surge',
           summary:
-            'Recovering through cyclone early-warning shelters that slashed storm fatalities dramatically, microfinance innovation (**Grameen** pioneers), universal primary girls’ schooling, and world-leading textile/garment exports, Bangladesh continues rapid socioeconomic transformation amid 2024 political transitions.',
+            'Recovering through cyclone early-warning shelters that slashed storm fatalities dramatically, microfinance innovation (Grameen pioneers), universal primary girls’ schooling, and world-leading textile/garment exports, Bangladesh continues rapid socioeconomic transformation amid 2024 political transitions.',
         },
       ],
       modernNation:
-        'World’s second-largest apparel exporter, vibrant river-navigation economy across Dhaka and Chattogram ports, and global pioneer in **cyclone-warning preparedness** and rural clean solar irrigation.',
+        'World’s second-largest apparel exporter, vibrant river-navigation economy across Dhaka and Chattogram ports, and global pioneer in cyclone-warning preparedness and rural clean solar irrigation.',
       recap: [
         'Ancient Bengal kingdoms (Paharpur, Mahasthangarh) and Mughal Dhaka’s famed muslin cloth prospered for centuries.',
         'Brave 21 February 1952 Language Movement students led directly to UNESCO’s global International Mother Language Day.',
@@ -131,19 +131,19 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Few nations anywhere trace their very birth straight to love for **their mother language**! When students marched calmly on **21 February 1952** for Bengali (*Bangla*), they lit the spark carrying Bangladesh to 1971 independence!",
+          text: "Few nations anywhere trace their very birth straight to love for their mother language! When students marched calmly on 21 February 1952 for Bengali (*Bangla*), they lit the spark carrying Bangladesh to 1971 independence!",
         },
         roots: {
           expression: 'curious',
-          text: "Mughal **Dhaka muslin** spun from special riverbank *Phuti karpas* cotton grew so impossibly delicate and misty-sheer that merchants called it *baft-hawa*—'woven air'!",
+          text: "Mughal Dhaka muslin spun from special riverbank *Phuti karpas* cotton grew so impossibly delicate and misty-sheer that merchants called it *baft-hawa*—'woven air'!",
         },
         timeline: {
           expression: 'happy',
-          text: "Every **21 February**, people across Bangladesh lay barefoot flowers softly before Dhaka's **Shaheed Minar** monument—while **195 nations worldwide** celebrate **UNESCO International Mother Language Day** on the exact same date!",
+          text: "Every 21 February, people across Bangladesh lay barefoot flowers softly before Dhaka's Shaheed Minar monument—while 195 nations worldwide celebrate UNESCO International Mother Language Day on the exact same date!",
         },
         modern: {
           expression: 'surprised',
-          text: "Back in 1970, giant cyclones claimed hundreds of thousands of lives along flat delta shores—today Bangladesh's volunteer **cyclone early-warning alert networks and concrete stilt shelters** save millions smoothly!",
+          text: "Back in 1970, giant cyclones claimed hundreds of thousands of lives along flat delta shores—today Bangladesh's volunteer cyclone early-warning alert networks and concrete stilt shelters save millions smoothly!",
         },
         recap: {
           expression: 'determined',
@@ -153,11 +153,11 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Forged dynamically out of rich Himalayan snowmelt silt washed down the **Ganges (Padma)**, **Brahmaputra (Jamuna)**, and **Meghna** rivers, Bangladesh forms **Earth’s largest active river delta** alongside lush southeastern bamboo hill ridges.',
+        'Forged dynamically out of rich Himalayan snowmelt silt washed down the Ganges (Padma), Brahmaputra (Jamuna), and Meghna rivers, Bangladesh forms Earth’s largest active river delta alongside lush southeastern bamboo hill ridges.',
       landscapeOverview:
-        'Flat green **alluvial floodplains** braided with **700+ rivers and tributaries** cover roughly **85%** of Bangladesh—dotted with shifting silt islands (*chars*) and sunken **Haor** seasonal lake basins—while terraced tea valleys rise across **Sylhet** and forested **Chittagong Hill Tracts** along Myanmar/India borders reach roughly **~986–1,052 m** (**Keokradong / Saka Haphong**).',
+        'Flat green alluvial floodplains braided with 700+ rivers and tributaries cover roughly 85% of Bangladesh—dotted with shifting silt islands (*chars*) and sunken Haor seasonal lake basins—while terraced tea valleys rise across Sylhet and forested Chittagong Hill Tracts along Myanmar/India borders reach roughly ~986–1,052 m (Keokradong / Saka Haphong).',
       climateAndEcosystems:
-        'Three vivid seasons—cool winter, warm summer, and heavy monsoon deluges feeding deep **Sundarbans** estuarine mangroves—sustain **Royal Bengal tigers**, rare **Ganges river dolphins**, estuarine crocodiles, and lush evergreen hill sanctuaries.',
+        'Three vivid seasons—cool winter, warm summer, and heavy monsoon deluges feeding deep Sundarbans estuarine mangroves—sustain Royal Bengal tigers, rare Ganges river dolphins, estuarine crocodiles, and lush evergreen hill sanctuaries.',
       features: [
         {
           name: 'The Sundarbans Mangrove Forest',
@@ -195,19 +195,19 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Look at an aerial map of central Bangladesh: blue river ribbons split, braid, merge, and shift across emerald soil like veins inside a green tree leaf—**over 700 winding rivers** in one country!",
+          text: "Look at an aerial map of central Bangladesh: blue river ribbons split, braid, merge, and shift across emerald soil like veins inside a green tree leaf—over 700 winding rivers in one country!",
         },
         landscape: {
           expression: 'surprised',
-          text: "Down south along tidal muddy channels of the **Sundarbans**, wild **Royal Bengal tigers** swim cleanly from island to island across wide salty mangrove creeks!",
+          text: "Down south along tidal muddy channels of the Sundarbans, wild Royal Bengal tigers swim cleanly from island to island across wide salty mangrove creeks!",
         },
         climate: {
           expression: 'curious',
-          text: "And because northeastern **Sylhet** sits right below Cherrapunji-Mawsynram monsoon slopes in India, summer rain floods shallow wetlands (**Haors**) turning whole plains into vast sparkling inland seas before dry winter rice planting begins!",
+          text: "And because northeastern Sylhet sits right below Cherrapunji-Mawsynram monsoon slopes in India, summer rain floods shallow wetlands (Haors) turning whole plains into vast sparkling inland seas before dry winter rice planting begins!",
         },
         landmarks: {
           expression: 'happy',
-          text: "Check the **6.15-km Padma Multipurpose Bridge** opened in 2022 across furious shifting silt currents—linking Dhaka directly south across Bangladesh's mightiest river span!",
+          text: "Check the 6.15-km Padma Multipurpose Bridge opened in 2022 across furious shifting silt currents—linking Dhaka directly south across Bangladesh's mightiest river span!",
         },
         recap: {
           expression: 'determined',
@@ -223,19 +223,19 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Bangladesh’s 1952 Martyrs Inspired UNESCO International Mother Language Day',
           detail:
-            'Proposed by Bangladesh in honour of **Ekushey February** (21 February 1952), when Dhaka university students gave their lives defending Bengali’s right to recognition, UNESCO proclaimed **21 February** every year as **International Mother Language Day** celebrating linguistic diversity worldwide.',
+            'Proposed by Bangladesh in honour of Ekushey February (21 February 1952), when Dhaka university students gave their lives defending Bengali’s right to recognition, UNESCO proclaimed 21 February every year as International Mother Language Day celebrating linguistic diversity worldwide.',
         },
         {
           category: 'Innovation',
           title: 'Farmers Build Centuries-Old *Dhap* Floating Gardens Over Floodwaters',
           detail:
-            'In southern flood-prone **Pirojpur** and **Gopalganj**, rural farmers weave thick mats of invasive **water hyacinth** (*kachuripana*) into buoyant compost rafts (*dhap*)—sowing okra, gourds, and spinach right on top of deep monsoon floodwaters and earning **FAO Globally Important Agricultural Heritage** recognition!',
+            'In southern flood-prone Pirojpur and Gopalganj, rural farmers weave thick mats of invasive water hyacinth (*kachuripana*) into buoyant compost rafts (*dhap*)—sowing okra, gourds, and spinach right on top of deep monsoon floodwaters and earning FAO Globally Important Agricultural Heritage recognition!',
         },
         {
           category: 'Culture',
           title: 'Dhaka’s Hand-Painted *Rickshaws* & Rickshaw Art Are UNESCO Intangible Heritage',
           detail:
-            'Added to UNESCO’s Intangible Cultural Heritage list in **2023**, Dhaka’s vibrant human-powered **cycle rickshaws** transform everyday city streets into rolling folk-art galleries painted brightly with Bengal tigers, mosques, flowers, and cinema motifs.',
+            'Added to UNESCO’s Intangible Cultural Heritage list in 2023, Dhaka’s vibrant human-powered cycle rickshaws transform everyday city streets into rolling folk-art galleries painted brightly with Bengal tigers, mosques, flowers, and cinema motifs.',
         },
       ],
       recap: [
@@ -250,11 +250,11 @@ export const BANGLADESH_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Think how brilliant *dhap* floating vegetable beds are during climate floods—even when fields turn three metres deep underwater, floating hyacinth farms **rise seamlessly with the water** keeping food harvests thriving!",
+          text: "Think how brilliant *dhap* floating vegetable beds are during climate floods—even when fields turn three metres deep underwater, floating hyacinth farms rise seamlessly with the water keeping food harvests thriving!",
         },
         discoveriesB: {
           expression: 'happy',
-          text: "Also glance at world cricket or Dhaka streets—Bangladesh's **jamdani muslin** weavers (*UNESCO 2013*) hand-weave gossamer cotton threads straight onto wooden looms by pure count-and-memory!",
+          text: "Also glance at world cricket or Dhaka streets—Bangladesh's jamdani muslin weavers (*UNESCO 2013*) hand-weave gossamer cotton threads straight onto wooden looms by pure count-and-memory!",
         },
         recap: {
           expression: 'proud',
