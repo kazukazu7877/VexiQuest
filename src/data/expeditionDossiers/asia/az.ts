@@ -59,7 +59,7 @@ export const AZERBAIJAN_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Centred horizontally on the red band',
           officialMeaning:
-            'The crescent symbolises Islamic tradition, while the eight-pointed star (*Rub el Hizb* style) is widely interpreted as representing the eight branches of Turkic peoples or the eight letters of *Azerbaijan* in classic Arabic script.',
+            'The crescent symbolises Islamic tradition, while the eight-pointed star (*Rub el Hizb* style) is widely interpreted as representing the eight branches of Turkic peoples or the eight letters of Azerbaijan in classic Arabic script.',
         },
       ],
       evolution: [
@@ -96,7 +96,7 @@ export const AZERBAIJAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Every stripe on Azerbaijan's flag traces back to philosopher Ali bey Huseynzade's famous early-1900s motto: *Turkify, Islamicize, Modernize*.",
+          text: "Every stripe on Azerbaijan's flag traces back to philosopher Ali bey Huseynzade's famous early-1900s motto: Turkify, Islamicize, Modernize.",
         },
         anatomy: {
           expression: 'explaining',
@@ -224,7 +224,7 @@ export const AZERBAIJAN_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'curious',
-          text: "Baku isn't nicknamed the *City of Winds* for nothing—strong northern Khazri gales sweep off the Caspian so briskly they inspired the sleek curved sails of Baku's modern Flame Towers.",
+          text: "Baku isn't nicknamed the City of Winds for nothing—strong northern Khazri gales sweep off the Caspian so briskly they inspired the sleek curved sails of Baku's modern Flame Towers.",
         },
         landmarks: {
           expression: 'happy',
@@ -262,7 +262,7 @@ export const AZERBAIJAN_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'More than 350 mud volcanoes—over 50% of the global total—bubble across Azerbaijan.',
         'Natural gas seepage fuels Yanar Dag’s perpetual hillside flames, inspiring the "Land of Fire" nickname.',
-        'Hand-knotted carpets, *mugham* music, and *chovqan* equestrian heritage are protected by UNESCO.',
+        'Hand-knotted carpets, *mugham* music, and chovqan equestrian heritage are protected by UNESCO.',
       ],
       krisCommentary: {
         intro: {
