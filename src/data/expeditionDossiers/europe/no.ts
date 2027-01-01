@@ -27,7 +27,7 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed in **1821** by Bergen merchant and Member of Parliament **Fredrik Meltzer**, Norway’s red-white-blue Nordic Cross unified crimson-and-white ties from centuries of Danish union with deep blue inspired by revolutionary France, the US, and Sweden.',
+        'Designed in 1821 by Bergen merchant and Member of Parliament Fredrik Meltzer, Norway’s red-white-blue Nordic Cross unified crimson-and-white ties from centuries of Danish union with deep blue inspired by revolutionary France, the US, and Sweden.',
       adoptedDate: '17 July 1821 (merchant civil ensign; full un-badged state flag 1899/1905)',
       designerOrOrigin: 'Designed by MP Fredrik Meltzer (adopted by the Storting in May 1821)',
       overview:
@@ -98,26 +98,26 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Steered by swift Viking dragonships reaching Iceland, Greenland, and North America around 1000 CE, Norway later passed centuries in unions with Denmark and Sweden before drafting Europe’s early democratic constitution in 1814 and gaining peaceful freedom in 1905.',
       ancientRoots:
-        'Bronze-age rock carvings along Bohuslän and Alta give way to **Harald Fairhair** unifying early coastal petty kingdoms around **872 CE**, launching the **Viking Age**—master clinker shipbuilders (**Oseberg & Gokstad** oak hulls), **Sámi** northern reindeer-herding communities, and **Nidaros** stone cathedral.',
+        'Bronze-age rock carvings along Bohuslän and Alta give way to Harald Fairhair unifying early coastal petty kingdoms around 872 CE, launching the Viking Age—master clinker shipbuilders (Oseberg & Gokstad oak hulls), Sámi northern reindeer-herding communities, and Nidaros stone cathedral.',
       milestones: [
         {
           period: '1397–1814',
           title: 'Kalmar / Danish Union & 17 May 1814 Eidsvoll Constitution',
           summary:
-            'Following centuries ruled jointly from Copenhagen, 112 elected delegates gathered hastily at **Eidsvoll Manor** on **17 May 1814** to adopt a remarkably liberal separation-of-powers **Constitution**—kept intact even after brief pressure forced personal crown union under Sweden until 1905.',
+            'Following centuries ruled jointly from Copenhagen, 112 elected delegates gathered hastily at Eidsvoll Manor on 17 May 1814 to adopt a remarkably liberal separation-of-powers Constitution—kept intact even after brief pressure forced personal crown union under Sweden until 1905.',
         },
         {
           period: '1905 & 1911–1945',
           title: 'Peaceful 1905 Independence & Polar Exploration Era',
           summary:
-            'A peaceful national plebiscite dissolved the Swedish union smoothly in **1905**; explorer **Roald Amundsen** reached the **South Pole (1911)** ahead of fierce storms, while merchant mariners and domestic resistance endured Nazi German occupation from 1940 to May 1945.',
+            'A peaceful national plebiscite dissolved the Swedish union smoothly in 1905; explorer Roald Amundsen reached the South Pole (1911) ahead of fierce storms, while merchant mariners and domestic resistance endured Nazi German occupation from 1940 to May 1945.',
           keyFigure: 'Roald Amundsen & Fridtjof Nansen',
         },
         {
           period: '1969–Present',
           title: 'North Sea Oil Discovery & Future Generations Fund',
           summary:
-            'Striking the vast offshore **Ekofisk** oilfield in December 1969 transformed modest maritime Norway: rather than spending revenues fast, Norway created the **Government Pension Fund Global (1990)** investing wisely across worldwide equities for future generations.',
+            'Striking the vast offshore Ekofisk oilfield in December 1969 transformed modest maritime Norway: rather than spending revenues fast, Norway created the Government Pension Fund Global (1990) investing wisely across worldwide equities for future generations.',
         },
       ],
       modernNation:
@@ -154,9 +154,9 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Shaped like an elongated granite spine sliced transversely along its Atlantic side by colossal U-shaped drowned glacier valleys (*fjords*), Norway climbs sharply from sea surf straight to snowy alpine glaciers.',
       landscapeOverview:
-        'The ancient **Scandinavian Mountains** rise starkly from coastal western shores—peaking at **Galdhøpiggen (2,469 m)** in **Jotunheimen**—dropping dramatically along colossal **Sognefjord (205 km long, 1,308 m deep)** and **Geirangerfjord** while sloping gently east toward evergreen **Glomma** timber valleys around Oslo, soaring north past the **Lofoten** granite needles to **North Cape (Nordkapp)**.',
+        'The ancient Scandinavian Mountains rise starkly from coastal western shores—peaking at Galdhøpiggen (2,469 m) in Jotunheimen—dropping dramatically along colossal **Sognefjord (205 km long, 1,308 m deep)** and Geirangerfjord while sloping gently east toward evergreen Glomma timber valleys around Oslo, soaring north past the Lofoten granite needles to North Cape (Nordkapp).',
       climateAndEcosystems:
-        'Warm North Atlantic currents keep even sub-Arctic ports like **Tromsø** and Hammerfest mostly ice-free year-round, nurturing coastal puffin cliffs, mountain **Sámi** reindeer tundra on **Finnmark**, and high Arctic polar bears on distant **Svalbard**.',
+        'Warm North Atlantic currents keep even sub-Arctic ports like Tromsø and Hammerfest mostly ice-free year-round, nurturing coastal puffin cliffs, mountain Sámi reindeer tundra on Finnmark, and high Arctic polar bears on distant Svalbard.',
       features: [
         {
           name: 'Geirangerfjord & Nærøyfjord',
@@ -206,7 +206,7 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'excited',
-          text: "Up in northern **Lofoten**, pointed jagged dark granite mountains erupt straight out of icy turquoise water beside bright red fishermen's stilt huts (*rorbuer*)!",
+          text: "Up in northern Lofoten, pointed jagged dark granite mountains erupt straight out of icy turquoise water beside bright red fishermen's stilt huts (*rorbuer*)!",
         },
         recap: {
           expression: 'proud',
@@ -222,19 +222,19 @@ export const NORWAY_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Lærdal Tunnel Is the World’s Longest Road Tunnel (24.51 km)',
           detail:
-            'Bored directly beneath solid gneiss mountains in western Vestland (opened **2000**) to replace hazardous snowy ferries and mountain passes linking Oslo–Bergen, the 24.5-km **Lærdal Tunnel** even includes three immense illuminated cavern halls bathed in blue-gold aurora lighting to keep drivers alert!',
+            'Bored directly beneath solid gneiss mountains in western Vestland (opened 2000) to replace hazardous snowy ferries and mountain passes linking Oslo–Bergen, the 24.5-km Lærdal Tunnel even includes three immense illuminated cavern halls bathed in blue-gold aurora lighting to keep drivers alert!',
         },
         {
           category: 'Innovation',
           title: 'Svalbard Global Seed Vault Safeguards Earth’s Crop Diversity',
           detail:
-            'Excavated 130 metres deep inside naturally frozen Arctic sandstone mountain permafrost on **Spitsbergen (Svalbard)**, this backup vault preserves over 1.2 million duplicate food-crop seed samples from nearly every nation safely against war or disaster.',
+            'Excavated 130 metres deep inside naturally frozen Arctic sandstone mountain permafrost on Spitsbergen (Svalbard), this backup vault preserves over 1.2 million duplicate food-crop seed samples from nearly every nation safely against war or disaster.',
         },
         {
           category: 'Nature',
           title: '~98–99% Clean Renewable Electricity Powers World-Leading EV Adoption',
           detail:
-            'Abundant cascading mountain waterfalls generate virtually all domestic electricity cleanly via hydro turbines—helping incentives lift battery-electric cars past **80–90% of annual new passenger car sales** across Norway!',
+            'Abundant cascading mountain waterfalls generate virtually all domestic electricity cleanly via hydro turbines—helping incentives lift battery-electric cars past 80–90% of annual new passenger car sales across Norway!',
         },
       ],
       recap: [
