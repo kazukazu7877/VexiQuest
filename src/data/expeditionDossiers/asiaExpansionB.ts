@@ -1219,7 +1219,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Long serving as a caravan crossroads linking Arabia, Egypt, and the Mediterranean, Jordan hosted Iron Age kingdoms, Nabataean engineers at Petra, Roman Decapolis towns, Islamic desert palaces, and the modern Hashemite monarchy.',
         ancientRoots:
-          'Neolithic villages around **Ain Ghazal** near Amman moulded expressive lime-plaster statues around 7200 BCE, long before Ammonite, Moabite, and Edomite kingdoms built hill citadels.',
+          'Neolithic villages around Ain Ghazal near Amman moulded expressive lime-plaster statues around 7200 BCE, long before Ammonite, Moabite, and Edomite kingdoms built hill citadels.',
         milestones: [
           {
             period: 'c. 300 BCE–106 CE',
@@ -1231,7 +1231,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             period: '1st–8th Centuries CE',
             title: 'Roman Decapolis & Umayyad Desert Castles',
             summary:
-              'Colonaded limestone cities such as Gerasa (**Jerash**) flourished under Rome and Byzantium before Umayyad caliphs dotted eastern steppes with frescoed desert hunting lodges including Quseir Amra (UNESCO).',
+              'Colonaded limestone cities such as Gerasa (Jerash) flourished under Rome and Byzantium before Umayyad caliphs dotted eastern steppes with frescoed desert hunting lodges including Quseir Amra (UNESCO).',
           },
           {
             period: '1916–25 May 1946',
@@ -1275,7 +1275,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Jordan steps steadily down from breezy limestone olive hills into Africa–Asia’s Great Rift Valley before spreading east onto sweeping desert sandstone plateaus.',
         landscapeOverview:
-          'Along its western edge stretches the **Jordan Rift Valley**, dropping smoothly to the hypersaline **Dead Sea** at `-430 m` (Earth’s lowest land shoreline); east of the rift rise cool highland plateaus holding Amman and Ajloun’s pine groves before plunging through canyon wadis into the crimson desert mesas of **Wadi Rum** and Red Sea coral reefs at **Aqaba**.',
+          'Along its western edge stretches the **Jordan Rift Valley**, dropping smoothly to the hypersaline **Dead Sea** at `-430 m` (Earth’s lowest land shoreline); east of the rift rise cool highland plateaus holding Amman and Ajloun’s pine groves before plunging through canyon wadis into the crimson desert mesas of Wadi Rum and Red Sea coral reefs at Aqaba.',
         climateAndEcosystems:
           'Northwestern highlands enjoy warm dry Mediterranean summers and snowy winter squalls around Amman and Karak, whereas over four-fifths of eastern and southern Jordan spreads as crisp semi-arid steppe and glowing sandstone desert.',
         features: [
