@@ -10,7 +10,7 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Tucked in Western Europe along the North Sea, Belgium borders the Netherlands, Germany, Luxembourg, and France.',
     nationalHighlight:
-      'Its **13:15** near-square black-yellow-red tricolour traces back to the **1789 Brabant Revolution**, while **Brussels** serves as the de facto capital of both the **European Union** and **NATO**.',
+      'Its 13:15 near-square black-yellow-red tricolour traces back to the 1789 Brabant Revolution, while Brussels serves as the de facto capital of both the **European Union** and NATO.',
     krisA1: {
       expression: 'friendly',
       text: 'Bonjour and Hallo! Welcome to Belgium. Look closely at the shape of that black, yellow, and red flag—at 13:15, it’s unusually stubby and almost square.',
@@ -27,7 +27,7 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Enshrined in Belgium’s **1831** constitution (after horizontal stripes appeared during the **1830** Belgian Revolution and **1789** Brabant uprising), Belgium’s vertical black-yellow-red tricolour carries an iconic **13:15** nearly square official ratio.',
+        'Enshrined in Belgium’s 1831 constitution (after horizontal stripes appeared during the 1830 Belgian Revolution and 1789 Brabant uprising), Belgium’s vertical black-yellow-red tricolour carries an iconic 13:15 nearly square official ratio.',
       adoptedDate: '23 January 1831 (1789 Brabant colours; 1830 revolution)',
       designerOrOrigin: 'Derived from Duchy of Brabant heraldry (1789) and 1830 revolutionary banners',
       overview:
@@ -111,29 +111,29 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Called the "Cockpit of Europe" because major powers repeatedly clashed across its plains, Belgium grew from wealthy medieval Flemish textile guilds and **1830** independence into a founding pillar of European unity.',
+        'Called the "Cockpit of Europe" because major powers repeatedly clashed across its plains, Belgium grew from wealthy medieval Flemish textile guilds and 1830 independence into a founding pillar of European unity.',
       ancientRoots:
-        'Julius Caesar famously wrote of the Celtic-Germanic **Belgae** tribes in 57 BCE; centuries later, medieval **Bruges**, **Ghent**, and **Antwerp** turned wool and sea trade into Europe’s richest northern cities.',
+        'Julius Caesar famously wrote of the Celtic-Germanic Belgae tribes in 57 BCE; centuries later, medieval Bruges, Ghent, and Antwerp turned wool and sea trade into Europe’s richest northern cities.',
       milestones: [
         {
           period: '1815',
           title: 'Battle of Waterloo',
           summary:
-            'Just south of Brussels, Allied forces under the Duke of Wellington and Gebhard von Blücher decisively defeated **Napoleon Bonaparte**, redrawing Europe’s map and briefly uniting Belgium with the Netherlands.',
+            'Just south of Brussels, Allied forces under the Duke of Wellington and Gebhard von Blücher decisively defeated Napoleon Bonaparte, redrawing Europe’s map and briefly uniting Belgium with the Netherlands.',
           keyFigure: 'Duke of Wellington & Napoleon Bonaparte',
         },
         {
           period: '1830–1831',
           title: 'Belgian Revolution & Constitutional Monarchy',
           summary:
-            'Sparked in Brussels in August 1830, Belgians won independence from the United Kingdom of the Netherlands and crowned **Leopold I** under a liberal 1831 constitution.',
+            'Sparked in Brussels in August 1830, Belgians won independence from the United Kingdom of the Netherlands and crowned Leopold I under a liberal 1831 constitution.',
           keyFigure: 'King Leopold I',
         },
         {
           period: '1957–Present',
           title: 'Founding Member of the EU & Federal State',
           summary:
-            'As a founding signatory of the 1957 Treaties of Rome, Belgium welcomed **EU** and **NATO** headquarters to Brussels while evolving domestically into a federal state balancing Dutch, French, and German communities.',
+            'As a founding signatory of the 1957 Treaties of Rome, Belgium welcomed EU and NATO headquarters to Brussels while evolving domestically into a federal state balancing Dutch, French, and German communities.',
         },
       ],
       modernNation:
@@ -168,9 +168,9 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Tilting gently from below-sea-level North Sea **polders** and **Flanders** lowlands toward the forested valleys of the **Ardennes**, Belgium packs dense cities and tranquil countryside into a compact triangle.',
+        'Tilting gently from below-sea-level North Sea polders and Flanders lowlands toward the forested valleys of the Ardennes, Belgium packs dense cities and tranquil countryside into a compact triangle.',
       landscapeOverview:
-        'Northern **Flanders** stretches flat across reclaimed coastal dunes, wide **Scheldt (Schelde)** river plains, and historic canals. Central **Brabant** rolls into fertile farmland before **Wallonia** rises across the **Meuse** valley into the **High Fens (Hautes Fagnes)** and **Signal de Botrange (694 m)**.',
+        'Northern Flanders stretches flat across reclaimed coastal dunes, wide Scheldt (Schelde) river plains, and historic canals. Central Brabant rolls into fertile farmland before Wallonia rises across the Meuse valley into the High Fens (Hautes Fagnes) and Signal de Botrange (694 m).',
       climateAndEcosystems:
         'Mild maritime winds bring frequent gentle rain and lush green pastures year-round, while the eastern Ardennes’ cool peat bogs and beech-oak forests shelter wild boar, roe deer, and black storks.',
       features: [
@@ -238,19 +238,19 @@ export const BELGIUM_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'The Atomium Magnifies an Iron Crystal 165 Billion Times',
           detail:
-            'Built in Brussels for the **1958 World’s Fair (Expo 58)**, the **102-metre** stainless-steel **Atomium** depicts a single unit cell of an iron crystal magnified **165 billion times**, with escalators running inside the connecting tubes between nine spheres.',
+            'Built in Brussels for the 1958 World’s Fair (Expo 58), the 102-metre stainless-steel **Atomium** depicts a single unit cell of an iron crystal magnified 165 billion times, with escalators running inside the connecting tubes between nine spheres.',
         },
         {
           category: 'Culture',
           title: 'World Capital of Franco-Belgian Comics (*Tintin* & *The Smurfs*)',
           detail:
-            'Belgian cartoonists pioneered the *ligne claire* ("clear line") comic style—giving the world **Hergé’s *Tintin***, **Peyo’s *The Smurfs*** (*Les Schtroumpfs*), and *Lucky Luke*, celebrated on dozens of painted building murals across Brussels.',
+            'Belgian cartoonists pioneered the *ligne claire* ("clear line") comic style—giving the world Hergé’s *Tintin*, Peyo’s *The Smurfs* (*Les Schtroumpfs*), and *Lucky Luke*, celebrated on dozens of painted building murals across Brussels.',
         },
         {
           category: 'Innovation',
           title: 'Adolphe Sax Invented the Saxophone in Dinant & Brussels',
           detail:
-            'Born in **Dinant**, Belgian instrument maker **Adolphe Sax** patented the **saxophone** in **1846**, blending a woodwind single-reed mouthpiece with a conical brass body—forever transforming military bands, classical orchestras, and jazz.',
+            'Born in Dinant, Belgian instrument maker Adolphe Sax patented the saxophone in 1846, blending a woodwind single-reed mouthpiece with a conical brass body—forever transforming military bands, classical orchestras, and jazz.',
         },
       ],
       recap: [
