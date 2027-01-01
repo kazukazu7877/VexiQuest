@@ -27,7 +27,7 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Following the October 1910 overthrow of the monarchy, a republican commission including painter **Columbano Bordalo Pinheiro** introduced Portugal’s green-and-crimson banner—officially ratified by Parliament on **30 June 1911**.',
+        'Following the October 1910 overthrow of the monarchy, a republican commission including painter Columbano Bordalo Pinheiro introduced Portugal’s green-and-crimson banner—officially ratified by Parliament on 30 June 1911.',
       adoptedDate: '30 June 1911 (first hoisted 1 December 1910)',
       designerOrOrigin: 'Republican Flag Commission (including Columbano Bordalo Pinheiro, 1910–1911)',
       overview:
@@ -105,26 +105,26 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Emerging early along western Iberia in the 12th century, Portugal secured Europe’s oldest stable mainland frontier in 1297 before launching transatlantic and Indian Ocean maritime routes, rebuilding after Lisbon’s 1755 quake, and embracing peaceful democracy in 1974.',
       ancientRoots:
-        'Prehistoric megalith builders, Celtic-speaking **Lusitanians**, and Roman *Lusitania* towns preceded centuries of Islamic *al-Andalus* scholarship until **Afonso Henriques** secured recognition of the independent Kingdom of Portugal in 1143 (stabilized by the **1297 Treaty of Alcañices**).',
+        'Prehistoric megalith builders, Celtic-speaking Lusitanians, and Roman *Lusitania* towns preceded centuries of Islamic *al-Andalus* scholarship until Afonso Henriques secured recognition of the independent Kingdom of Portugal in 1143 (stabilized by the 1297 Treaty of Alcañices).',
       milestones: [
         {
           period: '1415–1580',
           title: 'Age of Exploration & Global Maritime Routes',
           summary:
-            'Pioneering oceanic caravels with lateen sails under **Prince Henry the Navigator**, **Bartolomeu Dias** rounded the Cape of Good Hope (1488), **Vasco da Gama** reached India by sea (1498), and **Pedro Álvares Cabral** reached Brazil (1500)—forging Portuguese linguistic ties across four continents.',
+            'Pioneering oceanic caravels with lateen sails under Prince Henry the Navigator, Bartolomeu Dias rounded the Cape of Good Hope (1488), Vasco da Gama reached India by sea (1498), and Pedro Álvares Cabral reached Brazil (1500)—forging Portuguese linguistic ties across four continents.',
           keyFigure: 'Vasco da Gama & Afonso Henriques',
         },
         {
           period: '1755 & 1910',
           title: 'Great Lisbon Earthquake & First Republic',
           summary:
-            'After a colossal November 1755 earthquake, tsunami, and fire flattened Lisbon, Chief Minister **Marquis of Pombal** engineered grid avenues and anti-seismic *gaiola* timber frames; royal instability later sparked the October 1910 Republic.',
+            'After a colossal November 1755 earthquake, tsunami, and fire flattened Lisbon, Chief Minister Marquis of Pombal engineered grid avenues and anti-seismic *gaiola* timber frames; royal instability later sparked the October 1910 Republic.',
         },
         {
           period: '25 April 1974–Present',
           title: 'Carnation Revolution & European Democracy',
           summary:
-            'Almost bloodless military captains backed by cheering citizens ended decades of authoritarian Estado Novo rule on **25 April 1974**—sticking red carnations into soldiers’ rifle barrels, decolonising overseas territories, and joining the European Communities in 1986.',
+            'Almost bloodless military captains backed by cheering citizens ended decades of authoritarian Estado Novo rule on 25 April 1974—sticking red carnations into soldiers’ rifle barrels, decolonising overseas territories, and joining the European Communities in 1986.',
         },
       ],
       modernNation:
@@ -161,9 +161,9 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Divided naturally by the rushing Tagus (Tejo) River between cool rugged granite highlands north and rolling sun-warmed cork plains south, Portugal extends out across two dazzling mid-Atlantic volcanic island chains.',
       landscapeOverview:
-        'Northern ranges including mainland crest **Torre (1,993 m)** in **Serra da Estrela** flank steep schist terraces carved by the **Douro River**; central valleys drain along the **Tagus** toward **Lisbon’s wide estuary**, sloping south over undulating **Alentejo** oak savannas down to **Algarve** sea caves—while volcanic **Madeira** and nine **Azores** islands rise straight from Mid-Atlantic Ridge ocean floors up to **Mount Pico (2,351 m)**.',
+        'Northern ranges including mainland crest Torre (1,993 m) in Serra da Estrela flank steep schist terraces carved by the Douro River; central valleys drain along the Tagus toward Lisbon’s wide estuary, sloping south over undulating Alentejo oak savannas down to Algarve sea caves—while volcanic Madeira and nine Azores islands rise straight from Mid-Atlantic Ridge ocean floors up to Mount Pico (2,351 m).',
       climateAndEcosystems:
-        'Crisp Atlantic moisture keeps northern green valleys misty while sunny southern Algarve enjoys Mediterranean summers; isolated Madeira preserves rare subtropical **Laurisilva** laurel cloud forest.',
+        'Crisp Atlantic moisture keeps northern green valleys misty while sunny southern Algarve enjoys Mediterranean summers; isolated Madeira preserves rare subtropical Laurisilva laurel cloud forest.',
       features: [
         {
           name: 'Mount Pico (Azores Archipelago)',
@@ -229,19 +229,19 @@ export const PORTUGAL_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'The World’s Oldest Active Diplomatic Alliance (1373)',
           detail:
-            'Dating back to the **Anglo–Portuguese Treaty of 1373** (and confirmed by the **1386 Treaty of Windsor**), Portugal and England/the UK share the longest continuously active mutual diplomatic alliance in recorded history—still invoked into modern centuries!',
+            'Dating back to the **Anglo–Portuguese Treaty of 1373** (and confirmed by the 1386 Treaty of Windsor), Portugal and England/the UK share the longest continuously active mutual diplomatic alliance in recorded history—still invoked into modern centuries!',
         },
         {
           category: 'Nature',
           title: 'Produces Roughly Half the World’s Natural Cork Without Harming Trees',
           detail:
-            'Slow-growing *Quercus suber* oak groves across Alentejo (*montados*) shed thick regenerative bark gently stripped by skilled harvesters with axes once every **nine years**—leaving the living oak standing cleanly for centuries while sequestering carbon!',
+            'Slow-growing *Quercus suber* oak groves across Alentejo (*montados*) shed thick regenerative bark gently stripped by skilled harvesters with axes once every nine years—leaving the living oak standing cleanly for centuries while sequestering carbon!',
         },
         {
           category: 'Geography',
           title: 'Nazaré’s Submarine Canyon Amplifies 25–30 Metre Record Ocean Waves',
           detail:
-            'Just off central fishing village **Nazaré** sits Europe’s largest submerged canyon (~5 km deep and 230 km long), bending and slamming deep Atlantic storm swells upward over shallow ledges into record-breaking surfer waves higher than eight-storey buildings.',
+            'Just off central fishing village Nazaré sits Europe’s largest submerged canyon (~5 km deep and 230 km long), bending and slamming deep Atlantic storm swells upward over shallow ledges into record-breaking surfer waves higher than eight-storey buildings.',
         },
       ],
       recap: [
