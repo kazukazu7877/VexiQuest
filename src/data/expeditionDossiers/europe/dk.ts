@@ -51,7 +51,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
       evolution: [
         {
           era: '1219–14th Century',
-          title: 'Early Royal *Dannebrog* Banner',
+          title: 'Early Royal Dannebrog Banner',
           summary:
             'Legend tells of the red-and-white banner falling from the sky during King Valdemar II’s 1219 campaign in Estonia; 14th-century armorials depict it clearly.',
           colors: ['#C60C30', '#FFFFFF'],
@@ -67,7 +67,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
         },
         {
           era: '1854–Present',
-          title: 'National & Civil *Dannebrog*',
+          title: 'National & Civil Dannebrog',
           summary:
             'Opened to all Danish citizens in 1854, becoming an everyday symbol flown at birthdays, gardens, and national celebrations.',
           colors: ['#C60C30', '#FFFFFF'],
@@ -82,7 +82,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: 'Every Nordic cross flag across Northern Europe—Sweden, Norway, Finland, Iceland—traces its family tree right back to Denmark’s *Dannebrog*!',
+          text: 'Every Nordic cross flag across Northern Europe—Sweden, Norway, Finland, Iceland—traces its family tree right back to Denmark’s Dannebrog!',
         },
         anatomy: {
           expression: 'curious',
@@ -94,7 +94,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'happy',
-          text: 'In Denmark, you don’t just see the *Dannebrog* on government buildings—families hoist mini paper *Dannebrog* flags on birthday cakes and Christmas trees!',
+          text: 'In Denmark, you don’t just see the Dannebrog on government buildings—families hoist mini paper Dannebrog flags on birthday cakes and Christmas trees!',
         },
         recap: {
           expression: 'determined',
@@ -241,13 +241,13 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Tradition',
-          title: 'Wind Power Pioneer & Cozy *Hygge* Living',
+          title: 'Wind Power Pioneer & Cozy Hygge Living',
           detail:
-            'Denmark built the world’s first offshore wind farm at Vindeby in 1991 and leads in clean energy—while embracing *hygge*, the cherished art of candlelit warmth, pastries, and relaxed time with friends.',
+            'Denmark built the world’s first offshore wind farm at Vindeby in 1991 and leads in clean energy—while embracing hygge, the cherished art of candlelit warmth, pastries, and relaxed time with friends.',
         },
       ],
       recap: [
-        'LEGO (*leg godt*, "play well") was founded in Billund and patented its modern brick in 1958.',
+        'LEGO (leg godt, "play well") was founded in Billund and patented its modern brick in 1958.',
         'Copenhagen’s dedicated bike network makes cycling the everyday commute for most residents.',
         'Denmark pioneered the world’s first offshore wind farm in 1991.',
       ],
