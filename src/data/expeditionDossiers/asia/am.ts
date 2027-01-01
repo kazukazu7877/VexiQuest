@@ -82,7 +82,7 @@ export const ARMENIA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Armenia’s 1:2 horizontal tricolour features red, blue, and distinctive apricot-orange (*tsiranaguyn*).',
+        'Armenia’s 1:2 horizontal tricolour features red, blue, and distinctive apricot-orange (tsiranaguyn).',
         'Red recalls the Armenian Highland and resilience; blue signifies peaceful skies; orange honours creativity and harvest.',
         'First adopted in 1918, the flag was restored intact in August 1990.',
       ],
@@ -97,7 +97,7 @@ export const ARMENIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "Even the botanical Latin name for the apricot—*Prunus armeniaca*—honours Armenia, where fragrant orange orchards have thrived since antiquity.",
+          text: "Even the botanical Latin name for the apricot—Prunus armeniaca—honours Armenia, where fragrant orange orchards have thrived since antiquity.",
         },
         evolution: {
           expression: 'surprised',
