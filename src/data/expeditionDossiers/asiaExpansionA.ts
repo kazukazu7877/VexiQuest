@@ -1153,7 +1153,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
         adoptedDate: '29 July 1980 (modern constitutional tricolour rooted in 1906–1907)',
         designerOrOrigin: 'Central emblem & Kufic Takbir border designed by Hamid Nadimi (1980)',
         overview:
-          'Three equal horizontal bands—green top, white middle, red bottom—in 4:7 proportion (`1.75`). Eleven white geometric repetitions of *"Allahu Akbar"* edge both the lower green and upper red seams (22 total), surrounding a crimson central emblem.',
+          'Three equal horizontal bands—green top, white middle, red bottom—in 4:7 proportion (`1.75`). Eleven white geometric repetitions of "Allahu Akbar" edge both the lower green and upper red seams (22 total), surrounding a crimson central emblem.',
         symbolsAndColors: [
           {
             name: 'Green Stripe',
@@ -1193,7 +1193,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
         ],
         recap: [
           'Exactly twenty-two white Kufic inscriptions frame the green-white and white-red seams.',
-          'The central emblem merges four crescents and a vertical blade into calligraphic *Allah*.',
+          'The central emblem merges four crescents and a vertical blade into calligraphic Allah.',
           'Before 1979, Iran’s tricolour displayed the historical Persian Lion and Sun emblem.',
         ],
         krisCommentary: {
@@ -1337,11 +1337,11 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
           },
           landmarks: {
             expression: 'excited',
-            text: "Out inside the Lut Desert, wind alone carves huge skyscraper-sized clay pillars called *kaluts* standing in silent rows across kilometres!",
+            text: "Out inside the Lut Desert, wind alone carves huge skyscraper-sized clay pillars called kaluts standing in silent rows across kilometres!",
           },
           recap: {
             expression: 'proud',
-            text: "One more Iranian stop—ancient desert ice-houses, *qanats*, and vernal equinox fireworks!",
+            text: "One more Iranian stop—ancient desert ice-houses, qanats, and vernal equinox fireworks!",
           },
         },
       },
@@ -1353,7 +1353,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
             category: 'Innovation',
             title: '2,500-Year-Old Underground Qanat Water Channels',
             detail:
-              'Persian engineers tapped mountain foothills with gently sloped underground tunnels (*qanats*) stretching kilometres beneath desert surfaces—preventing evaporation while supplying farms without pumps; UNESCO protects historic Persian *qanats* that still flow today.',
+              'Persian engineers tapped mountain foothills with gently sloped underground tunnels (qanats) stretching kilometres beneath desert surfaces—preventing evaporation while supplying farms without pumps; UNESCO protects historic Persian qanats that still flow today.',
           },
           {
             category: 'Architecture',
@@ -1369,7 +1369,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
           },
         ],
         recap: [
-          'Gravity-fed underground *qanats* let desert oasis cities flourish for over 2,500 years.',
+          'Gravity-fed underground qanats let desert oasis cities flourish for over 2,500 years.',
           'Conical mud-brick *yakhchāl* domes preserved ice sustainably without electricity.',
           'Nowruz starts cleanly at the exact astronomical instant of the spring equinox.',
         ],
@@ -1380,7 +1380,7 @@ export const ASIA_EXPANSION_A: Record<string, CountryExpeditionDossier> = {
           },
           discoveriesA: {
             expression: 'curious',
-            text: "Standing under a Yazd *badgir* wind-catcher feels magical: warm desert breezes drop straight down tall mud shafts over underground water, cooling rooms by ten degrees naturally!",
+            text: "Standing under a Yazd badgir wind-catcher feels magical: warm desert breezes drop straight down tall mud shafts over underground water, cooling rooms by ten degrees naturally!",
           },
           discoveriesB: {
             expression: 'happy',
