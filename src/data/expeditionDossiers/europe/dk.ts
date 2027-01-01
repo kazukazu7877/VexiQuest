@@ -10,7 +10,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Southernmost of the Nordic countries, Denmark borders Germany to the south and connects to Sweden via the Øresund Bridge, while its Kingdom also includes autonomous Greenland and the Faroe Islands.',
     nationalHighlight:
-      'Denmark flies the **Dannebrog**—recognized as the **world’s oldest continuously used national flag design**, inspiring the Nordic cross shared across Northern Europe.',
+      'Denmark flies the **Dannebrog**—recognized as the world’s oldest continuously used national flag design, inspiring the Nordic cross shared across Northern Europe.',
     krisA1: {
       expression: 'friendly',
       text: 'Hej! Welcome to Denmark. You’re looking at the famous *Dannebrog*—the oldest continuously used national flag pattern on Earth, with roots reaching back to the 13th and 14th centuries.',
@@ -27,7 +27,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Known affectionately as the **Dannebrog** ("Danish cloth"), Denmark’s crimson flag with an off-centre white Nordic cross is attested reliably in 14th-century heraldry and legendarily dated to **15 June 1219**—making it the world’s oldest continuous national flag.',
+        'Known affectionately as the Dannebrog ("Danish cloth"), Denmark’s crimson flag with an off-centre white Nordic cross is attested reliably in 14th-century heraldry and legendarily dated to 15 June 1219—making it the world’s oldest continuous national flag.',
       adoptedDate: '14th century attested (legendary origin 15 June 1219; codified 1748/1854)',
       designerOrOrigin: 'Medieval Kingdom of Denmark banner (legend of 1219 Battle of Lindanise)',
       overview:
@@ -90,7 +90,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'explaining',
-          text: 'Danes celebrate **Valdemarsdag** every 15 June, remembering the 1219 legend that the white cross descended from storm clouds to rally King Valdemar II’s troops.',
+          text: 'Danes celebrate Valdemarsdag every 15 June, remembering the 1219 legend that the white cross descended from storm clouds to rally King Valdemar II’s troops.',
         },
         evolution: {
           expression: 'happy',
@@ -104,29 +104,29 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From seafaring **Vikings** who unified the kingdom under **Harald Bluetooth** to the medieval **Kalmar Union** uniting all Scandinavia and peaceful modern **constitutional monarchy**, Denmark shaped Northern Europe for over a millennium.',
+        'From seafaring Vikings who unified the kingdom under Harald Bluetooth to the medieval **Kalmar Union** uniting all Scandinavia and peaceful modern constitutional monarchy, Denmark shaped Northern Europe for over a millennium.',
       ancientRoots:
-        'During the **Viking Age (8th–11th centuries)**, Danish fleets sailed to England, Normandy, and Ireland. Around **965 CE**, King **Harald Bluetooth** carved the **Jelling Runestones**, uniting Denmark and adopting Christianity.',
+        'During the Viking Age (8th–11th centuries), Danish fleets sailed to England, Normandy, and Ireland. Around 965 CE, King Harald Bluetooth carved the Jelling Runestones, uniting Denmark and adopting Christianity.',
       milestones: [
         {
           period: '1397–1523',
           title: 'The Kalmar Union',
           summary:
-            'Under **Queen Margaret I**, Denmark, Norway, and Sweden united under a single crown in the **Kalmar Union**, creating a powerhouse spanning from Finland to Greenland.',
+            'Under Queen Margaret I, Denmark, Norway, and Sweden united under a single crown in the Kalmar Union, creating a powerhouse spanning from Finland to Greenland.',
           keyFigure: 'Queen Margaret I',
         },
         {
           period: '1849',
           title: 'Peaceful Shift to Constitutional Monarchy',
           summary:
-            'King **Frederick VII** signed Denmark’s **June 1849 Constitution**, peacefully ending absolute monarchy and establishing parliamentary democracy.',
+            'King Frederick VII signed Denmark’s June 1849 Constitution, peacefully ending absolute monarchy and establishing parliamentary democracy.',
           keyFigure: 'King Frederick VII',
         },
         {
           period: '1940–Present',
           title: 'WWII Resistance, Rescue & European Integration',
           summary:
-            'Occupied by Nazi Germany in 1940, Danish citizens famously ferried over 7,200 Danish Jews across the Øresund to safety in neutral Sweden in 1943; Denmark later joined the **EEC/EU** in **1973**.',
+            'Occupied by Nazi Germany in 1940, Danish citizens famously ferried over 7,200 Danish Jews across the Øresund to safety in neutral Sweden in 1943; Denmark later joined the EEC/EU in 1973.',
         },
       ],
       modernNation:
@@ -139,7 +139,7 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: 'Ever wondered why wireless **Bluetooth** technology has that name and rune logo? Tech engineers named it after Viking king **Harald Bluetooth**, who united rival tribes!',
+          text: 'Ever wondered why wireless Bluetooth technology has that name and rune logo? Tech engineers named it after Viking king Harald Bluetooth, who united rival tribes!',
         },
         roots: {
           expression: 'explaining',
@@ -161,9 +161,9 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Low-lying and sculpted by Ice Age glaciers, Denmark comprises the **Jutland Peninsula** plus **443 named islands** (around 70 inhabited), meaning no spot in the country sits more than **52 kilometres** from the sea.',
+        'Low-lying and sculpted by Ice Age glaciers, Denmark comprises the Jutland Peninsula plus 443 named islands (around 70 inhabited), meaning no spot in the country sits more than 52 kilometres from the sea.',
       landscapeOverview:
-        'Rolling moraine hills and beech woods peak modestly at **Møllehøj (170.86 m)** in eastern Jutland. Along the southwest coast, the **Wadden Sea** reveals vast tidal mudflats, while eastern **Møns Klint** towers in sheer white chalk cliffs above turquoise Baltic waters.',
+        'Rolling moraine hills and beech woods peak modestly at Møllehøj (170.86 m) in eastern Jutland. Along the southwest coast, the Wadden Sea reveals vast tidal mudflats, while eastern Møns Klint towers in sheer white chalk cliffs above turquoise Baltic waters.',
       climateAndEcosystems:
         'A breezy temperate maritime climate brings mild winters, cool summers, and steady westerly winds ideal for offshore wind farms; coastal wetlands host millions of migratory geese, seals, and wading birds.',
       features: [
@@ -231,19 +231,19 @@ export const DENMARK_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'LEGO Was Invented in Billund in 1932–1958',
           detail:
-            'Carpenter **Ole Kirk Christiansen** founded **LEGO** (from Danish *leg godt*, meaning "play well") in **Billund** in 1932, patenting the iconic interlocking stud-and-tube plastic brick in **1958**. Bricks made today still snap seamlessly onto bricks from 1958!',
+            'Carpenter Ole Kirk Christiansen founded LEGO (from Danish *leg godt*, meaning "play well") in Billund in 1932, patenting the iconic interlocking stud-and-tube plastic brick in 1958. Bricks made today still snap seamlessly onto bricks from 1958!',
         },
         {
           category: 'Culture',
           title: 'Copenhagen’s Bicycles Outnumber Its Residents',
           detail:
-            'With over **380 kilometres** of raised, curbed cycle tracks and dedicated harbour bike bridges, more than half of Copenhagen commuters ride **bicycles** daily—rain, wind, or winter snow.',
+            'With over 380 kilometres of raised, curbed cycle tracks and dedicated harbour bike bridges, more than half of Copenhagen commuters ride bicycles daily—rain, wind, or winter snow.',
         },
         {
           category: 'Tradition',
           title: 'Wind Power Pioneer & Cozy *Hygge* Living',
           detail:
-            'Denmark built the world’s **first offshore wind farm** at Vindeby in **1991** and leads in clean energy—while embracing *hygge*, the cherished art of candlelit warmth, pastries, and relaxed time with friends.',
+            'Denmark built the world’s first offshore wind farm at Vindeby in 1991 and leads in clean energy—while embracing *hygge*, the cherished art of candlelit warmth, pastries, and relaxed time with friends.',
         },
       ],
       recap: [
