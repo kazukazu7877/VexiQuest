@@ -10,7 +10,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Anchored along the eastern half of the Scandinavian Peninsula facing the Baltic Sea and Gulf of Bothnia, Sweden borders Norway to its west and Finland to its northeast—connected southward by the **Øresund Bridge** to Denmark.',
     nationalHighlight:
-      'Built across fourteen archipelago islands where Lake Mälaren meets the Baltic, **Stockholm** hosts world Nobel ceremonies alongside Sweden’s constitutional **1766 Freedom of the Press Act** and *Allemansrätten* right to roam nature.',
+      'Built across fourteen archipelago islands where Lake Mälaren meets the Baltic, Stockholm hosts world Nobel ceremonies alongside Sweden’s constitutional 1766 Freedom of the Press Act and *Allemansrätten* right to roam nature.',
     krisA1: {
       expression: 'friendly',
       text: "Hej! Welcome to Sweden! Look closely at those bright blue-and-yellow Nordic Cross hues—derived cleanly from medieval golden Three Crowns coat-of-arms heraldry back in the 1500s!",
@@ -27,7 +27,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Modeled upon medieval golden royal seals (*Tre Kronor*, “Three Crowns”) against royal blue and patterned alongside the Nordic Cross tradition in the mid-1500s under **King Gustav Vasa** (and fixed clearly by the **1906 Flag Act** after union dissolution), Sweden’s golden-on-blue cross ranks among Europe’s classic maritime banners.',
+        'Modeled upon medieval golden royal seals (*Tre Kronor*, “Three Crowns”) against royal blue and patterned alongside the Nordic Cross tradition in the mid-1500s under King Gustav Vasa (and fixed clearly by the 1906 Flag Act after union dissolution), Sweden’s golden-on-blue cross ranks among Europe’s classic maritime banners.',
       adoptedDate: '22 June 1906 (medieval–1569 documented; current blue lightened 1906)',
       designerOrOrigin: 'Derived from 14th-century Tre Kronor & King Gustav Vasa 16th-century heraldry',
       overview:
@@ -53,7 +53,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
           era: '1569–1844',
           title: 'Early Royal Vasa Dark-Blue Cross Banner',
           summary:
-            'Royal ordinances from **1569** directed golden crosses across royal navy standards, darkening toward navy tones alongside two- and three-tongued swallowtail royal ensigns.',
+            'Royal ordinances from 1569 directed golden crosses across royal navy standards, darkening toward navy tones alongside two- and three-tongued swallowtail royal ensigns.',
           colors: ['#003F87', '#FECC02'],
           layout: 'emblem',
         },
@@ -104,28 +104,28 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From eastern **Varangian (Swedish Viking)** river merchants sailing all the way down Slavic rivers toward Constantinople, Sweden consolidated a 16th-century sovereign kingdom, grew briefly into a 17th-century Baltic Great Power, and then cultivated over two centuries free of war.',
+        'From eastern Varangian (Swedish Viking) river merchants sailing all the way down Slavic rivers toward Constantinople, Sweden consolidated a 16th-century sovereign kingdom, grew briefly into a 17th-century Baltic Great Power, and then cultivated over two centuries free of war.',
       ancientRoots:
-        'Sailing southeast across Baltic rivers rather than west across the Atlantic, Swedish **Varangian** traders centered on **Birka** and Gotland exchanged furs and silver clear down Volga waterways to Baghdad and Constantinople before Christianization and **King Gustav Vasa’s 1523** break from the Danish Kalmar Union.',
+        'Sailing southeast across Baltic rivers rather than west across the Atlantic, Swedish Varangian traders centered on Birka and Gotland exchanged furs and silver clear down Volga waterways to Baghdad and Constantinople before Christianization and King Gustav Vasa’s 1523 break from the Danish Kalmar Union.',
       milestones: [
         {
           period: '1611–1721',
           title: 'Gustavus Adolphus & Baltic Great Power Era (*Stormaktstiden*)',
           summary:
-            'Disciplined iron metallurgy and modernized administration under **Gustavus Adolphus** extended Swedish territories around nearly the entire Baltic Sea until devastating wars against Russia’s Peter the Great ended Sweden’s Great Power bid in 1721.',
+            'Disciplined iron metallurgy and modernized administration under Gustavus Adolphus extended Swedish territories around nearly the entire Baltic Sea until devastating wars against Russia’s Peter the Great ended Sweden’s Great Power bid in 1721.',
           keyFigure: 'King Gustav Vasa & Gustavus Adolphus',
         },
         {
           period: '1766 & 1814',
           title: 'World’s Earliest Press-Freedom Law & Unbroken Peace',
           summary:
-            'Enacting the **1766 Freedom of the Press Act** abolished royal censorship and created public document transparency; following Finland’s 1809 loss and the **1814 Norwegian settlement**, Sweden stayed outside armed conflicts for more than two centuries prior to joining NATO in 2024.',
+            'Enacting the 1766 Freedom of the Press Act abolished royal censorship and created public document transparency; following Finland’s 1809 loss and the 1814 Norwegian settlement, Sweden stayed outside armed conflicts for more than two centuries prior to joining NATO in 2024.',
         },
         {
           period: '1901–Present',
           title: 'Nobel Prizes, Social-Democratic Welfare & Modern Tech',
           summary:
-            'Funded by dynamite inventor **Alfred Nobel’s 1895 will**, Stockholm began awarding global **Nobel Prizes** in 1901 alongside domestic *Folkhemmet* social reforms turning agrarian Sweden into an industrial, telecommunications, and clean-tech pioneer.',
+            'Funded by dynamite inventor Alfred Nobel’s 1895 will, Stockholm began awarding global Nobel Prizes in 1901 alongside domestic *Folkhemmet* social reforms turning agrarian Sweden into an industrial, telecommunications, and clean-tech pioneer.',
           keyFigure: 'Alfred Nobel & Selma Lagerlöf',
         },
       ],
@@ -143,11 +143,11 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "In **1766**—ten years BEFORE the American Declaration of Independence!—Sweden's Parliament abolished prior book censorship and opened official government papers to ordinary readers!",
+          text: "In 1766—ten years BEFORE the American Declaration of Independence!—Sweden's Parliament abolished prior book censorship and opened official government papers to ordinary readers!",
         },
         timeline: {
           expression: 'happy',
-          text: "And look at writer **Selma Lagerlöf**: in 1909 this beloved Swedish storyteller became the very first woman in the world ever awarded the Nobel Prize in Literature!",
+          text: "And look at writer Selma Lagerlöf: in 1909 this beloved Swedish storyteller became the very first woman in the world ever awarded the Nobel Prize in Literature!",
         },
         modern: {
           expression: 'determined',
@@ -163,9 +163,9 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Spanning gently sculpted Baltic bedrock plains studded with glacial lakes southward to rugged Arctic highlands bordering Norway, Sweden pairs endless pine-and-spruce taiga with remarkable coastal island archipelagos.',
       landscapeOverview:
-        'Southern agricultural plains in **Skåne** slope up into central lowland basins filled with **Lake Vänern** (Europe’s third-largest lake) and **Vättern**, framed eastward by fractured rocky **Stockholm** and **Gotland** islands; northward sprawling coniferous taiga (**Norrland**) climbs past roaring iron-rich valleys up onto glaciated Arctic peaks reaching **Kebnekaise (2,096 m)** inside **Lapland (Sápmi)**.',
+        'Southern agricultural plains in Skåne slope up into central lowland basins filled with Lake Vänern (Europe’s third-largest lake) and Vättern, framed eastward by fractured rocky Stockholm and Gotland islands; northward sprawling coniferous taiga (Norrland) climbs past roaring iron-rich valleys up onto glaciated Arctic peaks reaching Kebnekaise (2,096 m) inside Lapland (Sápmi).',
       climateAndEcosystems:
-        'Warm Baltic bays moderate sunny July summers across Stockholm’s archipelago while northern winters drop far below freezing under bright **Aurora Borealis** skies across UNESCO **Laponia** permafrost wetlands.',
+        'Warm Baltic bays moderate sunny July summers across Stockholm’s archipelago while northern winters drop far below freezing under bright Aurora Borealis skies across UNESCO Laponia permafrost wetlands.',
       features: [
         {
           name: 'Stockholm Archipelago (Skärgården)',
@@ -203,7 +203,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Count ALL Baltic, coastal, and freshwater islands across Sweden using strict satellite cartography—**over 267,000 islands**, the highest raw count of any country in the world!",
+          text: "Count ALL Baltic, coastal, and freshwater islands across Sweden using strict satellite cartography—over 267,000 islands, the highest raw count of any country in the world!",
         },
         landscape: {
           expression: 'explaining',
@@ -211,11 +211,11 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'curious',
-          text: "Because Ice Age glaciers pressed Sweden's crust deeply downward for millennia, northern coastal **High Coast (Höga Kusten)** rock actually rises smoothly roughly 8 millimetres out of sea water every single year!",
+          text: "Because Ice Age glaciers pressed Sweden's crust deeply downward for millennia, northern coastal High Coast (Höga Kusten) rock actually rises smoothly roughly 8 millimetres out of sea water every single year!",
         },
         landmarks: {
           expression: 'excited',
-          text: "Down in Malmö, the sweeping **Øresund Bridge–Tunnel** vaults right across eight kilometres of windy strait before ducking underground smoothly into Copenhagen airport!",
+          text: "Down in Malmö, the sweeping Øresund Bridge–Tunnel vaults right across eight kilometres of windy strait before ducking underground smoothly into Copenhagen airport!",
         },
         recap: {
           expression: 'proud',
@@ -231,19 +231,19 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: '*Allemansrätten* Grants Everyone Constitutional Freedom to Roam Nature',
           detail:
-            'Built around the gentle motto **“Do not disturb, do not destroy,”** Sweden’s constitutional **Right of Public Access** (*Allemansrätten*) lets hikers, berries-foragers, paddlers, and quiet one-night tent campers traverse nearly any unfenced woodland or shoreline respectfully—even on private land!',
+            'Built around the gentle motto “Do not disturb, do not destroy,” Sweden’s constitutional **Right of Public Access** (*Allemansrätten*) lets hikers, berries-foragers, paddlers, and quiet one-night tent campers traverse nearly any unfenced woodland or shoreline respectfully—even on private land!',
         },
         {
           category: 'Architecture',
           title: 'The 1628 Royal Warship *Vasa* Sailed 1,300 Metres—Then Survived 333 Years Intact',
           detail:
-            'Overburdened by heavy double bronze cannon decks, **Vasa** heeled abruptly and sank right inside Stockholm Harbour on her maiden 1628 voyage. Because frigid brackish Baltic waters stay free of wood-boring shipworms, salvors hoisted **98% of original oak carvings cleanly in 1961** for display!',
+            'Overburdened by heavy double bronze cannon decks, Vasa heeled abruptly and sank right inside Stockholm Harbour on her maiden 1628 voyage. Because frigid brackish Baltic waters stay free of wood-boring shipworms, salvors hoisted 98% of original oak carvings cleanly in 1961 for display!',
         },
         {
           category: 'Innovation',
           title: 'Volvo Gifted the Open 1959 Three-Point Seatbelt Patent to All Automakers',
           detail:
-            'Engineered in 1959 by Swedish aviation safety designer **Nils Bohlin** at Volvo, the V-shaped three-point lap-and-diagonal seatbelt proved so vital that the company released the life-saving design open-patent worldwide free of royalties—saving an estimated million+ lives.',
+            'Engineered in 1959 by Swedish aviation safety designer Nils Bohlin at Volvo, the V-shaped three-point lap-and-diagonal seatbelt proved so vital that the company released the life-saving design open-patent worldwide free of royalties—saving an estimated million+ lives.',
         },
       ],
       recap: [
