@@ -1004,9 +1004,9 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Packing sheer altitudinal diversity inside a country barely 300 kilometres wide, Bhutan steps from subtropical jungle foothills to glacial peaks over 7,500 metres.',
         landscapeOverview:
-          'Southern **Duars foothills** climb abruptly north across parallel forested mountain spurs (*Black Mountains*) sliced vertically by deep glacial river gorges (**Wang Chhu, Pho Chhu–Mo Chhu, Mangde Chhu**) up onto **Great Himalayan** ice crests bordering Tibet.',
+          'Southern Duars foothills climb abruptly north across parallel forested mountain spurs (*Black Mountains*) sliced vertically by deep glacial river gorges (Wang Chhu, Pho Chhu–Mo Chhu, Mangde Chhu) up onto Great Himalayan ice crests bordering Tibet.',
         climateAndEcosystems:
-          'Monsoon moisture nourishes steamy southern grasslands with golden langurs, temperate oak-rhododendron cloud forests (blazing pink each spring), high blue-pine valleys (**Paro**, **Thimphu**), and snow-leopard alpine ridges above 4,500 m.',
+          'Monsoon moisture nourishes steamy southern grasslands with golden langurs, temperate oak-rhododendron cloud forests (blazing pink each spring), high blue-pine valleys (Paro, Thimphu), and snow-leopard alpine ridges above 4,500 m.',
         features: [
           {
             name: 'Gangkhar Puensum',
@@ -1072,7 +1072,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             category: 'Nature',
             title: 'World’s First Carbon-Negative Country',
             detail:
-              'Bhutan’s Constitution mandates that at least **60% of the nation remain permanently forested** (currently over 70%). Combined with clean run-of-river hydroelectricity, Bhutan’s forests soak up several times more carbon dioxide than the nation produces.',
+              'Bhutan’s Constitution mandates that at least 60% of the nation remain permanently forested (currently over 70%). Combined with clean run-of-river hydroelectricity, Bhutan’s forests soak up several times more carbon dioxide than the nation produces.',
           },
           {
             category: 'Geography',
@@ -1084,7 +1084,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             category: 'Food',
             title: 'Ema Datshi — Chillies as the Main Vegetable',
             detail:
-              'In Bhutanese kitchens, fiery chillies aren’t a side spice—they are the headline vegetable! The beloved national dish **Ema Datshi** simmers whole green or red chillies in creamy local farmer’s cheese over red mountain rice.',
+              'In Bhutanese kitchens, fiery chillies aren’t a side spice—they are the headline vegetable! The beloved national dish Ema Datshi simmers whole green or red chillies in creamy local farmer’s cheese over red mountain rice.',
           },
         ],
         recap: [
