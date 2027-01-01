@@ -6,11 +6,11 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Fragrant with nutmeg, cinnamon, and cocoa drifting down volcanic hillsides toward horseshoe **St. George’s Harbour**, Grenada is celebrated worldwide as the **Isle of Spice**.',
+      'Fragrant with nutmeg, cinnamon, and cocoa drifting down volcanic hillsides toward horseshoe St. George’s Harbour, Grenada is celebrated worldwide as the Isle of Spice.',
     locationExplanation:
-      'Anchored at the southern end of the Windward Islands north of Trinidad and Tobago, the tri-island state comprises **Grenada** plus **Carriacou** and **Petite Martinique** in the southern Grenadines.',
+      'Anchored at the southern end of the Windward Islands north of Trinidad and Tobago, the tri-island state comprises Grenada plus Carriacou and Petite Martinique in the southern Grenadines.',
     nationalHighlight:
-      'Famous for its **nutmeg-pod national flag**, **Grand Etang** volcanic crater lake, the world’s **first underwater sculpture park** at Molinere Bay, and leading global nutmeg and mace production.',
+      'Famous for its nutmeg-pod national flag, **Grand Etang** volcanic crater lake, the world’s first underwater sculpture park at Molinere Bay, and leading global nutmeg and mace production.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Grenada—the Isle of Spice! Spot that yellow-and-red nutmeg pod tucked right inside the left green triangle of its vibrant 1974 flag!",
@@ -27,7 +27,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **7 February 1974**—Independence Day—and designed by Grenadian artist **Anthony C. George**, the 3:5 flag of Grenada bursts with warm spice colours, seven stars, and a split **nutmeg pod**.',
+        'Adopted on 7 February 1974—Independence Day—and designed by Grenadian artist Anthony C. George, the 3:5 flag of Grenada bursts with warm spice colours, seven stars, and a split nutmeg pod.',
       adoptedDate: '7 February 1974',
       designerOrOrigin: 'Anthony C. George (Grenadian artist)',
       overview:
@@ -45,7 +45,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FCD116',
           proportionNote: 'Top/bottom triangles and 7 stars',
           officialMeaning:
-            'Yellow represents warm sunshine and friendliness; the **six border stars** honour Grenada’s six mainland parishes, while the **central star** honours the capital parish (Saint George) and Carriacou & Petite Martinique.',
+            'Yellow represents warm sunshine and friendliness; the six border stars honour Grenada’s six mainland parishes, while the central star honours the capital parish (Saint George) and Carriacou & Petite Martinique.',
         },
         {
           name: 'Lush Green Side Triangles',
@@ -56,7 +56,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Inside the left green triangle sits a golden-and-red **split nutmeg pod**—honouring Grenada’s signature spice crop and its historic nickname, the **Isle of Spice**.',
+        'Inside the left green triangle sits a golden-and-red split nutmeg pod—honouring Grenada’s signature spice crop and its historic nickname, the Isle of Spice.',
       evolution: [
         {
           era: '1875–1967',
@@ -113,28 +113,28 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Shaped by **Kalinago** defenders, French and British colonial rivalries, **Julien Fédon’s** 1795 anti-slavery uprising, **1974** independence, and **1983** political upheaval, Grenada’s history is deeply eventful.',
+        'Shaped by Kalinago defenders, French and British colonial rivalries, Julien Fédon’s 1795 anti-slavery uprising, 1974 independence, and 1983 political upheaval, Grenada’s history is deeply eventful.',
       ancientRoots:
-        'Earlier **Arawak** settlements gave way to **Kalinago** navigators who called the island **Camajuya**; in **1650**, fierce Kalinago resistance culminated tragically at **Leapers’ Hill (Sauteurs)** in the north rather than surrendering to French forces.',
+        'Earlier Arawak settlements gave way to Kalinago navigators who called the island Camajuya; in 1650, fierce Kalinago resistance culminated tragically at Leapers’ Hill (Sauteurs) in the north rather than surrendering to French forces.',
       milestones: [
         {
           period: '1763–1834',
           title: 'British Rule, Fédon’s Rebellion & Spice Transition',
           summary:
-            'Ceded by France to Britain in **1763**, Grenada saw **Julien Fédon** lead a major 1795–1796 revolt of enslaved and free Black Grenadians; after **1834** emancipation, planters introduced **nutmeg** in **1843**, transforming the economy.',
+            'Ceded by France to Britain in 1763, Grenada saw Julien Fédon lead a major 1795–1796 revolt of enslaved and free Black Grenadians; after 1834 emancipation, planters introduced **nutmeg** in 1843, transforming the economy.',
           keyFigure: 'Julien Fédon',
         },
         {
           period: '1974',
           title: 'Independence Under Sir Eric Gairy',
           summary:
-            'Grenada became an independent Commonwealth nation on **7 February 1974**, led by Prime Minister **Sir Eric Gairy**.',
+            'Grenada became an independent Commonwealth nation on 7 February 1974, led by Prime Minister Sir Eric Gairy.',
         },
         {
           period: '1979–1983 & Present',
           title: 'Revolution, 1983 Intervention & Democratic Stability',
           summary:
-            'Following **Maurice Bishop’s** 1979 socialist revolution and internal turmoil in **October 1983**, a US-Caribbean intervention restored constitutional elections in **1984**, ushering in decades of peaceful democracy.',
+            'Following Maurice Bishop’s 1979 socialist revolution and internal turmoil in October 1983, a US-Caribbean intervention restored constitutional elections in 1984, ushering in decades of peaceful democracy.',
           keyFigure: 'Maurice Bishop',
         },
       ],
@@ -170,11 +170,11 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Volcanic peaks draped in rainforest, crater lakes, and reef-ringed Grenadine cays define Grenada’s compact **344 km²** tri-island geography.',
+        'Volcanic peaks draped in rainforest, crater lakes, and reef-ringed Grenadine cays define Grenada’s compact 344 km² tri-island geography.',
       landscapeOverview:
-        'A rugged volcanic ridge runs down central Grenada, peaking at **Mount Saint Catherine (840 m)** and cradling **Grand Etang Lake** inside an extinct crater. Along the southwest coast, horseshoe-shaped **St. George’s Harbour** is framed by pastel hillside homes and **Grand Anse Beach**, while **Carriacou** and **Petite Martinique** lie 35 km northeast.',
+        'A rugged volcanic ridge runs down central Grenada, peaking at Mount Saint Catherine (840 m) and cradling Grand Etang Lake inside an extinct crater. Along the southwest coast, horseshoe-shaped St. George’s Harbour is framed by pastel hillside homes and Grand Anse Beach, while Carriacou and Petite Martinique lie 35 km northeast.',
       climateAndEcosystems:
-        'Tropical mountain rains nourish dense rainforests, Annandale waterfalls, and endemic **Grenada doves** (*Leptotila wellsi*), while clear coastal waters support coral reefs and sea-turtle nesting beaches like Levera.',
+        'Tropical mountain rains nourish dense rainforests, Annandale waterfalls, and endemic Grenada doves (*Leptotila wellsi*), while clear coastal waters support coral reefs and sea-turtle nesting beaches like Levera.',
       features: [
         {
           name: 'Grand Etang Lake & Forest Reserve',
@@ -239,19 +239,19 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Molinere Bay Hosts the World’s First Underwater Sculpture Park',
           detail:
-            'Created in **2006** by British sculptor **Jason deCaires Taylor** after Hurricane Ivan damaged nearby reefs, **Molinere Underwater Sculpture Park** features over 75 submerged pH-neutral sculptures—including the famous ring of children (*Vicissitudes*)—designed to grow living artificial coral reefs.',
+            'Created in 2006 by British sculptor Jason deCaires Taylor after Hurricane Ivan damaged nearby reefs, Molinere Underwater Sculpture Park features over 75 submerged pH-neutral sculptures—including the famous ring of children (*Vicissitudes*)—designed to grow living artificial coral reefs.',
         },
         {
           category: 'Food',
           title: 'One Nutmeg Fruit Produces Two Completely Different Spices',
           detail:
-            'When a ripe yellow **nutmeg** pod splits open on the tree, the dark inner seed is **nutmeg**, while the bright crimson lacy web wrapped around it dries into **mace**—giving Grenada two prized culinary spices from one harvest.',
+            'When a ripe yellow nutmeg pod splits open on the tree, the dark inner seed is nutmeg, while the bright crimson lacy web wrapped around it dries into mace—giving Grenada two prized culinary spices from one harvest.',
         },
         {
           category: 'Food',
           title: 'Oil Down Is Grenada’s One-Pot National Dish',
           detail:
-            'Simmered outdoors over wood fires in a large pot, **oil down** layers breadfruit, salted meat or fish, callaloo greens, dumplings, turmeric, and rich **coconut milk** until every drop is absorbed.',
+            'Simmered outdoors over wood fires in a large pot, oil down layers breadfruit, salted meat or fish, callaloo greens, dumplings, turmeric, and rich coconut milk until every drop is absorbed.',
         },
       ],
       recap: [
