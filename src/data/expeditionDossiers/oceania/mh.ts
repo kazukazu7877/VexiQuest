@@ -8,7 +8,7 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Formed exclusively of twenty-nine low coral atolls and five isolated coral islands arranged neatly into two parallel chains north of the Equator, the Marshall Islands pioneered coconut-frond wave charts guiding open-ocean canoes.',
     locationExplanation:
-      'Situated halfway between Hawaii and Papua New Guinea in eastern Micronesia, the Republic of the Marshall Islands separates its parallel island arcs into the western **Ralik** ("Sunset") and eastern **Ratak** ("Sunrise") chains.',
+      'Situated halfway between Hawaii and Papua New Guinea in eastern Micronesia, the Republic of the Marshall Islands separates its parallel island arcs into the western Ralik ("Sunset") and eastern Ratak ("Sunrise") chains.',
     nationalHighlight:
       'Rising barely two metres on average above turquoise lagoons, its history spans brilliant ancestral *rebbelib* stick-chart navigation alongside twentieth-century nuclear testing scars on Bikini and Enewetak atolls.',
     krisA1: {
@@ -27,7 +27,7 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Designed by former First Lady **Emlain Kabua** and adopted upon constitutional self-rule on 1 May 1979, the Marshallese flag uses widening diagonal bands and a 24-ray star to chart geography, history, and coastal aspiration.',
+        'Designed by former First Lady Emlain Kabua and adopted upon constitutional self-rule on 1 May 1979, the Marshallese flag uses widening diagonal bands and a 24-ray star to chart geography, history, and coastal aspiration.',
       adoptedDate: '1 May 1979',
       designerOrOrigin: 'Designed by Emlain Kabua (selected in public competition, 1979)',
       overview:
@@ -44,14 +44,14 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
           hex: '#DD7500',
           proportionNote: 'Upper widening diagonal band',
           officialMeaning:
-            'Honours the eastern **Ratak** ("Sunrise") chain as well as courage, wealth, and national strength.',
+            'Honours the eastern Ratak ("Sunrise") chain as well as courage, wealth, and national strength.',
         },
         {
           name: 'White Expanding Stripe (Ralik)',
           hex: '#FFFFFF',
           proportionNote: 'Lower widening diagonal band',
           officialMeaning:
-            'Honours the western **Ralik** ("Sunset") chain while symbolizing peace and purity; both bands widen toward the fly to express perpetual growth and Equator-spanning reach.',
+            'Honours the western Ralik ("Sunset") chain while symbolizing peace and purity; both bands widen toward the fly to express perpetual growth and Equator-spanning reach.',
         },
         {
           name: '24-Point White Star',
@@ -111,7 +111,7 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Settled over three thousand years ago by skilled Oceanic navigators, the Marshall Islands passed successively under German, Japanese, and US Cold War administration before winning sovereign self-government and fighting fiercely for nuclear-test justice.',
       ancientRoots:
-        'Early Micronesian navigators settled coastal atolls before **1000 BCE**, developing intricate matrilineal clan land tenure (*bwij*) under paramount chiefs (*Iroijlaplap*) while connecting distant lagoons in sailing canoes mapped on woven palm-rib **stick charts**.',
+        'Early Micronesian navigators settled coastal atolls before 1000 BCE, developing intricate matrilineal clan land tenure (*bwij*) under paramount chiefs (*Iroijlaplap*) while connecting distant lagoons in sailing canoes mapped on woven palm-rib **stick charts**.',
       milestones: [
         {
           period: '1885–1944',
@@ -129,7 +129,7 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
           period: '1979 & 1986–Present',
           title: 'Constitution Day & Compact of Free Association',
           summary:
-            'Establishing self-rule under founding President **Amata Kabua** in 1979, the Republic entered an independent Compact of Free Association in October 1986 alongside full UN admission in 1991.',
+            'Establishing self-rule under founding President Amata Kabua in 1979, the Republic entered an independent Compact of Free Association in October 1986 alongside full UN admission in 1991.',
           keyFigure: 'Amata Kabua',
         },
       ],
@@ -167,9 +167,9 @@ export const MARSHALL_ISLANDS_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Without a single mountain, valley, or freshwater river anywhere in the nation, the Marshall Islands relies entirely on narrow circular coral necklaces rising barely metres above clear Pacific waters.',
       landscapeOverview:
-        'Arranged into western **Ralik** and eastern **Ratak** parallels, 29 ring atolls and 5 solitary islands contribute only 181 km² of sandy land yet encircle over 11,600 km² of rich turquoise lagoons—topping out naturally at only **~10 metres on Likiep Atoll**!',
+        'Arranged into western Ralik and eastern Ratak parallels, 29 ring atolls and 5 solitary islands contribute only 181 km² of sandy land yet encircle over 11,600 km² of rich turquoise lagoons—topping out naturally at only ~10 metres on Likiep Atoll!',
       climateAndEcosystems:
-        'Warm trade winds cool tropical coastal palms; rich coral walls harbour sea turtles, manta rays, and reef sharks inside deep clear passages connecting **Majuro**, **Kwajalein**, **Arno**, and **Bikini**.',
+        'Warm trade winds cool tropical coastal palms; rich coral walls harbour sea turtles, manta rays, and reef sharks inside deep clear passages connecting Majuro, Kwajalein, Arno, and Bikini.',
       features: [
         {
           name: 'Kwajalein Atoll Lagoon',
