@@ -48,7 +48,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
             'The forty sunbeams represent the forty ancient Kyrgyz clans united by Manas into one nation, glowing with peace and abundance.',
         },
         {
-          name: 'Yurt Roof Crown (*Tunduk*)',
+          name: 'Yurt Roof Crown (Tunduk)',
           hex: '#E8112D',
           proportionNote: 'Negative-space crimson lattice inside the golden sun disc',
           officialMeaning:
@@ -70,7 +70,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
           era: '1992–2023',
           title: 'Classic Wavy-Ray Tunduk Flag',
           summary:
-            'Unveiled on 3 March 1992, the post-Soviet flag featured forty flame-shaped wavy sunbeams surrounding the three-by-three wooden *tunduk* lattice.',
+            'Unveiled on 3 March 1992, the post-Soviet flag featured forty flame-shaped wavy sunbeams surrounding the three-by-three wooden tunduk lattice.',
           colors: ['#E8112D', '#FFEF00'],
           layout: 'emblem',
         },
@@ -78,7 +78,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
           era: 'December 2023–Present',
           title: 'Straight-Ray Standardised Flag',
           summary:
-            'Lawmakers enacted a minor visual refinement in December 2023, making the forty golden sunbeams cleanly straight while retaining the crimson field and *tunduk* intact.',
+            'Lawmakers enacted a minor visual refinement in December 2023, making the forty golden sunbeams cleanly straight while retaining the crimson field and tunduk intact.',
           colors: ['#E8112D', '#FFEF00'],
           layout: 'emblem',
         },
@@ -95,7 +95,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
         },
         anatomy: {
           expression: 'explaining',
-          text: "Count carefully around the sun: 40 beams—never 32, never 48—honouring the traditional forty tribes (*kyrk kyz* / *kyrk*) unified in the Epic of Manas.",
+          text: "Count carefully around the sun: 40 beams—never 32, never 48—honouring the traditional forty tribes (*kyrk kyz* / kyrk) unified in the Epic of Manas.",
         },
         meanings: {
           expression: 'friendly',
@@ -172,7 +172,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
       landscapeOverview:
         'Snow-armoured Jengish Chokusu (Victory Peak, 7,439 m) anchors the eastern Chinese frontier alongside marble pyramid Khan Tengri. Central Naryn canyons and high-altitude Son-Kul yak pastures drop westward toward fertile Fergana Valley edges around Osh.',
       climateAndEcosystems:
-        'Crisp continental sunshine brings snowy alpine winters and mild summer meadow blooms (*jailoo*). Remote granite crags shelter snow leopards, Marco Polo argali sheep, and rare relict wild fruit-and-walnut forests.',
+        'Crisp continental sunshine brings snowy alpine winters and mild summer meadow blooms (jailoo). Remote granite crags shelter snow leopards, Marco Polo argali sheep, and rare relict wild fruit-and-walnut forests.',
       features: [
         {
           name: 'Lake Issyk-Kul',
@@ -218,7 +218,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'curious',
-          text: "So why does Issyk-Kul stay completely ice-free at 1,607 metres altitude? Its 668-metre depth, mild salinity, and gentle geothermal warmth keep water circulating smoothly all winter—literally earning the name *Issyk-Kul*, meaning 'Warm Lake'.",
+          text: "So why does Issyk-Kul stay completely ice-free at 1,607 metres altitude? Its 668-metre depth, mild salinity, and gentle geothermal warmth keep water circulating smoothly all winter—literally earning the name Issyk-Kul, meaning 'Warm Lake'.",
         },
         landmarks: {
           expression: 'happy',
@@ -248,7 +248,7 @@ export const KYRGYZSTAN_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Tradition',
-          title: '*Shyrdak* Stitched Felt Carpets & Eagle Hunting Carry UNESCO Heritage',
+          title: 'Shyrdak Stitched Felt Carpets & Eagle Hunting Carry UNESCO Heritage',
           detail:
             'Kyrgyz women craft bold geometric shyrdak felt rugs dyed brightly from mountain wool to insulate yurts against alpine frost, while *berkutchi* riders along Issyk-Kul train majestic golden eagles to perch cleanly on padded leather gauntlets.',
         },
