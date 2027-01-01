@@ -10,7 +10,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Straddling Eastern Europe and Northern Asia, Russia borders fourteen countries from Norway and Finland to China, Mongolia, and Kazakhstan across the Northern Hemisphere.',
     nationalHighlight:
-      'The classic 2:3 **white-blue-red horizontal tricolour** traced to Peter the Great’s 1690s fleet, paired with **Lake Baikal**, **Mount Elbrus**, and the **Trans-Siberian Railway**.',
+      'The classic 2:3 white-blue-red horizontal tricolour traced to Peter the Great’s 1690s fleet, paired with **Lake Baikal**, Mount Elbrus, and the **Trans-Siberian Railway**.',
     krisA1: {
       expression: 'friendly',
       text: 'Privet! Welcome to Russia—the largest country on Earth by land area. Its white-blue-red tricolour later inspired the Pan-Slavic colours across Eastern Europe.',
@@ -27,7 +27,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Rooted in Tsar **Peter the Great’s** 1690s merchant and naval ensigns inspired by the Netherlands, Russia’s white, blue, and red horizontal tricolour was restored on **22 August 1991** as the Soviet era ended.',
+        'Rooted in Tsar Peter the Great’s 1690s merchant and naval ensigns inspired by the Netherlands, Russia’s white, blue, and red horizontal tricolour was restored on 22 August 1991 as the Soviet era ended.',
       adoptedDate: '22 August 1991 (originally Peter the Great c. 1693–1705)',
       designerOrOrigin: 'Tsar Peter the Great (adapted from 17th-century Dutch maritime tricolours)',
       overview:
@@ -56,7 +56,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'The 1848 Prague Slavic Congress adopted Russia’s white-blue-red palette as the **Pan-Slavic colours**, influencing flags such as Serbia, Slovakia, Slovenia, and Croatia.',
+        'The 1848 Prague Slavic Congress adopted Russia’s white-blue-red palette as the Pan-Slavic colours, influencing flags such as Serbia, Slovakia, Slovenia, and Croatia.',
       evolution: [
         {
           era: '1693–1917',
@@ -113,28 +113,28 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Emerging from medieval **Rus’** river principalities, Russia expanded from the **Grand Duchy of Moscow** into a transcontinental empire, transformed into the **Soviet Union** in 1922, and re-emerged as the **Russian Federation** in 1991.',
+        'Emerging from medieval Rus’ river principalities, Russia expanded from the Grand Duchy of Moscow into a transcontinental empire, transformed into the Soviet Union in 1922, and re-emerged as the Russian Federation in 1991.',
       ancientRoots:
-        'East Slavic towns along the Dnieper and Volkhov rivers united in **Kyivan Rus’** (9th–13th centuries), adopting Orthodox Christianity in **988 CE** before Mongol rule fragmented the principalities.',
+        'East Slavic towns along the Dnieper and Volkhov rivers united in Kyivan Rus’ (9th–13th centuries), adopting Orthodox Christianity in 988 CE before Mongol rule fragmented the principalities.',
       milestones: [
         {
           period: '1480–1725',
           title: 'Rise of Muscovy, Siberian Expansion & Peter the Great',
           summary:
-            'Moscow unified northern Rus’ lands, expanded east across Siberia to the Pacific by the 1640s, and under **Peter the Great** built **St Petersburg** (1703) as a modernising European empire.',
+            'Moscow unified northern Rus’ lands, expanded east across Siberia to the Pacific by the 1640s, and under Peter the Great built St Petersburg (1703) as a modernising European empire.',
           keyFigure: 'Peter the Great & Catherine the Great',
         },
         {
           period: '1917–1991',
           title: 'Revolution, World War II & the Soviet Union',
           summary:
-            'The **1917 Revolutions** ended Romanov rule and created the **USSR** (1922). After enduring immense losses to help defeat Nazi Germany in **WWII**, the Soviet Union became a nuclear and space-age superpower until dissolving in **December 1991**.',
+            'The 1917 Revolutions ended Romanov rule and created the USSR (1922). After enduring immense losses to help defeat Nazi Germany in WWII, the Soviet Union became a nuclear and space-age superpower until dissolving in December 1991.',
         },
         {
           period: '1991–Present',
           title: 'The Russian Federation',
           summary:
-            'Reconstituted as an independent federation in **1991**, Russia remains a permanent UN Security Council member and major energy, grain, and scientific power, marked by stark tensions and conflict in Eastern Europe since 2014 and 2022.',
+            'Reconstituted as an independent federation in 1991, Russia remains a permanent UN Security Council member and major energy, grain, and scientific power, marked by stark tensions and conflict in Eastern Europe since 2014 and 2022.',
         },
       ],
       modernNation:
@@ -155,7 +155,7 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'explaining',
-          text: 'Building the **Trans-Siberian Railway** (1891–1916) finally tied Moscow and Vladivostok together across 9,289 kilometres of steel track.',
+          text: 'Building the Trans-Siberian Railway (1891–1916) finally tied Moscow and Vladivostok together across 9,289 kilometres of steel track.',
         },
         modern: {
           expression: 'explaining',
@@ -169,11 +169,11 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Covering **17.1 million km²**—one-ninth of Earth’s land area—Russia stretches from flat European plains and the **Caucasus** across the **Ural Mountains** into **Siberia** and the volcanic **Kamchatka Peninsula**.',
+        'Covering 17.1 million km²—one-ninth of Earth’s land area—Russia stretches from flat European plains and the Caucasus across the Ural Mountains into Siberia and the volcanic Kamchatka Peninsula.',
       landscapeOverview:
-        'West of the **Urals**, the **East European Plain** drains southward via Europe’s longest river, the **Volga**, while the **Caucasus Mountains** rise to **Mount Elbrus (5,642 m)**, Europe’s highest peak. East of the Urals lie the swampy **West Siberian Plain**, the **Central Siberian Plateau** holding **Lake Baikal**, and the **Ring of Fire** volcanoes of **Kamchatka**.',
+        'West of the Urals, the East European Plain drains southward via Europe’s longest river, the Volga, while the Caucasus Mountains rise to Mount Elbrus (5,642 m), Europe’s highest peak. East of the Urals lie the swampy West Siberian Plain, the Central Siberian Plateau holding Lake Baikal, and the Ring of Fire volcanoes of Kamchatka.',
       climateAndEcosystems:
-        'From Arctic tundra and the world’s largest **boreal taiga** forest to temperate steppe and humid Black Sea resorts, Russia shelters Amur tigers, snow leopards, polar bears, and Baikal’s endemic freshwater seals (*nerpa*).',
+        'From Arctic tundra and the world’s largest boreal taiga forest to temperate steppe and humid Black Sea resorts, Russia shelters Amur tigers, snow leopards, polar bears, and Baikal’s endemic freshwater seals (*nerpa*).',
       features: [
         {
           name: 'Lake Baikal',
@@ -239,19 +239,19 @@ export const RUSSIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Yuri Gagarin Became the First Human in Space (1961)',
           detail:
-            'On **12 April 1961**, Soviet cosmonaut **Yuri Gagarin** orbited Earth aboard *Vostok 1* in 108 minutes—launching the era of human spaceflight just four years after *Sputnik 1* (1957).',
+            'On 12 April 1961, Soviet cosmonaut Yuri Gagarin orbited Earth aboard *Vostok 1* in 108 minutes—launching the era of human spaceflight just four years after *Sputnik 1* (1957).',
         },
         {
           category: 'Architecture',
           title: 'The Trans-Siberian Railway: 9,289 km of Continuous Track',
           detail:
-            'Running from **Moscow** to **Vladivostok** across eight time zones, the **Trans-Siberian Railway** (completed 1916) remains the longest single railway line in the world, taking roughly seven days end to end.',
+            'Running from Moscow to Vladivostok across eight time zones, the Trans-Siberian Railway (completed 1916) remains the longest single railway line in the world, taking roughly seven days end to end.',
         },
         {
           category: 'Nature',
           title: 'Baikal’s *Nerpa*: The World’s Only Exclusively Freshwater Seal',
           detail:
-            'Isolated deep inside Siberia thousands of kilometres from any ocean, **Lake Baikal** is home to the **nerpa**—the planet’s only seal species living solely in freshwater.',
+            'Isolated deep inside Siberia thousands of kilometres from any ocean, Lake Baikal is home to the nerpa—the planet’s only seal species living solely in freshwater.',
         },
       ],
       recap: [
