@@ -10,14 +10,14 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Bordering Poland, Slovakia, Hungary, Romania, Moldova, Belarus, and Russia—with southern coastline overlooking the Black Sea and Sea of Azov—Ukraine sits at Europe’s historic eastern crossroads.',
     nationalHighlight:
-      'From golden-domed eleventh-century **Kyivan Rus’** sanctuaries and Cossack river heritage to extraordinarily fertile **chernozem** soils nourishing global grain supplies, Ukraine pairs deep history with fierce modern resilience.',
+      'From golden-domed eleventh-century **Kyivan Rus’** sanctuaries and Cossack river heritage to extraordinarily fertile chernozem soils nourishing global grain supplies, Ukraine pairs deep history with fierce modern resilience.',
     krisA1: {
       expression: 'friendly',
       text: "Pryvit! Welcome to Ukraine! Look at that unmistakable sky-over-harvest colour harmony: clear horizon blue crowning golden-yellow wheat plains stretching cleanly to the sea!",
     },
     krisA2: {
       expression: 'explaining',
-      text: "Trace the sweeping **Dnipro River** flowing southward straight through Kyiv's green riverside hills across immense steppe plains—reaching sixty-plus kilometres past Carpathian peaks at Mount Hoverla!",
+      text: "Trace the sweeping Dnipro River flowing southward straight through Kyiv's green riverside hills across immense steppe plains—reaching sixty-plus kilometres past Carpathian peaks at Mount Hoverla!",
     },
     krisA3: {
       expression: 'curious',
@@ -27,7 +27,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Raised during the **1848 Spring of Nations** in Lviv echoing centuries-old Galician blue-and-gold banners, flown by independent Ukraine in **1918**, banned under Soviet rule, and readopted officially by Parliament on **28 January 1992** under Constitution Article 20.',
+        'Raised during the 1848 Spring of Nations in Lviv echoing centuries-old Galician blue-and-gold banners, flown by independent Ukraine in 1918, banned under Soviet rule, and readopted officially by Parliament on 28 January 1992 under Constitution Article 20.',
       adoptedDate: '28 January 1992 (preceded 22 March 1918; 1848 Lviv civil origin)',
       designerOrOrigin: 'Supreme Ruthenian Council (1848); codified by Verkhovna Rada in 1992',
       overview:
@@ -77,7 +77,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Traces back cleanly to 1848 civic flags and the 1918 independent republic.',
         'Azure blue over bright yellow paints clear skies hovering over endless ripe grainfields.',
-        'Paired constitutionally with the golden **Tryzub** trident descended from medieval Kyivan Rus’ coins.',
+        'Paired constitutionally with the golden Tryzub trident descended from medieval Kyivan Rus’ coins.',
       ],
       krisCommentary: {
         intro: {
@@ -86,7 +86,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
         },
         anatomy: {
           expression: 'curious',
-          text: "Check Ukraine's companion golden emblem (**Tryzub** trident) on passports and coins too: coins struck by Kyiv ruler Volodymyr the Great back around the year 1000 CE carried that exact geometric trident seal!",
+          text: "Check Ukraine's companion golden emblem (Tryzub trident) on passports and coins too: coins struck by Kyiv ruler Volodymyr the Great back around the year 1000 CE carried that exact geometric trident seal!",
         },
         meanings: {
           expression: 'explaining',
@@ -104,28 +104,28 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Spanning prehistoric **Trypillian** painted pottery towns and golden medieval **Kyivan Rus’** monasteries through **Zaporozhian Cossack** river freedom, devastating 20th-century famines, **1991** sovereignty, and courageous resistance upholding modern independence.',
+        'Spanning prehistoric Trypillian painted pottery towns and golden medieval Kyivan Rus’ monasteries through Zaporozhian Cossack river freedom, devastating 20th-century famines, 1991 sovereignty, and courageous resistance upholding modern independence.',
       ancientRoots:
-        'Between ~5500 and 2750 BCE, **Cucuteni–Trypillia** villages along the Dnipro built vast planned concentric timber settlements; millennia later **Kyivan Rus’** flourished from 9th-to-13th-century **Kyiv**, leaving jewel-like mosaics inside **St Sophia’s Cathedral** under **Volodymyr the Great** and **Yaroslav the Wise** before Mongol invasion.',
+        'Between ~5500 and 2750 BCE, Cucuteni–Trypillia villages along the Dnipro built vast planned concentric timber settlements; millennia later Kyivan Rus’ flourished from 9th-to-13th-century Kyiv, leaving jewel-like mosaics inside St Sophia’s Cathedral under Volodymyr the Great and Yaroslav the Wise before Mongol invasion.',
       milestones: [
         {
           period: '1500s–1775',
           title: 'Zaporozhian Cossacks & Early Constitutional Heritage',
           summary:
-            'Freedom-seeking **Cossacks** fortified islands below Dnipro rapids (*Zaporozhian Sich*) under **Bohdan Khmelnytsky**; in **1710** exiled Hetman **Pylyp Orlyk** drafted a pioneering separation-of-powers pact balancing Hetman and elected Cossack council authority before Russian imperial absorption.',
+            'Freedom-seeking Cossacks fortified islands below Dnipro rapids (*Zaporozhian Sich*) under Bohdan Khmelnytsky; in 1710 exiled Hetman Pylyp Orlyk drafted a pioneering separation-of-powers pact balancing Hetman and elected Cossack council authority before Russian imperial absorption.',
           keyFigure: 'Yaroslav the Wise, Taras Shevchenko & Lesya Ukrainka',
         },
         {
           period: '1932–1933 & 1986',
           title: 'Holodomor Famine Tragedy & 1986 Chornobyl',
           summary:
-            'Forced Soviet collectivization inflicted the catastrophic **1932–1933 Holodomor** famine starving millions of Ukrainian villagers—followed in WWII by terrible devastation and in April **1986** by the **Chornobyl** nuclear disaster north of Kyiv.',
+            'Forced Soviet collectivization inflicted the catastrophic 1932–1933 Holodomor famine starving millions of Ukrainian villagers—followed in WWII by terrible devastation and in April 1986 by the Chornobyl nuclear disaster north of Kyiv.',
         },
         {
           period: '1991, 2014 & Present',
           title: '92.3% Independence Vote, Revolutions & Defending Sovereignty',
           summary:
-            'On **1 December 1991**, **92.3%** of voters backed independence across every region; civic **Orange (2004)** and **Dignity (2014)** revolutions championed democratic rule against authoritarian sway prior to Ukraine’s determined defence against Russia’s 2014 annexation of Crimea and ongoing **2022** full-scale invasion.',
+            'On 1 December 1991, 92.3% of voters backed independence across every region; civic Orange (2004) and Dignity (2014) revolutions championed democratic rule against authoritarian sway prior to Ukraine’s determined defence against Russia’s 2014 annexation of Crimea and ongoing 2022 full-scale invasion.',
         },
       ],
       modernNation:
@@ -138,11 +138,11 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Stand before **St Sophia's Cathedral** in Kyiv—completed in the 1030s under Yaroslav the Wise—realizing Kyiv was already paving streets and building monumental brick cathedrals a thousand years back!",
+          text: "Stand before St Sophia's Cathedral in Kyiv—completed in the 1030s under Yaroslav the Wise—realizing Kyiv was already paving streets and building monumental brick cathedrals a thousand years back!",
         },
         roots: {
           expression: 'curious',
-          text: "Notice how deep cultural pride runs through poets **Taras Shevchenko** and **Lesya Ukrainka**—preserving distinctive Ukrainian songs and literature safely across imperial bans.",
+          text: "Notice how deep cultural pride runs through poets Taras Shevchenko and Lesya Ukrainka—preserving distinctive Ukrainian songs and literature safely across imperial bans.",
         },
         timeline: {
           expression: 'determined',
@@ -150,7 +150,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'happy',
-          text: "Even amid conflict, Ukraine's **Diia** digital-government smartphone app became an admired benchmark across Europe for fast paperless public services!",
+          text: "Even amid conflict, Ukraine's Diia digital-government smartphone app became an admired benchmark across Europe for fast paperless public services!",
         },
         recap: {
           expression: 'excited',
@@ -160,11 +160,11 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Stretching cleanly from forested western **Carpathian ridges** across sprawling, astonishingly fertile **Dnipro steppe plains** toward warm Black Sea ports, Ukraine commands Europe’s broadest purely European territory.',
+        'Stretching cleanly from forested western Carpathian ridges across sprawling, astonishingly fertile Dnipro steppe plains toward warm Black Sea ports, Ukraine commands Europe’s broadest purely European territory.',
       landscapeOverview:
-        'Over ninety percent consists of rolling lowlands and rich **East European Plain** steppes bisected cleanly north-to-south by the **Dnipro River (2,201 km total)** and southern **Dniester** and **Southern Bug** basins; far west rises the rugged **Carpathian arc** cresting at **Mount Hoverla (2,061 m)** beside ancient **Primeval Beech Forests**, mirrored far south by jagged **Crimean Mountains** meeting warm coastal cliffs.',
+        'Over ninety percent consists of rolling lowlands and rich East European Plain steppes bisected cleanly north-to-south by the Dnipro River (2,201 km total) and southern Dniester and Southern Bug basins; far west rises the rugged Carpathian arc cresting at Mount Hoverla (2,061 m) beside ancient Primeval Beech Forests, mirrored far south by jagged Crimean Mountains meeting warm coastal cliffs.',
       climateAndEcosystems:
-        'Warm sunny summers and snowy crisp continental winters nourish sweeping wheat and sunflower fields alongside UNESCO wetlands, wild Carpathian salamanders, and steppe birds across **Askania-Nova**.',
+        'Warm sunny summers and snowy crisp continental winters nourish sweeping wheat and sunflower fields alongside UNESCO wetlands, wild Carpathian salamanders, and steppe birds across Askania-Nova.',
       features: [
         {
           name: 'Mount Hoverla (Chornohora Carpathians)',
@@ -206,7 +206,7 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
         },
         landscape: {
           expression: 'surprised',
-          text: "Check soil maps across Europe: **Ukraine holds nearly one-third of Earth's prized fertile *chernozem* ('black soil') belt**—rich, deep, dark topsoil sometimes exceeding a full metre deep!",
+          text: "Check soil maps across Europe: Ukraine holds nearly one-third of Earth's prized fertile *chernozem* ('black soil') belt—rich, deep, dark topsoil sometimes exceeding a full metre deep!",
         },
         climate: {
           expression: 'curious',
@@ -230,19 +230,19 @@ export const UKRAINE_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Kyiv’s *Arsenalna* Station Is One of Earth’s Deepest Metro Stops (~105.5 m)',
           detail:
-            'Built directly under steep limestone Dnipro cliffs in **1960**, passengers ride two consecutive steep wooden-trimmed escalators descending **~105.5 metres** underground (nearly four minutes!)—and during wartime air raids, deep Kyiv stations shelter thousands of families calmly.',
+            'Built directly under steep limestone Dnipro cliffs in 1960, passengers ride two consecutive steep wooden-trimmed escalators descending ~105.5 metres underground (nearly four minutes!)—and during wartime air raids, deep Kyiv stations shelter thousands of families calmly.',
         },
         {
           category: 'Innovation',
           title: 'Antonov *An-225 Mriya* (“Dream”) — Heaviest Aircraft Ever Built',
           detail:
-            'Engineered at Kyiv’s Antonov Design Bureau in **1988** originally to ferry space shuttles piggyback across continents, the six-engine **An-225 *Mriya*** carried up to 250-tonne payloads globally—inspiring national resilience vows to rebuild it after tragic 2022 destruction at Hostomel.',
+            'Engineered at Kyiv’s Antonov Design Bureau in 1988 originally to ferry space shuttles piggyback across continents, the six-engine An-225 *Mriya* carried up to 250-tonne payloads globally—inspiring national resilience vows to rebuild it after tragic 2022 destruction at Hostomel.',
         },
         {
           category: 'Geography',
           title: 'Global Grain & Sunflower Powerhouse Powered by *Chernozem* Soil',
           detail:
-            'Deep humus-rich **chernozem** black steppe earth historically fed millions worldwide, consistently ranking Ukraine among Earth’s very largest producers of sunflower seed oil alongside vital wheat and barley shipments.',
+            'Deep humus-rich chernozem black steppe earth historically fed millions worldwide, consistently ranking Ukraine among Earth’s very largest producers of sunflower seed oil alongside vital wheat and barley shipments.',
         },
       ],
       recap: [
