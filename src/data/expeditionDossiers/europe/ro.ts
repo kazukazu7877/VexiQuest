@@ -97,7 +97,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'happy',
-          text: "In 1848, Romanian reformers expressly summed up blue, yellow, and red in three clear civic watchwords: *Libertate, Dreptate, Frăție*—Liberty, Justice, Brotherhood.",
+          text: "In 1848, Romanian reformers expressly summed up blue, yellow, and red in three clear civic watchwords: Libertate, Dreptate, Frăție—Liberty, Justice, Brotherhood.",
         },
         evolution: {
           expression: 'explaining',
@@ -149,7 +149,7 @@ export const ROMANIA_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "In medieval Wallachia, ruthless ruler Vlad the Impaler (Vlad Țepeș)—real historical inspiration behind later Bram Stoker *Dracula* folklore—is remembered inside Romania primarily as a fierce wartime defender of borders!",
+          text: "In medieval Wallachia, ruthless ruler Vlad the Impaler (Vlad Țepeș)—real historical inspiration behind later Bram Stoker Dracula folklore—is remembered inside Romania primarily as a fierce wartime defender of borders!",
         },
         timeline: {
           expression: 'explaining',
