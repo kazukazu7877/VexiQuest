@@ -10,7 +10,7 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Tucked along the Pacific coast of Central America between Guatemala and Honduras—and sharing the Gulf of Fonseca with Nicaragua—El Salvador is the only Central American country without a Caribbean coastline.',
     nationalHighlight:
-      'Known as the **Land of Volcanoes**, famed for **Joya de Cerén** ("Pompeii of the Americas" UNESCO site), **Santa Ana Volcano** and **Lake Coatepeque**, and golden **pupusas**.',
+      'Known as the Land of Volcanoes, famed for **Joya de Cerén** ("Pompeii of the Americas" UNESCO site), Santa Ana Volcano and Lake Coatepeque, and golden pupusas.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to El Salvador! Look at those cobalt blue and white stripes echoing the 1823 Central American Federation—with five volcanoes and a rainbow inside the golden Phrygian-cap emblem.",
@@ -27,7 +27,7 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **17 May 1912** (restoring the **1823** United Provinces of Central America triband), El Salvador’s wide ~9:16 (`189:335`) flag features blue and white stripes framing a rich **coat of arms** filled with volcanic and independence symbolism.',
+        'Adopted on 17 May 1912 (restoring the 1823 United Provinces of Central America triband), El Salvador’s wide ~9:16 (`189:335`) flag features blue and white stripes framing a rich coat of arms filled with volcanic and independence symbolism.',
       adoptedDate: '17 May 1912 (originally inspired by 1823 Central American Federation)',
       designerOrOrigin: 'Rafael Barraza Rodríguez (1912 coat of arms; 1823 triband)',
       overview:
@@ -52,11 +52,11 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
           hex: '#FCD116',
           proportionNote: 'Centred triangle emblem with laurel wreath and flags',
           officialMeaning:
-            'Five green volcanoes rising from blue seas represent the five original Central American Federation states; a red **Phrygian cap** on a golden staff marks liberty; golden rays and *"15 de septiembre de 1821"* commemorate independence; a rainbow symbolises peace.',
+            'Five green volcanoes rising from blue seas represent the five original Central American Federation states; a red Phrygian cap on a golden staff marks liberty; golden rays and *"15 de septiembre de 1821"* commemorate independence; a rainbow symbolises peace.',
         },
       ],
       emblemNote:
-        'El Salvador’s official flag ratio (**189:335**, roughly **9:16**) is unusually elongated—one of the widest national flag proportions in the world.',
+        'El Salvador’s official flag ratio (189:335, roughly 9:16) is unusually elongated—one of the widest national flag proportions in the world.',
       evolution: [
         {
           era: '1823–1839',
@@ -113,28 +113,28 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From **Maya** and **Pipil (Nahua)** farming towns in **Cuzcatlán** to Spanish colonial indigo estates, **1821** independence, and **1992** peace accords, El Salvador’s story is one of resilience and cultural pride.',
+        'From Maya and Pipil (Nahua) farming towns in Cuzcatlán to Spanish colonial indigo estates, 1821 independence, and 1992 peace accords, El Salvador’s story is one of resilience and cultural pride.',
       ancientRoots:
-        'Before Spanish arrival in 1524, Maya communities built ceremonial centres at **Tazumal** and **San Andrés**, while the Nahuat-speaking **Pipil** people established the kingdom of **Cuzcatlán** ("Land of Precious Jewels").',
+        'Before Spanish arrival in 1524, Maya communities built ceremonial centres at Tazumal and San Andrés, while the Nahuat-speaking Pipil people established the kingdom of Cuzcatlán ("Land of Precious Jewels").',
       milestones: [
         {
           period: '1821–1838',
           title: 'Independence & Central American Federation',
           summary:
-            'After priest **José Matías Delgado** sparked early 1811 independence calls, Central America declared independence from Spain on **15 September 1821**; El Salvador later became a standalone republic when the federation dissolved.',
+            'After priest José Matías Delgado sparked early 1811 independence calls, Central America declared independence from Spain on 15 September 1821; El Salvador later became a standalone republic when the federation dissolved.',
           keyFigure: 'José Matías Delgado',
         },
         {
           period: '1880s–1970s',
           title: 'Coffee Republic & Social Tensions',
           summary:
-            'Replacing indigo, **coffee** exports transformed the highland economy, though deep land inequality fuelled political unrest and repression across the 20th century.',
+            'Replacing indigo, coffee exports transformed the highland economy, though deep land inequality fuelled political unrest and repression across the 20th century.',
         },
         {
           period: '1980–1992 & Present',
           title: 'Civil War, 1992 Chapultepec Peace Accords & Modern Era',
           summary:
-            'A devastating 12-year civil war ended with the **1992 Chapultepec Peace Accords**; in recent decades, remittances, digital services, surfing tourism, and dramatic security shifts have reshaped daily life.',
+            'A devastating 12-year civil war ended with the 1992 Chapultepec Peace Accords; in recent decades, remittances, digital services, surfing tourism, and dramatic security shifts have reshaped daily life.',
         },
       ],
       modernNation:
@@ -169,11 +169,11 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Though compact at **21,041 km²**, El Salvador’s landscape is dramatically sculpted by the **Central American Volcanic Arc**, packing over **20 volcanoes** and vivid crater lakes into narrow highland valleys.',
+        'Though compact at 21,041 km², El Salvador’s landscape is dramatically sculpted by the Central American Volcanic Arc, packing over 20 volcanoes and vivid crater lakes into narrow highland valleys.',
       landscapeOverview:
-        'Two parallel mountain chains—the northern **Sierra Madre** and the southern active **Volcanic Axis**—frame a fertile central plateau drained by the **Lempa River**. Iconic cones include **Santa Ana (Ilamatepec, 2,381 m)**, **Izalco** ("Lighthouse of the Pacific"), and **San Salvador**, alongside caldera lakes **Coatepeque** and **Ilopango**.',
+        'Two parallel mountain chains—the northern Sierra Madre and the southern active Volcanic Axis—frame a fertile central plateau drained by the Lempa River. Iconic cones include **Santa Ana (Ilamatepec, 2,381 m)**, Izalco ("Lighthouse of the Pacific"), and San Salvador, alongside caldera lakes Coatepeque and Ilopango.',
       climateAndEcosystems:
-        'Warm tropical lowlands along the **Pacific Ocean** (famed for black volcanic sand and steady point-break waves) rise into cool pine-and-oak cloud forests like **Montecristo** where quetzals and orchids thrive.',
+        'Warm tropical lowlands along the Pacific Ocean (famed for black volcanic sand and steady point-break waves) rise into cool pine-and-oak cloud forests like Montecristo where quetzals and orchids thrive.',
       features: [
         {
           name: 'Santa Ana Volcano (Ilamatepec) & Lake Coatepeque',
@@ -238,19 +238,19 @@ export const EL_SALVADOR_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Joya de Cerén Is the "Pompeii of the Americas"',
           detail:
-            'Around **600 CE**, a sudden eruption of Loma Caldera buried **Joya de Cerén** under protective volcanic ash—preserving ordinary Maya adobe homes, sweatbaths (*temazcal*), stored beans, and maize furrows with zero royal palaces, earning **UNESCO World Heritage** status.',
+            'Around 600 CE, a sudden eruption of Loma Caldera buried Joya de Cerén under protective volcanic ash—preserving ordinary Maya adobe homes, sweatbaths (*temazcal*), stored beans, and maize furrows with zero royal palaces, earning UNESCO World Heritage status.',
         },
         {
           category: 'Food',
           title: 'Pupusas Are the National Dish—Even With Their Own Holiday',
           detail:
-            'Thick handmade corn-masa (or rice-flour) griddled cakes stuffed with *quesillo* cheese, refried beans, *chicharrón*, or *loroco* flower buds, **pupusas** are served with tangy *curtido* cabbage slaw and celebrated every second Sunday of November on **National Pupusa Day**.',
+            'Thick handmade corn-masa (or rice-flour) griddled cakes stuffed with *quesillo* cheese, refried beans, *chicharrón*, or *loroco* flower buds, pupusas are served with tangy *curtido* cabbage slaw and celebrated every second Sunday of November on National Pupusa Day.',
         },
         {
           category: 'Geography',
           title: 'The Smallest Mainland American Country—Yet a Geothermal & Surf Standout',
           detail:
-            'At **21,041 km²**, El Salvador is the smallest nation on the American mainland, yet its volcanic heat generates substantial clean geothermal electricity while its 300-km Pacific coast hosts international surfing championships.',
+            'At 21,041 km², El Salvador is the smallest nation on the American mainland, yet its volcanic heat generates substantial clean geothermal electricity while its 300-km Pacific coast hosts international surfing championships.',
         },
       ],
       recap: [
