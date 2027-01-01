@@ -62,7 +62,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
           era: '1875–1967',
           title: 'Colonial Grenada British Blue Ensign',
           summary:
-            'Colonial vessels flew the British Blue Ensign carrying a circular badge depicting a sailing ship approaching St. George’s and the motto *Clarior e Tenebris*.',
+            'Colonial vessels flew the British Blue Ensign carrying a circular badge depicting a sailing ship approaching St. George’s and the motto Clarior e Tenebris.',
           colors: ['#012169', '#C8102E', '#FFFFFF'],
           layout: 'canton',
         },
@@ -174,7 +174,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
       landscapeOverview:
         'A rugged volcanic ridge runs down central Grenada, peaking at Mount Saint Catherine (840 m) and cradling Grand Etang Lake inside an extinct crater. Along the southwest coast, horseshoe-shaped St. George’s Harbour is framed by pastel hillside homes and Grand Anse Beach, while Carriacou and Petite Martinique lie 35 km northeast.',
       climateAndEcosystems:
-        'Tropical mountain rains nourish dense rainforests, Annandale waterfalls, and endemic Grenada doves (*Leptotila wellsi*), while clear coastal waters support coral reefs and sea-turtle nesting beaches like Levera.',
+        'Tropical mountain rains nourish dense rainforests, Annandale waterfalls, and endemic Grenada doves (Leptotila wellsi), while clear coastal waters support coral reefs and sea-turtle nesting beaches like Levera.',
       features: [
         {
           name: 'Grand Etang Lake & Forest Reserve',
@@ -239,7 +239,7 @@ export const GRENADA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'Molinere Bay Hosts the World’s First Underwater Sculpture Park',
           detail:
-            'Created in 2006 by British sculptor Jason deCaires Taylor after Hurricane Ivan damaged nearby reefs, Molinere Underwater Sculpture Park features over 75 submerged pH-neutral sculptures—including the famous ring of children (*Vicissitudes*)—designed to grow living artificial coral reefs.',
+            'Created in 2006 by British sculptor Jason deCaires Taylor after Hurricane Ivan damaged nearby reefs, Molinere Underwater Sculpture Park features over 75 submerged pH-neutral sculptures—including the famous ring of children (Vicissitudes)—designed to grow living artificial coral reefs.',
         },
         {
           category: 'Food',
