@@ -104,7 +104,7 @@ export const SAINT_VINCENT_AND_THE_GRENADINES_DOSSIER: CountryExpeditionDossier 
       intro:
         'Named *Hairouna* ("Land of the Blessed") by Indigenous Caribs, Saint Vincent was one of the Caribbean’s fiercest bastions of Indigenous and Garifuna resistance before British colonial rule and peaceful independence in 1979.',
       ancientRoots:
-        'Ciboney, Arawak, and Kalinago seafarers settled *Hairouna* long before European contact. Later, enslaved Africans who survived shipwrecks and escaped plantations mingled with Kalinago communities to form the Garifuna (Black Caribs).',
+        'Ciboney, Arawak, and Kalinago seafarers settled Hairouna long before European contact. Later, enslaved Africans who survived shipwrecks and escaped plantations mingled with Kalinago communities to form the Garifuna (Black Caribs).',
       milestones: [
         {
           period: '1763–1797',
