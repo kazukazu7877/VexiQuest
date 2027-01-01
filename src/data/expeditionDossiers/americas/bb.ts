@@ -10,7 +10,7 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Situated in the southeastern Caribbean about 160 km east of Saint Vincent and the Grenadines, Barbados sits on a raised accretionary prism—making it geologically distinct from its volcanic neighbours.',
     nationalHighlight:
-      'Distinguished by its **broken trident** flag adopted in **1966**, **Historic Bridgetown and its Garrison** UNESCO World Heritage Site, **Harrison’s Cave** limestone caverns, and **2021** transition to a parliamentary republic.',
+      'Distinguished by its **broken trident** flag adopted in 1966, Historic Bridgetown and its Garrison UNESCO World Heritage Site, **Harrison’s Cave** limestone caverns, and 2021 transition to a parliamentary republic.',
     krisA1: {
       expression: 'friendly',
       text: "Welcome to Barbados! Look closely at that black trident head centred on the gold band—its shaft is intentionally broken to symbolise breaking cleanly with colonial rule!",
@@ -27,7 +27,7 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted at independence on **30 November 1966**, the 2:3 Barbadian flag was designed by art teacher **Grantley W. Prescod**, chosen from over 1,000 competition entries for its crisp maritime and historical symbolism.',
+        'Adopted at independence on 30 November 1966, the 2:3 Barbadian flag was designed by art teacher Grantley W. Prescod, chosen from over 1,000 competition entries for its crisp maritime and historical symbolism.',
       adoptedDate: '30 November 1966',
       designerOrOrigin: 'Grantley W. Prescod (Barbadian art educator)',
       overview:
@@ -56,7 +56,7 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'In Barbados, the flag is affectionately nicknamed **The Broken Trident**, and Grantley Prescod also carefully omitted the trident shaft so the design remains bold and unmistakable from afar.',
+        'In Barbados, the flag is affectionately nicknamed The Broken Trident, and Grantley Prescod also carefully omitted the trident shaft so the design remains bold and unmistakable from afar.',
       evolution: [
         {
           era: '1870–1966',
@@ -113,29 +113,29 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'From **Arawak** and **Kalinago** settlements to one of England’s earliest Caribbean sugar colonies, **1966** independence, and the **2021** transition to a republic, Barbados carries a remarkably influential island story.',
+        'From Arawak and Kalinago settlements to one of England’s earliest Caribbean sugar colonies, 1966 independence, and the 2021 transition to a republic, Barbados carries a remarkably influential island story.',
       ancientRoots:
-        'Indigenous **Arawak** communities arrived by canoe around 400 CE, calling the island **Ichirouganaim** ("red land with white teeth" for its reefs), later followed by **Kalinago** seafarers before Portuguese mariners named it *Os Barbados* ("the bearded ones") after hanging fig-tree roots.',
+        'Indigenous Arawak communities arrived by canoe around 400 CE, calling the island Ichirouganaim ("red land with white teeth" for its reefs), later followed by Kalinago seafarers before Portuguese mariners named it *Os Barbados* ("the bearded ones") after hanging fig-tree roots.',
       milestones: [
         {
           period: '1627–1834',
           title: 'English Settlement, Sugar Revolution & Enslavement',
           summary:
-            'English colonists landed at Holetown in **1627** and established **Parliament in 1639** (the third oldest in the Commonwealth); by the 1640s, sugar cane and enslaved African labour turned Barbados into a brutally wealthy plantation society.',
+            'English colonists landed at Holetown in 1627 and established Parliament in 1639 (the third oldest in the Commonwealth); by the 1640s, sugar cane and enslaved African labour turned Barbados into a brutally wealthy plantation society.',
           keyFigure: 'Bussa (leader of the 1816 emancipation rebellion)',
         },
         {
           period: '1937–1966',
           title: 'Democratic Reform & Independence',
           summary:
-            'Labour protests in **1937** led to universal adult suffrage (**1951**) and full independence on **30 November 1966** under Father of Independence **Errol Barrow**.',
+            'Labour protests in 1937 led to universal adult suffrage (1951) and full independence on 30 November 1966 under Father of Independence Errol Barrow.',
           keyFigure: 'Right Excellent Errol Walton Barrow',
         },
         {
           period: '2021–Present',
           title: 'Parliamentary Republic Transition',
           summary:
-            'On **30 November 2021**, Barbados removed the British monarch as head of state and inaugurated **Dame Sandra Mason** as its first President while remaining in the Commonwealth.',
+            'On 30 November 2021, Barbados removed the British monarch as head of state and inaugurated Dame Sandra Mason as its first President while remaining in the Commonwealth.',
         },
       ],
       modernNation:
@@ -170,9 +170,9 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Unlike steep volcanic peaks across the Windward Islands, Barbados is a **coral-capped limestone island** rising in gentle stepped terraces toward **Mount Hillaby**.',
+        'Unlike steep volcanic peaks across the Windward Islands, Barbados is a coral-capped limestone island rising in gentle stepped terraces toward Mount Hillaby.',
       landscapeOverview:
-        'Roughly 85% of the island is covered by porous **coral limestone**, allowing rainwater to carve underground rivers and caverns like **Harrison’s Cave**. Only the rugged northeastern **Scotland District** exposes older sedimentary clay and sandstone ridges culminating at **Mount Hillaby (340 m)**.',
+        'Roughly 85% of the island is covered by porous coral limestone, allowing rainwater to carve underground rivers and caverns like Harrison’s Cave. Only the rugged northeastern Scotland District exposes older sedimentary clay and sandstone ridges culminating at Mount Hillaby (340 m).',
       climateAndEcosystems:
         'Cooling northeast trade winds temper the tropical climate year-round, creating calm turquoise Caribbean swimming bays along the west coast and dramatic Atlantic reef swells on the east.',
       features: [
@@ -239,19 +239,19 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
           category: 'Food',
           title: 'Mount Gay (1703) Claims the World’s Oldest Commercial Rum Deed',
           detail:
-            'A surviving **1703** property deed in St. Lucy records rum distillation at **Mount Gay**, making Barbados widely recognised as the birthplace of commercial rum—crafted from molasses fermented with coral-filtered spring water.',
+            'A surviving 1703 property deed in St. Lucy records rum distillation at Mount Gay, making Barbados widely recognised as the birthplace of commercial rum—crafted from molasses fermented with coral-filtered spring water.',
         },
         {
           category: 'Food',
           title: 'Cou-Cou and Flying Fish Is the National Dish',
           detail:
-            'Steamed or fried **flying fish** (which glide above Atlantic waves on wing-like pectoral fins) served over savoury cornmeal-and-okra **cou-cou** with spicy Bajan seasoning celebrates the island’s fishing heritage.',
+            'Steamed or fried flying fish (which glide above Atlantic waves on wing-like pectoral fins) served over savoury cornmeal-and-okra cou-cou with spicy Bajan seasoning celebrates the island’s fishing heritage.',
         },
         {
           category: 'Culture',
           title: 'From Bridgetown Streets to National Hero Rihanna & Cricket Legends',
           detail:
-            'Barbados has produced global cricket icon **Sir Garfield Sobers** and music/entrepreneurship superstar **Rihanna** (Robyn Rihanna Fenty), named a **National Hero of Barbados** at the 2021 republic inauguration.',
+            'Barbados has produced global cricket icon Sir Garfield Sobers and music/entrepreneurship superstar Rihanna (Robyn Rihanna Fenty), named a National Hero of Barbados at the 2021 republic inauguration.',
         },
       ],
       recap: [
