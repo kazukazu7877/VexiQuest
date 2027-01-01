@@ -27,7 +27,7 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Presented in **1848** by French sympathisers in Paris to nationalist leader **Thomas Francis Meagher**—and first hoisted publicly in Waterford City in March 1848—the green, white, and orange banner was adopted during the 1916 Rising and enshrined in Article 7 of the 1937 Constitution.',
+        'Presented in 1848 by French sympathisers in Paris to nationalist leader Thomas Francis Meagher—and first hoisted publicly in Waterford City in March 1848—the green, white, and orange banner was adopted during the 1916 Rising and enshrined in Article 7 of the 1937 Constitution.',
       adoptedDate: '29 December 1937 (constitutionally codified; flown 1848 & 1922)',
       designerOrOrigin: 'Introduced by Thomas Francis Meagher & French republican allies (1848)',
       overview:
@@ -105,7 +105,7 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Stepped limestone passage tombs predating Stonehenge open Irish history—continuing through golden medieval monastic scriptoria, centuries of British rule, famine heartbreak, hard-won 1922 independence, and transformative modern EU prosperity.',
       ancientRoots:
-        'Around **3200 BCE**, skilled Neolithic farmers built colossal quartz-walled passage tombs across the Boyne Valley (**Brú na Bóinne / Newgrange**, UNESCO); millennia later Celtic kingdoms flourished before 5th-century missionaries sparked golden-age monasteries copying masterworks like the **Book of Kells** across Europe.',
+        'Around 3200 BCE, skilled Neolithic farmers built colossal quartz-walled passage tombs across the Boyne Valley (Brú na Bóinne / Newgrange, UNESCO); millennia later Celtic kingdoms flourished before 5th-century missionaries sparked golden-age monasteries copying masterworks like the Book of Kells across Europe.',
       milestones: [
         {
           period: '1845–1852',
@@ -117,7 +117,7 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
           period: '1916–1922 & 1949',
           title: 'Easter Rising, Partition & Republic',
           summary:
-            'Following the 1916 Easter Rising in Dublin and guerrilla War of Independence led by figures like **Michael Collins**, the 1921 Anglo–Irish Treaty established the Irish Free State across 26 counties while partitioning 6 northeastern counties; Ireland formally declared its Republic in 1949.',
+            'Following the 1916 Easter Rising in Dublin and guerrilla War of Independence led by figures like Michael Collins, the 1921 Anglo–Irish Treaty established the Irish Free State across 26 counties while partitioning 6 northeastern counties; Ireland formally declared its Republic in 1949.',
           keyFigure: 'Constance Markievicz, Michael Collins & Éamon de Valera',
         },
         {
@@ -141,11 +141,11 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
         },
         roots: {
           expression: 'curious',
-          text: "Even today, Trinity College Dublin preserves the brilliantly inked **Book of Kells** dating cleanly from around 800 CE.",
+          text: "Even today, Trinity College Dublin preserves the brilliantly inked Book of Kells dating cleanly from around 800 CE.",
         },
         timeline: {
           expression: 'determined',
-          text: "Countess **Constance Markievicz** fought in 1916 and then made history in 1918 as the very first woman elected cleanly to the British Parliament (though abstaining to join Dublin's revolutionary Dáil Éireann!).",
+          text: "Countess Constance Markievicz fought in 1916 and then made history in 1918 as the very first woman elected cleanly to the British Parliament (though abstaining to join Dublin's revolutionary Dáil Éireann!).",
         },
         modern: {
           expression: 'happy',
@@ -161,9 +161,9 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Formed broadly like a shallow grassy limestone saucer tilted gently between fractured coastal mountain rims, Ireland owes its endless greenery to warm Atlantic air meeting damp peat bogs and winding inland lakes.',
       landscapeOverview:
-        'Glaciers scoured a broad low **Central Limestone Plain** rich in peatlands and broad meandering rivers led by the **River Shannon (360 km)**—surrounded along edges by ancient quartzite cones, sheer western sandstone ledges at the **Cliffs of Moher**, terraced karst pavements across **The Burren**, and southwestern sandstone peaks reaching **Carrauntoohil (1,038 m)**.',
+        'Glaciers scoured a broad low Central Limestone Plain rich in peatlands and broad meandering rivers led by the River Shannon (360 km)—surrounded along edges by ancient quartzite cones, sheer western sandstone ledges at the Cliffs of Moher, terraced karst pavements across The Burren, and southwestern sandstone peaks reaching Carrauntoohil (1,038 m).',
       climateAndEcosystems:
-        'Tamed by warm **North Atlantic Drift** sea currents sitting near latitude 53° North (matching freezing Labrador in Canada!), coastal Ireland rarely freezes hard—allowing subtropical fuchsias to bloom beside Atlantic gales.',
+        'Tamed by warm North Atlantic Drift sea currents sitting near latitude 53° North (matching freezing Labrador in Canada!), coastal Ireland rarely freezes hard—allowing subtropical fuchsias to bloom beside Atlantic gales.',
       features: [
         {
           name: 'Cliffs of Moher (Wild Atlantic Way)',
@@ -229,19 +229,19 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Modern Halloween Evolved Directly From Ancient Irish *Samhain*',
           detail:
-            'Over 2,000 years ago Celtic communities gathered around sacred **Meath hills** around 31 October–1 November for **Samhain** (marking winter’s boundary when boundaries between living and spirit worlds thinned)—carving turnip lanterns (*Jack-o’-lanterns*) and wearing disguises carried later to North America by famine-era Irish migrants.',
+            'Over 2,000 years ago Celtic communities gathered around sacred Meath hills around 31 October–1 November for Samhain (marking winter’s boundary when boundaries between living and spirit worlds thinned)—carving turnip lanterns (*Jack-o’-lanterns*) and wearing disguises carried later to North America by famine-era Irish migrants.',
         },
         {
           category: 'Architecture',
           title: 'Newgrange’s Stone Roof Box Traps the Exact 21 December Dawn',
           detail:
-            'Built across the Boyne Valley around **3200 BCE** (predating Stonehenge and Giza pyramids!), Neolithic engineers cut a small slit above Newgrange’s entrance doorway specifically so dawn light on **Winter Solstice** travels 19 metres down into the pitch-black inner chamber for ~17 golden minutes.',
+            'Built across the Boyne Valley around 3200 BCE (predating Stonehenge and Giza pyramids!), Neolithic engineers cut a small slit above Newgrange’s entrance doorway specifically so dawn light on Winter Solstice travels 19 metres down into the pitch-black inner chamber for ~17 golden minutes.',
         },
         {
           category: 'Culture',
           title: 'Sole Nation Using a Musical Instrument as Its Official Coat of Arms',
           detail:
-            'Even though shamrock leaves appear playfully everywhere, Ireland’s statutory state emblem—carved on presidential seals, Euro coins, and official passports—is the golden **Gaelic Harp** (*Cláirseach*, modelled after Trinity College’s 14th-century Brian Boru harp).',
+            'Even though shamrock leaves appear playfully everywhere, Ireland’s statutory state emblem—carved on presidential seals, Euro coins, and official passports—is the golden Gaelic Harp (*Cláirseach*, modelled after Trinity College’s 14th-century Brian Boru harp).',
         },
       ],
       recap: [
