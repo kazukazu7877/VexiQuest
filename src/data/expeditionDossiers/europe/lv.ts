@@ -27,11 +27,11 @@ export const LATVIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Re-adopted formally upon restoring independence (1990; first national standard 1918–1940), Latvia’s carmine-red and white banner is documented in the 1280 *Livonian Rhymed Chronicle*—making it one of the oldest flag descriptions in Europe.',
+        'Re-adopted formally upon restoring independence (1990; first national standard 1918–1940), Latvia’s carmine-red and white banner is documented in the 1280 Livonian Rhymed Chronicle—making it one of the oldest flag descriptions in Europe.',
       adoptedDate: '27 February 1990 (originally adopted 1918; attested in 1280 chronicle)',
       designerOrOrigin: 'Standardised in 1917–1921 by artist Ansis Cīrulis based on the 13th-century Cēsis chronicle banner',
       overview:
-        'A 1:2 horizontal banner in deep carmine-red (*Latvian red*) divided horizontally in 2:1:2 proportions by a crisp narrow white stripe across the centre.',
+        'A 1:2 horizontal banner in deep carmine-red (Latvian red) divided horizontally in 2:1:2 proportions by a crisp narrow white stripe across the centre.',
       symbolsAndColors: [
         {
           name: 'Deep Carmine-Red ("Latvian Red") Bands',
@@ -53,7 +53,7 @@ export const LATVIA_DOSSIER: CountryExpeditionDossier = {
           era: 'c. 1280',
           title: 'Chronicle Banner of Cēsis (Wenden)',
           summary:
-            'The *Livonian Rhymed Chronicle* records local militia carrying a "red banner with a white stripe" in 1279–1280—the earliest written reference to the design.',
+            'The Livonian Rhymed Chronicle records local militia carrying a "red banner with a white stripe" in 1279–1280—the earliest written reference to the design.',
           colors: ['#9E3039', '#FFFFFF'],
           layout: 'horizontal',
         },
@@ -68,7 +68,7 @@ export const LATVIA_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Uses a distinctive deep carmine-red ("Latvian red") rather than bright scarlet, in 2:1:2 stripe proportions.',
-        'Attested in the 1280 *Livonian Rhymed Chronicle*, among Europe’s oldest documented flag patterns.',
+        'Attested in the 1280 Livonian Rhymed Chronicle, among Europe’s oldest documented flag patterns.',
         'Restored officially on 27 February 1990 ahead of full Baltic independence.',
       ],
       krisCommentary: {
@@ -228,7 +228,7 @@ export const LATVIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Every Five Years, Over 15,000 Singers Unite at the Latvian Song Festival',
           detail:
-            'Inscribed by UNESCO alongside Estonia and Lithuania, the Latvian Song and Dance Festival (held since 1873) gathers tens of thousands of choir singers on Riga’s giant Mežaparks Open-Air Stage singing traditional *dainas* in four-part harmony.',
+            'Inscribed by UNESCO alongside Estonia and Lithuania, the Latvian Song and Dance Festival (held since 1873) gathers tens of thousands of choir singers on Riga’s giant Mežaparks Open-Air Stage singing traditional dainas in four-part harmony.',
         },
         {
           category: 'Tradition',
