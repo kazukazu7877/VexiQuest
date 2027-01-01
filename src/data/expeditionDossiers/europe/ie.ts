@@ -109,7 +109,7 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
       milestones: [
         {
           period: '1845–1852',
-          title: 'The Great Famine (*An Gorta Mór*) & Global Diaspora',
+          title: 'The Great Famine (An Gorta Mór) & Global Diaspora',
           summary:
             'When water-mould blight wiped out repeated potato crops across tenant farms lacking grain relief, roughly one million people perished and another million-plus emigrated—creating immense Irish communities from Boston and New York to Melbourne while forever reshaping politics.',
         },
@@ -227,9 +227,9 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Tradition',
-          title: 'Modern Halloween Evolved Directly From Ancient Irish *Samhain*',
+          title: 'Modern Halloween Evolved Directly From Ancient Irish Samhain',
           detail:
-            'Over 2,000 years ago Celtic communities gathered around sacred Meath hills around 31 October–1 November for Samhain (marking winter’s boundary when boundaries between living and spirit worlds thinned)—carving turnip lanterns (*Jack-o’-lanterns*) and wearing disguises carried later to North America by famine-era Irish migrants.',
+            'Over 2,000 years ago Celtic communities gathered around sacred Meath hills around 31 October–1 November for Samhain (marking winter’s boundary when boundaries between living and spirit worlds thinned)—carving turnip lanterns (Jack-o’-lanterns) and wearing disguises carried later to North America by famine-era Irish migrants.',
         },
         {
           category: 'Architecture',
@@ -241,7 +241,7 @@ export const IRELAND_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Sole Nation Using a Musical Instrument as Its Official Coat of Arms',
           detail:
-            'Even though shamrock leaves appear playfully everywhere, Ireland’s statutory state emblem—carved on presidential seals, Euro coins, and official passports—is the golden Gaelic Harp (*Cláirseach*, modelled after Trinity College’s 14th-century Brian Boru harp).',
+            'Even though shamrock leaves appear playfully everywhere, Ireland’s statutory state emblem—carved on presidential seals, Euro coins, and official passports—is the golden Gaelic Harp (Cláirseach, modelled after Trinity College’s 14th-century Brian Boru harp).',
         },
       ],
       recap: [
