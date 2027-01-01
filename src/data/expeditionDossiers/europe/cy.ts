@@ -10,7 +10,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Located in the eastern Mediterranean south of Turkey and west of Syria and Lebanon, Cyprus is geopolitically part of Europe and an EU member state.',
     nationalHighlight:
-      'One of only two national flags in the world to display a **map of its own country** (alongside Kosovo), Cyprus’s **1960** white banner places a copper-orange island silhouette above crossed olive branches of peace.',
+      'One of only two national flags in the world to display a map of its own country (alongside Kosovo), Cyprus’s 1960 white banner places a copper-orange island silhouette above crossed olive branches of peace.',
     krisA1: {
       expression: 'friendly',
       text: 'Geia sas and Merhaba! Welcome to Cyprus. Spot that copper-orange island map right in the middle of the white flag—it was chosen in 1960 to unite everyone without using Greek blue or Turkish red.',
@@ -27,7 +27,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **16 August 1960** upon independence from Britain and designed by Turkish Cypriot art teacher **İsmet Güney**, Cyprus’s 2:3 white flag purposefully avoids blue and red so neither Greek nor Turkish heritage is favoured.',
+        'Adopted on 16 August 1960 upon independence from Britain and designed by Turkish Cypriot art teacher İsmet Güney, Cyprus’s 2:3 white flag purposefully avoids blue and red so neither Greek nor Turkish heritage is favoured.',
       adoptedDate: '16 August 1960 (specifications updated 2006)',
       designerOrOrigin: 'İsmet Güney (1960 independence competition)',
       overview:
@@ -111,29 +111,29 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'At the maritime crossroads of Europe, Anatolia, and the Levant, Cyprus has hosted **Neolithic** stone villages, **Mycenaean Greek** settlers, **Phoenicians**, **Romans**, **Byzantines**, **Venetians**, **Ottomans**, and **British** rule before **1960** independence and **1974** division.',
+        'At the maritime crossroads of Europe, Anatolia, and the Levant, Cyprus has hosted Neolithic stone villages, Mycenaean Greek settlers, Phoenicians, Romans, Byzantines, Venetians, Ottomans, and British rule before 1960 independence and 1974 division.',
       ancientRoots:
-        'UNESCO-listed **Choirokoitia** dates back to ~7000 BCE as one of the eastern Mediterranean’s best-preserved Neolithic settlements; later Bronze Age copper (*aes Cyprium*) enriched ancient kingdoms like Salamis and Kourion.',
+        'UNESCO-listed Choirokoitia dates back to ~7000 BCE as one of the eastern Mediterranean’s best-preserved Neolithic settlements; later Bronze Age copper (*aes Cyprium*) enriched ancient kingdoms like Salamis and Kourion.',
       milestones: [
         {
           period: '1191–1571',
           title: 'Crusader Lusignan Kingdom & Venetian Rule',
           summary:
-            'Captured by **Richard the Lionheart** in 1191 during the Third Crusade, Cyprus passed to the French **Lusignan** dynasty and later **Venice** (1489–1571), which built Nicosia’s iconic star-shaped fortress walls.',
+            'Captured by Richard the Lionheart in 1191 during the Third Crusade, Cyprus passed to the French Lusignan dynasty and later Venice (1489–1571), which built Nicosia’s iconic star-shaped fortress walls.',
           keyFigure: 'Richard I (the Lionheart)',
         },
         {
           period: '1571–1960',
           title: 'Ottoman Era & British Crown Colony',
           summary:
-            'Three centuries of Ottoman rule established a Turkish Cypriot community alongside the Greek Cypriot majority before Britain took administration in **1878** and granted independence in **1960**.',
+            'Three centuries of Ottoman rule established a Turkish Cypriot community alongside the Greek Cypriot majority before Britain took administration in 1878 and granted independence in 1960.',
           keyFigure: 'Archbishop Makarios III (first President)',
         },
         {
           period: '1974–Present',
           title: 'Island Division & EU Membership',
           summary:
-            'Following a 1974 Greek-backed coup and Turkish military intervention, the island has been divided along a **UN Buffer Zone ("Green Line")**; the Republic of Cyprus joined the **European Union** in **2004**.',
+            'Following a 1974 Greek-backed coup and Turkish military intervention, the island has been divided along a **UN Buffer Zone ("Green Line")**; the Republic of Cyprus joined the European Union in 2004.',
         },
       ],
       modernNation:
@@ -168,9 +168,9 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'The third-largest island in the Mediterranean, Cyprus pairs two parallel mountain chains—the rugged **Kyrenia (Pentadaktylos)** range in the north and the forested **Troodos** massif in the southwest—separated by the fertile **Mesaoria** plain.',
+        'The third-largest island in the Mediterranean, Cyprus pairs two parallel mountain chains—the rugged Kyrenia (Pentadaktylos) range in the north and the forested Troodos massif in the southwest—separated by the fertile Mesaoria plain.',
       landscapeOverview:
-        'Granite and volcanic gabbro peaks of the **Troodos Mountains** climb to **Mount Olympus (Chionistra, 1,952 m)**, hiding cool cedar valleys and painted Byzantine chapels. Farther west, the wild **Akamas Peninsula** drops into turquoise **Blue Lagoon** coves and nesting beaches.',
+        'Granite and volcanic gabbro peaks of the Troodos Mountains climb to Mount Olympus (Chionistra, 1,952 m), hiding cool cedar valleys and painted Byzantine chapels. Farther west, the wild Akamas Peninsula drops into turquoise Blue Lagoon coves and nesting beaches.',
       climateAndEcosystems:
         'One of Europe’s sunniest climates brings long, hot dry summers and mild rainy winters—supporting **Cyprus mouflon** wild sheep in Troodos forests and endangered loggerhead and green sea turtles along sandy western shores.',
       features: [
@@ -238,19 +238,19 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
           category: 'Geography',
           title: 'Cyprus Gave the Metal Copper (*Cuprum*) Its Name',
           detail:
-            'Ancient Romans called the prized red metal mined on Cyprus *aes Cyprium* ("metal of Cyprus"), which shortened to **cuprum**—giving us the English word **copper** and its chemical symbol **Cu**.',
+            'Ancient Romans called the prized red metal mined on Cyprus *aes Cyprium* ("metal of Cyprus"), which shortened to cuprum—giving us the English word copper and its chemical symbol Cu.',
         },
         {
           category: 'Food',
           title: '*Halloumi* (*Hellim*) Has EU Protected Status as Cyprus’s Signature Cheese',
           detail:
-            'Crafted traditionally from sheep and goat milk (often folded with dried mint), **halloumi** has such a high melting point that slices can be grilled golden-brown over charcoal without turning runny.',
+            'Crafted traditionally from sheep and goat milk (often folded with dried mint), halloumi has such a high melting point that slices can be grilled golden-brown over charcoal without turning runny.',
         },
         {
           category: 'Architecture',
           title: 'Ten Tiny Painted Churches of the Troodos Region',
           detail:
-            'Tucked under steep wooden pitched roofs to shed winter mountain snow, **ten Byzantine churches** in the Troodos Mountains hold joint UNESCO World Heritage status for their brilliantly preserved 11th–16th-century wall frescoes.',
+            'Tucked under steep wooden pitched roofs to shed winter mountain snow, ten Byzantine churches in the Troodos Mountains hold joint UNESCO World Heritage status for their brilliantly preserved 11th–16th-century wall frescoes.',
         },
       ],
       recap: [
@@ -261,7 +261,7 @@ export const CYPRUS_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'excited',
-          text: 'Next time you see **Cu** on a chemistry periodic table, remember you’re looking at a 2,000-year-old shout-out to the island of Cyprus!',
+          text: 'Next time you see Cu on a chemistry periodic table, remember you’re looking at a 2,000-year-old shout-out to the island of Cyprus!',
         },
         discoveriesA: {
           expression: 'happy',
