@@ -38,7 +38,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#CC0001',
           proportionNote: 'Alternating 7 crimson (#CC0001) and 7 white (#FFFFFF) bars',
           officialMeaning:
-            'Represent equal federated status of Malaysia’s 13 member states plus the Federal Territories (*Kuala Lumpur, Putrajaya, Labuan*); red expresses courage, white purity.',
+            'Represent equal federated status of Malaysia’s 13 member states plus the Federal Territories (Kuala Lumpur, Putrajaya, Labuan); red expresses courage, white purity.',
         },
         {
           name: 'Dark Blue Canton',
@@ -66,7 +66,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           era: '1963–Present',
-          title: '14-Stripe *Jalur Gemilang* ("Stripes of Glory")',
+          title: '14-Stripe Jalur Gemilang ("Stripes of Glory")',
           summary:
             'Expanded to 14 points/stripes upon forming Malaysia in 1963—and reinterpreted cleanly after Singapore’s 1965 separation so the 14th bar honours the Federal Territories.',
           colors: ['#CC0001', '#FFFFFF', '#FFCC00'],
@@ -81,11 +81,11 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Don't let horizontal red-and-white stripes trip you up! Spot the bright golden moon crescent and crisp 14-point sunburst cleanly inside dark royal blue—that's unmistakably Malaysia's *Jalur Gemilang*!",
+          text: "Don't let horizontal red-and-white stripes trip you up! Spot the bright golden moon crescent and crisp 14-point sunburst cleanly inside dark royal blue—that's unmistakably Malaysia's Jalur Gemilang!",
         },
         anatomy: {
           expression: 'curious',
-          text: "Wait—what happened in 1965 when Singapore became independent after uniting in 1963? Rather than cutting a stripe back off, Malaysia smartly dedicated the 14th stripe and star ray to its Federal Territories (*Kuala Lumpur, Putrajaya, Labuan*)!",
+          text: "Wait—what happened in 1965 when Singapore became independent after uniting in 1963? Rather than cutting a stripe back off, Malaysia smartly dedicated the 14th stripe and star ray to its Federal Territories (Kuala Lumpur, Putrajaya, Labuan)!",
         },
         meanings: {
           expression: 'happy',
@@ -97,7 +97,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'determined',
-          text: "Next stop Chapter 02—let's step along Malacca's bustling spice port, tin-mining Kuala Lumpur, 1957 *Merdeka*, and 1963 unification!",
+          text: "Next stop Chapter 02—let's step along Malacca's bustling spice port, tin-mining Kuala Lumpur, 1957 Merdeka, and 1963 unification!",
         },
       },
     },
@@ -105,7 +105,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Crossroads of ancient Hindu-Buddhist Kedah Bujang Valley smelters and the wealthy 15th-century Malacca Sultanate, Malaysia navigated Portuguese, Dutch, and British rule before Tunku Abdul Rahman proclaimed Merdeka in 1957 and federated with Sabah & Sarawak in 1963.',
       ancientRoots:
-        'For over 1,500 years along the Strait of Malacca, early Kedah iron smelters (Sungai Batu) and coastal entrepôts welcomed ships from China, India, and Arabia—blossoming around 1400 when Parameswara founded Malacca, making Malay the trade *lingua franca* of maritime Southeast Asia.',
+        'For over 1,500 years along the Strait of Malacca, early Kedah iron smelters (Sungai Batu) and coastal entrepôts welcomed ships from China, India, and Arabia—blossoming around 1400 when Parameswara founded Malacca, making Malay the trade lingua franca of maritime Southeast Asia.',
       milestones: [
         {
           period: '1511–1946',
@@ -116,7 +116,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           period: '1957 & 1963',
-          title: '*Merdeka* Independence & Birth of Federation of Malaysia',
+          title: 'Merdeka Independence & Birth of Federation of Malaysia',
           summary:
             'Raising his hand seven times shouting "Merdeka!" in Kuala Lumpur on 31 August 1957, founding Father Tunku Abdul Rahman later united Malaya with Sabah, Sarawak, and Singapore into Malaysia on 16 September 1963 (with Singapore parting peacefully in 1965).',
           keyFigure: 'Tunku Abdul Rahman',
@@ -132,7 +132,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         'Uniquely rotating its head of state (Yang di-Pertuan Agong) every five years among nine hereditary Malay state rulers, Malaysia thrives on electronics manufacturing, Penang/KL cuisine, offshore energy, and multicultural tourism.',
       recap: [
         '15th-century Malacca turned the Malay language into Southeast Asia’s maritime trade bridge.',
-        'Tunku Abdul Rahman declared Malaya’s independence (*Merdeka*) on 31 August 1957 before joining Sabah and Sarawak in 1963.',
+        'Tunku Abdul Rahman declared Malaya’s independence (Merdeka) on 31 August 1957 before joining Sabah and Sarawak in 1963.',
         'Malaysia rotates its constitutional king every five years among nine state rulers.',
       ],
       krisCommentary: {
@@ -150,7 +150,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         },
         modern: {
           expression: 'happy',
-          text: "Because Malaysia celebrates 1957 *Merdeka* (Aug 31) AND 1963 Malaysia Day (Sept 16), citizens enjoy two joyful national unity holidays every late summer!",
+          text: "Because Malaysia celebrates 1957 Merdeka (Aug 31) AND 1963 Malaysia Day (Sept 16), citizens enjoy two joyful national unity holidays every late summer!",
         },
         recap: {
           expression: 'determined',
@@ -234,7 +234,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
         },
         {
           category: 'Architecture',
-          title: 'Kuala Lumpur’s *Petronas Twin Towers* Remain the Tallest Twin Buildings on Earth',
+          title: 'Kuala Lumpur’s Petronas Twin Towers Remain the Tallest Twin Buildings on Earth',
           detail:
             'Completed in 1998 climbing 451.9 metres (88 storeys patterned geometrically on Islamic eight-point stars), the gleaming Petronas Twin Towers held the title of World’s Tallest Building until 2004 and remain Earth’s tallest twin skyscrapers linked by an iconic 41st/42nd-floor Skybridge.',
         },
@@ -248,7 +248,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
       recap: [
         'Gunung Mulu’s Sarawak Chamber spans the largest cave chamber floor area measured anywhere on Earth.',
         'At 451.9 m, Kuala Lumpur’s Petronas Twin Towers stand as the tallest twin skyscrapers globally.',
-        'Ancient Malaysian rainforests nurture giant *Rafflesia* blooms spanning up to a metre wide.',
+        'Ancient Malaysian rainforests nurture giant Rafflesia blooms spanning up to a metre wide.',
       ],
       krisCommentary: {
         intro: {
@@ -272,7 +272,7 @@ export const MALAYSIA_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Fourteen-stripe *Jalur Gemilang*, Mount Kinabalu mists, and giant Sarawak caves—Malaysia is stamped in MY ATLAS!",
+    text: "Fourteen-stripe Jalur Gemilang, Mount Kinabalu mists, and giant Sarawak caves—Malaysia is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Gunung Mulu National Park, Kinabalu Park & Melaka/George Town', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org/en/statesparties/my', year: '2024' },
