@@ -6,7 +6,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'Guarding the dramatic Strait of Hormuz rocky fjords while unfolding south across Arabia’s Grand Canyon (Jebel Shams), turquoise *wadis*, and frankincense coastal cliffs, Oman bridges ancient seafaring heritage with tranquil modern oasis towns.',
+      'Guarding the dramatic Strait of Hormuz rocky fjords while unfolding south across Arabia’s Grand Canyon (Jebel Shams), turquoise wadis, and frankincense coastal cliffs, Oman bridges ancient seafaring heritage with tranquil modern oasis towns.',
     locationExplanation:
       'Occupying the southeastern corner of the Arabian Peninsula overlooking the Arabian Sea, Gulf of Oman, and Strait of Hormuz, Oman borders the United Arab Emirates, Saudi Arabia, and Yemen—plus its separated northern Musandam cape.',
     nationalHighlight:
@@ -75,7 +75,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'White stands for peace; green celebrates oasis fertility and Jebel Akhdar; red connects directly to Oman’s historic maritime crimson banner.',
-        'The upper-hoist white badge depicts Oman’s iconic curved *Khanjar* dagger over two crossed swords.',
+        'The upper-hoist white badge depicts Oman’s iconic curved Khanjar dagger over two crossed swords.',
         'Adopted cleanly on 17 December 1970 replacing the earlier plain-red standard.',
       ],
       krisCommentary: {
@@ -105,7 +105,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Known 4,500 years ago as Mesopotamian copper-source Magan and southern Arabia’s Frankincense Trail origin, Oman built a formidable 17th–19th century maritime Indian Ocean empire spanning Muscat down to Zanzibar before the post-1970 Omani Renaissance transformed quiet desert forts.',
       ancientRoots:
-        'Ancient Sumerian tablets imported smelted copper ingots and gleaming diorite stone from coastal Omani Magan (*Bat, Al-Khutm, Al-Ayn* UNESCO tombs) while Dhofar hills tapped aromatic white Boswellia sacra frankincense resin prized across Rome, Egypt, and Han China.',
+        'Ancient Sumerian tablets imported smelted copper ingots and gleaming diorite stone from coastal Omani Magan (Bat, Al-Khutm, Al-Ayn UNESCO tombs) while Dhofar hills tapped aromatic white Boswellia sacra frankincense resin prized across Rome, Egypt, and Han China.',
       milestones: [
         {
           period: '1650–1856',
@@ -138,7 +138,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Few travelers realize Oman once governed Zanzibar and East Africa's Swahili coast as a maritime sea empire! In 1840, an Omani ship named *Sultana* even sailed directly to New York City!",
+          text: "Few travelers realize Oman once governed Zanzibar and East Africa's Swahili coast as a maritime sea empire! In 1840, an Omani ship named Sultana even sailed directly to New York City!",
         },
         roots: {
           expression: 'curious',
@@ -178,10 +178,10 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Landmark',
           coords: [54.43, 17.04],
           metric: 'UNESCO ~2,000-yr ancient frankincense port Khor Rori + green monsoon hills',
-          summary: 'Tapping *Boswellia* trees blooming green amid cool misty July–September Arabian Sea rains.',
+          summary: 'Tapping Boswellia trees blooming green amid cool misty July–September Arabian Sea rains.',
         },
         {
-          name: 'Musandam Exclave Sea Fjords (*Khors*)',
+          name: 'Musandam Exclave Sea Fjords (Khors)',
           category: 'Coast',
           coords: [56.25, 26.2],
           metric: 'Sheer barren limestone sea canyons guarding the Strait of Hormuz',
@@ -196,7 +196,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Jebel Shams (3,009 m) crowns the rugged northern Al Hajar massif beside deep Wadi Ghul canyon.',
-        'Southern Dhofar transforms brightly emerald every summer under misty Indian Ocean *Khareef* rains.',
+        'Southern Dhofar transforms brightly emerald every summer under misty Indian Ocean Khareef rains.',
         'Separated northern exclave Musandam flanks the vital Strait of Hormuz waterway.',
       ],
       krisCommentary: {
@@ -214,7 +214,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
         },
         landmarks: {
           expression: 'explaining',
-          text: "Up along Musandam Peninsula (*exclave* separated neatly by UAE terrain!), Oman calls dramatic flooded sea cliffs 'Norway of Arabia'—perfect for spotting wild spinner dolphins from wooden dhows!",
+          text: "Up along Musandam Peninsula (exclave separated neatly by UAE terrain!), Oman calls dramatic flooded sea cliffs 'Norway of Arabia'—perfect for spotting wild spinner dolphins from wooden dhows!",
         },
         recap: {
           expression: 'determined',
@@ -230,34 +230,34 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'UNESCO *Aflaj* Canals Have Guided Mountain Water by Pure Gravity for 2,000+ Years',
           detail:
-            'Inscribed by UNESCO in 2006, five historic Omani Aflaj irrigation systems (*Dariz, Khatmeen, Malki, Muyassar, Jeela*) tap deep mountain aquifers using sloped stone channels and sundial/star-timed community sharing clocks so every desert village drinks equitably.',
+            'Inscribed by UNESCO in 2006, five historic Omani Aflaj irrigation systems (Dariz, Khatmeen, Malki, Muyassar, Jeela) tap deep mountain aquifers using sloped stone channels and sundial/star-timed community sharing clocks so every desert village drinks equitably.',
         },
         {
           category: 'Culture',
-          title: 'Oman’s Dhofar Groves Remain Home to Prized Royal *Hojari* Frankincense',
+          title: 'Oman’s Dhofar Groves Remain Home to Prized Royal Hojari Frankincense',
           detail:
-            'Tapping pale peeling Boswellia sacra bark across misty dry limestone wadis around Wadi Dawkah, aromatic translucent white-green Hojari frankincense tears travelled for millennia by camel and dhow across ancient empires—preserving UNESCO *Land of Frankincense* status.',
+            'Tapping pale peeling Boswellia sacra bark across misty dry limestone wadis around Wadi Dawkah, aromatic translucent white-green Hojari frankincense tears travelled for millennia by camel and dhow across ancient empires—preserving UNESCO Land of Frankincense status.',
         },
         {
           category: 'Nature',
-          title: 'Ras al Jinz Protects Over 20,000 Nesting *Green Sea Turtles* Annually',
+          title: 'Ras al Jinz Protects Over 20,000 Nesting Green Sea Turtles Annually',
           detail:
-            'Right at the easternmost cape of the entire Arabian Peninsula, dark moonlit sands at Ras al Jinz Turtle Reserve draw thousands of endangered green sea turtles (*Chelonia mydas*) each year—guided carefully by Omani rangers.',
+            'Right at the easternmost cape of the entire Arabian Peninsula, dark moonlit sands at Ras al Jinz Turtle Reserve draw thousands of endangered green sea turtles (Chelonia mydas) each year—guided carefully by Omani rangers.',
         },
       ],
       recap: [
-        'UNESCO-listed gravity *Aflaj* channels still distribute mountain water fairly across Omani oasis towns after two millennia.',
+        'UNESCO-listed gravity Aflaj channels still distribute mountain water fairly across Omani oasis towns after two millennia.',
         'Dhofar’s Wadi Dawkah grows prized *Boswellia sacra* trees anchoring the ancient Land of Frankincense.',
         'Ras al Jinz on Arabia’s easternmost headland ranks among the Indian Ocean’s top green sea-turtle nesting beaches.',
       ],
       krisCommentary: {
         intro: {
           expression: 'excited',
-          text: "Ancient star-timed desert canals, translucent *Hojari* incense resin, and eastern Arabia's midnight turtle cove—Chapter 04 closes Asia on a timeless high!",
+          text: "Ancient star-timed desert canals, translucent Hojari incense resin, and eastern Arabia's midnight turtle cove—Chapter 04 closes Asia on a timeless high!",
         },
         discoveriesA: {
           expression: 'surprised',
-          text: "Watch an elderly village water-keeper (*Areef*) read shadow lengths off a desert stone sundial post—or count stars overhead at night!—deciding precisely when to slide open *falaj* palm-frond gates onto each orchard!",
+          text: "Watch an elderly village water-keeper (Areef) read shadow lengths off a desert stone sundial post—or count stars overhead at night!—deciding precisely when to slide open falaj palm-frond gates onto each orchard!",
         },
         discoveriesB: {
           expression: 'happy',
@@ -272,7 +272,7 @@ export const OMAN_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Khanjar heraldry, Jebel Shams canyons, and 2,000-year *Aflaj* canals—Oman is stamped in MY ATLAS!",
+    text: "Khanjar heraldry, Jebel Shams canyons, and 2,000-year Aflaj canals—Oman is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Aflaj Irrigation Systems, Land of Frankincense & Bahla Fort', publisher: 'UNESCO World Heritage Centre', url: 'https://whc.unesco.org/en/statesparties/om', year: '2024' },
