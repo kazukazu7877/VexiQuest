@@ -148,7 +148,7 @@ export const BARBADOS_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Why 'Barbados'? Portuguese sailors spotted bearded fig trees hanging down along the coast and called the place *Os Barbados*!",
+          text: "Why 'Barbados'? Portuguese sailors spotted bearded fig trees hanging down along the coast and called the place Os Barbados!",
         },
         roots: {
           expression: 'curious',
