@@ -27,7 +27,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted following a **1995** referendum (and slightly refined in **2012**), Belarus’s 1:2 flag adapts the 1951 Byelorussian SSR design without Soviet hammer-and-sickle symbols, placing a red-on-white traditional *rushnyk* ornament at the hoist.',
+        'Adopted following a 1995 referendum (and slightly refined in 2012), Belarus’s 1:2 flag adapts the 1951 Byelorussian SSR design without Soviet hammer-and-sickle symbols, placing a red-on-white traditional *rushnyk* ornament at the hoist.',
       adoptedDate: '7 June 1995 (ornament refined 10 February 2012)',
       designerOrOrigin: 'Based on 1951 Mikalai Husieu design incorporating Matrona Markevich’s 1917 *rushnyk* pattern',
       overview:
@@ -113,15 +113,15 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Rooted in the 9th-century Principality of **Polotsk** and flourishing within the **Grand Duchy of Lithuania**, Belarusian lands endured devastating 20th-century wars before emerging as an independent republic in **1991**.',
+        'Rooted in the 9th-century Principality of Polotsk and flourishing within the **Grand Duchy of Lithuania**, Belarusian lands endured devastating 20th-century wars before emerging as an independent republic in 1991.',
       ancientRoots:
-        'East Slavic **Krivich** and **Dregovich** tribes founded fortified towns like **Polotsk** (first recorded 862 CE), where **Saint Euphrosyne** championed learning and **Francysk Skaryna** later printed the first Belarusian Bible in 1517.',
+        'East Slavic Krivich and Dregovich tribes founded fortified towns like Polotsk (first recorded 862 CE), where Saint Euphrosyne championed learning and Francysk Skaryna later printed the first Belarusian Bible in 1517.',
       milestones: [
         {
           period: '14th–18th Centuries',
           title: 'Grand Duchy of Lithuania & Polish–Lithuanian Commonwealth',
           summary:
-            'Old Belarusian served as the official chancellery language of the **Grand Duchy of Lithuania**, leaving behind UNESCO-listed Renaissance castles at **Mir** and **Nesvizh** before Russian imperial partitions in the 1790s.',
+            'Old Belarusian served as the official chancellery language of the Grand Duchy of Lithuania, leaving behind UNESCO-listed Renaissance castles at Mir and Nesvizh before Russian imperial partitions in the 1790s.',
           keyFigure: 'Francysk Skaryna',
         },
         {
@@ -134,7 +134,7 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
           period: '1991–Present',
           title: 'Independence After the Soviet Dissolution',
           summary:
-            'Following the 1986 **Chernobyl** disaster’s fallout across southern Belarus and the **1991 Belavezha Accords** signed inside Belovezhskaya Pushcha, Belarus became an independent republic under centralized presidential rule since 1994.',
+            'Following the 1986 Chernobyl disaster’s fallout across southern Belarus and the 1991 Belavezha Accords signed inside Belovezhskaya Pushcha, Belarus became an independent republic under centralized presidential rule since 1994.',
         },
       ],
       modernNation:
@@ -169,11 +169,11 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'A gently undulating lowland across the **East European Plain**, Belarus is nicknamed the "Blue-Eyed Land" for its roughly **10,000 lakes** and vast green forests covering over 40% of the nation.',
+        'A gently undulating lowland across the East European Plain, Belarus is nicknamed the "Blue-Eyed Land" for its roughly 10,000 lakes and vast green forests covering over 40% of the nation.',
       landscapeOverview:
-        'Low moraine ridges such as the **Belarusian Ridge**—peaking at modest **Dzyarzhynskaya Hara (345 m)**—divide rivers flowing north into the Baltic (**Neman**, **Western Dvina**) from those winding south toward the Black Sea (**Dnieper**, **Pripyat**).',
+        'Low moraine ridges such as the Belarusian Ridge—peaking at modest Dzyarzhynskaya Hara (345 m)—divide rivers flowing north into the Baltic (Neman, Western Dvina) from those winding south toward the Black Sea (Dnieper, Pripyat).',
       climateAndEcosystems:
-        'Temperate continental winters blanket pine and birch woods in snow, while spring thaws swell the **Pripyat Marshes (Polesie)**—Europe’s largest intact wetland—and **Belovezhskaya Pushcha**, last lowland sanctuary of wild European bison.',
+        'Temperate continental winters blanket pine and birch woods in snow, while spring thaws swell the Pripyat Marshes (Polesie)—Europe’s largest intact wetland—and **Belovezhskaya Pushcha**, last lowland sanctuary of wild European bison.',
       features: [
         {
           name: 'Belovezhskaya Pushcha (Białowieża Forest)',
@@ -239,19 +239,19 @@ export const BELARUS_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: 'The European Bison (*Zubr*) Was Saved from Extinction Here',
           detail:
-            'By **1927**, wild **European bison**—Europe’s heaviest land animal, weighing up to 900 kg—had been hunted completely to extinction in the wild. Careful breeding from zoo survivors restored thriving free-roaming herds in **Belovezhskaya Pushcha**.',
+            'By 1927, wild European bison—Europe’s heaviest land animal, weighing up to 900 kg—had been hunted completely to extinction in the wild. Careful breeding from zoo survivors restored thriving free-roaming herds in Belovezhskaya Pushcha.',
         },
         {
           category: 'Architecture',
           title: 'Mir & Nesvizh Castles Blend Gothic Brick with Renaissance Palaces',
           detail:
-            'Both **Mir Castle** (built in the early 1500s with five sturdy brick towers) and nearby **Nesvizh Castle** of the powerful Radziwiłł family are UNESCO World Heritage sites showcasing how medieval fortresses evolved into grand park palaces.',
+            'Both Mir Castle (built in the early 1500s with five sturdy brick towers) and nearby Nesvizh Castle of the powerful Radziwiłł family are UNESCO World Heritage sites showcasing how medieval fortresses evolved into grand park palaces.',
         },
         {
           category: 'Food',
           title: 'Land of *Draniki* & More Than 300 Potato Dishes',
           detail:
-            'Cool, sandy soils made potatoes a beloved staple since the 19th century—especially golden crispy grated-potato pancakes called **draniki**, served hot with sour cream or mushroom sauce.',
+            'Cool, sandy soils made potatoes a beloved staple since the 19th century—especially golden crispy grated-potato pancakes called draniki, served hot with sour cream or mushroom sauce.',
         },
       ],
       recap: [
