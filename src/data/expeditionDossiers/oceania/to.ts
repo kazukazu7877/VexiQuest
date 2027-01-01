@@ -8,7 +8,7 @@ export const TONGA_DOSSIER: CountryExpeditionDossier = {
     introHook:
       'Extending along the rim of a ten-kilometre deep oceanic trench across Polynesia, the Kingdom of Tonga stands uniquely as the only island nation in the Pacific never formally colonised and the region’s last remaining sovereign monarchy.',
     locationExplanation:
-      'Scattered across roughly 171 volcanic and raised-limestone islands south of Samoa and southeast of Fiji, Tonga arcs cleanly north to south across three main groups: **Tongatapu**, **Haʻapai**, and **Vavaʻu**.',
+      'Scattered across roughly 171 volcanic and raised-limestone islands south of Samoa and southeast of Fiji, Tonga arcs cleanly north to south across three main groups: Tongatapu, Haʻapai, and Vavaʻu.',
     nationalHighlight:
       'From thousand-year-old limestone royal trilithon *Haʻamonga ʻa Maui* to humpback whales calving in sheltered Vavaʻu bays, Tonga preserves unbroken constitutional monarchy since 1875.',
     krisA1: {
@@ -27,7 +27,7 @@ export const TONGA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Enshrined in Article 47 of King George Tupou I’s landmark Constitution on **4 November 1875**—and protected explicitly by constitutional clause against future alteration—Tonga’s crimson-and-white banner is one of the oldest continuously preserved national flags still flown today.',
+        'Enshrined in Article 47 of King George Tupou I’s landmark Constitution on 4 November 1875—and protected explicitly by constitutional clause against future alteration—Tonga’s crimson-and-white banner is one of the oldest continuously preserved national flags still flown today.',
       adoptedDate: '4 November 1875 (constitutionally unalterable)',
       designerOrOrigin: 'King George Tupou I & advisor Shirley Waldemar Baker (finalised 1866–1875)',
       overview:
@@ -97,20 +97,20 @@ export const TONGA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Anchored by early Lapita sailors ~2,900 years ago, Tonga rose into the pre-colonial **Tuʻi Tonga maritime empire**, preserved unbroken self-governance through clever 19th-century constitutional diplomacy, and evolved toward democratic reform in 2010.',
       ancientRoots:
-        'Ceramic remnants near Pea on Tongatapu prove **Lapita colonists arrived ~900 BCE**; centuries later around **950 CE**, sacred dynasties of the **Tuʻi Tonga** forged a sprawling Pacific maritime influence extracting ceremonial tribute and alliances across Niue, Samoa, Futuna, and eastern Fiji, carving towering stone tombs (*langi*) and **Haʻamonga ʻa Maui**.',
+        'Ceramic remnants near Pea on Tongatapu prove Lapita colonists arrived ~900 BCE; centuries later around 950 CE, sacred dynasties of the Tuʻi Tonga forged a sprawling Pacific maritime influence extracting ceremonial tribute and alliances across Niue, Samoa, Futuna, and eastern Fiji, carving towering stone tombs (*langi*) and Haʻamonga ʻa Maui.',
       milestones: [
         {
           period: '1845–1875',
           title: 'Unification Under King George Tupou I & Written Constitution',
           summary:
-            'After rival regional wars, visionary chief **Tāufaʻāhau (King George Tupou I)** unified Tonga in 1845, emancipated serfs in 1862, outlawed land sales to foreigners, and enacted Tonga’s progressive written **Constitution of 4 November 1875** guaranteeing sovereignty.',
+            'After rival regional wars, visionary chief Tāufaʻāhau (King George Tupou I) unified Tonga in 1845, emancipated serfs in 1862, outlawed land sales to foreigners, and enacted Tonga’s progressive written Constitution of 4 November 1875 guaranteeing sovereignty.',
           keyFigure: 'King George Tupou I & Queen Sālote Tupou III',
         },
         {
           period: '1900–1970',
           title: 'Protected Friendship Treaty Without Formal Colonisation',
           summary:
-            'Entering a careful 1900 Treaty of Friendship with Britain protecting foreign relations while keeping monarchy, courts, and traditional *fahu* / land rules fiercely Tongan—beloved **Queen Sālote Tupou III** championed stability before full external-affairs independence returned on **4 June 1970**.',
+            'Entering a careful 1900 Treaty of Friendship with Britain protecting foreign relations while keeping monarchy, courts, and traditional *fahu* / land rules fiercely Tongan—beloved Queen Sālote Tupou III championed stability before full external-affairs independence returned on 4 June 1970.',
         },
         {
           period: '2010–Present',
@@ -153,9 +153,9 @@ export const TONGA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Aligned along an active volcanic subduction boundary right beside Earth’s second-deepest oceanic chasm, Tonga blends flat raised coral limestone islands up front with smoking cone peaks behind.',
       landscapeOverview:
-        'Two parallel lines run north to south: an eastern chain of low fertile limestone platforms topped by flat **Tongatapu**, central scattered sandbanks across **Haʻapai**, and dramatic drowned valley fjords in northern **Vavaʻu**—shadowed west by steep young basalt volcanoes rising to **1,033-metre Kao** and smoking **Tofua**.',
+        'Two parallel lines run north to south: an eastern chain of low fertile limestone platforms topped by flat Tongatapu, central scattered sandbanks across Haʻapai, and dramatic drowned valley fjords in northern Vavaʻu—shadowed west by steep young basalt volcanoes rising to 1,033-metre Kao and smoking Tofua.',
       climateAndEcosystems:
-        'Mild sunny trade breezes temper tropical summers; calm reef-protected bays in Vavaʻu and Haʻapai transform every July–October into tranquil warm nurseries where migrating Antarctic **humpback whales** nurse newborn calves.',
+        'Mild sunny trade breezes temper tropical summers; calm reef-protected bays in Vavaʻu and Haʻapai transform every July–October into tranquil warm nurseries where migrating Antarctic humpback whales nurse newborn calves.',
       features: [
         {
           name: 'Haʻamonga ʻa Maui Trilithon (Tongatapu)',
@@ -220,7 +220,7 @@ export const TONGA_DOSSIER: CountryExpeditionDossier = {
           category: 'Nature',
           title: '2022 Hunga Tonga Eruption Sent Shockwaves Around Earth Multiple Times',
           detail:
-            'On 15 January 2022, submarine caldera **Hunga Tonga–Hunga Haʻapai** unleashed Earth’s strongest atmospheric pressure wave since 1883 Krakatau—circling the globe several times, lifting ash past 55 km into the mesosphere, and cutting deep submarine fiber cables before Tonga swiftly rebuilt.',
+            'On 15 January 2022, submarine caldera Hunga Tonga–Hunga Haʻapai unleashed Earth’s strongest atmospheric pressure wave since 1883 Krakatau—circling the globe several times, lifting ash past 55 km into the mesosphere, and cutting deep submarine fiber cables before Tonga swiftly rebuilt.',
         },
         {
           category: 'Tradition',
