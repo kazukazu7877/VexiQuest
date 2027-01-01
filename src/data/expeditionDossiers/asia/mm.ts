@@ -6,14 +6,14 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
   chapterCoverage: { flag: true, history: true, country: true, didYouKnow: true },
   partA: {
     introHook:
-      'From **more than two thousand terracotta temples** rising out of morning mist across the Bagan plains to Himalayan glaciers in the far north and turquoise coral islands down south, Myanmar bridges South and Southeast Asia along the mighty Irrawaddy River.',
+      'From more than two thousand terracotta temples rising out of morning mist across the Bagan plains to Himalayan glaciers in the far north and turquoise coral islands down south, Myanmar bridges South and Southeast Asia along the mighty Irrawaddy River.',
     locationExplanation:
-      'Occupying the northwestern edge of mainland **Southeast Asia**, Myanmar borders Bangladesh and India to the west, China to the northeast, Laos and Thailand to the east, and opens southwest onto the **Bay of Bengal** and **Andaman Sea**.',
+      'Occupying the northwestern edge of mainland Southeast Asia, Myanmar borders Bangladesh and India to the west, China to the northeast, Laos and Thailand to the east, and opens southwest onto the Bay of Bengal and Andaman Sea.',
     nationalHighlight:
-      'Ancient **Bagan’s brick stupa skyline**, the **Irrawaddy (Ayeyarwady) river highway**, **Inle Lake’s one-legged rowers**, and fragrant golden **thanaka** tree-bark paste showcase Myanmar’s deep cultural identity.',
+      'Ancient Bagan’s brick stupa skyline, the Irrawaddy (Ayeyarwady) river highway, Inle Lake’s one-legged rowers, and fragrant golden thanaka tree-bark paste showcase Myanmar’s deep cultural identity.',
     krisA1: {
       expression: 'friendly',
-      text: "Mingalaba! Welcome to Myanmar—where a crisp **five-pointed white star** gleams across vibrant yellow, emerald green, and crimson stripes!",
+      text: "Mingalaba! Welcome to Myanmar—where a crisp five-pointed white star gleams across vibrant yellow, emerald green, and crimson stripes!",
     },
     krisA2: {
       expression: 'explaining',
@@ -21,45 +21,45 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
     },
     krisA3: {
       expression: 'curious',
-      text: "Wait until we paddle out onto **Inle Lake** to meet fishermen who steer oars with one leg around floating tomato gardens! Ready for Chapter 01?",
+      text: "Wait until we paddle out onto Inle Lake to meet fishermen who steer oars with one leg around floating tomato gardens! Ready for Chapter 01?",
     },
   },
   chapters: {
     flag: {
       intro:
-        'Adopted on **21 October 2010** under Myanmar’s 2008 constitution, the national flag pairs **three equal horizontal bands** of yellow, green, and red charged at the centre with a bold **white five-pointed star**.',
+        'Adopted on 21 October 2010 under Myanmar’s 2008 constitution, the national flag pairs three equal horizontal bands of yellow, green, and red charged at the centre with a bold white five-pointed star.',
       adoptedDate: '21 October 2010',
       designerOrOrigin: 'Constitutional design codified in the 2008 State Flag Law (replacing the 1974–2010 blue-canton banner)',
       overview:
-        'Proportioned **2:3**, the flag stacks horizontal yellow, green, and red stripes of equal height beneath a large crisp white star spanning cleanly across the middle green band into both outer stripes.',
+        'Proportioned 2:3, the flag stacks horizontal yellow, green, and red stripes of equal height beneath a large crisp white star spanning cleanly across the middle green band into both outer stripes.',
       symbolsAndColors: [
         {
           name: 'Golden Yellow Band',
           hex: '#FECB00',
           proportionNote: 'Top horizontal third (1/3 height)',
           officialMeaning:
-            'Symbolises **solidarity** among Myanmar’s diverse ethnic nationalities alongside wisdom and enduring peace.',
+            'Symbolises solidarity among Myanmar’s diverse ethnic nationalities alongside wisdom and enduring peace.',
         },
         {
           name: 'Emerald Green Band',
           hex: '#34B233',
           proportionNote: 'Middle horizontal third (1/3 height)',
           officialMeaning:
-            'Represents **tranquillity**, verdant monsoon forests, and fertile agricultural valleys.',
+            'Represents tranquillity, verdant monsoon forests, and fertile agricultural valleys.',
         },
         {
           name: 'Crimson Red Band',
           hex: '#EA2839',
           proportionNote: 'Bottom horizontal third (1/3 height)',
           officialMeaning:
-            'Honours **courage, determination**, and sacrifices made in the quest for national freedom.',
+            'Honours courage, determination, and sacrifices made in the quest for national freedom.',
         },
         {
           name: 'Large White Five-Pointed Star',
           hex: '#FFFFFF',
           proportionNote: 'Centred upright five-pointed star',
           officialMeaning:
-            'Stands for the **perpetual unity** and purity of the nation as a whole.',
+            'Stands for the perpetual unity and purity of the nation as a whole.',
         },
       ],
       evolution: [
@@ -96,7 +96,7 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'curious',
-          text: "Don't mix up Myanmar's **2:3 yellow-green-red tricolour** with **Lithuania**! Both share those exact three horizontal stripe hues, yet Myanmar drops a giant crisp **white star** dead centre.",
+          text: "Don't mix up Myanmar's 2:3 yellow-green-red tricolour with Lithuania! Both share those exact three horizontal stripe hues, yet Myanmar drops a giant crisp white star dead centre.",
         },
         anatomy: {
           expression: 'explaining',
@@ -108,44 +108,44 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
         },
         evolution: {
           expression: 'surprised',
-          text: "Before 2010, Myanmar flew a **red flag with a blue canton** showing a rice stalk inside an industrial gearwheel ringed by 14 tiny white stars!",
+          text: "Before 2010, Myanmar flew a red flag with a blue canton showing a rice stalk inside an industrial gearwheel ringed by 14 tiny white stars!",
         },
         recap: {
           expression: 'determined',
-          text: "Flag mastered! Time to travel back to ancient **Pyu brick cities** and **Bagan's 2,200+ temples** in Chapter 02.",
+          text: "Flag mastered! Time to travel back to ancient Pyu brick cities and Bagan's 2,200+ temples in Chapter 02.",
         },
       },
     },
     history: {
       intro:
-        'Shaped by the ancient **Pyu city-states** and the golden **Bagan Empire** that built thousands of brick pagodas, Myanmar later saw the **Toungoo** and **Konbaung dynasties**, British colonial rule as Burma, **1948 independence**, and turbulent modern political transitions.',
+        'Shaped by the ancient Pyu city-states and the golden Bagan Empire that built thousands of brick pagodas, Myanmar later saw the Toungoo and Konbaung dynasties, British colonial rule as Burma, 1948 independence, and turbulent modern political transitions.',
       ancientRoots:
-        'Urban walled **Pyu settlements** such as Sri Ksetra irrigated rice fields and cast silver coins by the early centuries CE before **King Anawrahta** unified the Irrawaddy basin in **1044**, turning **Bagan** into a dazzling centre of Theravada Buddhist architecture.',
+        'Urban walled Pyu settlements such as Sri Ksetra irrigated rice fields and cast silver coins by the early centuries CE before King Anawrahta unified the Irrawaddy basin in 1044, turning **Bagan** into a dazzling centre of Theravada Buddhist architecture.',
       milestones: [
         {
           period: '1044–1287',
           title: 'The Bagan Kingdom & Temple-Building Golden Age',
           summary:
-            'Over two centuries, Bagan monarchs and artisans constructed roughly **10,000 Buddhist temples, pagodas, and monasteries**, of which **over 2,200** still crown the dry-zone plain today.',
+            'Over two centuries, Bagan monarchs and artisans constructed roughly 10,000 Buddhist temples, pagodas, and monasteries, of which over 2,200 still crown the dry-zone plain today.',
           keyFigure: 'King Anawrahta',
         },
         {
           period: '1752–1885',
           title: 'Konbaung Dynasty & British Annexation',
           summary:
-            'Following the expansionist Toungoo era, the **Konbaung dynasty** ruled from capitals including **Mandalay** until three Anglo-Burmese Wars brought the territory into British India by **1886**.',
+            'Following the expansionist Toungoo era, the Konbaung dynasty ruled from capitals including Mandalay until three Anglo-Burmese Wars brought the territory into British India by 1886.',
           keyFigure: 'King Alaungpaya & King Mindon',
         },
         {
           period: '1948–Present',
           title: '1948 Independence & Contemporary Myanmar',
           summary:
-            'Negotiated by independence architect **General Aung San** shortly before his 1947 assassination, Burma gained freedom on **4 January 1948**; following decades of military rule, the 2010s democratic opening ended abruptly in **2021** amid ongoing nationwide civil conflict.',
+            'Negotiated by independence architect General Aung San shortly before his 1947 assassination, Burma gained freedom on 4 January 1948; following decades of military rule, the 2010s democratic opening ended abruptly in 2021 amid ongoing nationwide civil conflict.',
           keyFigure: 'General Aung San',
         },
       ],
       modernNation:
-        'Renamed **Myanmar** internationally in **1989** with its administrative capital relocated from **Yangon** to planned **Naypyidaw** in **2005–2006**, the country balances rich multi-ethnic traditions against deep ongoing political and humanitarian challenges.',
+        'Renamed Myanmar internationally in 1989 with its administrative capital relocated from Yangon to planned Naypyidaw in 2005–2006, the country balances rich multi-ethnic traditions against deep ongoing political and humanitarian challenges.',
       recap: [
         'Ancient Pyu cities and King Anawrahta’s 11th-century Bagan Empire built one of Asia’s greatest brick temple landscapes.',
         'The Konbaung dynasty was followed by British colonial rule until Burma won independence on 4 January 1948.',
@@ -154,15 +154,15 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'explaining',
-          text: "Picture standing on a Bagan terrace at sunrise watching hot-air balloons drift quietly above **more than 2,200 brick stupas** left standing from the 11th to 13th centuries.",
+          text: "Picture standing on a Bagan terrace at sunrise watching hot-air balloons drift quietly above more than 2,200 brick stupas left standing from the 11th to 13th centuries.",
         },
         roots: {
           expression: 'curious',
-          text: "Did you know Myanmar's **UNESCO-listed Pyu Ancient Cities**—Halin, Beikthano, and Sri Ksetra—built sophisticated water-control moats and brick monasteries **over 1,500 years ago**?",
+          text: "Did you know Myanmar's UNESCO-listed Pyu Ancient Cities—Halin, Beikthano, and Sri Ksetra—built sophisticated water-control moats and brick monasteries over 1,500 years ago?",
         },
         timeline: {
           expression: 'friendly',
-          text: "Every **19 July**, Myanmar observes Martyrs' Day remembering **General Aung San** and fellow independence leaders who forged the 1947 **Panglong Agreement** before freedom arrived in January 1948.",
+          text: "Every 19 July, Myanmar observes Martyrs' Day remembering General Aung San and fellow independence leaders who forged the 1947 Panglong Agreement before freedom arrived in January 1948.",
         },
         modern: {
           expression: 'explaining',
@@ -170,17 +170,17 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'determined',
-          text: "Now let's zoom out over snowy Himalayan peaks, tropical coral archipelagos, and the **Irrawaddy River** in Chapter 03.",
+          text: "Now let's zoom out over snowy Himalayan peaks, tropical coral archipelagos, and the Irrawaddy River in Chapter 03.",
         },
       },
     },
     country: {
       intro:
-        'Shaped like a kite with a long southern coastal tail, Myanmar stretches from glaciated **5,881-metre** eastern Himalayan summits down fertile central plains to **800+ tropical islands** in the Andaman Sea.',
+        'Shaped like a kite with a long southern coastal tail, Myanmar stretches from glaciated 5,881-metre eastern Himalayan summits down fertile central plains to 800+ tropical islands in the Andaman Sea.',
       landscapeOverview:
-        'A broad north–south trough drained by the **Irrawaddy (Ayeyarwady)** and **Chindwin** rivers sits cradled between the steep **Arakan (Rakhine) Mountains** westward and the **Shan Plateau** and **Salween (Thanlwin)** gorge eastward, soaring north to **Hkakabo Razi (5,881 m)**—Southeast Asia’s highest mountain.',
+        'A broad north–south trough drained by the Irrawaddy (Ayeyarwady) and Chindwin rivers sits cradled between the steep Arakan (Rakhine) Mountains westward and the Shan Plateau and Salween (Thanlwin) gorge eastward, soaring north to Hkakabo Razi (5,881 m)—Southeast Asia’s highest mountain.',
       climateAndEcosystems:
-        'Driven by the **Southwest Monsoon**, Myanmar spans alpine snowfields in Kachin State, a surprisingly sunny **Central Dry Zone** around Bagan and Mandalay, fertile Ayeyarwady Delta mangroves, and coral-rich reefs across the **Myeik (Mergui) Archipelago**.',
+        'Driven by the Southwest Monsoon, Myanmar spans alpine snowfields in Kachin State, a surprisingly sunny Central Dry Zone around Bagan and Mandalay, fertile Ayeyarwady Delta mangroves, and coral-rich reefs across the Myeik (Mergui) Archipelago.',
       features: [
         {
           name: 'Irrawaddy (Ayeyarwady) River Corridor',
@@ -225,23 +225,23 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'surprised',
-          text: "Few people realise Myanmar reaches **snowy Himalayan glaciers**! Up at the northern tip near Tibet sits **Hkakabo Razi at 5,881 m**—higher than Africa's Kilimanjaro!",
+          text: "Few people realise Myanmar reaches snowy Himalayan glaciers! Up at the northern tip near Tibet sits Hkakabo Razi at 5,881 m—higher than Africa's Kilimanjaro!",
         },
         landscape: {
           expression: 'explaining',
-          text: "Because western **Rakhine Mountains** block heavy Bay of Bengal rain clouds, central **Bagan** sits inside a warm rain-shadow—which helped preserve fragile brick stupas for nearly a thousand years.",
+          text: "Because western Rakhine Mountains block heavy Bay of Bengal rain clouds, central Bagan sits inside a warm rain-shadow—which helped preserve fragile brick stupas for nearly a thousand years.",
         },
         climate: {
           expression: 'curious',
-          text: "Down in the Irrawaddy River around Mandalay and Bhamo lives one of Earth's rarest freshwater whales—the snub-nosed **Irrawaddy river dolphin**, famous for cooperatively herding fish toward local cast-net boats.",
+          text: "Down in the Irrawaddy River around Mandalay and Bhamo lives one of Earth's rarest freshwater whales—the snub-nosed Irrawaddy river dolphin, famous for cooperatively herding fish toward local cast-net boats.",
         },
         landmarks: {
           expression: 'happy',
-          text: "Over in Yangon, the **99-metre Shwedagon Pagoda** glitters under real gold leaf and thousands of donated gemstones overlooking Kandawgyi Lake!",
+          text: "Over in Yangon, the 99-metre Shwedagon Pagoda glitters under real gold leaf and thousands of donated gemstones overlooking Kandawgyi Lake!",
         },
         recap: {
           expression: 'determined',
-          text: "Save room for one-legged boat steering, golden bark face paint, and woven rattan **chinlone** circles in Chapter 04.",
+          text: "Save room for one-legged boat steering, golden bark face paint, and woven rattan chinlone circles in Chapter 04.",
         },
       },
     },
@@ -253,19 +253,19 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
           category: 'Innovation',
           title: 'Inle Lake’s One-Legged Boat Rowers & Floating Tomato Farms',
           detail:
-            'On shallow **Inle Lake**, **Intha** fishers stand upright on narrow wooden skiffs, wrap **one leg gracefully around a long oar** to steer while keeping both hands free for conical wicker fish traps, and cultivate tomatoes on buoyant mats of lake weeds anchored by bamboo poles.',
+            'On shallow Inle Lake, Intha fishers stand upright on narrow wooden skiffs, wrap one leg gracefully around a long oar to steer while keeping both hands free for conical wicker fish traps, and cultivate tomatoes on buoyant mats of lake weeds anchored by bamboo poles.',
         },
         {
           category: 'Tradition',
           title: 'People Wear *Thanaka*—a Fragrant Golden Tree-Bark Sunscreen',
           detail:
-            'Ground with water on a flat circular **kyauk pyin** stone slab, pale creamy-yellow **thanaka** paste from fragrant *Murraya* and *Hesperethusa* bark cools the skin in tropical heat, blocks harsh UV rays, and is brushed into dainty leaf or circular patterns on cheeks.',
+            'Ground with water on a flat circular kyauk pyin stone slab, pale creamy-yellow thanaka paste from fragrant *Murraya* and *Hesperethusa* bark cools the skin in tropical heat, blocks harsh UV rays, and is brushed into dainty leaf or circular patterns on cheeks.',
         },
         {
           category: 'Culture',
           title: '*Chinlone* Has Zero Opponents—Everyone Plays on One Team',
           detail:
-            'Played for over 1,500 years with a hand-woven hollow **rattan cane ball**, Myanmar’s traditional sport **chinlone** swaps competitive scoring for artistry: six players stand in a circle keeping the ball airborne using heels, knees, and insteps together in rhythmic harmony.',
+            'Played for over 1,500 years with a hand-woven hollow rattan cane ball, Myanmar’s traditional sport chinlone swaps competitive scoring for artistry: six players stand in a circle keeping the ball airborne using heels, knees, and insteps together in rhythmic harmony.',
         },
       ],
       recap: [
@@ -276,7 +276,7 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
       krisCommentary: {
         intro: {
           expression: 'excited',
-          text: "Wait until you balance mentally on a wooden boat at **Inle Lake**—Chapter 04 shows how clever geography shapes tradition!",
+          text: "Wait until you balance mentally on a wooden boat at Inle Lake—Chapter 04 shows how clever geography shapes tradition!",
         },
         discoveriesA: {
           expression: 'surprised',
