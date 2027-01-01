@@ -10,7 +10,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Completely enclaved within north-central Italy between Emilia-Romagna and Marche, San Marino sits just 10 kilometres inland from the Adriatic Sea near Rimini.',
     nationalHighlight:
-      'A **3:4** white-over-sky-blue banner bearing three fortified mountain towers and the Latin motto ***LIBERTAS***, paired with a constitution dating back to **1600**.',
+      'A 3:4 white-over-sky-blue banner bearing three fortified mountain towers and the Latin motto *LIBERTAS*, paired with a constitution dating back to **1600**.',
     krisA1: {
       expression: 'friendly',
       text: 'Ciao! Welcome to San Marino. Look at the three crowned towers rising on that white-and-sky-blue flag—they represent real medieval fortresses perched right along Mount Titano’s ridge.',
@@ -27,11 +27,11 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Standardised in its current proportions in **2011** (rooted in **1862** and **1797** civic colours), San Marino’s **3:4** horizontal bicolour places snowy white over bright sky-blue, centred on the republic’s crowned **three-tower coat of arms** and motto ***LIBERTAS***.',
+        'Standardised in its current proportions in 2011 (rooted in 1862 and 1797 civic colours), San Marino’s 3:4 horizontal bicolour places snowy white over bright sky-blue, centred on the republic’s crowned three-tower coat of arms and motto *LIBERTAS*.',
       adoptedDate: '22 July 2011 (modern law; bicolour in use since 1862)',
       designerOrOrigin: 'Traditional Sammarinese civic white-and-blue with Mount Titano arms',
       overview:
-        'Two equal horizontal bands—white above sky-blue—in a compact **3:4** ratio. At the centre sits a shield displaying three green peaks topped by three silver towers (Guaita, Cesta, and Montale) with ostrich plumes, framed by oak and laurel branches beneath a closed crown and a scroll reading *LIBERTAS*.',
+        'Two equal horizontal bands—white above sky-blue—in a compact 3:4 ratio. At the centre sits a shield displaying three green peaks topped by three silver towers (Guaita, Cesta, and Montale) with ostrich plumes, framed by oak and laurel branches beneath a closed crown and a scroll reading *LIBERTAS*.',
       symbolsAndColors: [
         {
           name: 'White Top Band',
@@ -49,7 +49,7 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'The three ostrich-plumed towers on the shield—**Guaita**, **Cesta**, and **Montale**—still stand along Mount Titano’s summit ridge today.',
+        'The three ostrich-plumed towers on the shield—Guaita, Cesta, and Montale—still stand along Mount Titano’s summit ridge today.',
       evolution: [
         {
           era: '1797–1862',
@@ -106,28 +106,28 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Founded traditionally in **301 CE** by a Dalmatian stonemason fleeing persecution, San Marino guarded its hilltop autonomy through feudal Europe, **Napoleon**, **Italian unification**, and two World Wars.',
+        'Founded traditionally in 301 CE by a Dalmatian stonemason fleeing persecution, San Marino guarded its hilltop autonomy through feudal Europe, Napoleon, Italian unification, and two World Wars.',
       ancientRoots:
-        'According to tradition, **Saint Marinus**—a Christian stonecutter from the Adriatic island of Rab—settled atop **Mount Titano** on **3 September 301 CE**, establishing a small monastic community that grew into a self-governing commune.',
+        'According to tradition, Saint Marinus—a Christian stonecutter from the Adriatic island of Rab—settled atop Mount Titano on 3 September 301 CE, establishing a small monastic community that grew into a self-governing commune.',
       milestones: [
         {
           period: '1600',
           title: 'Statutes of San Marino (*Leges Statutae*)',
           summary:
-            'Building on medieval statutes, San Marino enacted its **1600 written constitution**—still forming the core of the world’s oldest continuously functioning constitutional republic.',
+            'Building on medieval statutes, San Marino enacted its 1600 written constitution—still forming the core of the world’s oldest continuously functioning constitutional republic.',
         },
         {
           period: '1797 & 1849–1862',
           title: 'Napoleon’s Respect & Shelter for Garibaldi',
           summary:
-            '**Napoleon Bonaparte** famously admired the tiny republic and offered it extra land, which San Marino politely declined to avoid future envy. In 1849 it sheltered **Giuseppe Garibaldi**, earning Italy’s lasting friendship and 1862 independence treaty.',
+            'Napoleon Bonaparte famously admired the tiny republic and offered it extra land, which San Marino politely declined to avoid future envy. In 1849 it sheltered Giuseppe Garibaldi, earning Italy’s lasting friendship and 1862 independence treaty.',
           keyFigure: 'Giuseppe Garibaldi',
         },
         {
           period: '1944–Present',
           title: 'WWII Neutrality & Modern International Role',
           summary:
-            'Neutral during WWII, San Marino sheltered over 100,000 Italian refugees. It joined the **Council of Europe (1988)** and the **United Nations (1992)**, and uses the euro via agreement with the EU.',
+            'Neutral during WWII, San Marino sheltered over 100,000 Italian refugees. It joined the Council of Europe (1988) and the United Nations (1992), and uses the euro via agreement with the EU.',
         },
       ],
       modernNation:
@@ -162,9 +162,9 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Covering just **61.2 km²**, San Marino is dominated by the dramatic limestone spine of **Mount Titano (739 m)**, dropping down to terraced olive hills and the **Ausa** and **Marano** streams.',
+        'Covering just 61.2 km², San Marino is dominated by the dramatic limestone spine of Mount Titano (739 m), dropping down to terraced olive hills and the Ausa and Marano streams.',
       landscapeOverview:
-        'Rising abruptly from surrounding Apennine foothills, **Mount Titano** forms an elongated crag facing east toward the Adriatic Sea. Along its narrow crest stand the **Three Towers**—**Guaita**, **Cesta**, and **Montale**—linked by a cliffside stone walkway above nine administrative municipalities (*castelli*).',
+        'Rising abruptly from surrounding Apennine foothills, Mount Titano forms an elongated crag facing east toward the Adriatic Sea. Along its narrow crest stand the Three Towers—Guaita, Cesta, and Montale—linked by a cliffside stone walkway above nine administrative municipalities (*castelli*).',
       climateAndEcosystems:
         'A humid subtropical-to-Mediterranean highland climate brings warm, breezy summers and occasional winter snowfall on Mount Titano, nurturing chestnut woods, wild herbs, and kestrels nesting in cliff crevices.',
       features: [
@@ -232,19 +232,19 @@ export const SAN_MARINO_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Two Captains Regent Rotate Every Six Months',
           detail:
-            'Every **1 April** and **1 October** since **1243**, San Marino’s parliament elects **two Captains Regent** (*Capitani Reggenti*) who serve jointly for just **six months**—a Roman-inspired safeguard against concentrated power.',
+            'Every 1 April and 1 October since 1243, San Marino’s parliament elects two Captains Regent (*Capitani Reggenti*) who serve jointly for just six months—a Roman-inspired safeguard against concentrated power.',
         },
         {
           category: 'Culture',
           title: 'World-Famous Postage Stamps & Euro Coins',
           detail:
-            'Though tiny, San Marino issues its own ornate **postage stamps** and limited-mintage **euro coins**—making philately and numismatics a cherished national tradition and revenue source.',
+            'Though tiny, San Marino issues its own ornate postage stamps and limited-mintage euro coins—making philately and numismatics a cherished national tradition and revenue source.',
         },
         {
           category: 'Innovation',
           title: 'More Registered Vehicles Than Citizens',
           detail:
-            'With roughly **34,000 residents** and heavy cross-border commuting and business fleets, San Marino consistently records **more registered vehicles than human inhabitants**.',
+            'With roughly 34,000 residents and heavy cross-border commuting and business fleets, San Marino consistently records more registered vehicles than human inhabitants.',
         },
       ],
       recap: [
