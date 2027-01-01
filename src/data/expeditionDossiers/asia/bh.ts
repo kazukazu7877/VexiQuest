@@ -244,8 +244,8 @@ export const BAHRAIN_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Submerged freshwater springs bubbling under salty Gulf waters inspired the Arabic name *al-Bahrayn* ("Two Seas").',
-        'Muharraq’s UNESCO Pearling Path preserves historic oyster-bed sea heritage and sea shanties (*fijiri*).',
+        'Submerged freshwater springs bubbling under salty Gulf waters inspired the Arabic name al-Bahrayn ("Two Seas").',
+        'Muharraq’s UNESCO Pearling Path preserves historic oyster-bed sea heritage and sea shanties (fijiri).',
         'Over 11,700 Bronze Age Dilmun Burial Mounds form one of antiquity’s largest necropolises.',
       ],
       krisCommentary: {
