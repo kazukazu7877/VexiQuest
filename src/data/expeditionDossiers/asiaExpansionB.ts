@@ -45,7 +45,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
             hex: '#FFFFFF',
             proportionNote: 'Upper-centre calligraphy',
             officialMeaning:
-              'Inscribed with the declaration of faith (*"There is no god but Allah; Muhammad is the Messenger of Allah"*).',
+              'Inscribed with the declaration of faith ("There is no god but Allah; Muhammad is the Messenger of Allah").',
           },
           {
             name: 'White Sabre',
@@ -166,7 +166,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         intro:
           'Far from uniformly flat sand, Saudi Arabia steps sharply inland off Red Sea mountains across rocky desert plateaus before dipping down to giant shifting southern sand seas.',
         landscapeOverview:
-          'A narrow western coastal strip (*Tihamah*) meets steep Hejaz and Asir mountains rising near `3,000 m` where seasonal cloud mists green terraced slopes; east of those peaks stretches the tilted rocky Najd Plateau around Riyadh, the eastern date-palm oases of Al-Ahsa, and the sweeping **Rub’ al Khali** (*Empty Quarter*) sand desert south.',
+          'A narrow western coastal strip (*Tihamah*) meets steep Hejaz and Asir mountains rising near `3,000 m` where seasonal cloud mists green terraced slopes; east of those peaks stretches the tilted rocky Najd Plateau around Riyadh, the eastern date-palm oases of Al-Ahsa, and the sweeping **Rub’ al Khali** (Empty Quarter) sand desert south.',
         climateAndEcosystems:
           'Mostly hot arid desert with extreme daytime-to-winter temperature swings inland, contrasting with crisp cloud-fed summer showers high in Asir and rich Red Sea coral reefs sustaining endangered dugongs and hawksbill turtles.',
         features: [
@@ -252,7 +252,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
         recap: [
           'Not a single permanent river flows across all 2.15 million km² of Saudi territory.',
           'UNESCO-listed Al-Ahsa grows more than 2.5 million date palms around natural desert springs.',
-          'Spiced *gahwa* served in *dallah* pots anchors traditional desert hospitality.',
+          'Spiced gahwa served in dallah pots anchors traditional desert hospitality.',
         ],
         krisCommentary: {
           intro: {
@@ -265,7 +265,7 @@ export const ASIA_EXPANSION_B: Record<string, CountryExpeditionDossier> = {
           },
           discoveriesB: {
             expression: 'curious',
-            text: "And next time you sip pale golden *gahwa* alongside a sweet Al-Ahsa date, you're tasting a hospitality ritual kept warm across desert tents for centuries.",
+            text: "And next time you sip pale golden gahwa alongside a sweet Al-Ahsa date, you're tasting a hospitality ritual kept warm across desert tents for centuries.",
           },
           recap: {
             expression: 'proud',
