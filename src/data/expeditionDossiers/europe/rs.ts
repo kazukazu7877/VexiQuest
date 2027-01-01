@@ -52,7 +52,7 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
           hex: '#FFFFFF',
           proportionNote: 'Bottom third; crowned eagle shield offset toward hoist',
           officialMeaning:
-            'White denotes purity and peaceful light; the white double-headed eagle recalls the medieval Nemanjić dynasty while the cross and four firesteels (*ocila*) reflect traditional Serbian unity.',
+            'White denotes purity and peaceful light; the white double-headed eagle recalls the medieval Nemanjić dynasty while the cross and four firesteels (ocila) reflect traditional Serbian unity.',
         },
       ],
       evolution: [
@@ -97,7 +97,7 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
         },
         meanings: {
           expression: 'friendly',
-          text: "Look inside the red shield on the eagle's chest: four curved C-shaped firesteels (*ocila*) framing a white cross.",
+          text: "Look inside the red shield on the eagle's chest: four curved C-shaped firesteels (ocila) framing a white cross.",
         },
         evolution: {
           expression: 'explaining',
@@ -154,7 +154,7 @@ export const SERBIA_DOSSIER: CountryExpeditionDossier = {
         },
         timeline: {
           expression: 'curious',
-          text: "Linguist Vuk Karadžić reformed modern Serbian spelling in the 1810s around one crisp golden rule: *'Write as you speak, read as it is written'*—one letter per single sound.",
+          text: "Linguist Vuk Karadžić reformed modern Serbian spelling in the 1810s around one crisp golden rule: 'Write as you speak, read as it is written'—one letter per single sound.",
         },
         modern: {
           expression: 'happy',
