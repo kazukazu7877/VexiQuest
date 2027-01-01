@@ -21,7 +21,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
     },
     krisA3: {
       expression: 'curious',
-      text: "Think about legal freedom to pitch a tent cleanly on almost any forest edge (*Allemansrätten*), 1628's raised flagship *Vasa*, and Earth's earliest press-freedom law—shall we explore all four chapters?",
+      text: "Think about legal freedom to pitch a tent cleanly on almost any forest edge (Allemansrätten), 1628's raised flagship *Vasa*, and Earth's earliest press-freedom law—shall we explore all four chapters?",
     },
   },
   chapters: {
@@ -219,7 +219,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
         },
         recap: {
           expression: 'proud',
-          text: "Now wait until Chapter 04—check the 1628 flagship Vasa lifted intact out of cold Baltic mud AND public freedom to roam every forest (*Allemansrätten*)!",
+          text: "Now wait until Chapter 04—check the 1628 flagship Vasa lifted intact out of cold Baltic mud AND public freedom to roam every forest (Allemansrätten)!",
         },
       },
     },
@@ -229,13 +229,13 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
       items: [
         {
           category: 'Tradition',
-          title: '*Allemansrätten* Grants Everyone Constitutional Freedom to Roam Nature',
+          title: 'Allemansrätten Grants Everyone Constitutional Freedom to Roam Nature',
           detail:
-            'Built around the gentle motto “Do not disturb, do not destroy,” Sweden’s constitutional **Right of Public Access** (*Allemansrätten*) lets hikers, berries-foragers, paddlers, and quiet one-night tent campers traverse nearly any unfenced woodland or shoreline respectfully—even on private land!',
+            'Built around the gentle motto “Do not disturb, do not destroy,” Sweden’s constitutional **Right of Public Access** (Allemansrätten) lets hikers, berries-foragers, paddlers, and quiet one-night tent campers traverse nearly any unfenced woodland or shoreline respectfully—even on private land!',
         },
         {
           category: 'Architecture',
-          title: 'The 1628 Royal Warship *Vasa* Sailed 1,300 Metres—Then Survived 333 Years Intact',
+          title: 'The 1628 Royal Warship Vasa Sailed 1,300 Metres—Then Survived 333 Years Intact',
           detail:
             'Overburdened by heavy double bronze cannon decks, Vasa heeled abruptly and sank right inside Stockholm Harbour on her maiden 1628 voyage. Because frigid brackish Baltic waters stay free of wood-boring shipworms, salvors hoisted 98% of original oak carvings cleanly in 1961 for display!',
         },
@@ -247,8 +247,8 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       recap: [
-        'Constitutional *Allemansrätten* gives everyone peaceful access to roam, pick berries, and camp responsibly.',
-        'Raised cleanly in 1961, the 1628 warship *Vasa* preserves 98% original gilded oak shipwork.',
+        'Constitutional Allemansrätten gives everyone peaceful access to roam, pick berries, and camp responsibly.',
+        'Raised cleanly in 1961, the 1628 warship Vasa preserves 98% original gilded oak shipwork.',
         'Nils Bohlin’s open-patent 1959 three-point seatbelt transformed passenger safety globally.',
       ],
       krisCommentary: {
@@ -262,7 +262,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And whenever summer wild blueberries ripen, *Allemansrätten* means families grab clean baskets and forage respectfully beneath tall birch trees without needing special park tickets!",
+          text: "And whenever summer wild blueberries ripen, Allemansrätten means families grab clean baskets and forage respectfully beneath tall birch trees without needing special park tickets!",
         },
         recap: {
           expression: 'proud',
@@ -273,7 +273,7 @@ export const SWEDEN_DOSSIER: CountryExpeditionDossier = {
   },
   krisCompletion: {
     expression: 'proud',
-    text: "Blue-gold cross, 1766 press freedom, and intact 1628 *Vasa*—Sweden is stamped in MY ATLAS!",
+    text: "Blue-gold cross, 1766 press freedom, and intact 1628 Vasa—Sweden is stamped in MY ATLAS!",
   },
   sources: [
     { title: 'Riksdag & Sveriges Flagga (Flag Act 1906, 1766 Freedom of Press, Allemansrätten)', publisher: 'Government Offices of Sweden / Riksdagen', url: 'https://www.government.se', year: '2024' },
