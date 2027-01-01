@@ -10,7 +10,7 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'An archipelago of three inhabited islands—Malta, Gozo, and Comino—lying just south of Sicily and north of Tunisia along the vital sea corridor between the western and eastern Mediterranean.',
     nationalHighlight:
-      'A 2:3 white-and-red vertical bicolour bearing the silver **George Cross** in its canton, paired with **Ġgantija** and the **Ħal Saflieni Hypogeum**—stone monuments older than Stonehenge and the Egyptian pyramids.',
+      'A 2:3 white-and-red vertical bicolour bearing the silver **George Cross** in its canton, paired with Ġgantija and the **Ħal Saflieni Hypogeum**—stone monuments older than Stonehenge and the Egyptian pyramids.',
     krisA1: {
       expression: 'friendly',
       text: 'Merħba! Welcome to Malta. Notice that silver cross tucked into the top-left corner of the white half—it is a real wartime medal awarded to an entire nation.',
@@ -27,7 +27,7 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Malta’s vertical white-and-red bicolour (2:3 ratio) pairs traditional island colours traced to **1091** under Count Roger of Sicily with the silver **George Cross** awarded by King George VI in **1942** for civilian endurance during World War II.',
+        'Malta’s vertical white-and-red bicolour (2:3 ratio) pairs traditional island colours traced to 1091 under Count Roger of Sicily with the silver George Cross awarded by King George VI in 1942 for civilian endurance during World War II.',
       adoptedDate: '21 September 1964 (Independence; George Cross added 1943)',
       designerOrOrigin: 'Traditional Maltese bicolour with British George Cross canton',
       overview:
@@ -113,32 +113,32 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Few places on Earth pack so many civilisations into 316 square kilometres: prehistoric **temple builders**, Phoenicians, Romans, Arabs, the **Knights of St John**, Britain, and an independent EU island state.',
+        'Few places on Earth pack so many civilisations into 316 square kilometres: prehistoric temple builders, Phoenicians, Romans, Arabs, the Knights of St John, Britain, and an independent EU island state.',
       ancientRoots:
-        'Around **3600–2500 BCE**, Neolithic islanders raised massive freestanding limestone complexes at **Ġgantija** and **Ħaġar Qim**, and carved the subterranean **Ħal Saflieni Hypogeum**—centuries before Stonehenge or Egypt’s Great Pyramids.',
+        'Around 3600–2500 BCE, Neolithic islanders raised massive freestanding limestone complexes at Ġgantija and Ħaġar Qim, and carved the subterranean Ħal Saflieni Hypogeum—centuries before Stonehenge or Egypt’s Great Pyramids.',
       milestones: [
         {
           period: '1530–1798',
           title: 'The Knights of St John & the 1565 Great Siege',
           summary:
-            'Granted Malta by Emperor Charles V, the Knights Hospitaller withstood the **1565 Ottoman Great Siege** under Grand Master **Jean Parisot de Valette**, then built the grid-planned fortress capital of **Valletta**.',
+            'Granted Malta by Emperor Charles V, the Knights Hospitaller withstood the 1565 Ottoman Great Siege under Grand Master Jean Parisot de Valette, then built the grid-planned fortress capital of Valletta.',
           keyFigure: 'Jean Parisot de Valette',
         },
         {
           period: '1800–1964',
           title: 'British Mediterranean Fortress & WWII Endurance',
           summary:
-            'Becoming a British Crown Colony in 1814, Malta served as a vital Royal Navy base. During **World War II**, its Grand Harbour endured one of the heaviest sustained air bombardments in history.',
+            'Becoming a British Crown Colony in 1814, Malta served as a vital Royal Navy base. During World War II, its Grand Harbour endured one of the heaviest sustained air bombardments in history.',
         },
         {
           period: '1964, 1974 & 2004–Present',
           title: 'Independence, Republic & European Union',
           summary:
-            'Malta gained independence in **1964**, became a republic in **1974**, joined the **European Union in 2004**, and adopted the euro in 2008.',
+            'Malta gained independence in 1964, became a republic in 1974, joined the European Union in 2004, and adopted the euro in 2008.',
         },
       ],
       modernNation:
-        'Today Malta thrives on maritime shipping, digital and financial services, tourism, and Mediterranean diplomacy while preserving its bilingual **Maltese** and **English** heritage.',
+        'Today Malta thrives on maritime shipping, digital and financial services, tourism, and Mediterranean diplomacy while preserving its bilingual Maltese and English heritage.',
       recap: [
         'Malta’s megalithic temples (~3600 BCE) rank among the oldest freestanding stone buildings on Earth.',
         'After surviving the 1565 Great Siege, the Knights of St John built fortified Valletta.',
@@ -169,9 +169,9 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Composed of **Malta**, greener **Gozo**, and tiny car-free **Comino**, the archipelago has no permanent rivers or high mountains—just terraced limestone plateaus plunging into vivid Mediterranean coves.',
+        'Composed of Malta, greener Gozo, and tiny car-free Comino, the archipelago has no permanent rivers or high mountains—just terraced limestone plateaus plunging into vivid Mediterranean coves.',
       landscapeOverview:
-        'Tilted slabs of **Globigerina** and **Coralline limestone** slope gently down toward harbours in the northeast while breaking off dramatically in the southwest at **Dingli Cliffs (253 m)**. Sea caves and natural arches—including the **Blue Grotto**—dot the rocky coast.',
+        'Tilted slabs of Globigerina and Coralline limestone slope gently down toward harbours in the northeast while breaking off dramatically in the southwest at Dingli Cliffs (253 m). Sea caves and natural arches—including the Blue Grotto—dot the rocky coast.',
       climateAndEcosystems:
         'A classic Mediterranean climate delivers hot, dry summers and mild, breezy winters; scrubland *garrigue* bursts with wild thyme, capers, and Malta’s national plant, the rock centaury (*Widnet il-Baħar*).',
       features: [
@@ -239,19 +239,19 @@ export const MALTA_DOSSIER: CountryExpeditionDossier = {
           category: 'Architecture',
           title: 'The Ħal Saflieni Hypogeum: A Three-Level Underground Necropolis',
           detail:
-            'Carved downward through solid limestone around **4000–2500 BCE** in Paola, the **Ħal Saflieni Hypogeum** is the world’s only known prehistoric subterranean temple, complete with an "Oracle Room" famous for its deep acoustic resonance.',
+            'Carved downward through solid limestone around 4000–2500 BCE in Paola, the Ħal Saflieni Hypogeum is the world’s only known prehistoric subterranean temple, complete with an "Oracle Room" famous for its deep acoustic resonance.',
         },
         {
           category: 'Culture',
           title: 'Europe’s Only Official Semitic Language Written in Latin Script',
           detail:
-            '**Maltese** (*Malti*) evolved from medieval **Siculo-Arabic** layered with Italian, Sicilian, and English vocabulary—making it the sole official Semitic language in the European Union and the only one written natively in the Latin alphabet.',
+            'Maltese (*Malti*) evolved from medieval Siculo-Arabic layered with Italian, Sicilian, and English vocabulary—making it the sole official Semitic language in the European Union and the only one written natively in the Latin alphabet.',
         },
         {
           category: 'Tradition',
           title: 'Eye-Painted *Luzzu* Fishing Boats of Marsaxlokk',
           detail:
-            'Brightly painted wooden **luzzu** boats bobbing in Marsaxlokk Harbour carry a pair of carved eyes on the bow—an ancient Phoenician-rooted protective symbol known as the **Eye of Horus or Osiris**.',
+            'Brightly painted wooden luzzu boats bobbing in Marsaxlokk Harbour carry a pair of carved eyes on the bow—an ancient Phoenician-rooted protective symbol known as the Eye of Horus or Osiris.',
         },
       ],
       recap: [
