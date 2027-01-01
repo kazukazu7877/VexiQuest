@@ -10,7 +10,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Landlocked in the central Balkan Peninsula, North Macedonia borders Serbia and Kosovo to the north, Bulgaria to the east, Greece to the south, and Albania to the west.',
     nationalHighlight:
-      'A blazing **eight-rayed golden Sun of Liberty** on a 1:2 crimson field, alongside UNESCO **Lake Ohrid**—Europe’s oldest and deepest tectonic lake—and **Matka Canyon**.',
+      'A blazing eight-rayed golden Sun of Liberty on a 1:2 crimson field, alongside UNESCO **Lake Ohrid**—Europe’s oldest and deepest tectonic lake—and Matka Canyon.',
     krisA1: {
       expression: 'friendly',
       text: 'Zdravo! Welcome to North Macedonia. Look at those eight bold golden rays bursting from the centre—that is the "New Sun of Liberty" from the national anthem.',
@@ -27,7 +27,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on **5 October 1995**, North Macedonia’s flag features a stylized **golden eight-rayed sun** (*Sun of Liberty*) expanding across a **1:2** crimson-red field—symbolising the "new sun of liberty" celebrated in the anthem *Denes nad Makedonija*.',
+        'Adopted on 5 October 1995, North Macedonia’s flag features a stylized golden eight-rayed sun (*Sun of Liberty*) expanding across a 1:2 crimson-red field—symbolising the "new sun of liberty" celebrated in the anthem *Denes nad Makedonija*.',
       adoptedDate: '5 October 1995',
       designerOrOrigin: 'Miroslav Grčev',
       overview:
@@ -49,7 +49,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
         },
       ],
       emblemNote:
-        'Designed by architect **Miroslav Grčev** in 1995 to replace the 1992 **16-rayed Vergina Sun** after diplomatic talks with Greece.',
+        'Designed by architect Miroslav Grčev in 1995 to replace the 1992 16-rayed Vergina Sun after diplomatic talks with Greece.',
       evolution: [
         {
           era: '1946–1992',
@@ -106,15 +106,15 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Crossed by ancient trade roads linking the Aegean to the Danube, North Macedonia’s heritage spans **Paeonian** and **Macedonian** kingdoms, Byzantine **Ohrid** scholarship, Ottoman centuries, Yugoslavia, and **1991** independence.',
+        'Crossed by ancient trade roads linking the Aegean to the Danube, North Macedonia’s heritage spans Paeonian and Macedonian kingdoms, Byzantine Ohrid scholarship, Ottoman centuries, Yugoslavia, and 1991 independence.',
       ancientRoots:
-        'In antiquity, the region formed **Paeonia** and later northern **Macedon** under **Philip II** and **Alexander the Great** before becoming a Roman province. In the **9th–10th centuries**, **Saint Clement** and **Saint Naum** made **Ohrid** a premier cradle of Slavic literacy and **Cyrillic** learning.',
+        'In antiquity, the region formed Paeonia and later northern Macedon under Philip II and Alexander the Great before becoming a Roman province. In the 9th–10th centuries, Saint Clement and Saint Naum made Ohrid a premier cradle of Slavic literacy and Cyrillic learning.',
       milestones: [
         {
           period: '1903 & 1944',
           title: 'Ilinden Uprising & Yugoslav Republic',
           summary:
-            'The **1903 Ilinden Uprising** briefly proclaimed the **Kruševo Republic** against Ottoman rule; after WWII, Macedonia became a constituent republic of **Socialist Yugoslavia** in 1944–1945.',
+            'The 1903 Ilinden Uprising briefly proclaimed the Kruševo Republic against Ottoman rule; after WWII, Macedonia became a constituent republic of Socialist Yugoslavia in 1944–1945.',
           keyFigure: 'Goce Delčev & Nikola Karev',
         },
         {
@@ -127,7 +127,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
           period: '2018–Present',
           title: 'Prespa Agreement & Euro-Atlantic Integration',
           summary:
-            'Under the **2018 Prespa Agreement** (enacted February 2019), the country adopted the constitutional name **Republic of North Macedonia**, unlocking **NATO membership (2020)** and **EU accession talks**.',
+            'Under the **2018 Prespa Agreement** (enacted February 2019), the country adopted the constitutional name Republic of North Macedonia, unlocking NATO membership (2020) and EU accession talks.',
         },
       ],
       modernNation:
@@ -162,11 +162,11 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Roughly **80% mountainous**, North Macedonia centres on the fertile **Vardar River** valley flanked by high tectonic massifs and ancient glacial-tectonic lakes in the southwest.',
+        'Roughly 80% mountainous, North Macedonia centres on the fertile Vardar River valley flanked by high tectonic massifs and ancient glacial-tectonic lakes in the southwest.',
       landscapeOverview:
-        'The **Šar** and **Korab** ranges along the western border rise to **Mount Korab (2,764 m)**, shared with Albania. Between high ridges lie fertile basins (*Pelagonia*, *Polog*), the dramatic **Matka Canyon** west of Skopje, and twin tectonic basins holding **Lake Ohrid** and **Lake Prespa**.',
+        'The Šar and Korab ranges along the western border rise to Mount Korab (2,764 m), shared with Albania. Between high ridges lie fertile basins (*Pelagonia*, *Polog*), the dramatic Matka Canyon west of Skopje, and twin tectonic basins holding Lake Ohrid and Lake Prespa.',
       climateAndEcosystems:
-        'A transitional Mediterranean-continental climate brings hot, dry summers in the Vardar valley and snowy alpine winters on high peaks—sustaining rare **Balkan lynx**, golden eagles, and over 200 endemic aquatic species in Lake Ohrid.',
+        'A transitional Mediterranean-continental climate brings hot, dry summers in the Vardar valley and snowy alpine winters on high peaks—sustaining rare Balkan lynx, golden eagles, and over 200 endemic aquatic species in Lake Ohrid.',
       features: [
         {
           name: 'Lake Ohrid & Ohrid Old Town',
@@ -232,19 +232,19 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Tradition',
           title: 'Ohrid Pearls Made from Endemic Fish Scales',
           detail:
-            'Authentic **Ohrid pearls** are not grown inside oysters—two local artisan families coat mother-of-pearl beads with a secret iridescent emulsion made from the scales of the **plasica** fish native to **Lake Ohrid**.',
+            'Authentic Ohrid pearls are not grown inside oysters—two local artisan families coat mother-of-pearl beads with a secret iridescent emulsion made from the scales of the plasica fish native to Lake Ohrid.',
         },
         {
           category: 'Culture',
           title: 'Skopje Was the Birthplace of Mother Teresa',
           detail:
-            'Born **Anjezë Gonxhe Bojaxhiu** in **Skopje** in **1910**, the 1979 **Nobel Peace Prize** laureate **Mother Teresa** spent her childhood in the city, today honoured by the Memorial House near Macedonia Square.',
+            'Born Anjezë Gonxhe Bojaxhiu in Skopje in 1910, the 1979 Nobel Peace Prize laureate Mother Teresa spent her childhood in the city, today honoured by the Memorial House near Macedonia Square.',
         },
         {
           category: 'Nature',
           title: 'Vrelo Cave in Matka Canyon Ranks Among the World’s Deepest Underwater Caves',
           detail:
-            'Tucked inside **Matka Canyon**, **Vrelo Cave** plunges more than **230 metres** beneath the water surface—making it one of the deepest known submerged karst caves on the planet.',
+            'Tucked inside Matka Canyon, Vrelo Cave plunges more than 230 metres beneath the water surface—making it one of the deepest known submerged karst caves on the planet.',
         },
       ],
       recap: [
