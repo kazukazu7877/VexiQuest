@@ -27,7 +27,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted on 5 October 1995, North Macedonia’s flag features a stylized golden eight-rayed sun (*Sun of Liberty*) expanding across a 1:2 crimson-red field—symbolising the "new sun of liberty" celebrated in the anthem *Denes nad Makedonija*.',
+        'Adopted on 5 October 1995, North Macedonia’s flag features a stylized golden eight-rayed sun (Sun of Liberty) expanding across a 1:2 crimson-red field—symbolising the "new sun of liberty" celebrated in the anthem *Denes nad Makedonija*.',
       adoptedDate: '5 October 1995',
       designerOrOrigin: 'Miroslav Grčev',
       overview:
@@ -164,7 +164,7 @@ export const NORTH_MACEDONIA_DOSSIER: CountryExpeditionDossier = {
       intro:
         'Roughly 80% mountainous, North Macedonia centres on the fertile Vardar River valley flanked by high tectonic massifs and ancient glacial-tectonic lakes in the southwest.',
       landscapeOverview:
-        'The Šar and Korab ranges along the western border rise to Mount Korab (2,764 m), shared with Albania. Between high ridges lie fertile basins (*Pelagonia*, *Polog*), the dramatic Matka Canyon west of Skopje, and twin tectonic basins holding Lake Ohrid and Lake Prespa.',
+        'The Šar and Korab ranges along the western border rise to Mount Korab (2,764 m), shared with Albania. Between high ridges lie fertile basins (Pelagonia, Polog), the dramatic Matka Canyon west of Skopje, and twin tectonic basins holding Lake Ohrid and Lake Prespa.',
       climateAndEcosystems:
         'A transitional Mediterranean-continental climate brings hot, dry summers in the Vardar valley and snowy alpine winters on high peaks—sustaining rare Balkan lynx, golden eagles, and over 200 endemic aquatic species in Lake Ohrid.',
       features: [
