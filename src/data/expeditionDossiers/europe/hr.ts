@@ -10,7 +10,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
     locationExplanation:
       'Linking Central Europe and the Balkans along the Adriatic coast, Croatia borders Slovenia, Hungary, Serbia, Bosnia and Herzegovina, and Montenegro—while sharing maritime Adriatic horizons with Italy.',
     nationalHighlight:
-      'Sixteen travertine-dammed turquoise lakes pour continually through lush mossy cascades at **Plitvice**, while Croatian cavalry neckerchiefs inspired the everyday **cravat** (necktie) and Dubrovnik pioneered maritime quarantine.',
+      'Sixteen travertine-dammed turquoise lakes pour continually through lush mossy cascades at Plitvice, while Croatian cavalry neckerchiefs inspired the everyday **cravat** (necktie) and Dubrovnik pioneered maritime quarantine.',
     krisA1: {
       expression: 'friendly',
       text: "Bok! Welcome to Croatia! Look closely atop that red-white-blue checkerboard *Šahovnica*—those five tiny pointed crests forming a crown actually tell the geography of five historic Croatian regions!",
@@ -27,7 +27,7 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
   chapters: {
     flag: {
       intro:
-        'Adopted officially on **21 December 1990** upon multi-party constitution ratification from graphic artist **Miroslav Šutej’s** heraldic refinement, Croatia’s tricolour builds upon Ban **Josip Jelačić’s** historic **1848** red-white-blue unity banner.',
+        'Adopted officially on 21 December 1990 upon multi-party constitution ratification from graphic artist Miroslav Šutej’s heraldic refinement, Croatia’s tricolour builds upon Ban Josip Jelačić’s historic 1848 red-white-blue unity banner.',
       adoptedDate: '21 December 1990 (constitutional adoption; 1848 tricolour roots)',
       designerOrOrigin: 'Designed by artist Miroslav Šutej (adapting 1848 Croatian tricolour & medieval arms)',
       overview:
@@ -103,28 +103,28 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
     },
     history: {
       intro:
-        'Stepped with Greek Adriatic colonies, monumental Roman imperial residences at Split and Pula, medieval kingship under Tomislav, independent merchant diplomacy across **Dubrovnik (Ragusa)**, and peaceful postwar recovery inside the European Union.',
+        'Stepped with Greek Adriatic colonies, monumental Roman imperial residences at Split and Pula, medieval kingship under Tomislav, independent merchant diplomacy across Dubrovnik (Ragusa), and peaceful postwar recovery inside the European Union.',
       ancientRoots:
-        'Ancient **Illyrians** inhabited rugged karst coasts before Greek sailors founded Korčula and Vis, and Roman Emperor **Diocletian** built his colossal seaside retirement fortress palace inside modern **Split (~305 CE)**; centuries later arriving Slavs forged the **Kingdom of Croatia** crowned by **King Tomislav** (~925 CE).',
+        'Ancient Illyrians inhabited rugged karst coasts before Greek sailors founded Korčula and Vis, and Roman Emperor Diocletian built his colossal seaside retirement fortress palace inside modern Split (~305 CE); centuries later arriving Slavs forged the Kingdom of Croatia crowned by King Tomislav (~925 CE).',
       milestones: [
         {
           period: '1102 & 1358–1808',
           title: 'Personal Hungarian Union & Free Merchant Republic of Dubrovnik',
           summary:
-            'While continental Croatia entered personal dynastic union with Hungary (and later Habsburg rulers defending military frontiers), stone-walled **Republic of Ragusa (Dubrovnik)** flourished as an independent maritime trading city-state outlawing slavery early (1416).',
+            'While continental Croatia entered personal dynastic union with Hungary (and later Habsburg rulers defending military frontiers), stone-walled Republic of Ragusa (Dubrovnik) flourished as an independent maritime trading city-state outlawing slavery early (1416).',
           keyFigure: 'King Tomislav & Ruđer Bošković (Ragusan astronomer-physicist)',
         },
         {
           period: '1918–1991',
           title: 'Yugoslavia Era & Democratic Awakening',
           summary:
-            'Joining South Slavic states after WWI (1918) and enduring grim wartime divisions (1941–1945) prior to Josip Broz Tito’s socialist Yugoslavia, Croatia passed multi-party reforms in 1990 and declared sovereign independence on **25 June 1991**.',
+            'Joining South Slavic states after WWI (1918) and enduring grim wartime divisions (1941–1945) prior to Josip Broz Tito’s socialist Yugoslavia, Croatia passed multi-party reforms in 1990 and declared sovereign independence on 25 June 1991.',
         },
         {
           period: '1991–1995 & 2013–Present',
           title: 'Homeland War Survival, NATO & Dual 2023 Euro/Schengen Milestone',
           summary:
-            'Defending independence through painful 1991–1995 war destruction across Vukovar and besieged Dubrovnik, Croatia rebuilt infrastructure—joining NATO (2009), the **European Union (2013)**, and both the **Eurozone and Schengen Area simultaneously on 1 January 2023**.',
+            'Defending independence through painful 1991–1995 war destruction across Vukovar and besieged Dubrovnik, Croatia rebuilt infrastructure—joining NATO (2009), the European Union (2013), and both the Eurozone and Schengen Area simultaneously on 1 January 2023.',
         },
       ],
       modernNation:
@@ -159,9 +159,9 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
     },
     country: {
       intro:
-        'Split cleanly between emerald flat Pannonian grainlands bordered by Danube and Sava tributaries inland and fractured pale-limestone **Dinaric karst** plunging down into more than a thousand sunny Adriatic islands, Croatia showcases dramatic karst hydrology.',
+        'Split cleanly between emerald flat Pannonian grainlands bordered by Danube and Sava tributaries inland and fractured pale-limestone Dinaric karst plunging down into more than a thousand sunny Adriatic islands, Croatia showcases dramatic karst hydrology.',
       landscapeOverview:
-        'Rich agricultural plains in eastern **Slavonia** give way southward past wooded central karst plateaus—where dissolved porous **Dinaric limestone** spawns underground rivers, vanishing lakes, and terraced travertine barriers at **Plitvice Lakes**—climbing to **Dinara (1,831 m)** before stepping steeply down along the island-studded Dalmatian coast.',
+        'Rich agricultural plains in eastern Slavonia give way southward past wooded central karst plateaus—where dissolved porous Dinaric limestone spawns underground rivers, vanishing lakes, and terraced travertine barriers at **Plitvice Lakes**—climbing to Dinara (1,831 m) before stepping steeply down along the island-studded Dalmatian coast.',
       climateAndEcosystems:
         'Warm sunny Mediterranean pines, lavender slopes, and bottlenose-dolphin channels border Adriatic beaches while crisp winter frosts grip wooded interior mountains inhabited by brown bears, wolves, and lynx.',
       features: [
@@ -209,11 +209,11 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
         },
         climate: {
           expression: 'happy',
-          text: "On chilly winter mornings, cold inland **Bura** winds pour fiercely over karst gaps straight down onto warm coastal waters—stripping clouds crystal clear!",
+          text: "On chilly winter mornings, cold inland Bura winds pour fiercely over karst gaps straight down onto warm coastal waters—stripping clouds crystal clear!",
         },
         landmarks: {
           expression: 'excited',
-          text: "Over on coastal waterfront steps in Zadar, architect Nikola Bašić tuned 35 submerged pipes into a **Sea Organ**—where incoming Adriatic waves actually play shifting harmonies all day!",
+          text: "Over on coastal waterfront steps in Zadar, architect Nikola Bašić tuned 35 submerged pipes into a Sea Organ—where incoming Adriatic waves actually play shifting harmonies all day!",
         },
         recap: {
           expression: 'proud',
@@ -229,19 +229,19 @@ export const CROATIA_DOSSIER: CountryExpeditionDossier = {
           category: 'Culture',
           title: 'Croatian Cavalry Inspired the Modern Necktie (“Cravat”)',
           detail:
-            'During 17th-century European campaigns in Paris, Croatian light horsemen wore distinctive knotted silk and linen scarves (*podgutnica*) around collars; fascinated Parisians called the fashion ***à la croate***—giving French **cravate** and English **cravat** (and Croatian Flag Day’s Oct 18 Cravat Day)!',
+            'During 17th-century European campaigns in Paris, Croatian light horsemen wore distinctive knotted silk and linen scarves (*podgutnica*) around collars; fascinated Parisians called the fashion *à la croate*—giving French cravate and English cravat (and Croatian Flag Day’s Oct 18 Cravat Day)!',
         },
         {
           category: 'Innovation',
           title: 'Dubrovnik Passed the World’s Earliest Maritime Quarantine Law (1377)',
           detail:
-            'Confronting Black Death outbreaks without abandoning sea trade, Dubrovnik’s Great Council ordered arriving ships and crews to isolate thirty days (*trentino*)—later extended to **forty days** (*quarantena* from Italian *quaranta*, giving English **“quarantine”**) on offshore Lazareti stone shelters!',
+            'Confronting Black Death outbreaks without abandoning sea trade, Dubrovnik’s Great Council ordered arriving ships and crews to isolate thirty days (*trentino*)—later extended to forty days (*quarantena* from Italian *quaranta*, giving English “quarantine”) on offshore Lazareti stone shelters!',
         },
         {
           category: 'Architecture',
           title: 'Zadar’s Wave-Powered Sea Organ & Birthplace of Nikola Tesla',
           detail:
-            'Coastal stone steps in Zadar hide resonant organ tubes tuned by ocean swells, while pioneering alternating-current electrical inventor **Nikola Tesla** was born inside mountain village Smiljan in Croatia’s Lika region in 1856.',
+            'Coastal stone steps in Zadar hide resonant organ tubes tuned by ocean swells, while pioneering alternating-current electrical inventor Nikola Tesla was born inside mountain village Smiljan in Croatia’s Lika region in 1856.',
         },
       ],
       recap: [
