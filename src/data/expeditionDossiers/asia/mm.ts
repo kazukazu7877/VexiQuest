@@ -270,8 +270,8 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
       ],
       recap: [
         'Intha boatmen row with one leg wrapped around the oar so both hands stay free for nets and floating gardens.',
-        'Ground *thanaka* bark paste works as natural fragrant sunscreen and traditional cheek art.',
-        'Traditional *chinlone* turns rattan-ball juggling into a non-competitive cooperative dance.',
+        'Ground thanaka bark paste works as natural fragrant sunscreen and traditional cheek art.',
+        'Traditional chinlone turns rattan-ball juggling into a non-competitive cooperative dance.',
       ],
       krisCommentary: {
         intro: {
@@ -284,7 +284,7 @@ export const MYANMAR_DOSSIER: CountryExpeditionDossier = {
         },
         discoveriesB: {
           expression: 'happy',
-          text: "And *chinlone* might be the friendliest sport on Earth—nobody tries to defeat anyone else; every slick heel-flick aims to pass cleanly to your neighbour!",
+          text: "And chinlone might be the friendliest sport on Earth—nobody tries to defeat anyone else; every slick heel-flick aims to pass cleanly to your neighbour!",
         },
         recap: {
           expression: 'proud',
